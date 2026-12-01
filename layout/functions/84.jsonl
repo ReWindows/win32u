@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":32,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":32,"@id":"NtUserConfigureActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":32,"@id":"NtUserSetSystemContentRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22880,"/size":32,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":32,"@id":"NtUserConfigureActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49344,"/size":32,"@id":"NtUserSetSystemContentRects"}

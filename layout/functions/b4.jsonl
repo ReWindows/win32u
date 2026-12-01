@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16896,"/size":32,"@id":"NtFlipObjectReadNextMessageToProducer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":32,"@id":"NtGdiGetUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32768,"/size":32,"@id":"NtOpenCompositionSurfaceRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38144,"/size":32,"@id":"NtUserEnumClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":32,"@id":"NtUserRegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16928,"/size":32,"@id":"NtFlipObjectReadNextMessageToProducer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":32,"@id":"NtGdiGetUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32800,"/size":32,"@id":"NtOpenCompositionSurfaceRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":32,"@id":"NtUserEnumClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":32,"@id":"NtUserRegisterDManipHook"}

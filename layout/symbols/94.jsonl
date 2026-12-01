@@ -1,11 +1,11 @@
 {"/rva":128416,"/size":0,"/vaddr":6442579360,"@id":"HotPatchSpareGlobals"}
-{"/rva":34240,"/size":0,"/vaddr":6442485184,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/rva":34272,"/size":0,"/vaddr":6442485216,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
 {"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"NtUserEnumDisplayMonitors"}
-{"/rva":38336,"/size":0,"/vaddr":6442489280,"@id":"NtUserFrostCrashedWindow"}
-{"/rva":40416,"/size":0,"/vaddr":6442491360,"@id":"NtUserGetPointerDeviceProperties"}
+{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"NtUserFrostCrashedWindow"}
+{"/rva":40448,"/size":0,"/vaddr":6442491392,"@id":"NtUserGetPointerDeviceProperties"}
 {"/rva":4832,"/size":0,"/vaddr":6442455776,"@id":"NtUserInvalidateRect"}
-{"/rva":43648,"/size":0,"/vaddr":6442494592,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":43680,"/size":0,"/vaddr":6442494624,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/rva":10624,"/size":0,"/vaddr":6442461568,"@id":"NtUserSetWindowRgn"}
 {"/rva":6240,"/size":32,"/vaddr":6442457184,"@id":"ZwGdiCombineRgn"}
-{"/rva":29472,"/size":32,"/vaddr":6442480416,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
-{"/rva":44192,"/size":32,"/vaddr":6442495136,"@id":"ZwUserNavigateFocus"}
+{"/rva":29504,"/size":32,"/vaddr":6442480448,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":44224,"/size":32,"/vaddr":6442495168,"@id":"ZwUserNavigateFocus"}

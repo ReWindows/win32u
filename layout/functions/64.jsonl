@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15296,"/size":32,"@id":"NtDxgkCreateNativeFence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22464,"/size":32,"@id":"NtGdiDdDDIQueryAdapterInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24704,"/size":32,"@id":"NtGdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27872,"/size":32,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15328,"/size":32,"@id":"NtDxgkCreateNativeFence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":32,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24736,"/size":32,"@id":"NtGdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":32,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6304,"/size":32,"@id":"NtUserDispatchMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6752,"/size":32,"@id":"NtUserGetAsyncKeyState"}

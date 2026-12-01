@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15168,"/size":32,"@id":"NtDxgkCancelPresents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21056,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":32,"@id":"NtUserDestroyInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15200,"/size":32,"@id":"NtDxgkCancelPresents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24448,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":32,"@id":"NtUserDestroyInputContext"}

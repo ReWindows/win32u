@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16672,"/size":32,"@id":"NtFlipObjectEnablePresentStatisticsType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26016,"/size":32,"@id":"NtGdiEngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":32,"@id":"NtGdiGetETM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":32,"@id":"NtGdiGetEmbedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30080,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16704,"/size":32,"@id":"NtFlipObjectEnablePresentStatisticsType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":32,"@id":"NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":32,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27264,"/size":32,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30112,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":32,"@id":"NtUserSBGetParms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":32,"@id":"NtUserSetTSFEventState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":32,"@id":"NtUserShowStartGlass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49440,"/size":32,"@id":"NtUserSetTSFEventState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50400,"/size":32,"@id":"NtUserShowStartGlass"}

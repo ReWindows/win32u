@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15136,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24576,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":32,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15168,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24608,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":32,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6016,"/size":32,"@id":"NtUserNotifyWinEvent"}
