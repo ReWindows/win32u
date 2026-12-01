@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19472,"/size":32,"@id":"NtGdiDdDDICreateContextVirtual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"NtUserCheckImeShowStatusInThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":32,"@id":"NtUserGetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":32,"@id":"NtUserInjectKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19536,"/size":32,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserCheckImeShowStatusInThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":32,"@id":"NtUserGetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":32,"@id":"NtUserInjectKeyboardInput"}

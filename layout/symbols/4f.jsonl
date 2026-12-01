@@ -1,8 +1,8 @@
-{"/rva":37456,"/size":0,"/vaddr":6442488400,"@id":"NtUserDrawMenuBar"}
+{"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"NtUserDrawMenuBar"}
 {"/rva":7440,"/size":0,"/vaddr":6442458384,"@id":"NtUserGetKeyboardLayoutList"}
-{"/rva":48784,"/size":0,"/vaddr":6442499728,"@id":"NtUserSetImeOwnerWindow"}
-{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiFONTOBJ_vGetInfo"}
-{"/rva":38672,"/size":32,"/vaddr":6442489616,"@id":"ZwUserForceWindowToDpiForTest"}
-{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserGetCurrentInputMessageSource"}
-{"/rva":42960,"/size":32,"/vaddr":6442493904,"@id":"ZwUserInitializeGenericHidInjection"}
-{"/rva":45264,"/size":32,"/vaddr":6442496208,"@id":"ZwUserQueryBSDRWindow"}
+{"/rva":48880,"/size":0,"/vaddr":6442499824,"@id":"NtUserSetImeOwnerWindow"}
+{"/rva":26832,"/size":32,"/vaddr":6442477776,"@id":"ZwGdiFONTOBJ_vGetInfo"}
+{"/rva":38736,"/size":32,"/vaddr":6442489680,"@id":"ZwUserForceWindowToDpiForTest"}
+{"/rva":39216,"/size":32,"/vaddr":6442490160,"@id":"ZwUserGetCurrentInputMessageSource"}
+{"/rva":43024,"/size":32,"/vaddr":6442493968,"@id":"ZwUserInitializeGenericHidInjection"}
+{"/rva":45360,"/size":32,"/vaddr":6442496304,"@id":"ZwUserQueryBSDRWindow"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":32,"@id":"NtUserCreateBaseWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":32,"@id":"NtUserDrainThreadCoreMessagingCompletions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserCreateBaseWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":32,"@id":"NtUserDrainThreadCoreMessagingCompletions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtUserFillWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":32,"@id":"NtUserGetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42288,"/size":32,"@id":"NtUserGetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44016,"/size":32,"@id":"NtUserLockCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48016,"/size":32,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":32,"@id":"NtUserGetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42352,"/size":32,"@id":"NtUserGetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":32,"@id":"NtUserLockCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":32,"@id":"NtUserSetClassWord"}

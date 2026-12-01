@@ -1,11 +1,11 @@
-{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"NtGdiDdDDIMarkDeviceAsError"}
-{"/rva":22672,"/size":0,"/vaddr":6442473616,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"NtGdiDdDDIMarkDeviceAsError"}
+{"/rva":22736,"/size":0,"/vaddr":6442473680,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":11248,"/size":0,"/vaddr":6442462192,"@id":"NtUserDestroyMenu"}
 {"/rva":5776,"/size":0,"/vaddr":6442456720,"@id":"NtUserGetProcessWindowStation"}
-{"/rva":48880,"/size":0,"/vaddr":6442499824,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
+{"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
 {"/rva":15120,"/size":32,"/vaddr":6442466064,"@id":"ZwDCompositionUpdatePointerCapture"}
 {"/rva":9936,"/size":32,"/vaddr":6442460880,"@id":"ZwGdiSetPixel"}
-{"/rva":31056,"/size":32,"/vaddr":6442482000,"@id":"ZwGdiWidenPath"}
-{"/rva":33904,"/size":32,"/vaddr":6442484848,"@id":"ZwRIMOnAsyncPnpWorkNotification"}
-{"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserGetMouseMovePointsEx"}
+{"/rva":31120,"/size":32,"/vaddr":6442482064,"@id":"ZwGdiWidenPath"}
+{"/rva":33968,"/size":32,"/vaddr":6442484912,"@id":"ZwRIMOnAsyncPnpWorkNotification"}
+{"/rva":40656,"/size":32,"/vaddr":6442491600,"@id":"ZwUserGetMouseMovePointsEx"}
 {"/rva":11824,"/size":32,"/vaddr":6442462768,"@id":"ZwUserSetKeyboardState"}
