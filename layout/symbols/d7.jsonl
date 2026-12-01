@@ -6,4 +6,4 @@
 {"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserGetCursorPos"}
 {"/rva":22288,"/size":32,"/vaddr":6442473232,"@id":"ZwGdiDdDDIPollDisplayChildren"}
 {"/rva":34096,"/size":32,"/vaddr":6442485040,"@id":"ZwSetCursorInputSpace"}
-{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserGetKeyboardLayout"}
+{"/rva":39856,"/size":32,"/vaddr":6442490800,"@id":"ZwUserGetKeyboardLayout"}

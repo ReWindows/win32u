@@ -4,10 +4,10 @@
 {"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"NtGdiGetDCforBitmap"}
 {"/rva":28208,"/size":0,"/vaddr":6442479152,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
 {"/rva":39536,"/size":0,"/vaddr":6442490480,"@id":"NtUserGetImeInfoEx"}
-{"/rva":42128,"/size":0,"/vaddr":6442493072,"@id":"NtUserHideCursorNoCapture"}
-{"/rva":43440,"/size":0,"/vaddr":6442494384,"@id":"NtUserLinkDpiCursor"}
+{"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"NtUserHideCursorNoCapture"}
+{"/rva":43504,"/size":0,"/vaddr":6442494448,"@id":"NtUserLinkDpiCursor"}
 {"/rva":18928,"/size":32,"/vaddr":6442469872,"@id":"ZwGdiDdDDICheckSharedResourceAccess"}
 {"/rva":22448,"/size":32,"/vaddr":6442473392,"@id":"ZwGdiDdDDIPresentRedirected"}
 {"/rva":11952,"/size":32,"/vaddr":6442462896,"@id":"ZwUserGetCaretBlinkTime"}
-{"/rva":45392,"/size":32,"/vaddr":6442496336,"@id":"ZwUserRegisterEdgy"}
+{"/rva":45456,"/size":32,"/vaddr":6442496400,"@id":"ZwUserRegisterEdgy"}
 {"/rva":10384,"/size":32,"/vaddr":6442461328,"@id":"ZwUserScrollWindowEx"}

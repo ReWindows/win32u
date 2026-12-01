@@ -8,5 +8,5 @@
 {"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":35632,"/size":32,"/vaddr":6442486576,"@id":"ZwUserConfigureActivationObject"}
 {"/rva":38128,"/size":32,"/vaddr":6442489072,"@id":"ZwUserEnumClipboardFormats"}
-{"/rva":42608,"/size":32,"/vaddr":6442493552,"@id":"ZwUserInitializeTouchInjection"}
-{"/rva":45872,"/size":32,"/vaddr":6442496816,"@id":"ZwUserRegisterSiblingFrostWindow"}
+{"/rva":42672,"/size":32,"/vaddr":6442493616,"@id":"ZwUserInitializeTouchInjection"}
+{"/rva":45936,"/size":32,"/vaddr":6442496880,"@id":"ZwUserRegisterSiblingFrostWindow"}

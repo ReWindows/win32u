@@ -3,11 +3,11 @@
 {"/rva":23952,"/size":0,"/vaddr":6442474896,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":9840,"/size":0,"/vaddr":6442460784,"@id":"NtGdiSetBrushOrg"}
 {"/rva":33392,"/size":0,"/vaddr":6442484336,"@id":"NtRIMGetDeviceProperties"}
-{"/rva":44624,"/size":0,"/vaddr":6442495568,"@id":"NtUserPostQuitMessage"}
+{"/rva":44688,"/size":0,"/vaddr":6442495632,"@id":"NtUserPostQuitMessage"}
 {"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtUserSetParent"}
 {"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"ZwDCompositionSyncWait"}
 {"/rva":18640,"/size":32,"/vaddr":6442469584,"@id":"ZwGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":22768,"/size":32,"/vaddr":6442473712,"@id":"ZwGdiDdDDIQueryResourceInfoFromNtHandle"}
-{"/rva":41104,"/size":32,"/vaddr":6442492048,"@id":"ZwUserGetRawPointerDeviceData"}
+{"/rva":41136,"/size":32,"/vaddr":6442492080,"@id":"ZwUserGetRawPointerDeviceData"}
 {"/rva":7504,"/size":32,"/vaddr":6442458448,"@id":"ZwUserSetWindowLong"}
-{"/rva":50800,"/size":32,"/vaddr":6442501744,"@id":"ZwUserSwapMouseButton"}
+{"/rva":50864,"/size":32,"/vaddr":6442501808,"@id":"ZwUserSwapMouseButton"}

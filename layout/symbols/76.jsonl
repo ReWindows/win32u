@@ -2,7 +2,7 @@
 {"/rva":9808,"/size":0,"/vaddr":6442460752,"@id":"NtGdiCreatePaletteInternal"}
 {"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"NtGdiDdDDIAcquireKeyedMutex"}
 {"/rva":27120,"/size":0,"/vaddr":6442478064,"@id":"NtGdiGetDeviceWidth"}
-{"/rva":48240,"/size":0,"/vaddr":6442499184,"@id":"NtUserSetGestureConfig"}
+{"/rva":48304,"/size":0,"/vaddr":6442499248,"@id":"NtUserSetGestureConfig"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserSetWindowArrangement"}
 {"/rva":5328,"/size":0,"/vaddr":6442456272,"@id":"NtUserWindowFromPoint"}
 {"/rva":19152,"/size":32,"/vaddr":6442470096,"@id":"ZwGdiDdDDICreateContextVirtual"}
@@ -12,5 +12,5 @@
 {"/rva":37456,"/size":32,"/vaddr":6442488400,"@id":"ZwUserDwmWindowNotificationsEnabled"}
 {"/rva":10608,"/size":32,"/vaddr":6442461552,"@id":"ZwUserGetClipboardOwner"}
 {"/rva":10128,"/size":32,"/vaddr":6442461072,"@id":"ZwUserGetDoubleClickTime"}
-{"/rva":49520,"/size":32,"/vaddr":6442500464,"@id":"ZwUserSetTSFEventState"}
-{"/rva":49840,"/size":32,"/vaddr":6442500784,"@id":"ZwUserSetWindowBand"}
+{"/rva":49584,"/size":32,"/vaddr":6442500528,"@id":"ZwUserSetTSFEventState"}
+{"/rva":49904,"/size":32,"/vaddr":6442500848,"@id":"ZwUserSetWindowBand"}

@@ -5,10 +5,10 @@
 {"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"NtUserCheckMenuItem"}
 {"/rva":36144,"/size":0,"/vaddr":6442487088,"@id":"NtUserCsDdeUninitialize"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetSuppressedWindowActions"}
-{"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":42960,"/size":0,"/vaddr":6442493904,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":5168,"/size":0,"/vaddr":6442456112,"@id":"NtUserPostMessage"}
 {"/rva":6288,"/size":32,"/vaddr":6442457232,"@id":"ZwGdiGetDCObject"}
 {"/rva":31536,"/size":32,"/vaddr":6442482480,"@id":"ZwMITPostWindowEventMessage"}
 {"/rva":32720,"/size":32,"/vaddr":6442483664,"@id":"ZwNotifyPresentToCompositionSurface"}
 {"/rva":6000,"/size":32,"/vaddr":6442456944,"@id":"ZwUserCopyAcceleratorTable"}
-{"/rva":40816,"/size":32,"/vaddr":6442491760,"@id":"ZwUserGetProcessUIContextInformation"}
+{"/rva":40848,"/size":32,"/vaddr":6442491792,"@id":"ZwUserGetProcessUIContextInformation"}

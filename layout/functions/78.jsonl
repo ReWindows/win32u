@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":32,"@id":"NtGdiEngEraseSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":32,"@id":"NtUserAllowSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"NtUserCtxDisplayIOCtl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":32,"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48272,"/size":32,"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated"}

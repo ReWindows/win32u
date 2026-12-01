@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12880,"/size":32,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":32,"@id":"NtUserGetUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":32,"@id":"NtUserRaiseLowerShellWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":32,"@id":"NtUserSetProcessMousewheelRoutingMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50352,"/size":32,"@id":"NtUserShellRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":32,"@id":"NtUserRaiseLowerShellWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49104,"/size":32,"@id":"NtUserSetProcessMousewheelRoutingMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":32,"@id":"NtUserShellRegisterHotKey"}

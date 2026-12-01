@@ -2,13 +2,13 @@
 {"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtMITSynthesizeMouseInput"}
 {"/rva":34448,"/size":0,"/vaddr":6442485392,"@id":"NtUnBindCompositionSurface"}
 {"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
-{"/rva":43408,"/size":0,"/vaddr":6442494352,"@id":"NtUserLayoutCompleted"}
+{"/rva":43472,"/size":0,"/vaddr":6442494416,"@id":"NtUserLayoutCompleted"}
 {"/rva":12528,"/size":0,"/vaddr":6442463472,"@id":"NtUserLockWindowUpdate"}
-{"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"NtUserSetProcessInteractionFlags"}
+{"/rva":49040,"/size":0,"/vaddr":6442499984,"@id":"NtUserSetProcessInteractionFlags"}
 {"/rva":22800,"/size":32,"/vaddr":6442473744,"@id":"ZwGdiDdDDIQueryStatistics"}
 {"/rva":6448,"/size":32,"/vaddr":6442457392,"@id":"ZwGdiRestoreDC"}
 {"/rva":31984,"/size":32,"/vaddr":6442482928,"@id":"ZwMITUpdateInputGlobals"}
 {"/rva":35184,"/size":32,"/vaddr":6442486128,"@id":"ZwUserChangeWindowMessageFilter"}
 {"/rva":36816,"/size":32,"/vaddr":6442487760,"@id":"ZwUserDoInitMessagePumpHook"}
-{"/rva":45136,"/size":32,"/vaddr":6442496080,"@id":"ZwUserReassociateQueueEventCompletionPacket"}
-{"/rva":50640,"/size":32,"/vaddr":6442501584,"@id":"ZwUserSignalRedirectionStartComplete"}
+{"/rva":45200,"/size":32,"/vaddr":6442496144,"@id":"ZwUserReassociateQueueEventCompletionPacket"}
+{"/rva":50704,"/size":32,"/vaddr":6442501648,"@id":"ZwUserSignalRedirectionStartComplete"}

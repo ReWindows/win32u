@@ -7,4 +7,4 @@
 {"/rva":34032,"/size":32,"/vaddr":6442484976,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":11696,"/size":32,"/vaddr":6442462640,"@id":"ZwUserAttachThreadInput"}
 {"/rva":7728,"/size":32,"/vaddr":6442458672,"@id":"ZwUserInternalGetWindowText"}
-{"/rva":45200,"/size":32,"/vaddr":6442496144,"@id":"ZwUserRedrawFrameAndHook"}
+{"/rva":45264,"/size":32,"/vaddr":6442496208,"@id":"ZwUserRedrawFrameAndHook"}

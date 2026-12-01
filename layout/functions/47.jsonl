@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":32,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24176,"/size":32,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":32,"@id":"NtUserLockSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":32,"@id":"NtUserPrintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43664,"/size":32,"@id":"NtUserLockSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":32,"@id":"NtUserPrintWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12368,"/size":32,"@id":"NtUserSetWindowsHookAW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":32,"@id":"NtUserSlicerControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserSlicerControl"}

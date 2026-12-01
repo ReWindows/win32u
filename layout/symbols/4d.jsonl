@@ -7,6 +7,6 @@
 {"/rva":27120,"/size":32,"/vaddr":6442478064,"@id":"ZwGdiGetDeviceWidth"}
 {"/rva":30992,"/size":32,"/vaddr":6442481936,"@id":"ZwIsOneCoreTransformMode"}
 {"/rva":4880,"/size":32,"/vaddr":6442455824,"@id":"ZwUserGetMessage"}
-{"/rva":44912,"/size":32,"/vaddr":6442495856,"@id":"ZwUserQueryInformationThread"}
-{"/rva":48496,"/size":32,"/vaddr":6442499440,"@id":"ZwUserSetLayeredWindowAttributes"}
+{"/rva":44976,"/size":32,"/vaddr":6442495920,"@id":"ZwUserQueryInformationThread"}
+{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetLayeredWindowAttributes"}
 {"/rva":5232,"/size":32,"/vaddr":6442456176,"@id":"ZwUserTranslateAccelerator"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":32,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":32,"@id":"NtGdiSetPixel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":32,"@id":"NtUserDwmKernelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserGetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40016,"/size":32,"@id":"NtUserGetListBoxInfo"}

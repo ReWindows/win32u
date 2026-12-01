@@ -10,5 +10,5 @@
 {"/rva":20048,"/size":32,"/vaddr":6442470992,"@id":"ZwGdiDdDDIDispMgrSourceOperation"}
 {"/rva":24080,"/size":32,"/vaddr":6442475024,"@id":"ZwGdiDdDDISubmitCommandToHwQueue"}
 {"/rva":30800,"/size":32,"/vaddr":6442481744,"@id":"ZwGdiXLATEOBJ_cGetPalette"}
-{"/rva":43248,"/size":32,"/vaddr":6442494192,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
-{"/rva":45360,"/size":32,"/vaddr":6442496304,"@id":"ZwUserRegisterDManipHook"}
+{"/rva":43312,"/size":32,"/vaddr":6442494256,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":45424,"/size":32,"/vaddr":6442496368,"@id":"ZwUserRegisterDManipHook"}

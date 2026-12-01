@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8624,"/size":32,"@id":"NtGdiStretchDIBitsInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtMITPrepareSendInputMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMinQPeekForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":32,"@id":"NtUserGetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48080,"/size":32,"@id":"NtUserSetFeatureReportResponse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetMonitorWorkArea"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":32,"@id":"NtUserGetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":32,"@id":"NtUserSetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":32,"@id":"NtUserSetMonitorWorkArea"}

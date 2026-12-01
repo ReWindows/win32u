@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":32,"@id":"NtGdiBeginGdiRendering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33808,"/size":32,"@id":"NtRIMSetExtendedDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":32,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":32,"@id":"NtUserQueryBSDRWindow"}

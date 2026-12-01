@@ -1,6 +1,6 @@
 {"/rva":17360,"/size":0,"/vaddr":6442468304,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/rva":41392,"/size":0,"/vaddr":6442492336,"@id":"NtUserGetTopLevelWindow"}
-{"/rva":44528,"/size":0,"/vaddr":6442495472,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/rva":41424,"/size":0,"/vaddr":6442492368,"@id":"NtUserGetTopLevelWindow"}
+{"/rva":44592,"/size":0,"/vaddr":6442495536,"@id":"NtUserPhysicalToLogicalPoint"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"NtUserSetClipboardData"}
 {"/rva":15856,"/size":32,"/vaddr":6442466800,"@id":"ZwDxgkIsFeatureEnabled"}
 {"/rva":21776,"/size":32,"/vaddr":6442472720,"@id":"ZwGdiDdDDIOpenKeyedMutex2"}
