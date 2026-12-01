@@ -2,12 +2,12 @@
 {"/rva":20096,"/size":0,"/vaddr":6442471040,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/rva":7808,"/size":0,"/vaddr":6442458752,"@id":"NtGdiGetRgnBox"}
 {"/rva":5984,"/size":0,"/vaddr":6442456928,"@id":"NtUserCopyAcceleratorTable"}
-{"/rva":46272,"/size":0,"/vaddr":6442497216,"@id":"NtUserRemotePassthruEnable"}
+{"/rva":46336,"/size":0,"/vaddr":6442497280,"@id":"NtUserRemotePassthruEnable"}
 {"/rva":9248,"/size":0,"/vaddr":6442460192,"@id":"NtUserSetWindowFNID"}
 {"/rva":23488,"/size":32,"/vaddr":6442474432,"@id":"ZwGdiDdDDISetProcessDeviceRemovalSupport"}
 {"/rva":25728,"/size":32,"/vaddr":6442476672,"@id":"ZwGdiEngMarkBandingSurface"}
 {"/rva":4960,"/size":32,"/vaddr":6442455904,"@id":"ZwGdiGetCharSet"}
 {"/rva":8288,"/size":32,"/vaddr":6442459232,"@id":"ZwUserCreateWindowEx"}
-{"/rva":47776,"/size":32,"/vaddr":6442498720,"@id":"ZwUserSetDisplayAutoRotationPreferences"}
-{"/rva":47872,"/size":32,"/vaddr":6442498816,"@id":"ZwUserSetDoubleClickTime"}
-{"/rva":49216,"/size":32,"/vaddr":6442500160,"@id":"ZwUserSetSysMenu"}
+{"/rva":47840,"/size":32,"/vaddr":6442498784,"@id":"ZwUserSetDisplayAutoRotationPreferences"}
+{"/rva":47936,"/size":32,"/vaddr":6442498880,"@id":"ZwUserSetDoubleClickTime"}
+{"/rva":49280,"/size":32,"/vaddr":6442500224,"@id":"ZwUserSetSysMenu"}

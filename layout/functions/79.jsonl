@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28736,"/size":32,"@id":"NtGdiMirrorWindowOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":32,"@id":"NtMITInitMinuserThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":32,"@id":"NtUserGetMinuserIdForBaseWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48416,"/size":32,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":32,"@id":"NtUserGetMinuserIdForBaseWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48448,"/size":32,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}

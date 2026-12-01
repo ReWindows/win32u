@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33216,"/size":32,"@id":"NtRIMDeviceIoControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12032,"/size":32,"@id":"NtUserEnumDisplayDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11392,"/size":32,"@id":"NtUserGetControlColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":32,"@id":"NtUserRegisterGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45984,"/size":32,"@id":"NtUserReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":48,"@id":"NtUserSetWindowLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":32,"@id":"NtUserRegisterGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46048,"/size":32,"@id":"NtUserReleaseCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":48,"@id":"NtUserSetWindowLongPtr"}

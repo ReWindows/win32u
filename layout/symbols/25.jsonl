@@ -3,6 +3,6 @@
 {"/rva":17600,"/size":0,"/vaddr":6442468544,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/rva":12320,"/size":0,"/vaddr":6442463264,"@id":"NtGdiCloseFigure"}
 {"/rva":34080,"/size":0,"/vaddr":6442485024,"@id":"NtSetCursorInputSpace"}
-{"/rva":44448,"/size":32,"/vaddr":6442495392,"@id":"ZwUserPhysicalToLogicalPoint"}
-{"/rva":48096,"/size":32,"/vaddr":6442499040,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
-{"/rva":51552,"/size":32,"/vaddr":6442502496,"@id":"ZwUserUserPowerCalloutWorker"}
+{"/rva":44512,"/size":32,"/vaddr":6442495456,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":48128,"/size":32,"/vaddr":6442499072,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":51616,"/size":32,"/vaddr":6442502560,"@id":"ZwUserUserPowerCalloutWorker"}

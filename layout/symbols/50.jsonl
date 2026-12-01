@@ -2,12 +2,12 @@
 {"/rva":16832,"/size":0,"/vaddr":6442467776,"@id":"NtFlipObjectQueryLostEvent"}
 {"/rva":32640,"/size":0,"/vaddr":6442483584,"@id":"NtModerncoreSetNavigationServiceSid"}
 {"/rva":32864,"/size":0,"/vaddr":6442483808,"@id":"NtQueryCompositionInputQueueAndTransform"}
-{"/rva":38080,"/size":0,"/vaddr":6442489024,"@id":"NtUserEnterMoveSizeLoop"}
+{"/rva":38112,"/size":0,"/vaddr":6442489056,"@id":"NtUserEnterMoveSizeLoop"}
 {"/rva":7712,"/size":0,"/vaddr":6442458656,"@id":"NtUserInternalGetWindowText"}
-{"/rva":44384,"/size":0,"/vaddr":6442495328,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/rva":46688,"/size":0,"/vaddr":6442497632,"@id":"NtUserRemoveVisualIdentifier"}
-{"/rva":50016,"/size":0,"/vaddr":6442500960,"@id":"NtUserShellForegroundBoostProcess"}
+{"/rva":44448,"/size":0,"/vaddr":6442495392,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":46752,"/size":0,"/vaddr":6442497696,"@id":"NtUserRemoveVisualIdentifier"}
+{"/rva":50080,"/size":0,"/vaddr":6442501024,"@id":"NtUserShellForegroundBoostProcess"}
 {"/rva":8608,"/size":32,"/vaddr":6442459552,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":35872,"/size":32,"/vaddr":6442486816,"@id":"ZwUserCreateEmptyCursorObject"}
-{"/rva":50176,"/size":32,"/vaddr":6442501120,"@id":"ZwUserShellRegisterHotKey"}
+{"/rva":50240,"/size":32,"/vaddr":6442501184,"@id":"ZwUserShellRegisterHotKey"}
 {"/rva":6528,"/size":32,"/vaddr":6442457472,"@id":"ZwUserShowScrollBar"}

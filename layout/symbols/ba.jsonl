@@ -1,12 +1,12 @@
 {"/rva":19200,"/size":0,"/vaddr":6442470144,"@id":"NtGdiDdDDICreateDevice"}
 {"/rva":8032,"/size":0,"/vaddr":6442458976,"@id":"NtUserFindWindowEx"}
-{"/rva":45760,"/size":0,"/vaddr":6442496704,"@id":"NtUserRegisterSystemThread"}
+{"/rva":45824,"/size":0,"/vaddr":6442496768,"@id":"NtUserRegisterSystemThread"}
 {"/rva":11328,"/size":0,"/vaddr":6442462272,"@id":"NtUserSetInformationThread"}
-{"/rva":49056,"/size":0,"/vaddr":6442500000,"@id":"NtUserSetProp2"}
+{"/rva":49088,"/size":0,"/vaddr":6442500032,"@id":"NtUserSetProp2"}
 {"/rva":26496,"/size":32,"/vaddr":6442477440,"@id":"ZwGdiFontIsLinked"}
 {"/rva":28576,"/size":32,"/vaddr":6442479520,"@id":"ZwGdiInitSpool"}
 {"/rva":32768,"/size":32,"/vaddr":6442483712,"@id":"ZwOpenCompositionSurfaceRealizationInfo"}
 {"/rva":35488,"/size":32,"/vaddr":6442486432,"@id":"ZwUserClearWakeMask"}
-{"/rva":46272,"/size":32,"/vaddr":6442497216,"@id":"ZwUserRemotePassthruEnable"}
-{"/rva":48576,"/size":32,"/vaddr":6442499520,"@id":"ZwUserSetMessageExtraInfo"}
-{"/rva":49696,"/size":32,"/vaddr":6442500640,"@id":"ZwUserSetWindowCompositionAttribute"}
+{"/rva":46336,"/size":32,"/vaddr":6442497280,"@id":"ZwUserRemotePassthruEnable"}
+{"/rva":48608,"/size":32,"/vaddr":6442499552,"@id":"ZwUserSetMessageExtraInfo"}
+{"/rva":49760,"/size":32,"/vaddr":6442500704,"@id":"ZwUserSetWindowCompositionAttribute"}

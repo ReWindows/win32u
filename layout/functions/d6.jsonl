@@ -5,6 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7904,"/size":32,"@id":"NtGdiGetWidthTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":32,"@id":"NtGdiSelectBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30048,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38432,"/size":32,"@id":"NtUserGetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38432,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":32,"@id":"NtUserGetAppImeLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":32,"@id":"NtUserGetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49184,"/size":32,"@id":"NtUserSetShellSpecialWindow"}

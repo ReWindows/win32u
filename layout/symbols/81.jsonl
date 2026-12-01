@@ -6,8 +6,8 @@
 {"/rva":14048,"/size":32,"/vaddr":6442464992,"@id":"ZwDCompositionDestroyConnection"}
 {"/rva":17376,"/size":32,"/vaddr":6442468320,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":30144,"/size":32,"/vaddr":6442481088,"@id":"ZwGdiSetRectRgn"}
-{"/rva":41696,"/size":32,"/vaddr":6442492640,"@id":"ZwUserGetWindowContextHelpId"}
-{"/rva":44576,"/size":32,"/vaddr":6442495520,"@id":"ZwUserPrepareForLogoff"}
+{"/rva":41728,"/size":32,"/vaddr":6442492672,"@id":"ZwUserGetWindowContextHelpId"}
+{"/rva":44640,"/size":32,"/vaddr":6442495584,"@id":"ZwUserPrepareForLogoff"}
 {"/rva":5600,"/size":32,"/vaddr":6442456544,"@id":"ZwUserSelectPalette"}
-{"/rva":48768,"/size":32,"/vaddr":6442499712,"@id":"ZwUserSetObjectInformation"}
-{"/rva":50656,"/size":32,"/vaddr":6442501600,"@id":"ZwUserSwitchDesktop"}
+{"/rva":48800,"/size":32,"/vaddr":6442499744,"@id":"ZwUserSetObjectInformation"}
+{"/rva":50720,"/size":32,"/vaddr":6442501664,"@id":"ZwUserSwitchDesktop"}

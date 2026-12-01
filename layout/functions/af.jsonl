@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14560,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8704,"/size":32,"@id":"NtGdiCreateRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32320,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":32,"@id":"NtUserGetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37568,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40160,"/size":32,"@id":"NtUserGetModernAppWindow"}

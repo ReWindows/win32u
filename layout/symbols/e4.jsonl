@@ -1,10 +1,10 @@
 {"/rva":29600,"/size":0,"/vaddr":6442480544,"@id":"NtGdiScaleValues"}
-{"/rva":35072,"/size":0,"/vaddr":6442486016,"@id":"NtUserCanBrokerForceForeground"}
-{"/rva":45856,"/size":0,"/vaddr":6442496800,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":45920,"/size":0,"/vaddr":6442496864,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":15424,"/size":32,"/vaddr":6442466368,"@id":"ZwDxgkDispMgrOperation"}
 {"/rva":33312,"/size":32,"/vaddr":6442484256,"@id":"ZwRIMGetDevicePreparsedData"}
 {"/rva":33632,"/size":32,"/vaddr":6442484576,"@id":"ZwRIMQueryDevicePath"}
 {"/rva":34816,"/size":32,"/vaddr":6442485760,"@id":"ZwUserBeginDeferWindowPos"}
-{"/rva":37792,"/size":32,"/vaddr":6442488736,"@id":"ZwUserEnableShellWindowManagementBehavior"}
+{"/rva":37824,"/size":32,"/vaddr":6442488768,"@id":"ZwUserEnableShellWindowManagementBehavior"}
 {"/rva":7072,"/size":32,"/vaddr":6442458016,"@id":"ZwUserSBGetParms"}
-{"/rva":51328,"/size":32,"/vaddr":6442502272,"@id":"ZwUserUpdatePerUserImmEnabling"}
+{"/rva":51392,"/size":32,"/vaddr":6442502336,"@id":"ZwUserUpdatePerUserImmEnabling"}

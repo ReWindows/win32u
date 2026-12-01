@@ -1,12 +1,12 @@
 {"/rva":16864,"/size":0,"/vaddr":6442467808,"@id":"NtFlipObjectQueryNextMessageToProducer"}
 {"/rva":12160,"/size":0,"/vaddr":6442463104,"@id":"NtGdiSetBoundsRect"}
 {"/rva":31616,"/size":0,"/vaddr":6442482560,"@id":"NtMITProcessDelegateCapturedPointers"}
-{"/rva":36960,"/size":0,"/vaddr":6442487904,"@id":"NtUserDragDetect"}
+{"/rva":36992,"/size":0,"/vaddr":6442487936,"@id":"NtUserDragDetect"}
 {"/rva":4992,"/size":0,"/vaddr":6442455936,"@id":"NtUserGetDC"}
-{"/rva":39008,"/size":0,"/vaddr":6442489952,"@id":"NtUserGetDesktopVisualTransform"}
+{"/rva":39040,"/size":0,"/vaddr":6442489984,"@id":"NtUserGetDesktopVisualTransform"}
 {"/rva":8000,"/size":32,"/vaddr":6442458944,"@id":"ZwGdiCreateBitmap"}
 {"/rva":27648,"/size":32,"/vaddr":6442478592,"@id":"ZwGdiGetMonitorID"}
 {"/rva":28800,"/size":32,"/vaddr":6442479744,"@id":"ZwGdiMoveTo"}
 {"/rva":33888,"/size":32,"/vaddr":6442484832,"@id":"ZwRIMUpdateInputObserverRegistration"}
 {"/rva":6496,"/size":32,"/vaddr":6442457440,"@id":"ZwUserGetForegroundWindow"}
-{"/rva":46592,"/size":32,"/vaddr":6442497536,"@id":"ZwUserRemoveClipboardFormatListener"}
+{"/rva":46656,"/size":32,"/vaddr":6442497600,"@id":"ZwUserRemoveClipboardFormatListener"}

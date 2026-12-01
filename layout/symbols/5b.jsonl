@@ -2,10 +2,10 @@
 {"/rva":20192,"/size":0,"/vaddr":6442471136,"@id":"NtGdiDdDDIEvict"}
 {"/rva":29248,"/size":0,"/vaddr":6442480192,"@id":"NtGdiRemoveFontResourceW"}
 {"/rva":9568,"/size":0,"/vaddr":6442460512,"@id":"NtUserOpenWindowStation"}
-{"/rva":46624,"/size":0,"/vaddr":6442497568,"@id":"NtUserRemoveInjectionDevice"}
-{"/rva":46720,"/size":0,"/vaddr":6442497664,"@id":"NtUserReplyMessage"}
-{"/rva":46912,"/size":0,"/vaddr":6442497856,"@id":"NtUserScheduleDispatchNotification"}
-{"/rva":49312,"/size":0,"/vaddr":6442500256,"@id":"NtUserSetSystemTimer"}
+{"/rva":46688,"/size":0,"/vaddr":6442497632,"@id":"NtUserRemoveInjectionDevice"}
+{"/rva":46784,"/size":0,"/vaddr":6442497728,"@id":"NtUserReplyMessage"}
+{"/rva":46976,"/size":0,"/vaddr":6442497920,"@id":"NtUserScheduleDispatchNotification"}
+{"/rva":49376,"/size":0,"/vaddr":6442500320,"@id":"NtUserSetSystemTimer"}
 {"/rva":18528,"/size":32,"/vaddr":6442469472,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":5696,"/size":32,"/vaddr":6442456640,"@id":"ZwGdiIntersectClipRect"}
-{"/rva":40000,"/size":32,"/vaddr":6442490944,"@id":"ZwUserGetMenuIndex"}
+{"/rva":40032,"/size":32,"/vaddr":6442490976,"@id":"ZwUserGetMenuIndex"}

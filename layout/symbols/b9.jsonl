@@ -9,10 +9,10 @@
 {"/rva":32896,"/size":0,"/vaddr":6442483840,"@id":"NtQueryCompositionInputSink"}
 {"/rva":33440,"/size":0,"/vaddr":6442484384,"@id":"NtRIMGetPhysicalDeviceRect"}
 {"/rva":34144,"/size":0,"/vaddr":6442485088,"@id":"NtSetShellCursorState"}
-{"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
-{"/rva":42976,"/size":0,"/vaddr":6442493920,"@id":"NtUserIsMouseInPointerEnabled"}
+{"/rva":39808,"/size":0,"/vaddr":6442490752,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
+{"/rva":43040,"/size":0,"/vaddr":6442493984,"@id":"NtUserIsMouseInPointerEnabled"}
 {"/rva":14240,"/size":32,"/vaddr":6442465184,"@id":"ZwDCompositionGetConnectionBatch"}
 {"/rva":16736,"/size":32,"/vaddr":6442467680,"@id":"ZwFlipObjectPresentCancel"}
 {"/rva":19744,"/size":32,"/vaddr":6442470688,"@id":"ZwGdiDdDDIDestroyHwContext"}
 {"/rva":8256,"/size":32,"/vaddr":6442459200,"@id":"ZwGdiGetTextMetricsW"}
-{"/rva":47520,"/size":32,"/vaddr":6442498464,"@id":"ZwUserSetCoveredWindowStates"}
+{"/rva":47584,"/size":32,"/vaddr":6442498528,"@id":"ZwUserSetCoveredWindowStates"}

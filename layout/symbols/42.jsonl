@@ -5,9 +5,9 @@
 {"/rva":33696,"/size":0,"/vaddr":6442484640,"@id":"NtRIMRegisterForInputEx"}
 {"/rva":35104,"/size":0,"/vaddr":6442486048,"@id":"NtUserCancelQueueEventCompletionPacket"}
 {"/rva":9632,"/size":0,"/vaddr":6442460576,"@id":"NtUserCloseDesktop"}
-{"/rva":36256,"/size":0,"/vaddr":6442487200,"@id":"NtUserDeferWindowPosAndBand"}
-{"/rva":41440,"/size":0,"/vaddr":6442492384,"@id":"NtUserGetUniformSpaceMapping"}
-{"/rva":45632,"/size":0,"/vaddr":6442496576,"@id":"NtUserRegisterServicesProcess"}
+{"/rva":36288,"/size":0,"/vaddr":6442487232,"@id":"NtUserDeferWindowPosAndBand"}
+{"/rva":41472,"/size":0,"/vaddr":6442492416,"@id":"NtUserGetUniformSpaceMapping"}
+{"/rva":45696,"/size":0,"/vaddr":6442496640,"@id":"NtUserRegisterServicesProcess"}
 {"/rva":21504,"/size":32,"/vaddr":6442472448,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/rva":25344,"/size":32,"/vaddr":6442476288,"@id":"ZwGdiEngCreateDeviceBitmap"}
 {"/rva":29280,"/size":32,"/vaddr":6442480224,"@id":"ZwGdiRemoveMergeFont"}
@@ -15,4 +15,4 @@
 {"/rva":30432,"/size":32,"/vaddr":6442481376,"@id":"ZwGdiSwapBuffers"}
 {"/rva":32384,"/size":32,"/vaddr":6442483328,"@id":"ZwModerncoreGetNavigationWindowVisual"}
 {"/rva":5632,"/size":32,"/vaddr":6442456576,"@id":"ZwUserCallNextHookEx"}
-{"/rva":36704,"/size":32,"/vaddr":6442487648,"@id":"ZwUserDiscardPointerFrameMessages"}
+{"/rva":36736,"/size":32,"/vaddr":6442487680,"@id":"ZwUserDiscardPointerFrameMessages"}

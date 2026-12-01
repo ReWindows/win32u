@@ -4,13 +4,13 @@
 {"/rva":33312,"/size":0,"/vaddr":6442484256,"@id":"NtRIMGetDevicePreparsedData"}
 {"/rva":12256,"/size":0,"/vaddr":6442463200,"@id":"NtUserDestroyAcceleratorTable"}
 {"/rva":12544,"/size":0,"/vaddr":6442463488,"@id":"NtUserSetSystemMenu"}
-{"/rva":51232,"/size":0,"/vaddr":6442502176,"@id":"NtUserUpdateInputContext"}
+{"/rva":51296,"/size":0,"/vaddr":6442502240,"@id":"NtUserUpdateInputContext"}
 {"/rva":18336,"/size":32,"/vaddr":6442469280,"@id":"ZwGdiDDCCIGetVCPFeature"}
 {"/rva":19008,"/size":32,"/vaddr":6442469952,"@id":"ZwGdiDdDDIConfigureSharedResource"}
 {"/rva":19200,"/size":32,"/vaddr":6442470144,"@id":"ZwGdiDdDDICreateDevice"}
 {"/rva":21792,"/size":32,"/vaddr":6442472736,"@id":"ZwGdiDdDDIOpenKeyedMutexFromNtHandle"}
 {"/rva":25920,"/size":32,"/vaddr":6442476864,"@id":"ZwGdiEngStrokePath"}
 {"/rva":28032,"/size":32,"/vaddr":6442478976,"@id":"ZwGdiGetRealizationInfo"}
-{"/rva":36256,"/size":32,"/vaddr":6442487200,"@id":"ZwUserDeferWindowPosAndBand"}
-{"/rva":36736,"/size":32,"/vaddr":6442487680,"@id":"ZwUserDisplayConfigGetDeviceInfo"}
-{"/rva":44320,"/size":32,"/vaddr":6442495264,"@id":"ZwUserOpenThreadDesktop"}
+{"/rva":36288,"/size":32,"/vaddr":6442487232,"@id":"ZwUserDeferWindowPosAndBand"}
+{"/rva":36768,"/size":32,"/vaddr":6442487712,"@id":"ZwUserDisplayConfigGetDeviceInfo"}
+{"/rva":44384,"/size":32,"/vaddr":6442495328,"@id":"ZwUserOpenThreadDesktop"}
