@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtMITMinuserSetInputTransformOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":32,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50864,"/size":32,"@id":"NtUserSwitchDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22560,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":32,"@id":"NtMITMinuserSetInputTransformOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43168,"/size":32,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":32,"@id":"NtUserSwitchDesktop"}

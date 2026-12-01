@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18256,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiDdDDIUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserGetIMEShowStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12720,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18272,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":32,"@id":"NtGdiDdDDIUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":32,"@id":"NtUserGetIMEShowStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12736,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}

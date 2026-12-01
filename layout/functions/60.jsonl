@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"NtDCompositionGetFrameId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtDxgkResizeRingBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":32,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserChangeDisplaySettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":32,"@id":"NtUserEnableTouchPad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":32,"@id":"NtUserGetCurrentDpiInfoForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14304,"/size":32,"@id":"NtDCompositionGetFrameId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16224,"/size":32,"@id":"NtDxgkResizeRingBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23008,"/size":32,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":32,"@id":"NtUserChangeDisplaySettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":32,"@id":"NtUserEnableTouchPad"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":32,"@id":"NtUserGetCurrentDpiInfoForWindow"}

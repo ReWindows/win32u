@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17616,"/size":32,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22864,"/size":32,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"NtGdiResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":32,"@id":"NtMITSetInputDelegationMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":32,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":32,"@id":"NtUserGetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17632,"/size":32,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22880,"/size":32,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":32,"@id":"NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31904,"/size":32,"@id":"NtMITSetInputDelegationMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33568,"/size":32,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":32,"@id":"NtUserGetCursorPos"}

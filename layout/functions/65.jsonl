@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":32,"@id":"NtDxgkUnpinResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserEnableWindowShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"NtUserPlayEventSound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserSelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16352,"/size":32,"@id":"NtDxgkUnpinResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21632,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38080,"/size":32,"@id":"NtUserEnableWindowShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44736,"/size":32,"@id":"NtUserPlayEventSound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5632,"/size":32,"@id":"NtUserSelectPalette"}
