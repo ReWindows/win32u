@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":32,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7216,"/size":32,"@id":"NtGdiExtGetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6672,"/size":32,"@id":"NtGdiLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"NtUserGetClassName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":32,"@id":"NtUserSetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12400,"/size":32,"@id":"NtUserSetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":32,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7232,"/size":32,"@id":"NtGdiExtGetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":32,"@id":"NtGdiLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35360,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8480,"/size":32,"@id":"NtUserGetClassName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48192,"/size":32,"@id":"NtUserSetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12384,"/size":32,"@id":"NtUserSetMenuDefaultItem"}

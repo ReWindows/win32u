@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserCsDdeUninitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":32,"@id":"NtUserPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16448,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23328,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12416,"/size":32,"@id":"NtUserCheckMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36192,"/size":32,"@id":"NtUserCsDdeUninitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5184,"/size":32,"@id":"NtUserPostMessage"}

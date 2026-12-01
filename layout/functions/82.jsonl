@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtGdiCreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiDdDDISetYieldPercentage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":32,"@id":"NtGdiDestroyOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":32,"@id":"NtGdiFlattenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6448,"/size":32,"@id":"NtGdiRestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":32,"@id":"NtUserDrawMenuBarTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserGetSendMessageReceiver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11744,"/size":32,"@id":"NtGdiCreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23808,"/size":32,"@id":"NtGdiDdDDISetYieldPercentage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24768,"/size":32,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26496,"/size":32,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6464,"/size":32,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37280,"/size":32,"@id":"NtUserDrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":32,"@id":"NtUserGetSendMessageReceiver"}

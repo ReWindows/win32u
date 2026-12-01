@@ -1,5 +1,5 @@
-{"/rva":6096,"/size":0,"/vaddr":6442457040,"@id":"NtUserIsClipboardFormatAvailable"}
-{"/rva":30160,"/size":32,"/vaddr":6442481104,"@id":"ZwGdiSetPixelFormat"}
-{"/rva":11504,"/size":32,"/vaddr":6442462448,"@id":"ZwGdiSetVirtualResolution"}
-{"/rva":44272,"/size":32,"/vaddr":6442495216,"@id":"ZwUserMinMaximize"}
+{"/rva":6112,"/size":0,"/vaddr":6442457056,"@id":"NtUserIsClipboardFormatAvailable"}
+{"/rva":30144,"/size":32,"/vaddr":6442481088,"@id":"ZwGdiSetPixelFormat"}
+{"/rva":11520,"/size":32,"/vaddr":6442462464,"@id":"ZwGdiSetVirtualResolution"}
+{"/rva":44320,"/size":32,"/vaddr":6442495264,"@id":"ZwUserMinMaximize"}
 {"/rva":53648,"/size":0,"/vaddr":6442504592,"@id":"ntdll_NULL_THUNK_DATA"}

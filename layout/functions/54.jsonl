@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27568,"/size":32,"@id":"NtGdiGetGlyphOutline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":32,"@id":"NtUserGetGestureInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44304,"/size":32,"@id":"NtUserModifyWindowTouchCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":32,"@id":"NtUserRemoteRedrawScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27552,"/size":32,"@id":"NtGdiGetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37312,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":32,"@id":"NtUserGetGestureInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":32,"@id":"NtUserModifyWindowTouchCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":32,"@id":"NtUserRemoteRedrawScreen"}

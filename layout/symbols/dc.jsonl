@@ -1,8 +1,8 @@
-{"/rva":17040,"/size":0,"/vaddr":6442467984,"@id":"NtFlipObjectSetContent"}
-{"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
-{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"NtGdiTransformPoints"}
-{"/rva":39248,"/size":0,"/vaddr":6442490192,"@id":"NtUserGetDpiForMonitor"}
-{"/rva":33104,"/size":32,"/vaddr":6442484048,"@id":"ZwQueryCompositionSurfaceHDRMetaData"}
-{"/rva":12464,"/size":32,"/vaddr":6442463408,"@id":"ZwUserSetWinEventHook"}
-{"/rva":10288,"/size":32,"/vaddr":6442461232,"@id":"ZwUserUnregisterClass"}
+{"/rva":17024,"/size":0,"/vaddr":6442467968,"@id":"NtFlipObjectSetContent"}
+{"/rva":18016,"/size":0,"/vaddr":6442468960,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":21216,"/size":0,"/vaddr":6442472160,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":8192,"/size":0,"/vaddr":6442459136,"@id":"NtGdiTransformPoints"}
+{"/rva":39296,"/size":0,"/vaddr":6442490240,"@id":"NtUserGetDpiForMonitor"}
+{"/rva":33088,"/size":32,"/vaddr":6442484032,"@id":"ZwQueryCompositionSurfaceHDRMetaData"}
+{"/rva":12448,"/size":32,"/vaddr":6442463392,"@id":"ZwUserSetWinEventHook"}
+{"/rva":10304,"/size":32,"/vaddr":6442461248,"@id":"ZwUserUnregisterClass"}
