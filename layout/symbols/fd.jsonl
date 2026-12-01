@@ -5,5 +5,5 @@
 {"/rva":7952,"/size":32,"/vaddr":6442458896,"@id":"ZwGdiGetWidthTable"}
 {"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwGdiPolyPatBlt"}
 {"/rva":34288,"/size":32,"/vaddr":6442485232,"@id":"ZwSetPointerDeviceInputSpace"}
-{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":41072,"/size":32,"/vaddr":6442492016,"@id":"ZwUserGetProcessDefaultLayout"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":41136,"/size":32,"/vaddr":6442492080,"@id":"ZwUserGetProcessDefaultLayout"}

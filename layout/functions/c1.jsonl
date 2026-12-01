@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":32,"@id":"NtGdiEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29968,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":32,"@id":"NtUserConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserDeferredDesktopRotation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":32,"@id":"NtUserGetHDevName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserDeferredDesktopRotation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39760,"/size":32,"@id":"NtUserGetHDevName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5328,"/size":32,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9744,"/size":32,"@id":"NtUserSetProcessWindowStation"}

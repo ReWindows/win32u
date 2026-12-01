@@ -1,4 +1,4 @@
 {"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwDxgkNotifyWorkSubmission"}
-{"/rva":36816,"/size":32,"/vaddr":6442487760,"@id":"ZwUserDisableProcessWindowFiltering"}
-{"/rva":40304,"/size":32,"/vaddr":6442491248,"@id":"ZwUserGetListBoxInfo"}
+{"/rva":36848,"/size":32,"/vaddr":6442487792,"@id":"ZwUserDisableProcessWindowFiltering"}
+{"/rva":40368,"/size":32,"/vaddr":6442491312,"@id":"ZwUserGetListBoxInfo"}
 {"/rva":4880,"/size":32,"/vaddr":6442455824,"@id":"ZwUserInvalidateRect"}

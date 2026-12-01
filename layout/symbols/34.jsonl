@@ -3,8 +3,8 @@
 {"/rva":11216,"/size":0,"/vaddr":6442462160,"@id":"NtGdiGetTransform"}
 {"/rva":10096,"/size":0,"/vaddr":6442461040,"@id":"NtGdiSetBitmapBits"}
 {"/rva":8400,"/size":0,"/vaddr":6442459344,"@id":"NtUserGetKeyboardState"}
-{"/rva":47568,"/size":0,"/vaddr":6442498512,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
-{"/rva":51856,"/size":0,"/vaddr":6442502800,"@id":"NtUserUpdateLayeredWindow"}
+{"/rva":47664,"/size":0,"/vaddr":6442498608,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
+{"/rva":51984,"/size":0,"/vaddr":6442502928,"@id":"NtUserUpdateLayeredWindow"}
 {"/rva":15184,"/size":32,"/vaddr":6442466128,"@id":"ZwDxgkCancelPresents"}
 {"/rva":18896,"/size":32,"/vaddr":6442469840,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
 {"/rva":22800,"/size":32,"/vaddr":6442473744,"@id":"ZwGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}

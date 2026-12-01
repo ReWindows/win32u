@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":32,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":32,"@id":"NtGdiEnumFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserBuildPropList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46896,"/size":32,"@id":"NtUserRemoteShadowSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":32,"@id":"NtUserSetDialogPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":32,"@id":"NtUserSwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":32,"@id":"NtUserUnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46992,"/size":32,"@id":"NtUserRemoteShadowSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48304,"/size":32,"@id":"NtUserSetDialogPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":32,"@id":"NtUserSwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51728,"/size":32,"@id":"NtUserUnlockWindowStation"}

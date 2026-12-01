@@ -4,5 +4,5 @@
 {"/rva":20944,"/size":32,"/vaddr":6442471888,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
 {"/rva":32016,"/size":32,"/vaddr":6442482960,"@id":"ZwMITSynthesizeKeyboardInput"}
 {"/rva":7344,"/size":32,"/vaddr":6442458288,"@id":"ZwUserGetClipboardSequenceNumber"}
-{"/rva":40432,"/size":32,"/vaddr":6442491376,"@id":"ZwUserGetMinuserIdForBaseWindow"}
+{"/rva":40496,"/size":32,"/vaddr":6442491440,"@id":"ZwUserGetMinuserIdForBaseWindow"}
 {"/rva":4288,"/size":379,"/vaddr":6442455232,"@id":"__report_gsfailure"}

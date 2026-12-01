@@ -3,13 +3,13 @@
 {"/rva":22608,"/size":0,"/vaddr":6442473552,"@id":"NtGdiDdDDIPresentRedirected"}
 {"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"NtGdiEqualRgn"}
 {"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"NtGdiSetTextJustification"}
-{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"NtUserFunctionalizeDisplayConfig"}
+{"/rva":38704,"/size":0,"/vaddr":6442489648,"@id":"NtUserFunctionalizeDisplayConfig"}
 {"/rva":10160,"/size":0,"/vaddr":6442461104,"@id":"NtUserGetDoubleClickTime"}
-{"/rva":41936,"/size":0,"/vaddr":6442492880,"@id":"NtUserGetWinStationInfo"}
+{"/rva":42000,"/size":0,"/vaddr":6442492944,"@id":"NtUserGetWinStationInfo"}
 {"/rva":14960,"/size":32,"/vaddr":6442465904,"@id":"ZwDCompositionSynchronize"}
 {"/rva":15856,"/size":32,"/vaddr":6442466800,"@id":"ZwDxgkGetProcessList"}
 {"/rva":21360,"/size":32,"/vaddr":6442472304,"@id":"ZwGdiDdDDIInvalidateActiveVidPn"}
 {"/rva":23824,"/size":32,"/vaddr":6442474768,"@id":"ZwGdiDdDDISetStereoEnabled"}
 {"/rva":27952,"/size":32,"/vaddr":6442478896,"@id":"ZwGdiGetObjectBitmapHandle"}
 {"/rva":11216,"/size":32,"/vaddr":6442462160,"@id":"ZwGdiGetTransform"}
-{"/rva":39408,"/size":32,"/vaddr":6442490352,"@id":"ZwUserGetDisplayConfigBufferSizes"}
+{"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserGetDisplayConfigBufferSizes"}

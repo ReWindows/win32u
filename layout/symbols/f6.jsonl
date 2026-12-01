@@ -3,12 +3,12 @@
 {"/rva":20560,"/size":0,"/vaddr":6442471504,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":21328,"/size":0,"/vaddr":6442472272,"@id":"NtGdiDdDDIGetYieldPercentage"}
 {"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"NtInputSpaceRegionFromPoint"}
-{"/rva":37808,"/size":0,"/vaddr":6442488752,"@id":"NtUserEnableMouseInPointerForThread"}
+{"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"NtUserEnableMouseInPointerForThread"}
 {"/rva":14384,"/size":32,"/vaddr":6442465328,"@id":"ZwDCompositionGetFrameStatistics"}
 {"/rva":21520,"/size":32,"/vaddr":6442472464,"@id":"ZwGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":24816,"/size":32,"/vaddr":6442475760,"@id":"ZwGdiDdQueryVisRgnUniqueness"}
 {"/rva":34000,"/size":32,"/vaddr":6442484944,"@id":"ZwRIMSetTestModeStatus"}
 {"/rva":35056,"/size":32,"/vaddr":6442486000,"@id":"ZwUserBlockInput"}
-{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserDisableThreadIme"}
-{"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ZwUserEnsureDpiDepSysMetCacheForPlateau"}
-{"/rva":42160,"/size":32,"/vaddr":6442493104,"@id":"ZwUserGetWindowMinimizeRect"}
+{"/rva":36912,"/size":32,"/vaddr":6442487856,"@id":"ZwUserDisableThreadIme"}
+{"/rva":38320,"/size":32,"/vaddr":6442489264,"@id":"ZwUserEnsureDpiDepSysMetCacheForPlateau"}
+{"/rva":42224,"/size":32,"/vaddr":6442493168,"@id":"ZwUserGetWindowMinimizeRect"}

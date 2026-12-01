@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":32,"@id":"NtGdiResetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":32,"@id":"NtGdiWaitForTextReady"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":32,"@id":"NtMITSetInputObservationState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49264,"/size":32,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":32,"@id":"NtUserSetObjectInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":32,"@id":"NtUserTranslateMessage"}

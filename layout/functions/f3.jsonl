@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27856,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":32,"@id":"NtMinGetInputTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":32,"@id":"NtUserCreateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":32,"@id":"NtUserInjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":32,"@id":"NtUserRegisterLogonProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46032,"/size":32,"@id":"NtUserRegisterLogonProcess"}

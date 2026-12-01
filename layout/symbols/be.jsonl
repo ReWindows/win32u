@@ -12,8 +12,8 @@
 {"/rva":26576,"/size":32,"/vaddr":6442477520,"@id":"ZwGdiFONTOBJ_pxoGetXform"}
 {"/rva":29776,"/size":32,"/vaddr":6442480720,"@id":"ZwGdiScaleValues"}
 {"/rva":30800,"/size":32,"/vaddr":6442481744,"@id":"ZwGdiUpdateTransform"}
-{"/rva":45872,"/size":32,"/vaddr":6442496816,"@id":"ZwUserRegisterHotKey"}
-{"/rva":48112,"/size":32,"/vaddr":6442499056,"@id":"ZwUserSetDesktopColorTransform"}
-{"/rva":49040,"/size":32,"/vaddr":6442499984,"@id":"ZwUserSetMenuContextHelpId"}
+{"/rva":45968,"/size":32,"/vaddr":6442496912,"@id":"ZwUserRegisterHotKey"}
+{"/rva":48208,"/size":32,"/vaddr":6442499152,"@id":"ZwUserSetDesktopColorTransform"}
+{"/rva":49168,"/size":32,"/vaddr":6442500112,"@id":"ZwUserSetMenuContextHelpId"}
 {"/rva":5488,"/size":32,"/vaddr":6442456432,"@id":"ZwUserSetTimer"}
 {"/rva":8432,"/size":32,"/vaddr":6442459376,"@id":"ZwUserToUnicodeEx"}

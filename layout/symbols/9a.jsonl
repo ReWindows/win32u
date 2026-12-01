@@ -3,7 +3,7 @@
 {"/rva":24144,"/size":0,"/vaddr":6442475088,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":35216,"/size":0,"/vaddr":6442486160,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/rva":7152,"/size":0,"/vaddr":6442458096,"@id":"NtUserGetIconInfo"}
-{"/rva":51664,"/size":0,"/vaddr":6442502608,"@id":"NtUserUnregisterSessionPort"}
-{"/rva":52432,"/size":0,"/vaddr":6442503376,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/rva":51792,"/size":0,"/vaddr":6442502736,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":52560,"/size":0,"/vaddr":6442503504,"@id":"NtValidateCompositionSurfaceHandle"}
 {"/rva":20880,"/size":32,"/vaddr":6442471824,"@id":"ZwGdiDdDDIGetPostCompositionCaps"}
-{"/rva":37616,"/size":32,"/vaddr":6442488560,"@id":"ZwUserDwmValidateWindow"}
+{"/rva":37648,"/size":32,"/vaddr":6442488592,"@id":"ZwUserDwmValidateWindow"}

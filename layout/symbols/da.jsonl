@@ -5,5 +5,5 @@
 {"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDdDDIOpenKeyedMutex"}
 {"/rva":25584,"/size":32,"/vaddr":6442476528,"@id":"ZwGdiEngCreatePalette"}
 {"/rva":8912,"/size":32,"/vaddr":6442459856,"@id":"ZwUserFillWindow"}
-{"/rva":124944,"/size":0,"/vaddr":6442575888,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":124984,"/size":0,"/vaddr":6442575928,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":125120,"/size":0,"/vaddr":6442576064,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":125160,"/size":0,"/vaddr":6442576104,"@id":"__NULL_IMPORT_DESCRIPTOR"}

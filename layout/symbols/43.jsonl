@@ -3,7 +3,7 @@
 {"/rva":18992,"/size":0,"/vaddr":6442469936,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":11280,"/size":0,"/vaddr":6442462224,"@id":"NtGdiGetBitmapBits"}
 {"/rva":33424,"/size":0,"/vaddr":6442484368,"@id":"NtRIMEnableMonitorMappingForDevice"}
-{"/rva":49648,"/size":0,"/vaddr":6442500592,"@id":"NtUserSetShellChangeNotifyHWND"}
+{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"NtUserSetShellChangeNotifyHWND"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserWOWCleanup"}
 {"/rva":19152,"/size":32,"/vaddr":6442470096,"@id":"ZwGdiDdDDICloseAdapter"}
 {"/rva":19824,"/size":32,"/vaddr":6442470768,"@id":"ZwGdiDdDDIDestroyContext"}

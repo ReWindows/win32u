@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"NtGdiRoundRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32464,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":32,"@id":"NtUserDrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8016,"/size":32,"@id":"NtUserGetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50640,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50768,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}

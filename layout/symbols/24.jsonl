@@ -5,9 +5,9 @@
 {"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"NtGdiRemoveMergeFont"}
 {"/rva":34960,"/size":0,"/vaddr":6442485904,"@id":"NtUserAutoRotateScreen"}
 {"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"NtUserGetIconSize"}
-{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"NtUserGetMessagePos"}
+{"/rva":40048,"/size":0,"/vaddr":6442490992,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":40464,"/size":0,"/vaddr":6442491408,"@id":"NtUserGetMessagePos"}
 {"/rva":19600,"/size":32,"/vaddr":6442470544,"@id":"ZwGdiDdDDICreatePagingQueue"}
 {"/rva":19952,"/size":32,"/vaddr":6442470896,"@id":"ZwGdiDdDDIDestroyHwQueue"}
 {"/rva":35664,"/size":32,"/vaddr":6442486608,"@id":"ZwUserClearWindowState"}
-{"/rva":45328,"/size":32,"/vaddr":6442496272,"@id":"ZwUserRaiseLowerShellWindow"}
+{"/rva":45424,"/size":32,"/vaddr":6442496368,"@id":"ZwUserRaiseLowerShellWindow"}
