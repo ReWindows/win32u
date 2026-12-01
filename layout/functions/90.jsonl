@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22128,"/size":32,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":32,"@id":"NtUserEnableResizeLayoutSynchronization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":32,"@id":"NtUserInitTask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":32,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":32,"@id":"NtUserEnableResizeLayoutSynchronization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":32,"@id":"NtUserInitTask"}

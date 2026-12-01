@@ -1,4 +1,4 @@
 {"/rva":11152,"/size":0,"/vaddr":6442462096,"@id":"NtGdiSetMiterLimit"}
-{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":31088,"/size":0,"/vaddr":6442482032,"@id":"NtRIMAreSiblingDevices"}
 {"/rva":10896,"/size":32,"/vaddr":6442461840,"@id":"ZwUserDestroyMenu"}
-{"/rva":41424,"/size":32,"/vaddr":6442492368,"@id":"ZwUserSetForegroundWindowForApplication"}
+{"/rva":41840,"/size":32,"/vaddr":6442492784,"@id":"ZwUserSetForegroundWindowForApplication"}

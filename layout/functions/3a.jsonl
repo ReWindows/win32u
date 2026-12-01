@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"NtFlipObjectQueryNextMessageToProducer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtFlipObjectQueryNextMessageToProducer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":32,"@id":"NtGdiSetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtUserDragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":32,"@id":"NtUserDragDetect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4560,"/size":32,"@id":"NtUserGetDC"}

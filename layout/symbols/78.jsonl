@@ -1,5 +1,5 @@
-{"/rva":17072,"/size":0,"/vaddr":6442468016,"@id":"NtGdiCreateMetafileDC"}
-{"/rva":24656,"/size":0,"/vaddr":6442475600,"@id":"NtGdiEngEraseSurface"}
-{"/rva":33456,"/size":0,"/vaddr":6442484400,"@id":"NtUserCtxDisplayIOCtl"}
-{"/rva":33904,"/size":32,"/vaddr":6442484848,"@id":"ZwUserDisplayConfigSetDeviceInfo"}
-{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserReleaseDC"}
+{"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"NtGdiCreateMetafileDC"}
+{"/rva":24624,"/size":0,"/vaddr":6442475568,"@id":"NtGdiEngEraseSurface"}
+{"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"NtUserCtxDisplayIOCtl"}
+{"/rva":34032,"/size":32,"/vaddr":6442484976,"@id":"ZwUserDisplayConfigSetDeviceInfo"}
+{"/rva":40720,"/size":32,"/vaddr":6442491664,"@id":"ZwUserReleaseDC"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19664,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19696,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21936,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":32,"@id":"NtGdiPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31632,"/size":32,"@id":"NtRIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40304,"/size":32,"@id":"NtUserRegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":32,"@id":"NtUserRegisterUserApiHook"}

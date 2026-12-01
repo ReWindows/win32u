@@ -1,7 +1,7 @@
 {"/rva":14096,"/size":0,"/vaddr":6442465040,"@id":"NtDCompositionProcessChannelBatchBuffer"}
 {"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"NtGdiCreateRectRgn"}
-{"/rva":18992,"/size":32,"/vaddr":6442469936,"@id":"ZwGdiDdDDIDestroySynchronizationObject"}
-{"/rva":25040,"/size":32,"/vaddr":6442475984,"@id":"ZwGdiEngTextOut"}
+{"/rva":19024,"/size":32,"/vaddr":6442469968,"@id":"ZwGdiDdDDIDestroySynchronizationObject"}
+{"/rva":25008,"/size":32,"/vaddr":6442475952,"@id":"ZwGdiEngTextOut"}
 {"/rva":7184,"/size":32,"/vaddr":6442458128,"@id":"ZwGdiHfontCreate"}
-{"/rva":32432,"/size":32,"/vaddr":6442483376,"@id":"ZwUserAutoPromoteMouseInPointer"}
-{"/rva":36304,"/size":32,"/vaddr":6442487248,"@id":"ZwUserGetPointerDevice"}
+{"/rva":32464,"/size":32,"/vaddr":6442483408,"@id":"ZwUserAutoPromoteMouseInPointer"}
+{"/rva":36528,"/size":32,"/vaddr":6442487472,"@id":"ZwUserGetPointerDevice"}

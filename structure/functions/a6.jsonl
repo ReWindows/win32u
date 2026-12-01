@@ -1,5 +1,4 @@
 {"@id":"NtCreateCompositionSurfaceHandle","symbol_ids":["NtCreateCompositionSurfaceHandle","ZwCreateCompositionSurfaceHandle"]}
-{"@id":"NtGdiDdDDINetDispStopSessions","symbol_ids":["NtGdiDdDDINetDispStopSessions","ZwGdiDdDDINetDispStopSessions"]}
 {"@id":"NtGdiDdDDIQueryProtectedSessionStatus","symbol_ids":["NtGdiDdDDIQueryProtectedSessionStatus","ZwGdiDdDDIQueryProtectedSessionStatus"]}
 {"@id":"NtGdiGetCharSet","symbol_ids":["NtGdiGetCharSet","ZwGdiGetCharSet"]}
 {"@id":"NtSetCompositionSurfaceAnalogExclusive","symbol_ids":["NtSetCompositionSurfaceAnalogExclusive","ZwSetCompositionSurfaceAnalogExclusive"]}

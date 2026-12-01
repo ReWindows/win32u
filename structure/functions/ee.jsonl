@@ -7,4 +7,5 @@
 {"@id":"NtGdiEngPlgBlt","symbol_ids":["NtGdiEngPlgBlt","ZwGdiEngPlgBlt"]}
 {"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle","ZwGdiGetCertificateByHandle"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
+{"@id":"NtMITSetInputSuppressionState","symbol_ids":["NtMITSetInputSuppressionState","ZwMITSetInputSuppressionState"]}
 {"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}

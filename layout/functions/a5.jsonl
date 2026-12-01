@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22736,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31440,"/size":32,"@id":"NtRIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":32,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22704,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":32,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34704,"/size":32,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}

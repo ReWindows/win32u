@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":32,"@id":"NtUserConsoleControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":32,"@id":"NtUserGetThreadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtUserScrollDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":32,"@id":"NtUserSetWindowGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42960,"/size":32,"@id":"NtUserSetWindowGroup"}

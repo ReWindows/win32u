@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15536,"/size":32,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":32,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15568,"/size":32,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":32,"@id":"NtGdiSetIcmMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8720,"/size":32,"@id":"NtUserGetTitleBarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11824,"/size":32,"@id":"NtUserRemoveMenu"}

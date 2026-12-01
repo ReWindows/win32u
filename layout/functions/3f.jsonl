@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19536,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":32,"@id":"NtUserGetPointerType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":32,"@id":"NtUserSetBridgeWindowChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17936,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"NtUserGetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserSetBridgeWindowChild"}

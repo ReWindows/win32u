@@ -1,11 +1,11 @@
-{"/rva":15888,"/size":0,"/vaddr":6442466832,"@id":"NtFlipObjectQueryNextMessageToProducer"}
+{"/rva":15920,"/size":0,"/vaddr":6442466864,"@id":"NtFlipObjectQueryNextMessageToProducer"}
 {"/rva":11856,"/size":0,"/vaddr":6442462800,"@id":"NtGdiSetBoundsRect"}
-{"/rva":34000,"/size":0,"/vaddr":6442484944,"@id":"NtUserDragDetect"}
+{"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"NtUserDragDetect"}
 {"/rva":4560,"/size":0,"/vaddr":6442455504,"@id":"NtUserGetDC"}
-{"/rva":14672,"/size":32,"/vaddr":6442465616,"@id":"ZwDCompositionTelemetryAnimationScenarioUnreference"}
+{"/rva":14640,"/size":32,"/vaddr":6442465584,"@id":"ZwDCompositionTelemetryAnimationScenarioUnreference"}
 {"/rva":7664,"/size":32,"/vaddr":6442458608,"@id":"ZwGdiCreateBitmap"}
-{"/rva":26832,"/size":32,"/vaddr":6442477776,"@id":"ZwGdiGetMonitorID"}
-{"/rva":27920,"/size":32,"/vaddr":6442478864,"@id":"ZwGdiMoveTo"}
+{"/rva":26800,"/size":32,"/vaddr":6442477744,"@id":"ZwGdiGetMonitorID"}
+{"/rva":27888,"/size":32,"/vaddr":6442478832,"@id":"ZwGdiMoveTo"}
 {"/rva":31696,"/size":32,"/vaddr":6442482640,"@id":"ZwRIMUpdateInputObserverRegistration"}
 {"/rva":6160,"/size":32,"/vaddr":6442457104,"@id":"ZwUserGetForegroundWindow"}
-{"/rva":40528,"/size":32,"/vaddr":6442491472,"@id":"ZwUserRemoveClipboardFormatListener"}
+{"/rva":40912,"/size":32,"/vaddr":6442491856,"@id":"ZwUserRemoveClipboardFormatListener"}

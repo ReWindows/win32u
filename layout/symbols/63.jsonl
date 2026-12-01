@@ -1,7 +1,8 @@
-{"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"NtGdiCreateOPMProtectedOutput"}
-{"/rva":23312,"/size":0,"/vaddr":6442474256,"@id":"NtGdiDdDDIUnlock"}
+{"/rva":17136,"/size":0,"/vaddr":6442468080,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/rva":23280,"/size":0,"/vaddr":6442474224,"@id":"NtGdiDdDDIUnlock"}
 {"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/rva":14160,"/size":32,"/vaddr":6442465104,"@id":"ZwDCompositionRegisterThumbnailVisual"}
 {"/rva":11408,"/size":32,"/vaddr":6442462352,"@id":"ZwGdiCreateHalftonePalette"}
-{"/rva":30864,"/size":32,"/vaddr":6442481808,"@id":"ZwQueryCompositionInputSink"}
-{"/rva":38032,"/size":32,"/vaddr":6442488976,"@id":"ZwUserInitializeTouchInjection"}
+{"/rva":30832,"/size":32,"/vaddr":6442481776,"@id":"ZwQueryCompositionInputSink"}
+{"/rva":33232,"/size":32,"/vaddr":6442484176,"@id":"ZwUserConfigureActivationObject"}
+{"/rva":38352,"/size":32,"/vaddr":6442489296,"@id":"ZwUserInitializeTouchInjection"}

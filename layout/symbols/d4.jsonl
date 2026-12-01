@@ -1,7 +1,8 @@
-{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"NtGdiBeginGdiRendering"}
-{"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"NtUserInternalGetWindowIcon"}
-{"/rva":39600,"/size":0,"/vaddr":6442490544,"@id":"NtUserQueryBSDRWindow"}
-{"/rva":40176,"/size":0,"/vaddr":6442491120,"@id":"NtUserRegisterShellPTPListener"}
-{"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwUserChildWindowFromPointEx"}
-{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":16560,"/size":0,"/vaddr":6442467504,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"NtRIMSetExtendedDeviceProperty"}
+{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"NtUserInternalGetWindowIcon"}
+{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserQueryBSDRWindow"}
+{"/rva":40560,"/size":0,"/vaddr":6442491504,"@id":"NtUserRegisterShellPTPListener"}
+{"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwUserChildWindowFromPointEx"}
+{"/rva":39728,"/size":32,"/vaddr":6442490672,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/rva":12176,"/size":32,"/vaddr":6442463120,"@id":"ZwUserUnhookWinEvent"}

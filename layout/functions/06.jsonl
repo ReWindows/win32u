@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20880,"/size":32,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25136,"/size":32,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25360,"/size":32,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":32,"@id":"NtQueryCompositionInputSinkLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":32,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":32,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":32,"@id":"NtQueryCompositionInputSinkLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11792,"/size":32,"@id":"NtUserGetClipboardData"}

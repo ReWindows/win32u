@@ -1,7 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8400,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtGdiRoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":32,"@id":"NtMITSynthesizeMouseWheel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":32,"@id":"NtUserDrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":32,"@id":"NtUserGetObjectInformation"}

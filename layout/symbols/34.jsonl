@@ -1,11 +1,11 @@
-{"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"NtGdiDdDDICreateKeyedMutex2"}
-{"/rva":18992,"/size":0,"/vaddr":6442469936,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
 {"/rva":10864,"/size":0,"/vaddr":6442461808,"@id":"NtGdiGetTransform"}
 {"/rva":9744,"/size":0,"/vaddr":6442460688,"@id":"NtGdiSetBitmapBits"}
 {"/rva":8016,"/size":0,"/vaddr":6442458960,"@id":"NtUserGetKeyboardState"}
-{"/rva":43376,"/size":0,"/vaddr":6442494320,"@id":"NtUserUpdateLayeredWindow"}
-{"/rva":17744,"/size":32,"/vaddr":6442468688,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
+{"/rva":43856,"/size":0,"/vaddr":6442494800,"@id":"NtUserUpdateLayeredWindow"}
+{"/rva":17776,"/size":32,"/vaddr":6442468720,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
 {"/rva":21680,"/size":32,"/vaddr":6442472624,"@id":"ZwGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
-{"/rva":25200,"/size":32,"/vaddr":6442476144,"@id":"ZwGdiEnumObjects"}
-{"/rva":30960,"/size":32,"/vaddr":6442481904,"@id":"ZwQueryCompositionSurfaceBinding"}
+{"/rva":25168,"/size":32,"/vaddr":6442476112,"@id":"ZwGdiEnumObjects"}
+{"/rva":30928,"/size":32,"/vaddr":6442481872,"@id":"ZwQueryCompositionSurfaceBinding"}
 {"/rva":10832,"/size":32,"/vaddr":6442461776,"@id":"ZwUserTrackMouseEvent"}

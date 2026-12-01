@@ -5,4 +5,5 @@
 {"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage","ZwGdiGetSpoolMessage"]}
 {"@id":"NtMITDeactivateInputProcessing","symbol_ids":["NtMITDeactivateInputProcessing","ZwMITDeactivateInputProcessing"]}
 {"@id":"NtTokenManagerCreateCompositionTokenHandle","symbol_ids":["NtTokenManagerCreateCompositionTokenHandle","ZwTokenManagerCreateCompositionTokenHandle"]}
+{"@id":"NtUserDestroyActivationObject","symbol_ids":["NtUserDestroyActivationObject","ZwUserDestroyActivationObject"]}
 {"@id":"NtUserDwmValidateWindow","symbol_ids":["NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}

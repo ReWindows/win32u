@@ -5,3 +5,5 @@
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
 {"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["NtUserGetDisplayAutoRotationPreferencesByProcessId","ZwUserGetDisplayAutoRotationPreferencesByProcessId"]}
 {"@id":"NtUserGetOemBitmapSize","symbol_ids":["NtUserGetOemBitmapSize","ZwUserGetOemBitmapSize"]}
+{"@id":"NtUserGetPointerProprietaryId","symbol_ids":["NtUserGetPointerProprietaryId","ZwUserGetPointerProprietaryId"]}
+{"@id":"NtUserQueryActivationObject","symbol_ids":["NtUserQueryActivationObject","ZwUserQueryActivationObject"]}

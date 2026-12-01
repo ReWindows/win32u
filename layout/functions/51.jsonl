@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23376,"/size":32,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26832,"/size":32,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26800,"/size":32,"@id":"NtGdiGetMonitorID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32304,"/size":32,"@id":"NtUserAcquireIAMKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32720,"/size":32,"@id":"NtUserCallHwndOpt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":32,"@id":"NtUserGetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43408,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":32,"@id":"NtUserCallHwndOpt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":32,"@id":"NtUserGetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}

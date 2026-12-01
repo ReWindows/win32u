@@ -2,3 +2,4 @@
 {"@id":"NtUserCallOneParam","symbol_ids":["NtUserCallOneParam","ZwUserCallOneParam"]}
 {"@id":"NtUserGetCaretBlinkTime","symbol_ids":["NtUserGetCaretBlinkTime","ZwUserGetCaretBlinkTime"]}
 {"@id":"NtUserGetDisplayAutoRotationPreferences","symbol_ids":["NtUserGetDisplayAutoRotationPreferences","ZwUserGetDisplayAutoRotationPreferences"]}
+{"@id":"NtUserGetExtendedPointerDeviceProperty","symbol_ids":["NtUserGetExtendedPointerDeviceProperty","ZwUserGetExtendedPointerDeviceProperty"]}

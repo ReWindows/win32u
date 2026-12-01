@@ -1,7 +1,8 @@
 {"/rva":13328,"/size":0,"/vaddr":6442464272,"@id":"NtDCompositionCommitChannel"}
-{"/rva":30832,"/size":0,"/vaddr":6442481776,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"NtQueryCompositionInputQueueAndTransform"}
 {"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"NtUserInternalGetWindowText"}
-{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":39728,"/size":0,"/vaddr":6442490672,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":40976,"/size":0,"/vaddr":6442491920,"@id":"NtUserRemoveVisualIdentifier"}
 {"/rva":8272,"/size":32,"/vaddr":6442459216,"@id":"ZwGdiStretchDIBitsInternal"}
-{"/rva":33296,"/size":32,"/vaddr":6442484240,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":33392,"/size":32,"/vaddr":6442484336,"@id":"ZwUserCreateEmptyCursorObject"}
 {"/rva":6192,"/size":32,"/vaddr":6442457136,"@id":"ZwUserShowScrollBar"}

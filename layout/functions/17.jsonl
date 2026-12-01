@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":32,"@id":"NtGdiMakeObjectXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":32,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":32,"@id":"NtQueryCompositionSurfaceHDRMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":32,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":32,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":32,"@id":"NtQueryCompositionSurfaceHDRMetaData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12400,"/size":32,"@id":"NtUserCallHwnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35152,"/size":32,"@id":"NtUserGetComboBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35312,"/size":32,"@id":"NtUserGetComboBoxInfo"}

@@ -1,8 +1,8 @@
-{"/rva":38992,"/size":0,"/vaddr":6442489936,"@id":"NtUserMagControl"}
-{"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/rva":20144,"/size":32,"/vaddr":6442471088,"@id":"ZwGdiDdDDIGetYieldPercentage"}
-{"/rva":23696,"/size":32,"/vaddr":6442474640,"@id":"ZwGdiDdDestroyFullscreenSprite"}
+{"/rva":39312,"/size":0,"/vaddr":6442490256,"@id":"NtUserMagControl"}
+{"/rva":19920,"/size":32,"/vaddr":6442470864,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":20176,"/size":32,"/vaddr":6442471120,"@id":"ZwGdiDdDDIGetYieldPercentage"}
+{"/rva":23664,"/size":32,"/vaddr":6442474608,"@id":"ZwGdiDdDestroyFullscreenSprite"}
 {"/rva":6704,"/size":32,"/vaddr":6442457648,"@id":"ZwGdiGetTextCharsetInfo"}
 {"/rva":7280,"/size":32,"/vaddr":6442458224,"@id":"ZwUserDrawIconEx"}
 {"/rva":11984,"/size":32,"/vaddr":6442462928,"@id":"ZwUserGetGUIThreadInfo"}
-{"/rva":38320,"/size":32,"/vaddr":6442489264,"@id":"ZwUserInternalGetWindowIcon"}
+{"/rva":38640,"/size":32,"/vaddr":6442489584,"@id":"ZwUserInternalGetWindowIcon"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":32,"@id":"NtEnableOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":32,"@id":"NtGdiDdDDICreateHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19920,"/size":32,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15440,"/size":32,"@id":"NtEnableOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":32,"@id":"NtGdiDdDDICreateHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":32,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"NtGdiRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":32,"@id":"NtUserBlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":32,"@id":"NtUserBlockInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11344,"/size":32,"@id":"NtUserCreateLocalMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":32,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":32,"@id":"NtUserSetWindowFeedbackSetting"}

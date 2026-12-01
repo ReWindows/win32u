@@ -1,11 +1,10 @@
-{"/rva":15728,"/size":0,"/vaddr":6442466672,"@id":"NtFlipObjectDisconnectEndpoint"}
-{"/rva":24720,"/size":0,"/vaddr":6442475664,"@id":"NtGdiEngGradientFill"}
-{"/rva":30192,"/size":0,"/vaddr":6442481136,"@id":"NtMITCoreMsgKSend"}
+{"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"NtFlipObjectDisconnectEndpoint"}
+{"/rva":24688,"/size":0,"/vaddr":6442475632,"@id":"NtGdiEngGradientFill"}
 {"/rva":5456,"/size":0,"/vaddr":6442456400,"@id":"NtUserEndDeferWindowPosEx"}
-{"/rva":42032,"/size":0,"/vaddr":6442492976,"@id":"NtUserSetProcessUIAccessZorder"}
+{"/rva":42512,"/size":0,"/vaddr":6442493456,"@id":"NtUserSetProcessUIAccessZorder"}
 {"/rva":7024,"/size":0,"/vaddr":6442457968,"@id":"NtUserShowWindow"}
 {"/rva":9968,"/size":0,"/vaddr":6442460912,"@id":"NtUserUnregisterClass"}
-{"/rva":43760,"/size":0,"/vaddr":6442494704,"@id":"NtUserWindowFromPhysicalPoint"}
-{"/rva":16336,"/size":32,"/vaddr":6442467280,"@id":"ZwGdiArcInternal"}
+{"/rva":44240,"/size":0,"/vaddr":6442495184,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/rva":16368,"/size":32,"/vaddr":6442467312,"@id":"ZwGdiArcInternal"}
 {"/rva":8240,"/size":32,"/vaddr":6442459184,"@id":"ZwGdiGetTextFaceW"}
-{"/rva":36560,"/size":32,"/vaddr":6442487504,"@id":"ZwUserGetPointerType"}
+{"/rva":36848,"/size":32,"/vaddr":6442487792,"@id":"ZwUserGetPointerType"}

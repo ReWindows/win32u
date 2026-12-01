@@ -2,5 +2,4 @@
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC","ZwGdiCreateCompatibleDC"]}
 {"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}
 {"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal","ZwGdiStretchDIBitsInternal"]}
-{"@id":"NtUserGetPointerFrameArrivalTimes","symbol_ids":["NtUserGetPointerFrameArrivalTimes","ZwUserGetPointerFrameArrivalTimes"]}
 {"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","ZwUserSetFeatureReportResponse"]}

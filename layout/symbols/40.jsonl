@@ -1,10 +1,10 @@
-{"/rva":16336,"/size":0,"/vaddr":6442467280,"@id":"NtGdiArcInternal"}
+{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtGdiArcInternal"}
 {"/rva":20848,"/size":0,"/vaddr":6442471792,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
-{"/rva":23024,"/size":0,"/vaddr":6442473968,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":22992,"/size":0,"/vaddr":6442473936,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":9520,"/size":0,"/vaddr":6442460464,"@id":"NtGdiSetBrushOrg"}
-{"/rva":31312,"/size":0,"/vaddr":6442482256,"@id":"NtRIMGetDeviceProperties"}
+{"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"NtRIMGetDeviceProperties"}
 {"/rva":7984,"/size":0,"/vaddr":6442458928,"@id":"NtUserSetParent"}
-{"/rva":17648,"/size":32,"/vaddr":6442468592,"@id":"ZwGdiDdDDIAdjustFullscreenGamma"}
+{"/rva":17680,"/size":32,"/vaddr":6442468624,"@id":"ZwGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":21808,"/size":32,"/vaddr":6442472752,"@id":"ZwGdiDdDDIQueryResourceInfoFromNtHandle"}
-{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserGetRawPointerDeviceData"}
+{"/rva":37168,"/size":32,"/vaddr":6442488112,"@id":"ZwUserGetRawPointerDeviceData"}
 {"/rva":7152,"/size":32,"/vaddr":6442458096,"@id":"ZwUserSetWindowLong"}

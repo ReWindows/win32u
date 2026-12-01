@@ -1,6 +1,5 @@
 {"@id":"NtFlipObjectDisconnectEndpoint","symbol_ids":["NtFlipObjectDisconnectEndpoint","ZwFlipObjectDisconnectEndpoint"]}
 {"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill","ZwGdiEngGradientFill"]}
-{"@id":"NtMITCoreMsgKSend","symbol_ids":["NtMITCoreMsgKSend","ZwMITCoreMsgKSend"]}
 {"@id":"NtUserEndDeferWindowPosEx","symbol_ids":["NtUserEndDeferWindowPosEx","ZwUserEndDeferWindowPosEx"]}
 {"@id":"NtUserSetProcessUIAccessZorder","symbol_ids":["NtUserSetProcessUIAccessZorder","ZwUserSetProcessUIAccessZorder"]}
 {"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ZwUserShowWindow"]}

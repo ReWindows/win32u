@@ -4,4 +4,5 @@
 {"@id":"NtMITSynthesizeTouchInput","symbol_ids":["NtMITSynthesizeTouchInput","ZwMITSynthesizeTouchInput"]}
 {"@id":"NtUserCloseDesktop","symbol_ids":["NtUserCloseDesktop","ZwUserCloseDesktop"]}
 {"@id":"NtUserDeferWindowPosAndBand","symbol_ids":["NtUserDeferWindowPosAndBand","ZwUserDeferWindowPosAndBand"]}
+{"@id":"NtUserGetUniformSpaceMapping","symbol_ids":["NtUserGetUniformSpaceMapping","ZwUserGetUniformSpaceMapping"]}
 {"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","ZwUserRegisterServicesProcess"]}
