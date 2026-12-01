@@ -3,8 +3,8 @@
 {"/rva":21184,"/size":0,"/vaddr":6442472128,"@id":"NtGdiDdDDIGetPresentHistory"}
 {"/rva":23936,"/size":0,"/vaddr":6442474880,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
 {"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"NtSetCompositionSurfaceStatistics"}
-{"/rva":41824,"/size":0,"/vaddr":6442492768,"@id":"NtUserGetWindowContextHelpId"}
+{"/rva":41856,"/size":0,"/vaddr":6442492800,"@id":"NtUserGetWindowContextHelpId"}
 {"/rva":7360,"/size":0,"/vaddr":6442458304,"@id":"NtUserRemoveProp"}
-{"/rva":48864,"/size":0,"/vaddr":6442499808,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/rva":48896,"/size":0,"/vaddr":6442499840,"@id":"NtUserSetProcessDpiAwarenessContext"}
 {"/rva":20960,"/size":32,"/vaddr":6442471904,"@id":"ZwGdiDdDDIGetDeviceState"}
-{"/rva":44160,"/size":32,"/vaddr":6442495104,"@id":"ZwUserMinInitialize"}
+{"/rva":44192,"/size":32,"/vaddr":6442495136,"@id":"ZwUserMinInitialize"}

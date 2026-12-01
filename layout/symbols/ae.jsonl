@@ -2,11 +2,11 @@
 {"/rva":22368,"/size":0,"/vaddr":6442473312,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
 {"/rva":24736,"/size":0,"/vaddr":6442475680,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
 {"/rva":6912,"/size":0,"/vaddr":6442457856,"@id":"NtGdiExtTextOutW"}
-{"/rva":40160,"/size":0,"/vaddr":6442491104,"@id":"NtUserGetMenuItemRect"}
-{"/rva":50272,"/size":0,"/vaddr":6442501216,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/rva":40192,"/size":0,"/vaddr":6442491136,"@id":"NtUserGetMenuItemRect"}
+{"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"NtUserShutdownBlockReasonCreate"}
 {"/rva":16192,"/size":32,"/vaddr":6442467136,"@id":"ZwDxgkGetAvailableTrackedWorkloadIndex"}
 {"/rva":17312,"/size":32,"/vaddr":6442468256,"@id":"ZwFlipObjectQueryNextMessageToProducer"}
 {"/rva":22368,"/size":32,"/vaddr":6442473312,"@id":"ZwGdiDdDDIOpenResourceFromNtHandle"}
 {"/rva":26464,"/size":32,"/vaddr":6442477408,"@id":"ZwGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/rva":35648,"/size":32,"/vaddr":6442486592,"@id":"ZwUserCheckProcessSession"}
-{"/rva":48992,"/size":32,"/vaddr":6442499936,"@id":"ZwUserSetProcessRestrictionExemption"}
+{"/rva":49024,"/size":32,"/vaddr":6442499968,"@id":"ZwUserSetProcessRestrictionExemption"}

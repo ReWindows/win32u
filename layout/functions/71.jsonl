@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":32,"@id":"NtGdiGetSpoolMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":32,"@id":"NtMITDeactivateInputProcessing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":32,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36704,"/size":32,"@id":"NtUserDestroyActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37664,"/size":32,"@id":"NtUserDwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43520,"/size":32,"@id":"NtUserLoadCursorsAndIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":32,"@id":"NtUserMinInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":32,"@id":"NtUserDestroyActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37696,"/size":32,"@id":"NtUserDwmValidateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43552,"/size":32,"@id":"NtUserLoadCursorsAndIcons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":32,"@id":"NtUserMinInitialize"}

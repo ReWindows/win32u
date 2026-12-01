@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":32,"@id":"NtGdiEngLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"NtUserGetRequiredCursorSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42816,"/size":32,"@id":"NtUserInjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41280,"/size":32,"@id":"NtUserGetRequiredCursorSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":32,"@id":"NtUserInjectGenericHidInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11104,"/size":32,"@id":"NtUserInvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":32,"@id":"NtUserSetDesktopVisualInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":32,"@id":"NtUserZapActiveAndFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47680,"/size":32,"@id":"NtUserSetDesktopVisualInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51744,"/size":32,"@id":"NtUserZapActiveAndFocus"}

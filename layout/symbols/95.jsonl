@@ -3,10 +3,10 @@
 {"/rva":19744,"/size":0,"/vaddr":6442470688,"@id":"NtGdiDdDDICreateKeyedMutex"}
 {"/rva":9216,"/size":0,"/vaddr":6442460160,"@id":"NtUserGetThreadDesktop"}
 {"/rva":12544,"/size":0,"/vaddr":6442463488,"@id":"NtUserProcessConnect"}
-{"/rva":45184,"/size":0,"/vaddr":6442496128,"@id":"NtUserRedrawFrameAndHook"}
+{"/rva":45216,"/size":0,"/vaddr":6442496160,"@id":"NtUserRedrawFrameAndHook"}
 {"/rva":15680,"/size":32,"/vaddr":6442466624,"@id":"ZwDCompositionWaitForCompositorClock"}
 {"/rva":33632,"/size":32,"/vaddr":6442484576,"@id":"ZwRIMFreeInputBuffer"}
 {"/rva":36256,"/size":32,"/vaddr":6442487200,"@id":"ZwUserCreateMenu"}
-{"/rva":42528,"/size":32,"/vaddr":6442493472,"@id":"ZwUserInitThreadCoreMessagingIocp"}
-{"/rva":44416,"/size":32,"/vaddr":6442495360,"@id":"ZwUserOpenInputDesktop"}
+{"/rva":42560,"/size":32,"/vaddr":6442493504,"@id":"ZwUserInitThreadCoreMessagingIocp"}
+{"/rva":44448,"/size":32,"/vaddr":6442495392,"@id":"ZwUserOpenInputDesktop"}
 {"/rva":10144,"/size":32,"/vaddr":6442461088,"@id":"ZwUserSetCursorIconData"}

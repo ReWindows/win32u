@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18368,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":32,"@id":"NtModerncoreCreateGDIHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":32,"@id":"NtUserReportInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46688,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":32,"@id":"NtUserReportInertia"}

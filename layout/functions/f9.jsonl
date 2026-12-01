@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22432,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11968,"/size":32,"@id":"NtGdiSetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51920,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51952,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}

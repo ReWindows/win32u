@@ -6,8 +6,8 @@
 {"/rva":26656,"/size":32,"/vaddr":6442477600,"@id":"ZwGdiFONTOBJ_cGetGlyphs"}
 {"/rva":28960,"/size":32,"/vaddr":6442479904,"@id":"ZwGdiMakeFontDir"}
 {"/rva":12768,"/size":32,"/vaddr":6442463712,"@id":"ZwUserConvertMemHandle"}
-{"/rva":37312,"/size":32,"/vaddr":6442488256,"@id":"ZwUserDrainThreadCoreMessagingCompletions"}
-{"/rva":37952,"/size":32,"/vaddr":6442488896,"@id":"ZwUserEnableResizeLayoutSynchronization"}
+{"/rva":37344,"/size":32,"/vaddr":6442488288,"@id":"ZwUserDrainThreadCoreMessagingCompletions"}
+{"/rva":37984,"/size":32,"/vaddr":6442488928,"@id":"ZwUserEnableResizeLayoutSynchronization"}
 {"/rva":7680,"/size":32,"/vaddr":6442458624,"@id":"ZwUserExcludeUpdateRgn"}
-{"/rva":38432,"/size":32,"/vaddr":6442489376,"@id":"ZwUserFrostCrashedWindow"}
-{"/rva":39680,"/size":32,"/vaddr":6442490624,"@id":"ZwUserGetInputContainerId"}
+{"/rva":38496,"/size":32,"/vaddr":6442489440,"@id":"ZwUserFrostCrashedWindow"}
+{"/rva":39712,"/size":32,"/vaddr":6442490656,"@id":"ZwUserGetInputContainerId"}

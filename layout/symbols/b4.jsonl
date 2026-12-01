@@ -1,8 +1,8 @@
 {"/rva":17344,"/size":0,"/vaddr":6442468288,"@id":"NtFlipObjectReadNextMessageToProducer"}
 {"/rva":28640,"/size":0,"/vaddr":6442479584,"@id":"NtGdiGetUFI"}
 {"/rva":33120,"/size":0,"/vaddr":6442484064,"@id":"NtOpenCompositionSurfaceRealizationInfo"}
-{"/rva":38272,"/size":0,"/vaddr":6442489216,"@id":"NtUserEnumClipboardFormats"}
-{"/rva":45280,"/size":0,"/vaddr":6442496224,"@id":"NtUserRegisterDManipHook"}
+{"/rva":38304,"/size":0,"/vaddr":6442489248,"@id":"NtUserEnumClipboardFormats"}
+{"/rva":45312,"/size":0,"/vaddr":6442496256,"@id":"NtUserRegisterDManipHook"}
 {"/rva":10496,"/size":32,"/vaddr":6442461440,"@id":"ZwGdiCreatePatternBrushInternal"}
 {"/rva":18720,"/size":32,"/vaddr":6442469664,"@id":"ZwGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":22080,"/size":32,"/vaddr":6442473024,"@id":"ZwGdiDdDDIOpenAdapterFromHdc"}
@@ -10,7 +10,7 @@
 {"/rva":25344,"/size":32,"/vaddr":6442476288,"@id":"ZwGdiEllipse"}
 {"/rva":31456,"/size":32,"/vaddr":6442482400,"@id":"ZwMITActivateInputProcessing"}
 {"/rva":11392,"/size":32,"/vaddr":6442462336,"@id":"ZwUserEnableMenuItem"}
-{"/rva":38656,"/size":32,"/vaddr":6442489600,"@id":"ZwUserGetCaretPos"}
+{"/rva":38688,"/size":32,"/vaddr":6442489632,"@id":"ZwUserGetCaretPos"}
 {"/rva":8288,"/size":32,"/vaddr":6442459232,"@id":"ZwUserGetWindowDC"}
-{"/rva":43680,"/size":32,"/vaddr":6442494624,"@id":"ZwUserLockWindowStation"}
-{"/rva":49600,"/size":32,"/vaddr":6442500544,"@id":"ZwUserSetWatermarkStrings"}
+{"/rva":43712,"/size":32,"/vaddr":6442494656,"@id":"ZwUserLockWindowStation"}
+{"/rva":49632,"/size":32,"/vaddr":6442500576,"@id":"ZwUserSetWatermarkStrings"}

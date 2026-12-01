@@ -3,11 +3,11 @@
 {"/rva":31328,"/size":0,"/vaddr":6442482272,"@id":"NtIsOneCoreTransformMode"}
 {"/rva":32896,"/size":0,"/vaddr":6442483840,"@id":"NtModerncoreProcessConnect"}
 {"/rva":35744,"/size":0,"/vaddr":6442486688,"@id":"NtUserCitSetInfo"}
-{"/rva":36864,"/size":0,"/vaddr":6442487808,"@id":"NtUserDisableImmersiveOwner"}
+{"/rva":36896,"/size":0,"/vaddr":6442487840,"@id":"NtUserDisableImmersiveOwner"}
 {"/rva":7840,"/size":0,"/vaddr":6442458784,"@id":"NtUserGetClipboardSequenceNumber"}
-{"/rva":46592,"/size":0,"/vaddr":6442497536,"@id":"NtUserRemoteStopScreenUpdates"}
-{"/rva":47424,"/size":0,"/vaddr":6442498368,"@id":"NtUserSetChildWindowNoActivate"}
+{"/rva":46624,"/size":0,"/vaddr":6442497568,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/rva":47456,"/size":0,"/vaddr":6442498400,"@id":"NtUserSetChildWindowNoActivate"}
 {"/rva":12096,"/size":0,"/vaddr":6442463040,"@id":"NtUserSetWindowWord"}
-{"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/rva":50336,"/size":0,"/vaddr":6442501280,"@id":"NtUserShutdownBlockReasonQuery"}
 {"/rva":14144,"/size":32,"/vaddr":6442465088,"@id":"ZwDCompositionBeginFrame"}
 {"/rva":34944,"/size":32,"/vaddr":6442485888,"@id":"ZwUserAddVisualIdentifier"}

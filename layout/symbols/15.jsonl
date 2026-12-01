@@ -2,12 +2,12 @@
 {"/rva":27616,"/size":0,"/vaddr":6442478560,"@id":"NtGdiGetEmbUFI"}
 {"/rva":12064,"/size":0,"/vaddr":6442463008,"@id":"NtGdiGetRasterizerCaps"}
 {"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
-{"/rva":38400,"/size":0,"/vaddr":6442489344,"@id":"NtUserForceWindowToDpiForTest"}
-{"/rva":41664,"/size":0,"/vaddr":6442492608,"@id":"NtUserGetWOWClass"}
-{"/rva":43968,"/size":0,"/vaddr":6442494912,"@id":"NtUserMagSetContextInformation"}
+{"/rva":38432,"/size":0,"/vaddr":6442489376,"@id":"NtUserForceWindowToDpiForTest"}
+{"/rva":41696,"/size":0,"/vaddr":6442492640,"@id":"NtUserGetWOWClass"}
+{"/rva":44000,"/size":0,"/vaddr":6442494944,"@id":"NtUserMagSetContextInformation"}
 {"/rva":17696,"/size":32,"/vaddr":6442468640,"@id":"ZwGdiAngleArc"}
 {"/rva":18496,"/size":32,"/vaddr":6442469440,"@id":"ZwGdiCreateMetafileDC"}
 {"/rva":21568,"/size":32,"/vaddr":6442472512,"@id":"ZwGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
 {"/rva":27808,"/size":32,"/vaddr":6442478752,"@id":"ZwGdiGetFontResourceInfoInternalW"}
-{"/rva":47584,"/size":32,"/vaddr":6442498528,"@id":"ZwUserSetCursorPos"}
-{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserShellMigrateWindow"}
+{"/rva":47616,"/size":32,"/vaddr":6442498560,"@id":"ZwUserSetCursorPos"}
+{"/rva":50080,"/size":32,"/vaddr":6442501024,"@id":"ZwUserShellMigrateWindow"}

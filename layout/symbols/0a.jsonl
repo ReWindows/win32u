@@ -2,8 +2,8 @@
 {"/rva":30368,"/size":0,"/vaddr":6442481312,"@id":"NtGdiSetMagicColors"}
 {"/rva":33344,"/size":0,"/vaddr":6442484288,"@id":"NtQueryCompositionSurfaceBinding"}
 {"/rva":13632,"/size":0,"/vaddr":6442464576,"@id":"NtUserChangeClipboardChain"}
-{"/rva":39040,"/size":0,"/vaddr":6442489984,"@id":"NtUserGetDCompositionHwndBitmap"}
-{"/rva":45216,"/size":0,"/vaddr":6442496160,"@id":"NtUserRedrawTitle"}
+{"/rva":39072,"/size":0,"/vaddr":6442490016,"@id":"NtUserGetDCompositionHwndBitmap"}
+{"/rva":45248,"/size":0,"/vaddr":6442496192,"@id":"NtUserRedrawTitle"}
 {"/rva":13664,"/size":0,"/vaddr":6442464608,"@id":"NtUserSetClipboardViewer"}
 {"/rva":15648,"/size":32,"/vaddr":6442466592,"@id":"ZwDCompositionWaitForChannel"}
 {"/rva":27136,"/size":32,"/vaddr":6442478080,"@id":"ZwGdiGetCertificate"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17344,"/size":32,"@id":"NtFlipObjectReadNextMessageToProducer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":32,"@id":"NtGdiGetUFI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33120,"/size":32,"@id":"NtOpenCompositionSurfaceRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":32,"@id":"NtUserEnumClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":32,"@id":"NtUserRegisterDManipHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38304,"/size":32,"@id":"NtUserEnumClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45312,"/size":32,"@id":"NtUserRegisterDManipHook"}

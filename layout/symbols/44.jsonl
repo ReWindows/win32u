@@ -3,8 +3,8 @@
 {"/rva":27808,"/size":0,"/vaddr":6442478752,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/rva":11040,"/size":0,"/vaddr":6442461984,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/rva":10432,"/size":0,"/vaddr":6442461376,"@id":"NtGdiSetPixel"}
-{"/rva":37568,"/size":0,"/vaddr":6442488512,"@id":"NtUserDwmKernelShutdown"}
-{"/rva":40096,"/size":0,"/vaddr":6442491040,"@id":"NtUserGetListBoxInfo"}
+{"/rva":37600,"/size":0,"/vaddr":6442488544,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":40128,"/size":0,"/vaddr":6442491072,"@id":"NtUserGetListBoxInfo"}
 {"/rva":28000,"/size":32,"/vaddr":6442478944,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":8512,"/size":32,"/vaddr":6442459456,"@id":"ZwUserGetObjectInformation"}
-{"/rva":50400,"/size":32,"/vaddr":6442501344,"@id":"ZwUserSlicerControl"}
+{"/rva":50432,"/size":32,"/vaddr":6442501376,"@id":"ZwUserSlicerControl"}
