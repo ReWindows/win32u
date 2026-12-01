@@ -1,9 +1,9 @@
-{"/rva":24240,"/size":0,"/vaddr":6442475184,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"NtGdiGetPath"}
-{"/rva":15056,"/size":32,"/vaddr":6442466000,"@id":"ZwDCompositionGetMaterialProperty"}
-{"/rva":20944,"/size":32,"/vaddr":6442471888,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
-{"/rva":13712,"/size":32,"/vaddr":6442464656,"@id":"ZwUserChangeClipboardChain"}
-{"/rva":46672,"/size":32,"/vaddr":6442497616,"@id":"ZwUserRemoteShadowStart"}
-{"/rva":47984,"/size":32,"/vaddr":6442498928,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":51472,"/size":32,"/vaddr":6442502416,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":24128,"/size":0,"/vaddr":6442475072,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":28224,"/size":0,"/vaddr":6442479168,"@id":"NtGdiGetPath"}
+{"/rva":14976,"/size":32,"/vaddr":6442465920,"@id":"ZwDCompositionGetMaterialProperty"}
+{"/rva":20832,"/size":32,"/vaddr":6442471776,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":13632,"/size":32,"/vaddr":6442464576,"@id":"ZwUserChangeClipboardChain"}
+{"/rva":46528,"/size":32,"/vaddr":6442497472,"@id":"ZwUserRemoteShadowStart"}
+{"/rva":47840,"/size":32,"/vaddr":6442498784,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":51328,"/size":32,"/vaddr":6442502272,"@id":"ZwUserUpdateWindowTrackingInfo"}
 {"/rva":53664,"/size":0,"/vaddr":6442504608,"@id":"__guard_xfg_check_icall_fptr"}

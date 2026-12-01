@@ -1,4 +1,3 @@
-{"@id":"ABI_Get_tooltipStrings","symbol_ids":["ABI_Get_tooltipStrings"]}
 {"@id":"NtDCompositionSubmitDWMBatch","symbol_ids":["NtDCompositionSubmitDWMBatch","ZwDCompositionSubmitDWMBatch"]}
 {"@id":"NtGdiDdDDISubmitCommand","symbol_ids":["NtGdiDdDDISubmitCommand","ZwGdiDdDDISubmitCommand"]}
 {"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword","ZwGdiGetDCDword"]}

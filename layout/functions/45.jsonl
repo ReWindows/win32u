@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17328,"/size":32,"@id":"NtFlipObjectQueryBufferAvailableEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":32,"@id":"NtGdiDdDDICreateSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22576,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25904,"/size":32,"@id":"NtGdiEngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":32,"@id":"NtGdiSelectFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":32,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51728,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":32,"@id":"NtFlipObjectQueryBufferAvailableEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":32,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22464,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25792,"/size":32,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6944,"/size":32,"@id":"NtGdiSelectFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49152,"/size":32,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51584,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}

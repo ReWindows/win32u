@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":32,"@id":"NtDCompositionCreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtDxgkPinResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":32,"@id":"NtFlipObjectRemovePoolBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":32,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23152,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14496,"/size":32,"@id":"NtDCompositionCreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16416,"/size":32,"@id":"NtDxgkPinResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17408,"/size":32,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":32,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":48,"@id":"NtRIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"NtUserGetInputEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50256,"/size":32,"@id":"NtUserShellSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":32,"@id":"NtUserGetInputEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":32,"@id":"NtUserShellSetWindowPos"}

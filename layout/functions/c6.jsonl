@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10032,"/size":32,"@id":"NtGdiCreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18336,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9952,"/size":32,"@id":"NtGdiCreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":32,"@id":"NtGdiGetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":48,"@id":"NtUserAllowForegroundActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36240,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserGetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51664,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36128,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":32,"@id":"NtUserGetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}

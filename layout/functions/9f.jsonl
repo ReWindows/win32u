@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22608,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":32,"@id":"NtGdiGetGlyphIndicesWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserCreateWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":32,"@id":"NtUserGetTouchInputInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":32,"@id":"NtUserMessageCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":32,"@id":"NtUserRegisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27904,"/size":32,"@id":"NtGdiGetGlyphIndicesWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36384,"/size":32,"@id":"NtUserCreateWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41504,"/size":32,"@id":"NtUserGetTouchInputInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":32,"@id":"NtUserMessageCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45728,"/size":32,"@id":"NtUserRegisterSessionPort"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":32,"@id":"NtDCompositionCreateAndBindSharedSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":32,"@id":"NtDxgkEnumAdapters3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27184,"/size":32,"@id":"NtGdiGetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":32,"@id":"NtGdiGetFontFileInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7504,"/size":32,"@id":"NtGdiPolyPolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":32,"@id":"NtUserFindExistingCursorIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38864,"/size":32,"@id":"NtUserGetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":32,"@id":"NtDCompositionCreateAndBindSharedSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16128,"/size":32,"@id":"NtDxgkEnumAdapters3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":32,"@id":"NtGdiGetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":32,"@id":"NtGdiGetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7424,"/size":32,"@id":"NtGdiPolyPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7104,"/size":32,"@id":"NtUserFindExistingCursorIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":32,"@id":"NtUserGetClipCursor"}

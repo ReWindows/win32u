@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":32,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33264,"/size":32,"@id":"NtOpenCompositionSurfaceSectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":32,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":32,"@id":"NtUserDwmKernelStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":32,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20864,"/size":32,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33152,"/size":32,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34624,"/size":32,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":32,"@id":"NtUserDwmKernelStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":32,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
