@@ -6,4 +6,4 @@
 {"/rva":12256,"/size":32,"/vaddr":6442463200,"@id":"ZwUserDestroyAcceleratorTable"}
 {"/rva":38688,"/size":32,"/vaddr":6442489632,"@id":"ZwUserGetClipboardViewer"}
 {"/rva":40544,"/size":32,"/vaddr":6442491488,"@id":"ZwUserGetPointerInfoList"}
-{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserSetWindowStationUser"}
+{"/rva":50016,"/size":32,"/vaddr":6442500960,"@id":"ZwUserSetWindowStationUser"}

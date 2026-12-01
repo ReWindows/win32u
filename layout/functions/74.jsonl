@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36000,"/size":32,"@id":"NtUserCreatePopupMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":32,"@id":"NtUserNotifyIMEStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48832,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48800,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}

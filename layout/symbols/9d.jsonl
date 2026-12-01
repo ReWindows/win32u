@@ -6,7 +6,7 @@
 {"/rva":34944,"/size":0,"/vaddr":6442485888,"@id":"NtUserBroadcastThemeChangeEvent"}
 {"/rva":37120,"/size":0,"/vaddr":6442488064,"@id":"NtUserDrawAnimatedRects"}
 {"/rva":7968,"/size":0,"/vaddr":6442458912,"@id":"NtUserGetObjectInformation"}
-{"/rva":50144,"/size":0,"/vaddr":6442501088,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
+{"/rva":50112,"/size":0,"/vaddr":6442501056,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
 {"/rva":17888,"/size":32,"/vaddr":6442468832,"@id":"ZwGdiCreateBitmapFromDxSurface"}
 {"/rva":34400,"/size":32,"/vaddr":6442485344,"@id":"ZwTokenManagerThread"}
 {"/rva":41408,"/size":32,"/vaddr":6442492352,"@id":"ZwUserGetTouchValidationStatus"}

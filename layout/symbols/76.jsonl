@@ -12,5 +12,5 @@
 {"/rva":37472,"/size":32,"/vaddr":6442488416,"@id":"ZwUserDwmWindowNotificationsEnabled"}
 {"/rva":10592,"/size":32,"/vaddr":6442461536,"@id":"ZwUserGetClipboardOwner"}
 {"/rva":10112,"/size":32,"/vaddr":6442461056,"@id":"ZwUserGetDoubleClickTime"}
-{"/rva":49408,"/size":32,"/vaddr":6442500352,"@id":"ZwUserSetTSFEventState"}
-{"/rva":49728,"/size":32,"/vaddr":6442500672,"@id":"ZwUserSetWindowBand"}
+{"/rva":49376,"/size":32,"/vaddr":6442500320,"@id":"ZwUserSetTSFEventState"}
+{"/rva":49696,"/size":32,"/vaddr":6442500640,"@id":"ZwUserSetWindowBand"}

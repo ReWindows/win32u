@@ -3,7 +3,7 @@
 {"/rva":19616,"/size":0,"/vaddr":6442470560,"@id":"NtGdiDdDDIDestroyAllocation2"}
 {"/rva":8640,"/size":0,"/vaddr":6442459584,"@id":"NtUserSendInput"}
 {"/rva":7168,"/size":0,"/vaddr":6442458112,"@id":"NtUserSetFocus"}
-{"/rva":49440,"/size":0,"/vaddr":6442500384,"@id":"NtUserSetTargetForResourceBrokering"}
+{"/rva":49408,"/size":0,"/vaddr":6442500352,"@id":"NtUserSetTargetForResourceBrokering"}
 {"/rva":26528,"/size":32,"/vaddr":6442477472,"@id":"ZwGdiForceUFIMapping"}
 {"/rva":29344,"/size":32,"/vaddr":6442480288,"@id":"ZwGdiResizePalette"}
 {"/rva":30944,"/size":32,"/vaddr":6442481888,"@id":"ZwInputSpaceRegionFromPoint"}

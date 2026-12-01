@@ -14,4 +14,4 @@
 {"/rva":30240,"/size":32,"/vaddr":6442481184,"@id":"ZwGdiSetTextJustification"}
 {"/rva":31296,"/size":32,"/vaddr":6442482240,"@id":"ZwMITEnableMouseIntercept"}
 {"/rva":47264,"/size":32,"/vaddr":6442498208,"@id":"ZwUserSetBrokeredForeground"}
-{"/rva":49024,"/size":32,"/vaddr":6442499968,"@id":"ZwUserSetProcessUIAccessZorder"}
+{"/rva":48992,"/size":32,"/vaddr":6442499936,"@id":"ZwUserSetProcessUIAccessZorder"}

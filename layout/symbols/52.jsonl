@@ -11,4 +11,3 @@
 {"/rva":26976,"/size":32,"/vaddr":6442477920,"@id":"ZwGdiGetCurrentDpiInfo"}
 {"/rva":27424,"/size":32,"/vaddr":6442478368,"@id":"ZwGdiGetFontUnicodeRanges"}
 {"/rva":9568,"/size":32,"/vaddr":6442460512,"@id":"ZwUserOpenWindowStation"}
-{"/rva":48736,"/size":32,"/vaddr":6442499680,"@id":"ZwUserSetMouseInputRateLimitingTimer"}

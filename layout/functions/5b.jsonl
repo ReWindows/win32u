@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":32,"@id":"NtUserRemoveInjectionDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":32,"@id":"NtUserReplyMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46944,"/size":32,"@id":"NtUserScheduleDispatchNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":32,"@id":"NtUserSetSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49344,"/size":32,"@id":"NtUserSetSystemTimer"}

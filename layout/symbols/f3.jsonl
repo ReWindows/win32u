@@ -10,4 +10,4 @@
 {"/rva":17120,"/size":32,"/vaddr":6442468064,"@id":"ZwGdiAddFontResourceW"}
 {"/rva":11520,"/size":32,"/vaddr":6442462464,"@id":"ZwGdiGetRasterizerCaps"}
 {"/rva":12896,"/size":32,"/vaddr":6442463840,"@id":"ZwGdiRemoveFontMemResourceEx"}
-{"/rva":49632,"/size":32,"/vaddr":6442500576,"@id":"ZwUserSetVisible"}
+{"/rva":49600,"/size":32,"/vaddr":6442500544,"@id":"ZwUserSetVisible"}

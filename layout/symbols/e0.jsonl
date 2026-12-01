@@ -8,4 +8,4 @@
 {"/rva":11904,"/size":32,"/vaddr":6442462848,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":7232,"/size":32,"/vaddr":6442458176,"@id":"ZwUserGetUpdateRect"}
 {"/rva":47936,"/size":32,"/vaddr":6442498880,"@id":"ZwUserSetDpiForWindow"}
-{"/rva":51936,"/size":32,"/vaddr":6442502880,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":51904,"/size":32,"/vaddr":6442502848,"@id":"ZwValidateCompositionSurfaceHandle"}

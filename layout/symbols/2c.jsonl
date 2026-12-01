@@ -5,9 +5,9 @@
 {"/rva":38784,"/size":0,"/vaddr":6442489728,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/rva":43904,"/size":0,"/vaddr":6442494848,"@id":"NtUserMapDesktopObject"}
 {"/rva":47648,"/size":0,"/vaddr":6442498592,"@id":"NtUserSetDesktopColorTransform"}
-{"/rva":48928,"/size":0,"/vaddr":6442499872,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/rva":48896,"/size":0,"/vaddr":6442499840,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
 {"/rva":12480,"/size":0,"/vaddr":6442463424,"@id":"NtUserUnhookWinEvent"}
 {"/rva":21088,"/size":32,"/vaddr":6442472032,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
 {"/rva":25280,"/size":32,"/vaddr":6442476224,"@id":"ZwGdiEngCreateBitmap"}
 {"/rva":29664,"/size":32,"/vaddr":6442480608,"@id":"ZwGdiScaleWindowExtEx"}
-{"/rva":48768,"/size":32,"/vaddr":6442499712,"@id":"ZwUserSetMsgBox"}
+{"/rva":48736,"/size":32,"/vaddr":6442499680,"@id":"ZwUserSetMsgBox"}

@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20288,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38656,"/size":32,"@id":"NtUserGetClipboardMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46144,"/size":32,"@id":"NtUserRemoteConnectState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":32,"@id":"NtUserSetMsgBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":32,"@id":"NtUserShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":32,"@id":"NtUserSetMsgBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50272,"/size":32,"@id":"NtUserShowCursor"}

@@ -6,8 +6,8 @@
 {"/rva":42784,"/size":0,"/vaddr":6442493728,"@id":"NtUserInjectTouchInput"}
 {"/rva":43744,"/size":0,"/vaddr":6442494688,"@id":"NtUserMNDragLeave"}
 {"/rva":44224,"/size":0,"/vaddr":6442495168,"@id":"NtUserNlsKbdSendIMENotification"}
-{"/rva":50976,"/size":0,"/vaddr":6442501920,"@id":"NtUserTransformRect"}
+{"/rva":50944,"/size":0,"/vaddr":6442501888,"@id":"NtUserTransformRect"}
 {"/rva":32864,"/size":32,"/vaddr":6442483808,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":12768,"/size":32,"/vaddr":6442463712,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":38464,"/size":32,"/vaddr":6442489408,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":50848,"/size":32,"/vaddr":6442501792,"@id":"ZwUserThreadMessageQueueAttached"}
+{"/rva":50816,"/size":32,"/vaddr":6442501760,"@id":"ZwUserThreadMessageQueueAttached"}

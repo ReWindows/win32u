@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26432,"/size":32,"@id":"NtGdiFONTOBJ_vGetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26848,"/size":32,"@id":"NtGdiGetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43200,"/size":32,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51232,"/size":32,"@id":"NtUserUpdateClientRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":32,"@id":"NtUserUpdateClientRect"}

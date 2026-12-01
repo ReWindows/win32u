@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":32,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":32,"@id":"NtUserLayoutCompleted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12512,"/size":32,"@id":"NtUserLockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48896,"/size":32,"@id":"NtUserSetProcessInteractionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":32,"@id":"NtUserSetProcessInteractionFlags"}

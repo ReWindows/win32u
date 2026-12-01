@@ -9,7 +9,7 @@
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserSetCursorContents"}
 {"/rva":47872,"/size":0,"/vaddr":6442498816,"@id":"NtUserSetDisplayMapping"}
 {"/rva":12576,"/size":0,"/vaddr":6442463520,"@id":"NtUserThunkedMenuInfo"}
-{"/rva":51680,"/size":0,"/vaddr":6442502624,"@id":"NtUserValidateRgn"}
+{"/rva":51648,"/size":0,"/vaddr":6442502592,"@id":"NtUserValidateRgn"}
 {"/rva":15104,"/size":32,"/vaddr":6442466048,"@id":"ZwDesktopCaptureBits"}
 {"/rva":20800,"/size":32,"/vaddr":6442471744,"@id":"ZwGdiDdDDIGetProcessDeviceRemovalSupport"}
 {"/rva":26656,"/size":32,"/vaddr":6442477600,"@id":"ZwGdiGetBoundsRect"}

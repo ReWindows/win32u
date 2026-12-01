@@ -4,7 +4,7 @@
 {"/rva":36768,"/size":0,"/vaddr":6442487712,"@id":"NtUserDisplayConfigGetDeviceInfo"}
 {"/rva":41760,"/size":0,"/vaddr":6442492704,"@id":"NtUserGetWindowFeedbackSetting"}
 {"/rva":42368,"/size":0,"/vaddr":6442493312,"@id":"NtUserInitThreadCoreMessagingIocp"}
-{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"NtUserShutdownReasonDestroy"}
+{"/rva":50464,"/size":0,"/vaddr":6442501408,"@id":"NtUserShutdownReasonDestroy"}
 {"/rva":14016,"/size":32,"/vaddr":6442464960,"@id":"ZwDCompositionDestroyChannel"}
 {"/rva":26912,"/size":32,"/vaddr":6442477856,"@id":"ZwGdiGetColorAdjustment"}
 {"/rva":12352,"/size":32,"/vaddr":6442463296,"@id":"ZwUserSetWindowsHookAW"}
