@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19488,"/size":32,"@id":"NtGdiDdDDICreateAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9344,"/size":32,"@id":"NtGdiDeleteClientObj"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26752,"/size":32,"@id":"NtGdiFONTOBJ_pifi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":32,"@id":"NtUserGetClassInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51776,"/size":32,"@id":"NtVisualCaptureBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19600,"/size":32,"@id":"NtGdiDdDDICreateAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":32,"@id":"NtGdiDeleteClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":32,"@id":"NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10832,"/size":32,"@id":"NtUserGetClassInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51920,"/size":32,"@id":"NtVisualCaptureBits"}

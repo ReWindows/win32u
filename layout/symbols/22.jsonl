@@ -1,7 +1,7 @@
-{"/rva":11808,"/size":0,"/vaddr":6442462752,"@id":"NtUserConsoleControl"}
-{"/rva":5280,"/size":0,"/vaddr":6442456224,"@id":"NtUserGetThreadState"}
-{"/rva":45152,"/size":0,"/vaddr":6442496096,"@id":"NtUserRedrawFrame"}
-{"/rva":8480,"/size":0,"/vaddr":6442459424,"@id":"NtUserScrollDC"}
-{"/rva":21056,"/size":32,"/vaddr":6442472000,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/rva":6944,"/size":32,"/vaddr":6442457888,"@id":"ZwGdiSelectFont"}
-{"/rva":42464,"/size":32,"/vaddr":6442493408,"@id":"ZwUserInitAnsiOem"}
+{"/rva":11888,"/size":0,"/vaddr":6442462832,"@id":"NtUserConsoleControl"}
+{"/rva":5360,"/size":0,"/vaddr":6442456304,"@id":"NtUserGetThreadState"}
+{"/rva":45296,"/size":0,"/vaddr":6442496240,"@id":"NtUserRedrawFrame"}
+{"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"NtUserScrollDC"}
+{"/rva":21168,"/size":32,"/vaddr":6442472112,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":7024,"/size":32,"/vaddr":6442457968,"@id":"ZwGdiSelectFont"}
+{"/rva":42608,"/size":32,"/vaddr":6442493552,"@id":"ZwUserInitAnsiOem"}

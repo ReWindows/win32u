@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":32,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24352,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":32,"@id":"NtUserEnableResizeLayoutSynchronization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41536,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":32,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38096,"/size":32,"@id":"NtUserEnableResizeLayoutSynchronization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4496,"/size":48,"@id":"NtUserInitTask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":32,"@id":"NtUserLW_LoadFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43568,"/size":32,"@id":"NtUserLW_LoadFonts"}

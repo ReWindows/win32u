@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":32,"@id":"NtGdiDdDDIEnumAdapters2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24768,"/size":32,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":32,"@id":"NtGdiExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28000,"/size":32,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31808,"/size":32,"@id":"NtMITPostMouseInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40896,"/size":32,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":32,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":32,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26704,"/size":32,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":32,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31920,"/size":32,"@id":"NtMITPostMouseInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserGetProcessDpiAwarenessContext"}

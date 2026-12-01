@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13856,"/size":32,"@id":"NtCloseCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6592,"/size":32,"@id":"NtGdiExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26912,"/size":32,"@id":"NtGdiFontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39488,"/size":32,"@id":"NtUserGetGuiResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":32,"@id":"NtUserGetPointerInputTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41184,"/size":32,"@id":"NtUserGetRawPointerDeviceData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13936,"/size":32,"@id":"NtCloseCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6672,"/size":32,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":32,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":32,"@id":"NtUserGetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40848,"/size":32,"@id":"NtUserGetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserGetRawPointerDeviceData"}

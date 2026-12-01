@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15104,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9248,"/size":32,"@id":"NtGdiCreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":32,"@id":"NtUserGetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":32,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32784,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":32,"@id":"NtUserGetModernAppWindow"}

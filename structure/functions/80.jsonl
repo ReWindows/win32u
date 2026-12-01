@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionSendDwmLpcMessage","symbol_ids":["NtDCompositionSendDwmLpcMessage","ZwDCompositionSendDwmLpcMessage"]}
 {"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
 {"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
