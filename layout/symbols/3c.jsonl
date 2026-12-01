@@ -4,4 +4,4 @@
 {"/rva":8928,"/size":0,"/vaddr":6442459872,"@id":"NtUserToUnicodeEx"}
 {"/rva":24288,"/size":32,"/vaddr":6442475232,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":31744,"/size":32,"/vaddr":6442482688,"@id":"ZwMITMinuserSetInputTransformOffset"}
-{"/rva":49472,"/size":32,"/vaddr":6442500416,"@id":"ZwUserSetThreadInputBlocked"}
+{"/rva":49504,"/size":32,"/vaddr":6442500448,"@id":"ZwUserSetThreadInputBlocked"}

@@ -8,7 +8,7 @@
 {"/rva":27488,"/size":32,"/vaddr":6442478432,"@id":"ZwGdiGetDeviceCapsAll"}
 {"/rva":9760,"/size":32,"/vaddr":6442460704,"@id":"ZwGdiGetTextExtent"}
 {"/rva":37248,"/size":32,"/vaddr":6442488192,"@id":"ZwUserDownlevelTouchpad"}
-{"/rva":41184,"/size":32,"/vaddr":6442492128,"@id":"ZwUserGetRawInputDeviceList"}
+{"/rva":41216,"/size":32,"/vaddr":6442492160,"@id":"ZwUserGetRawInputDeviceList"}
 {"/rva":12544,"/size":32,"/vaddr":6442463488,"@id":"ZwUserProcessConnect"}
-{"/rva":51744,"/size":32,"/vaddr":6442502688,"@id":"ZwUserZapActiveAndFocus"}
-{"/rva":51952,"/size":6,"/vaddr":6442502896,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":51776,"/size":32,"/vaddr":6442502720,"@id":"ZwUserZapActiveAndFocus"}
+{"/rva":51984,"/size":6,"/vaddr":6442502928,"@id":"_guard_xfg_dispatch_icall_nop"}

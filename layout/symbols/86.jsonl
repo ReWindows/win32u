@@ -3,5 +3,5 @@
 {"/rva":8320,"/size":0,"/vaddr":6442459264,"@id":"NtGdiInvertRgn"}
 {"/rva":8128,"/size":0,"/vaddr":6442459072,"@id":"NtUserPostThreadMessage"}
 {"/rva":28672,"/size":32,"/vaddr":6442479616,"@id":"ZwGdiGetUFIPathname"}
-{"/rva":41664,"/size":32,"/vaddr":6442492608,"@id":"ZwUserGetUpdatedClipboardFormats"}
-{"/rva":47008,"/size":32,"/vaddr":6442497952,"@id":"ZwUserScheduleDispatchNotification"}
+{"/rva":41696,"/size":32,"/vaddr":6442492640,"@id":"ZwUserGetUpdatedClipboardFormats"}
+{"/rva":47040,"/size":32,"/vaddr":6442497984,"@id":"ZwUserScheduleDispatchNotification"}

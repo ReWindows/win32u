@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7200,"/size":32,"@id":"NtGdiLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":32,"@id":"NtUserGetClassName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47904,"/size":32,"@id":"NtUserSetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47936,"/size":32,"@id":"NtUserSetDoubleClickTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12928,"/size":32,"@id":"NtUserSetMenuDefaultItem"}

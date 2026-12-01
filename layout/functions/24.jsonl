@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":32,"@id":"NtGdiRemoveMergeFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35104,"/size":32,"@id":"NtUserAutoRotateScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9376,"/size":32,"@id":"NtUserGetIconSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39840,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40224,"/size":32,"@id":"NtUserGetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":32,"@id":"NtUserGetMessagePos"}

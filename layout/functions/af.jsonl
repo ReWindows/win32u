@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9248,"/size":32,"@id":"NtGdiCreateRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37792,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40288,"/size":32,"@id":"NtUserGetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40320,"/size":32,"@id":"NtUserGetModernAppWindow"}

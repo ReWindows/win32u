@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35264,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":32,"@id":"NtUserDrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":32,"@id":"NtUserGetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}

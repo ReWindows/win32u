@@ -4,12 +4,12 @@
 {"/rva":23680,"/size":0,"/vaddr":6442474624,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
 {"/rva":30752,"/size":0,"/vaddr":6442481696,"@id":"NtGdiStrokePath"}
 {"/rva":32800,"/size":0,"/vaddr":6442483744,"@id":"NtModerncoreGetWindowContentVisual"}
-{"/rva":39264,"/size":0,"/vaddr":6442490208,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":40352,"/size":0,"/vaddr":6442491296,"@id":"NtUserGetOemBitmapSize"}
-{"/rva":40768,"/size":0,"/vaddr":6442491712,"@id":"NtUserGetPointerProprietaryId"}
-{"/rva":46336,"/size":0,"/vaddr":6442497280,"@id":"NtUserRemotePassthruDisable"}
+{"/rva":39296,"/size":0,"/vaddr":6442490240,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":40384,"/size":0,"/vaddr":6442491328,"@id":"NtUserGetOemBitmapSize"}
+{"/rva":40800,"/size":0,"/vaddr":6442491744,"@id":"NtUserGetPointerProprietaryId"}
+{"/rva":46368,"/size":0,"/vaddr":6442497312,"@id":"NtUserRemotePassthruDisable"}
 {"/rva":26784,"/size":32,"/vaddr":6442477728,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":31008,"/size":32,"/vaddr":6442481952,"@id":"ZwGdiWaitForTextReady"}
 {"/rva":38208,"/size":32,"/vaddr":6442489152,"@id":"ZwUserEnableWindowResizeOptimization"}
 {"/rva":7712,"/size":32,"/vaddr":6442458656,"@id":"ZwUserSetFocus"}
-{"/rva":50208,"/size":32,"/vaddr":6442501152,"@id":"ZwUserShowOwnedPopups"}
+{"/rva":50240,"/size":32,"/vaddr":6442501184,"@id":"ZwUserShowOwnedPopups"}

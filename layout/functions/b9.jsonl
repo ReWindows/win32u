@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33248,"/size":32,"@id":"NtQueryCompositionInputSink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33792,"/size":32,"@id":"NtRIMGetPhysicalDeviceRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34496,"/size":32,"@id":"NtSetShellCursorState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":32,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43168,"/size":32,"@id":"NtUserIsMouseInPointerEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39936,"/size":32,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43200,"/size":32,"@id":"NtUserIsMouseInPointerEnabled"}

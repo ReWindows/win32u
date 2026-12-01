@@ -2,7 +2,7 @@
 {"/rva":23328,"/size":0,"/vaddr":6442474272,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/rva":7968,"/size":0,"/vaddr":6442458912,"@id":"NtGdiPatBlt"}
 {"/rva":34176,"/size":0,"/vaddr":6442485120,"@id":"NtRIMSetTestModeStatus"}
-{"/rva":46016,"/size":0,"/vaddr":6442496960,"@id":"NtUserRegisterUserApiHook"}
+{"/rva":46048,"/size":0,"/vaddr":6442496992,"@id":"NtUserRegisterUserApiHook"}
 {"/rva":14816,"/size":32,"/vaddr":6442465760,"@id":"ZwDCompositionGetFrameId"}
 {"/rva":13728,"/size":32,"/vaddr":6442464672,"@id":"ZwGdiCreateColorSpace"}
 {"/rva":23616,"/size":32,"/vaddr":6442474560,"@id":"ZwGdiDdDDISetAllocationPriority"}
@@ -11,4 +11,4 @@
 {"/rva":27392,"/size":32,"/vaddr":6442478336,"@id":"ZwGdiGetCurrentDpiInfo"}
 {"/rva":27840,"/size":32,"/vaddr":6442478784,"@id":"ZwGdiGetFontUnicodeRanges"}
 {"/rva":10112,"/size":32,"/vaddr":6442461056,"@id":"ZwUserOpenWindowStation"}
-{"/rva":48736,"/size":32,"/vaddr":6442499680,"@id":"ZwUserSetMouseInputRateLimitingTimer"}
+{"/rva":48768,"/size":32,"/vaddr":6442499712,"@id":"ZwUserSetMouseInputRateLimitingTimer"}

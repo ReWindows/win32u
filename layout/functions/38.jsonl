@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":32,"@id":"NtGdiClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4448,"/size":48,"@id":"NtRIMRegisterForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":32,"@id":"NtUserGetInputEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":32,"@id":"NtUserShellSetWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39808,"/size":32,"@id":"NtUserGetInputEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50176,"/size":32,"@id":"NtUserShellSetWindowPos"}

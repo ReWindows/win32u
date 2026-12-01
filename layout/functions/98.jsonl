@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27712,"/size":32,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":32,"@id":"NtUserGetDCEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":32,"@id":"NtUserSetSensorPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":32,"@id":"NtUserSetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":32,"@id":"NtUserSetWindowRgnEx"}

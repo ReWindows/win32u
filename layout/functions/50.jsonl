@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32992,"/size":32,"@id":"NtModerncoreSetNavigationServiceSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33216,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8256,"/size":32,"@id":"NtUserInternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}

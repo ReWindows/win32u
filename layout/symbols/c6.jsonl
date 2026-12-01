@@ -3,10 +3,10 @@
 {"/rva":8672,"/size":0,"/vaddr":6442459616,"@id":"NtGdiGetNearestColor"}
 {"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtUserAllowForegroundActivation"}
 {"/rva":36128,"/size":0,"/vaddr":6442487072,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/rva":40896,"/size":0,"/vaddr":6442491840,"@id":"NtUserGetProcessDefaultLayout"}
-{"/rva":51552,"/size":0,"/vaddr":6442502496,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":40928,"/size":0,"/vaddr":6442491872,"@id":"NtUserGetProcessDefaultLayout"}
+{"/rva":51584,"/size":0,"/vaddr":6442502528,"@id":"NtUserWaitAvailableMessageEx"}
 {"/rva":13888,"/size":32,"/vaddr":6442464832,"@id":"ZwCompositionInputThread"}
 {"/rva":14080,"/size":32,"/vaddr":6442465024,"@id":"ZwCreateImplicitCompositionInputSink"}
 {"/rva":26688,"/size":32,"/vaddr":6442477632,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":41088,"/size":32,"/vaddr":6442492032,"@id":"ZwUserGetRawInputBuffer"}
-{"/rva":46208,"/size":32,"/vaddr":6442497152,"@id":"ZwUserRemoteConnectState"}
+{"/rva":41120,"/size":32,"/vaddr":6442492064,"@id":"ZwUserGetRawInputBuffer"}
+{"/rva":46240,"/size":32,"/vaddr":6442497184,"@id":"ZwUserRemoteConnectState"}

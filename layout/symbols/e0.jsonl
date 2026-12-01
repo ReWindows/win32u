@@ -7,5 +7,5 @@
 {"/rva":8576,"/size":32,"/vaddr":6442459520,"@id":"ZwUserFindWindowEx"}
 {"/rva":12448,"/size":32,"/vaddr":6442463392,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":7776,"/size":32,"/vaddr":6442458720,"@id":"ZwUserGetUpdateRect"}
-{"/rva":47936,"/size":32,"/vaddr":6442498880,"@id":"ZwUserSetDpiForWindow"}
-{"/rva":51776,"/size":32,"/vaddr":6442502720,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":47968,"/size":32,"/vaddr":6442498912,"@id":"ZwUserSetDpiForWindow"}
+{"/rva":51808,"/size":32,"/vaddr":6442502752,"@id":"ZwValidateCompositionSurfaceHandle"}

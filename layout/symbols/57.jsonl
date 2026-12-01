@@ -9,5 +9,5 @@
 {"/rva":37344,"/size":32,"/vaddr":6442488288,"@id":"ZwUserDrainThreadCoreMessagingCompletions"}
 {"/rva":37984,"/size":32,"/vaddr":6442488928,"@id":"ZwUserEnableResizeLayoutSynchronization"}
 {"/rva":7680,"/size":32,"/vaddr":6442458624,"@id":"ZwUserExcludeUpdateRgn"}
-{"/rva":38496,"/size":32,"/vaddr":6442489440,"@id":"ZwUserFrostCrashedWindow"}
-{"/rva":39712,"/size":32,"/vaddr":6442490656,"@id":"ZwUserGetInputContainerId"}
+{"/rva":38528,"/size":32,"/vaddr":6442489472,"@id":"ZwUserFrostCrashedWindow"}
+{"/rva":39744,"/size":32,"/vaddr":6442490688,"@id":"ZwUserGetInputContainerId"}

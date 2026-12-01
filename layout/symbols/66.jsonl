@@ -3,11 +3,11 @@
 {"/rva":28160,"/size":0,"/vaddr":6442479104,"@id":"NtGdiGetOPMRandomNumber"}
 {"/rva":34336,"/size":0,"/vaddr":6442485280,"@id":"NtSetCompositionSurfaceDirectFlipState"}
 {"/rva":4256,"/size":0,"/vaddr":6442455200,"@id":"NtUserCallHwndLock"}
-{"/rva":42144,"/size":0,"/vaddr":6442493088,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":42176,"/size":0,"/vaddr":6442493120,"@id":"NtUserHandleDelegatedInput"}
 {"/rva":25408,"/size":32,"/vaddr":6442476352,"@id":"ZwGdiEndDoc"}
 {"/rva":7264,"/size":32,"/vaddr":6442458208,"@id":"ZwGdiGetAppClipBox"}
 {"/rva":32128,"/size":32,"/vaddr":6442483072,"@id":"ZwMITSetKeyboardOverriderState"}
 {"/rva":36704,"/size":32,"/vaddr":6442487648,"@id":"ZwUserDeregisterShellHookWindow"}
-{"/rva":40544,"/size":32,"/vaddr":6442491488,"@id":"ZwUserGetPointerDeviceOrientation"}
-{"/rva":45408,"/size":32,"/vaddr":6442496352,"@id":"ZwUserRegisterForCustomDockTargets"}
-{"/rva":45664,"/size":32,"/vaddr":6442496608,"@id":"ZwUserRegisterPointerInputTarget"}
+{"/rva":40576,"/size":32,"/vaddr":6442491520,"@id":"ZwUserGetPointerDeviceOrientation"}
+{"/rva":45440,"/size":32,"/vaddr":6442496384,"@id":"ZwUserRegisterForCustomDockTargets"}
+{"/rva":45696,"/size":32,"/vaddr":6442496640,"@id":"ZwUserRegisterPointerInputTarget"}

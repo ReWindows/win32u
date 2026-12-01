@@ -8,4 +8,4 @@
 {"/rva":24384,"/size":32,"/vaddr":6442475328,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":25216,"/size":32,"/vaddr":6442476160,"@id":"ZwGdiDestroyPhysicalMonitor"}
 {"/rva":36672,"/size":32,"/vaddr":6442487616,"@id":"ZwUserDelegateInput"}
-{"/rva":46464,"/size":32,"/vaddr":6442497408,"@id":"ZwUserRemoteRedrawScreen"}
+{"/rva":46496,"/size":32,"/vaddr":6442497440,"@id":"ZwUserRemoteRedrawScreen"}

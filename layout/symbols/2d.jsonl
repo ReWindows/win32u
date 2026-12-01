@@ -4,12 +4,12 @@
 {"/rva":21312,"/size":0,"/vaddr":6442472256,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":27392,"/size":0,"/vaddr":6442478336,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/rva":35296,"/size":0,"/vaddr":6442486240,"@id":"NtUserBuildHimcList"}
-{"/rva":42528,"/size":0,"/vaddr":6442493472,"@id":"NtUserInitRunThread"}
-{"/rva":42720,"/size":0,"/vaddr":6442493664,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/rva":42560,"/size":0,"/vaddr":6442493504,"@id":"NtUserInitRunThread"}
+{"/rva":42752,"/size":0,"/vaddr":6442493696,"@id":"NtUserInitializePointerDeviceInjection"}
 {"/rva":14432,"/size":32,"/vaddr":6442465376,"@id":"ZwDCompositionCreateDwmChannel"}
 {"/rva":17088,"/size":32,"/vaddr":6442468032,"@id":"ZwFlipObjectDisconnectEndpoint"}
 {"/rva":21280,"/size":32,"/vaddr":6442472224,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityBand"}
 {"/rva":22272,"/size":32,"/vaddr":6442473216,"@id":"ZwGdiDdDDIOpenNtHandleFromName"}
-{"/rva":42144,"/size":32,"/vaddr":6442493088,"@id":"ZwUserHandleDelegatedInput"}
-{"/rva":45056,"/size":32,"/vaddr":6442496000,"@id":"ZwUserRealChildWindowFromPoint"}
+{"/rva":42176,"/size":32,"/vaddr":6442493120,"@id":"ZwUserHandleDelegatedInput"}
+{"/rva":45088,"/size":32,"/vaddr":6442496032,"@id":"ZwUserRealChildWindowFromPoint"}
 {"/rva":11264,"/size":32,"/vaddr":6442462208,"@id":"ZwUserValidateRect"}
