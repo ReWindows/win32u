@@ -1,11 +1,11 @@
 {"/rva":28912,"/size":0,"/vaddr":6442479856,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":31536,"/size":0,"/vaddr":6442482480,"@id":"NtMITInitMinuserThread"}
-{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"NtUserGetMinuserIdForBaseWindow"}
-{"/rva":48912,"/size":0,"/vaddr":6442499856,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/rva":40496,"/size":0,"/vaddr":6442491440,"@id":"NtUserGetMinuserIdForBaseWindow"}
+{"/rva":49040,"/size":0,"/vaddr":6442499984,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/rva":22640,"/size":32,"/vaddr":6442473584,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
 {"/rva":23440,"/size":32,"/vaddr":6442474384,"@id":"ZwGdiDdDDISetDisplayMode"}
 {"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiDdDDIShareObjects"}
 {"/rva":32784,"/size":32,"/vaddr":6442483728,"@id":"ZwModerncoreRegisterNavigationWindowHandle"}
 {"/rva":6224,"/size":32,"/vaddr":6442457168,"@id":"ZwUserCreateCaret"}
-{"/rva":41680,"/size":32,"/vaddr":6442492624,"@id":"ZwUserGetSystemDpiForProcess"}
+{"/rva":41744,"/size":32,"/vaddr":6442492688,"@id":"ZwUserGetSystemDpiForProcess"}
 {"/rva":4816,"/size":32,"/vaddr":6442455760,"@id":"ZwUserPeekMessage"}

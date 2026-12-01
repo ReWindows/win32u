@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19696,"/size":32,"@id":"NtGdiDdDDICreateSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":32,"@id":"NtGdiGetAndSetDCDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6768,"/size":32,"@id":"NtGdiGetAppClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":32,"@id":"NtUserSetSystemCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":32,"@id":"NtUserSetWindowShowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49968,"/size":32,"@id":"NtUserSetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserSetWindowShowState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}

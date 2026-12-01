@@ -1,13 +1,13 @@
 {"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":29040,"/size":0,"/vaddr":6442479984,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/rva":33840,"/size":0,"/vaddr":6442484784,"@id":"NtRIMReadInput"}
-{"/rva":40816,"/size":0,"/vaddr":6442491760,"@id":"NtUserGetPointerDevices"}
-{"/rva":51824,"/size":0,"/vaddr":6442502768,"@id":"NtUserUpdateInstance"}
+{"/rva":40880,"/size":0,"/vaddr":6442491824,"@id":"NtUserGetPointerDevices"}
+{"/rva":51952,"/size":0,"/vaddr":6442502896,"@id":"NtUserUpdateInstance"}
 {"/rva":14992,"/size":32,"/vaddr":6442465936,"@id":"ZwDCompositionTelemetrySetApplicationId"}
 {"/rva":15696,"/size":32,"/vaddr":6442466640,"@id":"ZwDxgkEnableProcessDebugBlobCollection"}
 {"/rva":16528,"/size":32,"/vaddr":6442467472,"@id":"ZwFlipObjectAddContent"}
 {"/rva":20496,"/size":32,"/vaddr":6442471440,"@id":"ZwGdiDdDDIFreeGpuVirtualAddress"}
 {"/rva":22352,"/size":32,"/vaddr":6442473296,"@id":"ZwGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiEngFillPath"}
-{"/rva":51504,"/size":32,"/vaddr":6442502448,"@id":"ZwUserUndelegateInput"}
-{"/rva":52368,"/size":32,"/vaddr":6442503312,"@id":"ZwUserWindowFromPhysicalPoint"}
+{"/rva":51632,"/size":32,"/vaddr":6442502576,"@id":"ZwUserUndelegateInput"}
+{"/rva":52496,"/size":32,"/vaddr":6442503440,"@id":"ZwUserWindowFromPhysicalPoint"}

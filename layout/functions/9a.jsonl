@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24144,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35216,"/size":32,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"NtUserGetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51664,"/size":32,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52432,"/size":32,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":32,"@id":"NtUserUnregisterSessionPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52560,"/size":32,"@id":"NtValidateCompositionSurfaceHandle"}

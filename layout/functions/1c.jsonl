@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":32,"@id":"NtGdiDeleteObjectApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":32,"@id":"NtGdiEngCreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26736,"/size":32,"@id":"NtGdiFrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":32,"@id":"NtUserGetClipboardFormatName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":32,"@id":"NtUserGetCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46416,"/size":32,"@id":"NtUserRegisterWindowArrangementCallout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"NtUserGetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46512,"/size":32,"@id":"NtUserRegisterWindowArrangementCallout"}

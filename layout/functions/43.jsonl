@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"NtGdiGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":32,"@id":"NtRIMEnableMonitorMappingForDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49648,"/size":32,"@id":"NtUserSetShellChangeNotifyHWND"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49776,"/size":32,"@id":"NtUserSetShellChangeNotifyHWND"}

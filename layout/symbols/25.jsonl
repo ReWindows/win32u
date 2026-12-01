@@ -4,6 +4,6 @@
 {"/rva":17776,"/size":0,"/vaddr":6442468720,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/rva":12336,"/size":0,"/vaddr":6442463280,"@id":"NtGdiCloseFigure"}
 {"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"NtSetCursorInputSpace"}
-{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserPhysicalToLogicalPoint"}
-{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
-{"/rva":52112,"/size":32,"/vaddr":6442503056,"@id":"ZwUserUserPowerCalloutWorker"}
+{"/rva":44976,"/size":32,"/vaddr":6442495920,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":48656,"/size":32,"/vaddr":6442499600,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":52240,"/size":32,"/vaddr":6442503184,"@id":"ZwUserUserPowerCalloutWorker"}

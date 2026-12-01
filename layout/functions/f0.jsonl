@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":32,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26288,"/size":32,"@id":"NtGdiEnumObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMITUninitMinuserThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43472,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":32,"@id":"NtUserPostKeyboardInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49968,"/size":32,"@id":"NtUserSetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserShellHandwritingDelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43568,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":32,"@id":"NtUserPostKeyboardInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":32,"@id":"NtUserSetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13168,"/size":32,"@id":"NtUserShowWindowAsync"}

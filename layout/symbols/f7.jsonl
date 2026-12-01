@@ -3,11 +3,11 @@
 {"/rva":7568,"/size":0,"/vaddr":6442458512,"@id":"NtGdiHfontCreate"}
 {"/rva":29872,"/size":0,"/vaddr":6442480816,"@id":"NtGdiSelectBrush"}
 {"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"NtGdiSetDIBitsToDeviceInternal"}
-{"/rva":43216,"/size":0,"/vaddr":6442494160,"@id":"NtUserInjectTouchpadAction"}
+{"/rva":43312,"/size":0,"/vaddr":6442494256,"@id":"NtUserInjectTouchpadAction"}
 {"/rva":14896,"/size":32,"/vaddr":6442465840,"@id":"ZwDCompositionSuspendAnimations"}
 {"/rva":24144,"/size":32,"/vaddr":6442475088,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":28944,"/size":32,"/vaddr":6442479888,"@id":"ZwGdiMonoBitmap"}
 {"/rva":32592,"/size":32,"/vaddr":6442483536,"@id":"ZwModerncoreGetResizeDCompositionSynchronizationObject"}
-{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserGetCursor"}
-{"/rva":40656,"/size":32,"/vaddr":6442491600,"@id":"ZwUserGetPointerDeviceCursors"}
-{"/rva":47920,"/size":32,"/vaddr":6442498864,"@id":"ZwUserSetClassWord"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserGetCursor"}
+{"/rva":40720,"/size":32,"/vaddr":6442491664,"@id":"ZwUserGetPointerDeviceCursors"}
+{"/rva":48016,"/size":32,"/vaddr":6442498960,"@id":"ZwUserSetClassWord"}

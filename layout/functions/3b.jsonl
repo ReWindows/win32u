@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21776,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtGdiRectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtQueryCompositionSurfaceFrameRate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserEnableShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46928,"/size":32,"@id":"NtUserRemoteShadowStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":32,"@id":"NtUserEnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":32,"@id":"NtUserRemoteShadowStart"}

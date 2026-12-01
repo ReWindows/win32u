@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtFlipObjectAddPoolBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":32,"@id":"NtGdiDdDDIRender"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46352,"/size":32,"@id":"NtUserRegisterTouchpadCapableWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47440,"/size":32,"@id":"NtUserSendEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":32,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":32,"@id":"NtUserRegisterTouchpadCapableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47536,"/size":32,"@id":"NtUserSendEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51632,"/size":32,"@id":"NtUserUndelegateInput"}

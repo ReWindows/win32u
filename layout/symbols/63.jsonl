@@ -1,12 +1,12 @@
 {"/rva":18256,"/size":0,"/vaddr":6442469200,"@id":"NtGdiCreateOPMProtectedOutput"}
 {"/rva":24400,"/size":0,"/vaddr":6442475344,"@id":"NtGdiDdDDIUnlock"}
-{"/rva":39760,"/size":0,"/vaddr":6442490704,"@id":"NtUserGetIMEShowStatus"}
+{"/rva":39824,"/size":0,"/vaddr":6442490768,"@id":"NtUserGetIMEShowStatus"}
 {"/rva":12752,"/size":0,"/vaddr":6442463696,"@id":"NtUserModifyUserStartupInfoFlags"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserWOWModuleUnload"}
 {"/rva":14576,"/size":32,"/vaddr":6442465520,"@id":"ZwDCompositionRegisterThumbnailVisual"}
 {"/rva":11760,"/size":32,"/vaddr":6442462704,"@id":"ZwGdiCreateHalftonePalette"}
 {"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwQueryCompositionInputSink"}
 {"/rva":35792,"/size":32,"/vaddr":6442486736,"@id":"ZwUserConfigureActivationObject"}
-{"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"ZwUserEnumClipboardFormats"}
-{"/rva":42960,"/size":32,"/vaddr":6442493904,"@id":"ZwUserInitializeTouchInjection"}
-{"/rva":46192,"/size":32,"/vaddr":6442497136,"@id":"ZwUserRegisterSiblingFrostWindow"}
+{"/rva":38512,"/size":32,"/vaddr":6442489456,"@id":"ZwUserEnumClipboardFormats"}
+{"/rva":43024,"/size":32,"/vaddr":6442493968,"@id":"ZwUserInitializeTouchInjection"}
+{"/rva":46288,"/size":32,"/vaddr":6442497232,"@id":"ZwUserRegisterSiblingFrostWindow"}

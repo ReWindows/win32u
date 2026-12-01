@@ -1,12 +1,12 @@
 {"/rva":9264,"/size":0,"/vaddr":6442460208,"@id":"NtGdiGetTextExtent"}
 {"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"NtMITActivateInputProcessing"}
 {"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtMITSetKeyboardOverriderState"}
-{"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"NtUserDownlevelTouchpad"}
-{"/rva":38224,"/size":0,"/vaddr":6442489168,"@id":"NtUserEndMenu"}
+{"/rva":37168,"/size":0,"/vaddr":6442488112,"@id":"NtUserDownlevelTouchpad"}
+{"/rva":38288,"/size":0,"/vaddr":6442489232,"@id":"NtUserEndMenu"}
 {"/rva":5552,"/size":0,"/vaddr":6442456496,"@id":"NtUserSetCursor"}
 {"/rva":16592,"/size":32,"/vaddr":6442467536,"@id":"ZwFlipObjectConsumerAcquirePresent"}
 {"/rva":23952,"/size":32,"/vaddr":6442474896,"@id":"ZwGdiDdDDISetYieldPercentage"}
 {"/rva":27376,"/size":32,"/vaddr":6442478320,"@id":"ZwGdiGetEmbUFI"}
 {"/rva":28336,"/size":32,"/vaddr":6442479280,"@id":"ZwGdiGetStringBitmapW"}
 {"/rva":30928,"/size":32,"/vaddr":6442481872,"@id":"ZwGdiXFORMOBJ_iGetXform"}
-{"/rva":40176,"/size":32,"/vaddr":6442491120,"@id":"ZwUserGetKeyboardLayoutName"}
+{"/rva":40240,"/size":32,"/vaddr":6442491184,"@id":"ZwUserGetKeyboardLayoutName"}

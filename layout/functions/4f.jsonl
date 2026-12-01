@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserDrawMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":32,"@id":"NtUserDrawMenuBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":32,"@id":"NtUserGetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":32,"@id":"NtUserSetImeOwnerWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetImeOwnerWindow"}

@@ -1,7 +1,7 @@
 {"/rva":14256,"/size":0,"/vaddr":6442465200,"@id":"NtDCompositionGetDeletedResources"}
 {"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"NtGdiDdDDIQueryResourceInfo"}
-{"/rva":43440,"/size":0,"/vaddr":6442494384,"@id":"NtUserIsMouseInputEnabled"}
-{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"NtUserSetProcessWin32Capabilities"}
-{"/rva":52016,"/size":0,"/vaddr":6442502960,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/rva":43536,"/size":0,"/vaddr":6442494480,"@id":"NtUserIsMouseInputEnabled"}
+{"/rva":49648,"/size":0,"/vaddr":6442500592,"@id":"NtUserSetProcessWin32Capabilities"}
+{"/rva":52144,"/size":0,"/vaddr":6442503088,"@id":"NtUserUpdateWindowTrackingInfo"}
 {"/rva":25360,"/size":32,"/vaddr":6442476304,"@id":"ZwGdiEngCheckAbort"}
 {"/rva":25648,"/size":32,"/vaddr":6442476592,"@id":"ZwGdiEngDeletePalette"}

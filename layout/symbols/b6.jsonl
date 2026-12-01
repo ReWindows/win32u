@@ -1,9 +1,9 @@
 {"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":19600,"/size":0,"/vaddr":6442470544,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/rva":29392,"/size":0,"/vaddr":6442480336,"@id":"NtGdiQueryFonts"}
-{"/rva":47248,"/size":0,"/vaddr":6442498192,"@id":"NtUserRequestLowLatencyProfile"}
+{"/rva":47344,"/size":0,"/vaddr":6442498288,"@id":"NtUserRequestLowLatencyProfile"}
 {"/rva":9648,"/size":0,"/vaddr":6442460592,"@id":"NtUserSetCursorIconData"}
-{"/rva":48816,"/size":0,"/vaddr":6442499760,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":48944,"/size":0,"/vaddr":6442499888,"@id":"NtUserSetInternalWindowPos"}
 {"/rva":16336,"/size":32,"/vaddr":6442467280,"@id":"ZwDxgkUnpinResources"}
 {"/rva":17072,"/size":32,"/vaddr":6442468016,"@id":"ZwFlipObjectReadNextMessageToProducer"}
 {"/rva":17168,"/size":32,"/vaddr":6442468112,"@id":"ZwFlipObjectSetContent"}
@@ -13,6 +13,6 @@
 {"/rva":7824,"/size":32,"/vaddr":6442458768,"@id":"ZwGdiInvertRgn"}
 {"/rva":34704,"/size":32,"/vaddr":6442485648,"@id":"ZwUserAcquireInteractiveControlBackgroundAccess"}
 {"/rva":10800,"/size":32,"/vaddr":6442461744,"@id":"ZwUserCloseClipboard"}
-{"/rva":37552,"/size":32,"/vaddr":6442488496,"@id":"ZwUserDwmKernelStartup"}
-{"/rva":46416,"/size":32,"/vaddr":6442497360,"@id":"ZwUserRegisterWindowArrangementCallout"}
-{"/rva":48304,"/size":32,"/vaddr":6442499248,"@id":"ZwUserSetDisplayConfig"}
+{"/rva":37584,"/size":32,"/vaddr":6442488528,"@id":"ZwUserDwmKernelStartup"}
+{"/rva":46512,"/size":32,"/vaddr":6442497456,"@id":"ZwUserRegisterWindowArrangementCallout"}
+{"/rva":48400,"/size":32,"/vaddr":6442499344,"@id":"ZwUserSetDisplayConfig"}

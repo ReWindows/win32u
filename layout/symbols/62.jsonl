@@ -2,6 +2,6 @@
 {"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtGdiDeleteClientObj"}
 {"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"NtGdiFONTOBJ_pifi"}
 {"/rva":10256,"/size":0,"/vaddr":6442461200,"@id":"NtUserGetClassInfoEx"}
-{"/rva":52464,"/size":0,"/vaddr":6442503408,"@id":"NtVisualCaptureBits"}
+{"/rva":52592,"/size":0,"/vaddr":6442503536,"@id":"NtVisualCaptureBits"}
 {"/rva":17008,"/size":32,"/vaddr":6442467952,"@id":"ZwFlipObjectQueryLostEvent"}
-{"/rva":37392,"/size":32,"/vaddr":6442488336,"@id":"ZwUserDrawMenuBar"}
+{"/rva":37424,"/size":32,"/vaddr":6442488368,"@id":"ZwUserDrawMenuBar"}

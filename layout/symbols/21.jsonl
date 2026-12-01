@@ -1,8 +1,8 @@
 {"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":27792,"/size":0,"/vaddr":6442478736,"@id":"NtGdiGetMiterLimit"}
 {"/rva":6512,"/size":0,"/vaddr":6442457456,"@id":"NtGdiSaveDC"}
-{"/rva":42160,"/size":0,"/vaddr":6442493104,"@id":"NtUserGetWindowMinimizeRect"}
-{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"NtUserUnhookWindowsHook"}
+{"/rva":42224,"/size":0,"/vaddr":6442493168,"@id":"NtUserGetWindowMinimizeRect"}
+{"/rva":51664,"/size":0,"/vaddr":6442502608,"@id":"NtUserUnhookWindowsHook"}
 {"/rva":14320,"/size":32,"/vaddr":6442465264,"@id":"ZwDCompositionGetFrameIdFromBatchId"}
 {"/rva":15760,"/size":32,"/vaddr":6442466704,"@id":"ZwDxgkEnumProcesses"}
 {"/rva":17360,"/size":32,"/vaddr":6442468304,"@id":"ZwGdiAddRemoteFontToDC"}

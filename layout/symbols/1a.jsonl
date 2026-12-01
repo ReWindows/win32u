@@ -2,12 +2,12 @@
 {"/rva":23440,"/size":0,"/vaddr":6442474384,"@id":"NtGdiDdDDISetDisplayMode"}
 {"/rva":24016,"/size":0,"/vaddr":6442474960,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":11920,"/size":0,"/vaddr":6442462864,"@id":"NtUserGetCursorFrameInfo"}
-{"/rva":45648,"/size":0,"/vaddr":6442496592,"@id":"NtUserRegisterCoreMessagingEndPoint"}
-{"/rva":50192,"/size":0,"/vaddr":6442501136,"@id":"NtUserSetWatermarkStrings"}
+{"/rva":45744,"/size":0,"/vaddr":6442496688,"@id":"NtUserRegisterCoreMessagingEndPoint"}
+{"/rva":50320,"/size":0,"/vaddr":6442501264,"@id":"NtUserSetWatermarkStrings"}
 {"/rva":4112,"/size":48,"/vaddr":6442455056,"@id":"NtUserYieldTask"}
 {"/rva":22768,"/size":32,"/vaddr":6442473712,"@id":"ZwGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":8560,"/size":32,"/vaddr":6442459504,"@id":"ZwGdiOffsetRgn"}
 {"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"ZwModerncoreIdleTimerThread"}
-{"/rva":46864,"/size":32,"/vaddr":6442497808,"@id":"ZwUserRemoteShadowCleanup"}
-{"/rva":52528,"/size":48,"/vaddr":6442503472,"@id":"ZwUserSetWindowLongPtr"}
+{"/rva":46960,"/size":32,"/vaddr":6442497904,"@id":"ZwUserRemoteShadowCleanup"}
+{"/rva":52656,"/size":48,"/vaddr":6442503600,"@id":"ZwUserSetWindowLongPtr"}
 {"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwUserShowWindow"}

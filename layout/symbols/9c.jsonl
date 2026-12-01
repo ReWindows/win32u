@@ -6,7 +6,7 @@
 {"/rva":30000,"/size":32,"/vaddr":6442480944,"@id":"ZwGdiSetBrushAttributes"}
 {"/rva":31920,"/size":32,"/vaddr":6442482864,"@id":"ZwMITSetKeyboardInputRoutingPolicy"}
 {"/rva":5456,"/size":32,"/vaddr":6442456400,"@id":"ZwUserBeginPaint"}
-{"/rva":39344,"/size":32,"/vaddr":6442490288,"@id":"ZwUserGetDisplayAutoRotationPreferences"}
-{"/rva":40944,"/size":32,"/vaddr":6442491888,"@id":"ZwUserGetPointerInputTransform"}
-{"/rva":44048,"/size":32,"/vaddr":6442494992,"@id":"ZwUserLogicalToPerMonitorDPIPhysicalPoint"}
-{"/rva":46224,"/size":32,"/vaddr":6442497168,"@id":"ZwUserRegisterSystemThread"}
+{"/rva":39408,"/size":32,"/vaddr":6442490352,"@id":"ZwUserGetDisplayAutoRotationPreferences"}
+{"/rva":41008,"/size":32,"/vaddr":6442491952,"@id":"ZwUserGetPointerInputTransform"}
+{"/rva":44144,"/size":32,"/vaddr":6442495088,"@id":"ZwUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":46320,"/size":32,"/vaddr":6442497264,"@id":"ZwUserRegisterSystemThread"}

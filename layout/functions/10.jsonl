@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":32,"@id":"NtGdiUpdateTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":32,"@id":"NtMITDisableMouseIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":32,"@id":"NtUserDeferWindowDpiChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":32,"@id":"NtUserDeferWindowDpiChanges"}
