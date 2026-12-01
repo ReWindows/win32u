@@ -5,7 +5,7 @@
 {"/rva":32400,"/size":0,"/vaddr":6442483344,"@id":"NtRIMDeviceIoControl"}
 {"/rva":11632,"/size":0,"/vaddr":6442462576,"@id":"NtUserEnumDisplayDevices"}
 {"/rva":10992,"/size":0,"/vaddr":6442461936,"@id":"NtUserGetControlColor"}
-{"/rva":46224,"/size":0,"/vaddr":6442497168,"@id":"NtUserSetWindowLongPtr"}
+{"/rva":46256,"/size":0,"/vaddr":6442497200,"@id":"NtUserSetWindowLongPtr"}
 {"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwCreateCompositionInputSink"}
 {"/rva":14896,"/size":32,"/vaddr":6442465840,"@id":"ZwDuplicateCompositionInputSink"}
 {"/rva":23120,"/size":32,"/vaddr":6442474064,"@id":"ZwGdiDdDDISignalSynchronizationObject"}

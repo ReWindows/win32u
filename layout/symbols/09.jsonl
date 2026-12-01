@@ -10,4 +10,4 @@
 {"/rva":39632,"/size":32,"/vaddr":6442490576,"@id":"ZwUserImpersonateDdeClientWindow"}
 {"/rva":42320,"/size":32,"/vaddr":6442493264,"@id":"ZwUserRegisterTouchHitTestingWindow"}
 {"/rva":45488,"/size":32,"/vaddr":6442496432,"@id":"ZwUserUnloadKeyboardLayout"}
-{"/rva":46064,"/size":32,"/vaddr":6442497008,"@id":"ZwUserWindowFromDC"}
+{"/rva":46096,"/size":32,"/vaddr":6442497040,"@id":"ZwUserWindowFromDC"}

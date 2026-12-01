@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":32,"@id":"NtRIMDeviceIoControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":32,"@id":"NtUserEnumDisplayDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10992,"/size":32,"@id":"NtUserGetControlColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46224,"/size":48,"@id":"NtUserSetWindowLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46256,"/size":48,"@id":"NtUserSetWindowLongPtr"}

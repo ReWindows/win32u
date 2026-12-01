@@ -9,4 +9,4 @@
 {"/rva":42096,"/size":32,"/vaddr":6442493040,"@id":"ZwUserRegisterPointerDeviceNotifications"}
 {"/rva":44304,"/size":32,"/vaddr":6442495248,"@id":"ZwUserSetProcessMousewheelRoutingMode"}
 {"/rva":9296,"/size":32,"/vaddr":6442460240,"@id":"ZwUserSetProcessWindowStation"}
-{"/rva":46160,"/size":32,"/vaddr":6442497104,"@id":"ZwVisualCaptureBits"}
+{"/rva":46192,"/size":32,"/vaddr":6442497136,"@id":"ZwVisualCaptureBits"}

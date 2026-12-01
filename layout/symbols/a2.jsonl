@@ -6,4 +6,4 @@
 {"/rva":9232,"/size":32,"/vaddr":6442460176,"@id":"ZwUserCloseDesktop"}
 {"/rva":12368,"/size":32,"/vaddr":6442463312,"@id":"ZwUserModifyUserStartupInfoFlags"}
 {"/rva":44400,"/size":32,"/vaddr":6442495344,"@id":"ZwUserSetSharedWindowData"}
-{"/rva":37904,"/size":32,"/vaddr":6442488848,"@id":"ZwUserYieldTask"}
+{"/rva":37936,"/size":32,"/vaddr":6442488880,"@id":"ZwUserYieldTask"}

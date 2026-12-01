@@ -6,4 +6,4 @@
 {"/rva":13200,"/size":32,"/vaddr":6442464144,"@id":"ZwCreateCompositionSurfaceHandle"}
 {"/rva":31024,"/size":32,"/vaddr":6442481968,"@id":"ZwMITSetLastInputRecipient"}
 {"/rva":31120,"/size":32,"/vaddr":6442482064,"@id":"ZwMITSynthesizeTouchInput"}
-{"/rva":46000,"/size":32,"/vaddr":6442496944,"@id":"ZwUserWaitForMsgAndEvent"}
+{"/rva":46032,"/size":32,"/vaddr":6442496976,"@id":"ZwUserWaitForMsgAndEvent"}

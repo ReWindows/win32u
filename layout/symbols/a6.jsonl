@@ -7,7 +7,7 @@
 {"/rva":39440,"/size":0,"/vaddr":6442490384,"@id":"NtUserHardErrorControl"}
 {"/rva":6256,"/size":0,"/vaddr":6442457200,"@id":"NtUserSystemParametersInfo"}
 {"/rva":45488,"/size":0,"/vaddr":6442496432,"@id":"NtUserUnloadKeyboardLayout"}
-{"/rva":46064,"/size":0,"/vaddr":6442497008,"@id":"NtUserWindowFromDC"}
+{"/rva":46096,"/size":0,"/vaddr":6442497040,"@id":"NtUserWindowFromDC"}
 {"/rva":33616,"/size":32,"/vaddr":6442484560,"@id":"ZwUserAcquireIAMKey"}
 {"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"ZwUserGetProcessDpiAwarenessContext"}
 {"/rva":42512,"/size":32,"/vaddr":6442493456,"@id":"ZwUserRemoteRedrawRectangle"}
