@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtDxgkCreateDoorbell"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":32,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30224,"/size":32,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtGdiSetSizeDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":32,"@id":"NtUserPeekMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":32,"@id":"NtUserSwapMouseButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtDxgkCreateDoorbell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":32,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":32,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5392,"/size":32,"@id":"NtUserPeekMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserSwapMouseButton"}

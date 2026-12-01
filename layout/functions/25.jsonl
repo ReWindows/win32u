@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14704,"/size":32,"@id":"NtDCompositionEnableMMCSS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18096,"/size":32,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":32,"@id":"NtGdiCloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtSetCursorInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDCompositionEnableMMCSS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18128,"/size":32,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":32,"@id":"NtGdiCloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":32,"@id":"NtSetCursorInputSpace"}

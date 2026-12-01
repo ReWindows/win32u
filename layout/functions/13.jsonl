@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":32,"@id":"NtDCompositionCreateConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":32,"@id":"NtGdiSetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10096,"/size":32,"@id":"NtUserDestroyWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48368,"/size":32,"@id":"NtUserSetInteractiveControlFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":32,"@id":"NtDCompositionCreateConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":32,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10128,"/size":32,"@id":"NtUserDestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48400,"/size":32,"@id":"NtUserSetInteractiveControlFocus"}

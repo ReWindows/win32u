@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":32,"@id":"NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22416,"/size":32,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":32,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6960,"/size":32,"@id":"NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40240,"/size":32,"@id":"NtUserGetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50352,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiAbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":32,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":32,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6992,"/size":32,"@id":"NtGdiExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40272,"/size":32,"@id":"NtUserGetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50384,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}

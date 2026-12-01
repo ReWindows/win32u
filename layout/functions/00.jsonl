@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":32,"@id":"NtUserUserPowerCalloutWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29584,"/size":32,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51536,"/size":32,"@id":"NtUserUserPowerCalloutWorker"}

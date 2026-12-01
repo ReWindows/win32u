@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":32,"@id":"NtGdiDrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"NtModerncoreRegisterEnhancedNavigationWindowHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49136,"/size":32,"@id":"NtUserSetProgmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25360,"/size":32,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"NtModerncoreRegisterEnhancedNavigationWindowHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":32,"@id":"NtUserSetProgmanWindow"}

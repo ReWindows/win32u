@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15792,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":32,"@id":"NtUserNotifyWinEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15824,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":32,"@id":"NtUserNotifyWinEvent"}
