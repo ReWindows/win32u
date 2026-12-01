@@ -1,5 +1,5 @@
-{"/rva":20464,"/size":32,"/vaddr":6442471408,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/rva":12432,"/size":32,"/vaddr":6442463376,"@id":"ZwUserDdeInitialize"}
-{"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ZwUserInitializeInputDeviceInjection"}
-{"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserInjectPointerInput"}
-{"/rva":38672,"/size":32,"/vaddr":6442489616,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
+{"/rva":20656,"/size":32,"/vaddr":6442471600,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":12336,"/size":32,"/vaddr":6442463280,"@id":"ZwUserDdeInitialize"}
+{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":40112,"/size":32,"/vaddr":6442491056,"@id":"ZwUserInjectPointerInput"}
+{"/rva":40272,"/size":32,"/vaddr":6442491216,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}

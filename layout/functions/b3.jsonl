@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12528,"/size":32,"@id":"NtGdiAddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiDdDDICreateOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiSetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":32,"@id":"NtQueryCompositionInputIsImplicit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6896,"/size":32,"@id":"NtUserGetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"NtUserGetUpdatedClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"NtUserSetWindowLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":32,"@id":"NtGdiAddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18640,"/size":32,"@id":"NtGdiDdDDICreateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29168,"/size":32,"@id":"NtGdiSetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31728,"/size":32,"@id":"NtModerncoreIsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":32,"@id":"NtQueryCompositionInputIsImplicit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6800,"/size":32,"@id":"NtUserGetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":32,"@id":"NtUserGetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7056,"/size":32,"@id":"NtUserSetWindowLong"}

@@ -1,2 +1,3 @@
 {"@id":"NtUserBuildHwndList","symbol_ids":["NtUserBuildHwndList","ZwUserBuildHwndList"]}
+{"@id":"NtUserEnableMouseInPointerForWindow","symbol_ids":["NtUserEnableMouseInPointerForWindow","ZwUserEnableMouseInPointerForWindow"]}
 {"@id":"NtUserSetMenu","symbol_ids":["NtUserSetMenu","ZwUserSetMenu"]}

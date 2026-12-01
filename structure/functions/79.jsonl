@@ -1,2 +1,3 @@
 {"@id":"NtGdiMirrorWindowOrg","symbol_ids":["NtGdiMirrorWindowOrg","ZwGdiMirrorWindowOrg"]}
+{"@id":"NtMITInitMinuserThread","symbol_ids":["NtMITInitMinuserThread","ZwMITInitMinuserThread"]}
 {"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","symbol_ids":["NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated","ZwUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"]}

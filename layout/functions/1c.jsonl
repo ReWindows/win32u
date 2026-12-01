@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtGdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":32,"@id":"NtGdiDeleteObjectApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":32,"@id":"NtGdiEngCreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":32,"@id":"NtGdiFrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"NtUserGetClipboardFormatName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35408,"/size":32,"@id":"NtUserGetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":32,"@id":"NtGdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5264,"/size":32,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":32,"@id":"NtGdiEngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25744,"/size":32,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11184,"/size":32,"@id":"NtUserGetClipboardFormatName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"NtUserGetCursor"}

@@ -1,9 +1,9 @@
 {"/rva":14480,"/size":0,"/vaddr":6442465424,"@id":"NtDCompositionSubmitDWMBatch"}
-{"/rva":23088,"/size":0,"/vaddr":6442474032,"@id":"NtGdiDdDDISubmitCommand"}
-{"/rva":6256,"/size":0,"/vaddr":6442457200,"@id":"NtGdiGetDCDword"}
-{"/rva":9776,"/size":0,"/vaddr":6442460720,"@id":"NtUserCloseWindowStation"}
-{"/rva":33776,"/size":0,"/vaddr":6442484720,"@id":"NtUserDestroyDCompositionHwndTarget"}
-{"/rva":22992,"/size":32,"/vaddr":6442473936,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
-{"/rva":23856,"/size":32,"/vaddr":6442474800,"@id":"ZwGdiDestroyPhysicalMonitor"}
-{"/rva":33680,"/size":32,"/vaddr":6442484624,"@id":"ZwUserDelegateInput"}
-{"/rva":40848,"/size":32,"/vaddr":6442491792,"@id":"ZwUserRemoteRedrawScreen"}
+{"/rva":23248,"/size":0,"/vaddr":6442474192,"@id":"NtGdiDdDDISubmitCommand"}
+{"/rva":6160,"/size":0,"/vaddr":6442457104,"@id":"NtGdiGetDCDword"}
+{"/rva":9680,"/size":0,"/vaddr":6442460624,"@id":"NtUserCloseWindowStation"}
+{"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"NtUserDestroyDCompositionHwndTarget"}
+{"/rva":23152,"/size":32,"/vaddr":6442474096,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiDestroyPhysicalMonitor"}
+{"/rva":35024,"/size":32,"/vaddr":6442485968,"@id":"ZwUserDelegateInput"}
+{"/rva":42544,"/size":32,"/vaddr":6442493488,"@id":"ZwUserRemoteRedrawScreen"}

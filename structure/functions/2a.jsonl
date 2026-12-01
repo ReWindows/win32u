@@ -3,3 +3,4 @@
 {"@id":"NtGdiInit","symbol_ids":["NtGdiInit","ZwGdiInit"]}
 {"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse","ZwGdiSetSystemPaletteUse"]}
 {"@id":"NtUserBeginLayoutUpdate","symbol_ids":["NtUserBeginLayoutUpdate","ZwUserBeginLayoutUpdate"]}
+{"@id":"NtUserDestroyActivationGroup","symbol_ids":["NtUserDestroyActivationGroup","ZwUserDestroyActivationGroup"]}

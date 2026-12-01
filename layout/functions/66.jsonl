@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":32,"@id":"NtGdiDdDDIEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":32,"@id":"NtGdiGetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":32,"@id":"NtSetCompositionSurfaceDirectFlipState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":32,"@id":"NtUserCallHwndLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":32,"@id":"NtUserHandleDelegatedInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19408,"/size":32,"@id":"NtGdiDdDDIEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20336,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":32,"@id":"NtGdiGetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33104,"/size":32,"@id":"NtSetCompositionSurfaceDirectFlipState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":32,"@id":"NtUserCallHwndLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":32,"@id":"NtUserHandleDelegatedInput"}

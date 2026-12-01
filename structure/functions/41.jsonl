@@ -3,4 +3,3 @@
 {"@id":"NtRIMGetDevicePropertiesLockfree","symbol_ids":["NtRIMGetDevicePropertiesLockfree","ZwRIMGetDevicePropertiesLockfree"]}
 {"@id":"NtTokenManagerOpenSectionAndEvents","symbol_ids":["NtTokenManagerOpenSectionAndEvents","ZwTokenManagerOpenSectionAndEvents"]}
 {"@id":"NtUserCheckAccessForIntegrityLevel","symbol_ids":["NtUserCheckAccessForIntegrityLevel","ZwUserCheckAccessForIntegrityLevel"]}
-{"@id":"NtUserValidateHandleSecure","symbol_ids":["NtUserValidateHandleSecure","ZwUserValidateHandleSecure"]}

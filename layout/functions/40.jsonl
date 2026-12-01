@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16368,"/size":32,"@id":"NtGdiArcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":32,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9520,"/size":32,"@id":"NtGdiSetBrushOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":32,"@id":"NtRIMGetDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":32,"@id":"NtUserSetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":32,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23152,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":32,"@id":"NtGdiSetBrushOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":32,"@id":"NtRIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":32,"@id":"NtUserSetParent"}

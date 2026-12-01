@@ -1,4 +1,5 @@
 {"@id":"NtDCompositionCreateSynchronizationObject","symbol_ids":["NtDCompositionCreateSynchronizationObject","ZwDCompositionCreateSynchronizationObject"]}
+{"@id":"NtDxgkPinResources","symbol_ids":["NtDxgkPinResources","ZwDxgkPinResources"]}
 {"@id":"NtFlipObjectRemovePoolBuffer","symbol_ids":["NtFlipObjectRemovePoolBuffer","ZwFlipObjectRemovePoolBuffer"]}
 {"@id":"NtGdiClearBrushAttributes","symbol_ids":["NtGdiClearBrushAttributes","ZwGdiClearBrushAttributes"]}
 {"@id":"NtGdiDdDDIQueryProcessOfferInfo","symbol_ids":["NtGdiDdDDIQueryProcessOfferInfo","ZwGdiDdDDIQueryProcessOfferInfo"]}

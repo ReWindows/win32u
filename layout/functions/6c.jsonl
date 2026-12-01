@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":32,"@id":"NtUserBuildHwndList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":32,"@id":"NtUserSetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":32,"@id":"NtUserBuildHwndList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":32,"@id":"NtUserEnableMouseInPointerForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"NtUserSetMenu"}

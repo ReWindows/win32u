@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20240,"/size":32,"@id":"NtGdiDdDDIInvalidateCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6160,"/size":32,"@id":"NtUserGetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":32,"@id":"NtUserSetCursorPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20432,"/size":32,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtMITMinuserWindowCreated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6064,"/size":32,"@id":"NtUserGetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":32,"@id":"NtUserSetCursorPos"}

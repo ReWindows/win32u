@@ -1,3 +1,4 @@
 {"@id":"NtGdiDdDDIInvalidateCache","symbol_ids":["NtGdiDdDDIInvalidateCache","ZwGdiDdDDIInvalidateCache"]}
+{"@id":"NtMITMinuserWindowCreated","symbol_ids":["NtMITMinuserWindowCreated","ZwMITMinuserWindowCreated"]}
 {"@id":"NtUserGetForegroundWindow","symbol_ids":["NtUserGetForegroundWindow","ZwUserGetForegroundWindow"]}
 {"@id":"NtUserSetCursorPos","symbol_ids":["NtUserSetCursorPos","ZwUserSetCursorPos"]}

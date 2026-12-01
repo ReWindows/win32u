@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":32,"@id":"NtGdiCreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27664,"/size":32,"@id":"NtGdiInitSpool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":32,"@id":"NtGdiSetFontEnumeration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29648,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":32,"@id":"NtUserGetKeyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":32,"@id":"NtUserGetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":32,"@id":"NtUserValidateTimerCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6544,"/size":32,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":32,"@id":"NtGdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":32,"@id":"NtGdiSetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":32,"@id":"NtUserGetKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7216,"/size":32,"@id":"NtUserGetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45616,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4848,"/size":32,"@id":"NtUserValidateTimerCallback"}

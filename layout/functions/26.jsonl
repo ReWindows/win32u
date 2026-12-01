@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":32,"@id":"NtMITSynthesizeKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":32,"@id":"NtUserGetAltTabInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31056,"/size":32,"@id":"NtMITSynthesizeKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":32,"@id":"NtUserGetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}

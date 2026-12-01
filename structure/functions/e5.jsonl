@@ -1,3 +1,4 @@
+{"@id":"NtFlipObjectEnablePresentStatisticsType","symbol_ids":["NtFlipObjectEnablePresentStatisticsType","ZwFlipObjectEnablePresentStatisticsType"]}
 {"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile","ZwGdiCreateServerMetaFile"]}
 {"@id":"NtGdiEngUnlockSurface","symbol_ids":["NtGdiEngUnlockSurface","ZwGdiEngUnlockSurface"]}
 {"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM","ZwGdiGetETM"]}

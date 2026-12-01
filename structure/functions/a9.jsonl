@@ -1,2 +1,3 @@
 {"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit","ZwGdiSetMiterLimit"]}
 {"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","ZwRIMAreSiblingDevices"]}
+{"@id":"NtRIMQueryDevicePath","symbol_ids":["NtRIMQueryDevicePath","ZwRIMQueryDevicePath"]}

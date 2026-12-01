@@ -1,3 +1,4 @@
+{"@id":"NtCompositorNotifyForegroundChanged","symbol_ids":["NtCompositorNotifyForegroundChanged","ZwCompositorNotifyForegroundChanged"]}
 {"@id":"NtGdiBRUSHOBJ_ulGetBrushColor","symbol_ids":["NtGdiBRUSHOBJ_ulGetBrushColor","ZwGdiBRUSHOBJ_ulGetBrushColor"]}
 {"@id":"NtGdiDdDDICreateSynchronizationObject","symbol_ids":["NtGdiDdDDICreateSynchronizationObject","ZwGdiDdDDICreateSynchronizationObject"]}
 {"@id":"NtGdiGetAndSetDCDword","symbol_ids":["NtGdiGetAndSetDCDword","ZwGdiGetAndSetDCDword"]}

@@ -1,5 +1,6 @@
 {"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes","ZwGdiClearBitmapAttributes"]}
 {"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform","ZwGdiCreateColorTransform"]}
 {"@id":"NtGdiDdDDICloseAdapter","symbol_ids":["NtGdiDdDDICloseAdapter","ZwGdiDdDDICloseAdapter"]}
+{"@id":"NtMITAccessibilityTimerNotification","symbol_ids":["NtMITAccessibilityTimerNotification","ZwMITAccessibilityTimerNotification"]}
 {"@id":"NtUserGetControlBrush","symbol_ids":["NtUserGetControlBrush","ZwUserGetControlBrush"]}
 {"@id":"NtUserSetSysColors","symbol_ids":["NtUserSetSysColors","ZwUserSetSysColors"]}

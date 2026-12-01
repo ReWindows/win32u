@@ -1,4 +1,5 @@
 {"@id":"NtGdiDdDDIDestroyHwQueue","symbol_ids":["NtGdiDdDDIDestroyHwQueue","ZwGdiDdDDIDestroyHwQueue"]}
 {"@id":"NtGdiDdDDIWaitForVerticalBlankEvent","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
 {"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
+{"@id":"NtMinInteropCoreMessagingWithInput","symbol_ids":["NtMinInteropCoreMessagingWithInput","ZwMinInteropCoreMessagingWithInput"]}
 {"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}

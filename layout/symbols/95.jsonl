@@ -1,8 +1,8 @@
 {"/rva":14544,"/size":0,"/vaddr":6442465488,"@id":"NtDCompositionSynchronize"}
-{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"NtDxgkRegisterVailProcess"}
-{"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"NtGdiDdDDICreateKeyedMutex"}
-{"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtUserGetThreadDesktop"}
-{"/rva":11696,"/size":0,"/vaddr":6442462640,"@id":"NtUserProcessConnect"}
-{"/rva":31184,"/size":32,"/vaddr":6442482128,"@id":"ZwRIMFreeInputBuffer"}
-{"/rva":39632,"/size":32,"/vaddr":6442490576,"@id":"ZwUserOpenInputDesktop"}
-{"/rva":9296,"/size":32,"/vaddr":6442460240,"@id":"ZwUserSetCursorIconData"}
+{"/rva":15280,"/size":0,"/vaddr":6442466224,"@id":"NtDxgkRegisterVailProcess"}
+{"/rva":18544,"/size":0,"/vaddr":6442469488,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":8240,"/size":0,"/vaddr":6442459184,"@id":"NtUserGetThreadDesktop"}
+{"/rva":11600,"/size":0,"/vaddr":6442462544,"@id":"NtUserProcessConnect"}
+{"/rva":32464,"/size":32,"/vaddr":6442483408,"@id":"ZwRIMFreeInputBuffer"}
+{"/rva":41296,"/size":32,"/vaddr":6442492240,"@id":"ZwUserOpenInputDesktop"}
+{"/rva":9200,"/size":32,"/vaddr":6442460144,"@id":"ZwUserSetCursorIconData"}

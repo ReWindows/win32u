@@ -7,3 +7,4 @@
 {"@id":"NtTokenManagerCreateCompositionTokenHandle","symbol_ids":["NtTokenManagerCreateCompositionTokenHandle","ZwTokenManagerCreateCompositionTokenHandle"]}
 {"@id":"NtUserDestroyActivationObject","symbol_ids":["NtUserDestroyActivationObject","ZwUserDestroyActivationObject"]}
 {"@id":"NtUserDwmValidateWindow","symbol_ids":["NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}
+{"@id":"NtUserMinInitialize","symbol_ids":["NtUserMinInitialize","ZwUserMinInitialize"]}

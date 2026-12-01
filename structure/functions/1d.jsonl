@@ -1,4 +1,6 @@
 {"@id":"NtGdiDrawStream","symbol_ids":["NtGdiDrawStream","ZwGdiDrawStream"]}
 {"@id":"NtGdiGetGammaRampCapability","symbol_ids":["NtGdiGetGammaRampCapability","ZwGdiGetGammaRampCapability"]}
 {"@id":"NtGdiHT_Get8BPPFormatPalette","symbol_ids":["NtGdiHT_Get8BPPFormatPalette","ZwGdiHT_Get8BPPFormatPalette"]}
+{"@id":"NtMITPostWindowEventMessage","symbol_ids":["NtMITPostWindowEventMessage","ZwMITPostWindowEventMessage"]}
 {"@id":"NtUserEnableChildWindowDpiMessage","symbol_ids":["NtUserEnableChildWindowDpiMessage","ZwUserEnableChildWindowDpiMessage"]}
+{"@id":"NtUserGetQueueStatus","symbol_ids":["NtUserGetQueueStatus","ZwUserGetQueueStatus"]}

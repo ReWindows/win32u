@@ -3,3 +3,4 @@
 {"@id":"NtGdiGetPhysicalMonitors","symbol_ids":["NtGdiGetPhysicalMonitors","ZwGdiGetPhysicalMonitors"]}
 {"@id":"NtSetCompositionSurfaceIndependentFlipInfo","symbol_ids":["NtSetCompositionSurfaceIndependentFlipInfo","ZwSetCompositionSurfaceIndependentFlipInfo"]}
 {"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","ZwUserRegisterTouchHitTestingWindow"]}
+{"@id":"NtUserSetMouseInputRateLimitingTimer","symbol_ids":["NtUserSetMouseInputRateLimitingTimer","ZwUserSetMouseInputRateLimitingTimer"]}

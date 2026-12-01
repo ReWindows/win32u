@@ -1,6 +1,5 @@
-{"/rva":24144,"/size":0,"/vaddr":6442475088,"@id":"NtGdiEngAlphaBlend"}
-{"/rva":24784,"/size":0,"/vaddr":6442475728,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":41296,"/size":0,"/vaddr":6442492240,"@id":"NtUserSetAutoRotation"}
-{"/rva":23344,"/size":32,"/vaddr":6442474288,"@id":"ZwGdiDdDDIUnpinDirectFlipResources"}
-{"/rva":24144,"/size":32,"/vaddr":6442475088,"@id":"ZwGdiEngAlphaBlend"}
-{"/rva":5328,"/size":32,"/vaddr":6442456272,"@id":"ZwUserGetProcessWindowStation"}
+{"/rva":24272,"/size":0,"/vaddr":6442475216,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":24912,"/size":0,"/vaddr":6442475856,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"NtUserSetAutoRotation"}
+{"/rva":24272,"/size":32,"/vaddr":6442475216,"@id":"ZwGdiEngAlphaBlend"}
+{"/rva":5232,"/size":32,"/vaddr":6442456176,"@id":"ZwUserGetProcessWindowStation"}

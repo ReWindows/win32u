@@ -3,6 +3,7 @@
 {"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData","ZwGdiDdDDIGetRuntimeData"]}
 {"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority","ZwGdiDdDDISetContextSchedulingPriority"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
+{"@id":"NtModerncoreGetWindowContentVisual","symbol_ids":["NtModerncoreGetWindowContentVisual","ZwModerncoreGetWindowContentVisual"]}
 {"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["NtUserGetDisplayAutoRotationPreferencesByProcessId","ZwUserGetDisplayAutoRotationPreferencesByProcessId"]}
 {"@id":"NtUserGetOemBitmapSize","symbol_ids":["NtUserGetOemBitmapSize","ZwUserGetOemBitmapSize"]}
 {"@id":"NtUserGetPointerProprietaryId","symbol_ids":["NtUserGetPointerProprietaryId","ZwUserGetPointerProprietaryId"]}

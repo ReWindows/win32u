@@ -2,4 +2,8 @@
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC","ZwGdiCreateCompatibleDC"]}
 {"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}
 {"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal","ZwGdiStretchDIBitsInternal"]}
+{"@id":"NtMITPrepareSendInputMessage","symbol_ids":["NtMITPrepareSendInputMessage","ZwMITPrepareSendInputMessage"]}
+{"@id":"NtMinQPeekForInput","symbol_ids":["NtMinQPeekForInput","ZwMinQPeekForInput"]}
+{"@id":"NtUserGetPointerDeviceInputSpace","symbol_ids":["NtUserGetPointerDeviceInputSpace","ZwUserGetPointerDeviceInputSpace"]}
 {"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","ZwUserSetFeatureReportResponse"]}
+{"@id":"NtUserSetMonitorWorkArea","symbol_ids":["NtUserSetMonitorWorkArea","ZwUserSetMonitorWorkArea"]}

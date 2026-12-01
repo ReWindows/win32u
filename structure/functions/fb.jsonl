@@ -4,4 +4,5 @@
 {"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect","ZwGdiIntersectClipRect"]}
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs","ZwGdiSetLinkedUFIs"]}
 {"@id":"NtMITCoreMsgKOpenConnectionTo","symbol_ids":["NtMITCoreMsgKOpenConnectionTo","ZwMITCoreMsgKOpenConnectionTo"]}
+{"@id":"NtUserGetSharedWindowData","symbol_ids":["NtUserGetSharedWindowData","ZwUserGetSharedWindowData"]}
 {"@id":"NtUserPromotePointer","symbol_ids":["NtUserPromotePointer","ZwUserPromotePointer"]}

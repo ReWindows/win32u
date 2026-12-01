@@ -1,7 +1,8 @@
-{"/rva":36560,"/size":0,"/vaddr":6442487504,"@id":"NtUserGetPointerDeviceCursors"}
-{"/rva":41680,"/size":0,"/vaddr":6442492624,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"NtMinQUpdateWakeMask"}
+{"/rva":38032,"/size":0,"/vaddr":6442488976,"@id":"NtUserGetPointerDeviceCursors"}
+{"/rva":43408,"/size":0,"/vaddr":6442494352,"@id":"NtUserSetDisplayAutoRotationPreferences"}
 {"/rva":13616,"/size":32,"/vaddr":6442464560,"@id":"ZwDCompositionCreateSynchronizationObject"}
-{"/rva":33168,"/size":32,"/vaddr":6442484112,"@id":"ZwUserCompositionInputSinkLuidFromPoint"}
-{"/rva":8208,"/size":32,"/vaddr":6442459152,"@id":"ZwUserDefSetText"}
-{"/rva":36048,"/size":32,"/vaddr":6442486992,"@id":"ZwUserGetInteractiveControlDeviceInfo"}
-{"/rva":38608,"/size":32,"/vaddr":6442489552,"@id":"ZwUserInteractiveControlQueryUsage"}
+{"/rva":34480,"/size":32,"/vaddr":6442485424,"@id":"ZwUserCompositionInputSinkLuidFromPoint"}
+{"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwUserDefSetText"}
+{"/rva":37488,"/size":32,"/vaddr":6442488432,"@id":"ZwUserGetInteractiveControlDeviceInfo"}
+{"/rva":40176,"/size":32,"/vaddr":6442491120,"@id":"ZwUserInteractiveControlQueryUsage"}
