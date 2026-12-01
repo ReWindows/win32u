@@ -1,6 +1,6 @@
-{"/rva":17456,"/size":0,"/vaddr":6442468400,"@id":"NtGdiDdDDICreateContextVirtual"}
-{"/rva":21808,"/size":0,"/vaddr":6442472752,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"NtUserGetCaretPos"}
-{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtUserInjectKeyboardInput"}
-{"/rva":27728,"/size":32,"/vaddr":6442478672,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":16784,"/size":0,"/vaddr":6442467728,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/rva":21648,"/size":0,"/vaddr":6442472592,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/rva":32304,"/size":0,"/vaddr":6442483248,"@id":"NtUserGetCaretPos"}
+{"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"NtUserInjectKeyboardInput"}
+{"/rva":26096,"/size":32,"/vaddr":6442477040,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":40960,"/size":0,"/vaddr":6442491904,"@id":"_load_config_used"}

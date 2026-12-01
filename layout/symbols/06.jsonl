@@ -1,7 +1,8 @@
-{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"NtQueryCompositionInputSinkLuid"}
-{"/rva":12144,"/size":0,"/vaddr":6442463088,"@id":"NtUserGetClipboardData"}
-{"/rva":17808,"/size":32,"/vaddr":6442468752,"@id":"ZwGdiDdDDIDestroyAllocation2"}
-{"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwGdiGetPixel"}
-{"/rva":10608,"/size":32,"/vaddr":6442461552,"@id":"ZwUserInvalidateRgn"}
-{"/rva":38512,"/size":32,"/vaddr":6442489456,"@id":"ZwUserSetManipulationInputTarget"}
+{"/rva":23376,"/size":0,"/vaddr":6442474320,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"NtQueryCompositionInputSinkLuid"}
+{"/rva":11760,"/size":0,"/vaddr":6442462704,"@id":"NtUserGetClipboardData"}
+{"/rva":17200,"/size":32,"/vaddr":6442468144,"@id":"ZwGdiDdDDIDestroyAllocation2"}
+{"/rva":10064,"/size":32,"/vaddr":6442461008,"@id":"ZwGdiGetPixel"}
+{"/rva":28336,"/size":32,"/vaddr":6442479280,"@id":"ZwMITSetInputCallbacks"}
+{"/rva":10224,"/size":32,"/vaddr":6442461168,"@id":"ZwUserInvalidateRgn"}
+{"/rva":38384,"/size":32,"/vaddr":6442489328,"@id":"ZwUserSetManipulationInputTarget"}

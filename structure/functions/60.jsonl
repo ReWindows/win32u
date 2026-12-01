@@ -1,5 +1,3 @@
 {"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
-{"@id":"NtGdiDdDestroySurface","symbol_ids":["NtGdiDdDestroySurface","ZwGdiDdDestroySurface"]}
-{"@id":"NtGdiDdUnlock","symbol_ids":["NtGdiDdUnlock","ZwGdiDdUnlock"]}
 {"@id":"NtUserChangeDisplaySettings","symbol_ids":["NtUserChangeDisplaySettings","ZwUserChangeDisplaySettings"]}
 {"@id":"NtUserEnableTouchPad","symbol_ids":["NtUserEnableTouchPad","ZwUserEnableTouchPad"]}

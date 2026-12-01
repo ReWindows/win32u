@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":32,"@id":"NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtGdiDdCanCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtGdiDdCreateMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19536,"/size":32,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":32,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6032,"/size":32,"@id":"NtGdiExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":32,"@id":"NtUserGetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":32,"@id":"NtGdiAbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":32,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":32,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6000,"/size":32,"@id":"NtGdiExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":32,"@id":"NtUserGetMenuItemRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}

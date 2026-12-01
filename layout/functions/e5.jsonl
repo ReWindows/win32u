@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24912,"/size":32,"@id":"NtGdiEngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":32,"@id":"NtGdiGetETM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":32,"@id":"NtGdiGetEmbedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6736,"/size":32,"@id":"NtUserSBGetParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23152,"/size":32,"@id":"NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":32,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27248,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":32,"@id":"NtUserSBGetParms"}

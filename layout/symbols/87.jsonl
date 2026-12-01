@@ -1,7 +1,7 @@
-{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"NtGdiGetColorAdjustment"}
-{"/rva":13712,"/size":32,"/vaddr":6442464656,"@id":"ZwDCompositionCreateAndBindSharedSection"}
-{"/rva":14416,"/size":32,"/vaddr":6442465360,"@id":"ZwDCompositionReleaseAllResources"}
-{"/rva":17712,"/size":32,"/vaddr":6442468656,"@id":"ZwGdiDdDDICreateSwapChain"}
-{"/rva":28464,"/size":32,"/vaddr":6442479408,"@id":"ZwGdiSelectPen"}
-{"/rva":7248,"/size":32,"/vaddr":6442458192,"@id":"ZwUserPostThreadMessage"}
-{"/rva":38288,"/size":32,"/vaddr":6442489232,"@id":"ZwUserSetImeHotKey"}
+{"/rva":24048,"/size":0,"/vaddr":6442474992,"@id":"NtGdiGetColorAdjustment"}
+{"/rva":13360,"/size":32,"/vaddr":6442464304,"@id":"ZwDCompositionCreateAndBindSharedSection"}
+{"/rva":14096,"/size":32,"/vaddr":6442465040,"@id":"ZwDCompositionReleaseAllResources"}
+{"/rva":17104,"/size":32,"/vaddr":6442468048,"@id":"ZwGdiDdDDICreateSwapChain"}
+{"/rva":26896,"/size":32,"/vaddr":6442477840,"@id":"ZwGdiSelectPen"}
+{"/rva":7216,"/size":32,"/vaddr":6442458160,"@id":"ZwUserPostThreadMessage"}
+{"/rva":38160,"/size":32,"/vaddr":6442489104,"@id":"ZwUserSetImeHotKey"}

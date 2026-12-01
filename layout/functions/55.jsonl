@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14672,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtGdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":32,"@id":"NtGdiDdDDIShareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":32,"@id":"NtGdiEnableEudc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34416,"/size":32,"@id":"NtUserGetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":32,"@id":"NtUserInheritWindowMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14384,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8112,"/size":32,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":32,"@id":"NtGdiDdDDIShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":32,"@id":"NtGdiEnableEudc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34032,"/size":32,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":32,"@id":"NtUserInheritWindowMonitor"}

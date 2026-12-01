@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16720,"/size":32,"@id":"NtGdiDdCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiEllipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":32,"@id":"NtUserDefSetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":32,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserSetBrokeredForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":32,"@id":"NtGdiEllipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtUserDefSetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":32,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37616,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"NtUserSetBrokeredForeground"}

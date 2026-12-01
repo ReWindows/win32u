@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15472,"/size":32,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22800,"/size":32,"@id":"NtGdiDdSetExclusiveMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":32,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":32,"@id":"NtUserRegisterShellPTPListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":32,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35312,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":32,"@id":"NtUserRegisterShellPTPListener"}

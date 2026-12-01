@@ -1,8 +1,7 @@
-{"/rva":16624,"/size":0,"/vaddr":6442467568,"@id":"NtGdiDdBeginMoCompFrame"}
-{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":17232,"/size":32,"/vaddr":6442468176,"@id":"ZwGdiDdDDICheckOcclusion"}
-{"/rva":31312,"/size":32,"/vaddr":6442482256,"@id":"ZwUserClipCursor"}
-{"/rva":34416,"/size":32,"/vaddr":6442485360,"@id":"ZwUserGetRegisteredRawInputDevices"}
-{"/rva":34800,"/size":32,"/vaddr":6442485744,"@id":"ZwUserGetWindowRgnEx"}
-{"/rva":38640,"/size":32,"/vaddr":6442489584,"@id":"ZwUserSetMirrorRendering"}
-{"/rva":39216,"/size":32,"/vaddr":6442490160,"@id":"ZwUserSetWindowFeedbackSetting"}
+{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":16560,"/size":32,"/vaddr":6442467504,"@id":"ZwGdiDdDDICheckOcclusion"}
+{"/rva":30704,"/size":32,"/vaddr":6442481648,"@id":"ZwUserClipCursor"}
+{"/rva":34032,"/size":32,"/vaddr":6442484976,"@id":"ZwUserGetRegisteredRawInputDevices"}
+{"/rva":34448,"/size":32,"/vaddr":6442485392,"@id":"ZwUserGetWindowRgnEx"}
+{"/rva":38512,"/size":32,"/vaddr":6442489456,"@id":"ZwUserSetMirrorRendering"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserSetWindowFeedbackSetting"}

@@ -1,6 +1,5 @@
 {"@id":"NtGdiAddFontMemResourceEx","symbol_ids":["NtGdiAddFontMemResourceEx","ZwGdiAddFontMemResourceEx"]}
 {"@id":"NtGdiDdDDICreateOverlay","symbol_ids":["NtGdiDdDDICreateOverlay","ZwGdiDdDDICreateOverlay"]}
-{"@id":"NtGdiDdSetGammaRamp","symbol_ids":["NtGdiDdSetGammaRamp","ZwGdiDdSetGammaRamp"]}
 {"@id":"NtGdiSetFontXform","symbol_ids":["NtGdiSetFontXform","ZwGdiSetFontXform"]}
 {"@id":"NtQueryCompositionInputIsImplicit","symbol_ids":["NtQueryCompositionInputIsImplicit","ZwQueryCompositionInputIsImplicit"]}
 {"@id":"NtUserGetUpdateRect","symbol_ids":["NtUserGetUpdateRect","ZwUserGetUpdateRect"]}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":32,"@id":"NtCreateCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18096,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7504,"/size":32,"@id":"NtGdiGetRgnBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5648,"/size":32,"@id":"NtUserCopyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8976,"/size":32,"@id":"NtUserSetWindowFNID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13072,"/size":32,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":32,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserCopyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":32,"@id":"NtUserSetWindowFNID"}

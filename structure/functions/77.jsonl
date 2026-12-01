@@ -1,4 +1,3 @@
-{"@id":"NtGdiDdCreateD3DBuffer","symbol_ids":["NtGdiDdCreateD3DBuffer","ZwGdiDdCreateD3DBuffer"]}
 {"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse","ZwGdiEllipse"]}
 {"@id":"NtUserDefSetText","symbol_ids":["NtUserDefSetText","ZwUserDefSetText"]}
 {"@id":"NtUserRegisterRawInputDevices","symbol_ids":["NtUserRegisterRawInputDevices","ZwUserRegisterRawInputDevices"]}

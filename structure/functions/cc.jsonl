@@ -1,3 +1,4 @@
+{"@id":"NtGdiDdDDICreateHwQueue","symbol_ids":["NtGdiDdDDICreateHwQueue","ZwGdiDdDDICreateHwQueue"]}
 {"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData","symbol_ids":["NtGdiDdDDIGetResourcePresentPrivateDriverData","ZwGdiDdDDIGetResourcePresentPrivateDriverData"]}
 {"@id":"NtGdiRectangle","symbol_ids":["NtGdiRectangle","ZwGdiRectangle"]}
 {"@id":"NtUserBlockInput","symbol_ids":["NtUserBlockInput","ZwUserBlockInput"]}

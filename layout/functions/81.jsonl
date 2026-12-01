@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18480,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":32,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13264,"/size":32,"@id":"NtDCompositionCommitSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":32,"@id":"NtGdiGetCertificateSize"}

@@ -1,4 +1,4 @@
-{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"NtUserSetMirrorRendering"}
-{"/rva":27024,"/size":32,"/vaddr":6442477968,"@id":"ZwGdiGetTextExtentExW"}
-{"/rva":30192,"/size":32,"/vaddr":6442481136,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
-{"/rva":36048,"/size":32,"/vaddr":6442486992,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":38512,"/size":0,"/vaddr":6442489456,"@id":"NtUserSetMirrorRendering"}
+{"/rva":25392,"/size":32,"/vaddr":6442476336,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":29552,"/size":32,"/vaddr":6442480496,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserLogicalToPhysicalPoint"}

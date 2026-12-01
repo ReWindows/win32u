@@ -1,9 +1,8 @@
-{"/rva":14416,"/size":0,"/vaddr":6442465360,"@id":"NtDCompositionReleaseAllResources"}
-{"/rva":4816,"/size":0,"/vaddr":6442455760,"@id":"NtGdiFlush"}
-{"/rva":27664,"/size":0,"/vaddr":6442478608,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":31312,"/size":0,"/vaddr":6442482256,"@id":"NtUserClipCursor"}
-{"/rva":14608,"/size":32,"/vaddr":6442465552,"@id":"ZwDCompositionSubmitDWMBatch"}
-{"/rva":21168,"/size":32,"/vaddr":6442472112,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}
-{"/rva":9488,"/size":32,"/vaddr":6442460432,"@id":"ZwGdiDdDestroySurface"}
-{"/rva":11696,"/size":32,"/vaddr":6442462640,"@id":"ZwUserCreateLocalMemHandle"}
-{"/rva":4720,"/size":32,"/vaddr":6442455664,"@id":"ZwUserPostMessage"}
+{"/rva":14096,"/size":0,"/vaddr":6442465040,"@id":"NtDCompositionReleaseAllResources"}
+{"/rva":4784,"/size":0,"/vaddr":6442455728,"@id":"NtGdiFlush"}
+{"/rva":26032,"/size":0,"/vaddr":6442476976,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"NtUserClipCursor"}
+{"/rva":14320,"/size":32,"/vaddr":6442465264,"@id":"ZwDCompositionSubmitDWMBatch"}
+{"/rva":20880,"/size":32,"/vaddr":6442471824,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}
+{"/rva":11312,"/size":32,"/vaddr":6442462256,"@id":"ZwUserCreateLocalMemHandle"}
+{"/rva":4688,"/size":32,"/vaddr":6442455632,"@id":"ZwUserPostMessage"}

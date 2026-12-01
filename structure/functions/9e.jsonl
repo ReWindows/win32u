@@ -2,5 +2,4 @@
 {"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData","ZwGdiDdDDIGetRuntimeData"]}
 {"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority","ZwGdiDdDDISetContextSchedulingPriority"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
-{"@id":"NtSetCompositionSurfaceBufferCompositionModeAndOrientation","symbol_ids":["NtSetCompositionSurfaceBufferCompositionModeAndOrientation","ZwSetCompositionSurfaceBufferCompositionModeAndOrientation"]}
 {"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["NtUserGetDisplayAutoRotationPreferencesByProcessId","ZwUserGetDisplayAutoRotationPreferencesByProcessId"]}

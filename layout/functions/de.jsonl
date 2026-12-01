@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15248,"/size":32,"@id":"NtGdiAnyLinkedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtGdiDdAlphaBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":32,"@id":"NtUserEndPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":32,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5008,"/size":32,"@id":"NtUserEndPaint"}

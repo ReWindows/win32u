@@ -1,3 +1,4 @@
-{"/rva":31728,"/size":32,"/vaddr":6442482672,"@id":"ZwUserDisableProcessWindowFiltering"}
-{"/rva":33616,"/size":32,"/vaddr":6442484560,"@id":"ZwUserGetListBoxInfo"}
-{"/rva":4368,"/size":32,"/vaddr":6442455312,"@id":"ZwUserInvalidateRect"}
+{"/rva":13488,"/size":32,"/vaddr":6442464432,"@id":"ZwDCompositionCreateSharedVisualHandle"}
+{"/rva":31184,"/size":32,"/vaddr":6442482128,"@id":"ZwUserDisableProcessWindowFiltering"}
+{"/rva":33232,"/size":32,"/vaddr":6442484176,"@id":"ZwUserGetListBoxInfo"}
+{"/rva":4336,"/size":32,"/vaddr":6442455280,"@id":"ZwUserInvalidateRect"}

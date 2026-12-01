@@ -1,4 +1,3 @@
-{"@id":"NtGdiDdAttachSurface","symbol_ids":["NtGdiDdAttachSurface","ZwGdiDdAttachSurface"]}
 {"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenSyncObjectNtHandleFromName","ZwGdiDdDDIOpenSyncObjectNtHandleFromName"]}
 {"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal","ZwGdiGetGlyphIndicesWInternal"]}
 {"@id":"NtUserCreateWindowStation","symbol_ids":["NtUserCreateWindowStation","ZwUserCreateWindowStation"]}

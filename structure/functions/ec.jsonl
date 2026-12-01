@@ -1,3 +1,4 @@
 {"@id":"NtUserAddClipboardFormatListener","symbol_ids":["NtUserAddClipboardFormatListener","ZwUserAddClipboardFormatListener"]}
 {"@id":"NtUserChildWindowFromPointEx","symbol_ids":["NtUserChildWindowFromPointEx","ZwUserChildWindowFromPointEx"]}
 {"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","ZwUserSetWindowPos"]}
+{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}

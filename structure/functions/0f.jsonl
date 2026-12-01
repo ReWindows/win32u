@@ -3,4 +3,3 @@
 {"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword","ZwGdiGetDCDword"]}
 {"@id":"NtUserCloseWindowStation","symbol_ids":["NtUserCloseWindowStation","ZwUserCloseWindowStation"]}
 {"@id":"NtUserDestroyDCompositionHwndTarget","symbol_ids":["NtUserDestroyDCompositionHwndTarget","ZwUserDestroyDCompositionHwndTarget"]}
-{"@id":"NtUserInternalClipCursor","symbol_ids":["NtUserInternalClipCursor","ZwUserInternalClipCursor"]}

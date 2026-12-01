@@ -1,3 +1,2 @@
-{"@id":"NtGdiDvpGetVideoPortBandwidth","symbol_ids":["NtGdiDvpGetVideoPortBandwidth","ZwGdiDvpGetVideoPortBandwidth"]}
-{"@id":"NtGdiDvpGetVideoPortConnectInfo","symbol_ids":["NtGdiDvpGetVideoPortConnectInfo","ZwGdiDvpGetVideoPortConnectInfo"]}
+{"@id":"NtUserConfirmResizeCommit","symbol_ids":["NtUserConfirmResizeCommit","ZwUserConfirmResizeCommit"]}
 {"@id":"NtUserGetMessage","symbol_ids":["NtUserGetMessage","ZwUserGetMessage"]}

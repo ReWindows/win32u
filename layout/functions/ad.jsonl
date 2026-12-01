@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":32,"@id":"NtGdiCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":32,"@id":"NtGdiEngCreateClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13008,"/size":32,"@id":"NtUserEnumDisplaySettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":32,"@id":"NtGdiCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":32,"@id":"NtGdiEngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12624,"/size":32,"@id":"NtUserEnumDisplaySettings"}

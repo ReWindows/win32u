@@ -1,4 +1,5 @@
 {"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
+{"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
 {"@id":"NtUserHungWindowFromGhostWindow","symbol_ids":["NtUserHungWindowFromGhostWindow","ZwUserHungWindowFromGhostWindow"]}
 {"@id":"NtUserInjectMouseInput","symbol_ids":["NtUserInjectMouseInput","ZwUserInjectMouseInput"]}

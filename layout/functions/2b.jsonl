@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":32,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserSetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4656,"/size":32,"@id":"NtUserTranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26448,"/size":32,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":32,"@id":"NtUserTranslateMessage"}

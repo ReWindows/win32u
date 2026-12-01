@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionSetChildRootVisual","symbol_ids":["NtDCompositionSetChildRootVisual","ZwDCompositionSetChildRootVisual"]}
 {"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits","ZwGdiCheckBitmapBits"]}
 {"@id":"NtGdiDdDDIGetPresentHistory","symbol_ids":["NtGdiDdDDIGetPresentHistory","ZwGdiDdDDIGetPresentHistory"]}
 {"@id":"NtSetCompositionSurfaceStatistics","symbol_ids":["NtSetCompositionSurfaceStatistics","ZwSetCompositionSurfaceStatistics"]}

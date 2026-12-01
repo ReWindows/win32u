@@ -1,5 +1,3 @@
-{"@id":"NtGdiD3dValidateTextureStageState","symbol_ids":["NtGdiD3dValidateTextureStageState","ZwGdiD3dValidateTextureStageState"]}
-{"@id":"NtGdiDvpGetVideoPortLine","symbol_ids":["NtGdiDvpGetVideoPortLine","ZwGdiDvpGetVideoPortLine"]}
 {"@id":"NtGdiExtSelectClipRgn","symbol_ids":["NtGdiExtSelectClipRgn","ZwGdiExtSelectClipRgn"]}
 {"@id":"NtGdiFontIsLinked","symbol_ids":["NtGdiFontIsLinked","ZwGdiFontIsLinked"]}
 {"@id":"NtUserGetGuiResources","symbol_ids":["NtUserGetGuiResources","ZwUserGetGuiResources"]}

@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11056,"/size":32,"@id":"NtGdiGetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11088,"/size":32,"@id":"NtUserGetOpenClipboardWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":32,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10672,"/size":32,"@id":"NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":32,"@id":"NtUserGetOpenClipboardWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40336,"/size":32,"@id":"NtUserSetClassLongPtr"}

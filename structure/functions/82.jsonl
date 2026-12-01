@@ -1,7 +1,6 @@
 {"@id":"NtGdiCreateHalftonePalette","symbol_ids":["NtGdiCreateHalftonePalette","ZwGdiCreateHalftonePalette"]}
-{"@id":"NtGdiDdCreateSurfaceObject","symbol_ids":["NtGdiDdCreateSurfaceObject","ZwGdiDdCreateSurfaceObject"]}
+{"@id":"NtGdiDdDDISetYieldPercentage","symbol_ids":["NtGdiDdDDISetYieldPercentage","ZwGdiDdDDISetYieldPercentage"]}
 {"@id":"NtGdiDestroyOPMProtectedOutput","symbol_ids":["NtGdiDestroyOPMProtectedOutput","ZwGdiDestroyOPMProtectedOutput"]}
-{"@id":"NtGdiDvpColorControl","symbol_ids":["NtGdiDvpColorControl","ZwGdiDvpColorControl"]}
 {"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath","ZwGdiFlattenPath"]}
 {"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC","ZwGdiRestoreDC"]}
 {"@id":"NtUserDrawMenuBarTemp","symbol_ids":["NtUserDrawMenuBarTemp","ZwUserDrawMenuBarTemp"]}

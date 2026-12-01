@@ -1,5 +1,4 @@
 {"@id":"NtGdiCLIPOBJ_bEnum","symbol_ids":["NtGdiCLIPOBJ_bEnum","ZwGdiCLIPOBJ_bEnum"]}
-{"@id":"NtGdiDdReleaseDC","symbol_ids":["NtGdiDdReleaseDC","ZwGdiDdReleaseDC"]}
 {"@id":"NtGdiEndPage","symbol_ids":["NtGdiEndPage","ZwGdiEndPage"]}
 {"@id":"NtGdiSetBitmapAttributes","symbol_ids":["NtGdiSetBitmapAttributes","ZwGdiSetBitmapAttributes"]}
 {"@id":"NtUserConvertMemHandle","symbol_ids":["NtUserConvertMemHandle","ZwUserConvertMemHandle"]}

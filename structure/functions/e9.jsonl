@@ -1,6 +1,5 @@
 {"@id":"NtGdiConvertMetafileRect","symbol_ids":["NtGdiConvertMetafileRect","ZwGdiConvertMetafileRect"]}
 {"@id":"NtGdiDdDDICreateDCFromMemory","symbol_ids":["NtGdiDdDDICreateDCFromMemory","ZwGdiDdDDICreateDCFromMemory"]}
-{"@id":"NtGdiDvpCanCreateVideoPort","symbol_ids":["NtGdiDvpCanCreateVideoPort","ZwGdiDvpCanCreateVideoPort"]}
 {"@id":"NtGdiScaleViewportExtEx","symbol_ids":["NtGdiScaleViewportExtEx","ZwGdiScaleViewportExtEx"]}
 {"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver","ZwGdiUnloadPrinterDriver"]}
 {"@id":"NtTokenManagerConfirmOutstandingAnalogToken","symbol_ids":["NtTokenManagerConfirmOutstandingAnalogToken","ZwTokenManagerConfirmOutstandingAnalogToken"]}

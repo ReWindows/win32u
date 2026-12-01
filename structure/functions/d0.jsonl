@@ -1,5 +1,7 @@
 {"@id":"NtGdiMonoBitmap","symbol_ids":["NtGdiMonoBitmap","ZwGdiMonoBitmap"]}
+{"@id":"NtMITSynthesizeMouseInput","symbol_ids":["NtMITSynthesizeMouseInput","ZwMITSynthesizeMouseInput"]}
 {"@id":"NtUnBindCompositionSurface","symbol_ids":["NtUnBindCompositionSurface","ZwUnBindCompositionSurface"]}
+{"@id":"NtUserEnableWindowGDIScaledDpiMessage","symbol_ids":["NtUserEnableWindowGDIScaledDpiMessage","ZwUserEnableWindowGDIScaledDpiMessage"]}
 {"@id":"NtUserLayoutCompleted","symbol_ids":["NtUserLayoutCompleted","ZwUserLayoutCompleted"]}
 {"@id":"NtUserLockWindowUpdate","symbol_ids":["NtUserLockWindowUpdate","ZwUserLockWindowUpdate"]}
 {"@id":"NtUserSetProcessInteractionFlags","symbol_ids":["NtUserSetProcessInteractionFlags","ZwUserSetProcessInteractionFlags"]}

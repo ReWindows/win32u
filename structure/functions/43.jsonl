@@ -1,4 +1,3 @@
 {"@id":"NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["NtGdiDDCCIGetCapabilitiesStringLength","ZwGdiDDCCIGetCapabilitiesStringLength"]}
 {"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport2","ZwGdiDdDDICheckMultiPlaneOverlaySupport2"]}
-{"@id":"NtGdiDdEndMoCompFrame","symbol_ids":["NtGdiDdEndMoCompFrame","ZwGdiDdEndMoCompFrame"]}
 {"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits","ZwGdiGetBitmapBits"]}

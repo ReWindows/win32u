@@ -1,4 +1,3 @@
-{"@id":"NtGdiDdCanCreateSurface","symbol_ids":["NtGdiDdCanCreateSurface","ZwGdiDdCanCreateSurface"]}
 {"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject","ZwGdiGetDCObject"]}
 {"@id":"NtUserQuerySendMessage","symbol_ids":["NtUserQuerySendMessage","ZwUserQuerySendMessage"]}
 {"@id":"NtUserSetFallbackForeground","symbol_ids":["NtUserSetFallbackForeground","ZwUserSetFallbackForeground"]}

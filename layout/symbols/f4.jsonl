@@ -1,3 +1,2 @@
-{"/rva":7952,"/size":0,"/vaddr":6442458896,"@id":"NtGdiGetTextMetricsW"}
-{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"NtGdiMakeFontDir"}
-{"/rva":22608,"/size":32,"/vaddr":6442473552,"@id":"ZwGdiDdQueryMoCompStatus"}
+{"/rva":7888,"/size":0,"/vaddr":6442458832,"@id":"NtGdiGetTextMetricsW"}
+{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"NtGdiMakeFontDir"}

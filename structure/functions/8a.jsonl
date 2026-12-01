@@ -1,3 +1,4 @@
+{"@id":"NtMITEnableMouseIntercept","symbol_ids":["NtMITEnableMouseIntercept","ZwMITEnableMouseIntercept"]}
 {"@id":"NtUserCallOneParam","symbol_ids":["NtUserCallOneParam","ZwUserCallOneParam"]}
 {"@id":"NtUserGetCaretBlinkTime","symbol_ids":["NtUserGetCaretBlinkTime","ZwUserGetCaretBlinkTime"]}
 {"@id":"NtUserGetDisplayAutoRotationPreferences","symbol_ids":["NtUserGetDisplayAutoRotationPreferences","ZwUserGetDisplayAutoRotationPreferences"]}

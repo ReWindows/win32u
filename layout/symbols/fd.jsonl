@@ -1,5 +1,6 @@
-{"/rva":14448,"/size":32,"/vaddr":6442465392,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
-{"/rva":18960,"/size":32,"/vaddr":6442469904,"@id":"ZwGdiDdDDILock2"}
-{"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwGdiGetWidthTable"}
-{"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"ZwGdiPolyPatBlt"}
-{"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"NtGdiScaleRgn"}
+{"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
+{"/rva":18608,"/size":32,"/vaddr":6442469552,"@id":"ZwGdiDdDDILock2"}
+{"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwGdiGetWidthTable"}
+{"/rva":7696,"/size":32,"/vaddr":6442458640,"@id":"ZwGdiPolyPatBlt"}
+{"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}

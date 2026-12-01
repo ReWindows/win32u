@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":32,"@id":"NtDCompositionBeginFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":32,"@id":"NtGdiGetUFIPathname"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":32,"@id":"NtGdiPolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9520,"/size":32,"@id":"NtUserCloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":32,"@id":"NtUserRegisterServicesProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13200,"/size":32,"@id":"NtDCompositionBeginFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":32,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":32,"@id":"NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28432,"/size":32,"@id":"NtMITSynthesizeTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":32,"@id":"NtUserCloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":32,"@id":"NtUserRegisterServicesProcess"}

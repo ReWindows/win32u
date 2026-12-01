@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7056,"/size":32,"@id":"NtUserGetKeyboardLayoutList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":32,"@id":"NtUserSetImeOwnerWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":32,"@id":"NtUserGetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":32,"@id":"NtUserSetImeOwnerWindow"}

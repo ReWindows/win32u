@@ -1,7 +1,7 @@
-{"/rva":21104,"/size":0,"/vaddr":6442472048,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/rva":26640,"/size":0,"/vaddr":6442477584,"@id":"NtGdiGetPath"}
-{"/rva":14512,"/size":32,"/vaddr":6442465456,"@id":"ZwDCompositionSetChannelCallbackId"}
-{"/rva":18320,"/size":32,"/vaddr":6442469264,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
-{"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwUserChangeClipboardChain"}
-{"/rva":38160,"/size":32,"/vaddr":6442489104,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":40144,"/size":32,"/vaddr":6442491088,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":20816,"/size":0,"/vaddr":6442471760,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"NtGdiGetPath"}
+{"/rva":14192,"/size":32,"/vaddr":6442465136,"@id":"ZwDCompositionSetChannelCallbackId"}
+{"/rva":17808,"/size":32,"/vaddr":6442468752,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":12784,"/size":32,"/vaddr":6442463728,"@id":"ZwUserChangeClipboardChain"}
+{"/rva":38032,"/size":32,"/vaddr":6442488976,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":40016,"/size":32,"/vaddr":6442490960,"@id":"ZwUserUpdateWindowTrackingInfo"}

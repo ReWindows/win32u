@@ -1,5 +1,4 @@
-{"/rva":19408,"/size":0,"/vaddr":6442470352,"@id":"NtGdiDdDDIOpenKeyedMutex"}
-{"/rva":5776,"/size":0,"/vaddr":6442456720,"@id":"NtUserSetScrollInfo"}
-{"/rva":22064,"/size":32,"/vaddr":6442473008,"@id":"ZwGdiDdFlip"}
-{"/rva":30096,"/size":32,"/vaddr":6442481040,"@id":"ZwRIMObserveNextInput"}
-{"/rva":30800,"/size":32,"/vaddr":6442481744,"@id":"ZwUserAutoRotateScreen"}
+{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":5744,"/size":0,"/vaddr":6442456688,"@id":"NtUserSetScrollInfo"}
+{"/rva":29264,"/size":32,"/vaddr":6442480208,"@id":"ZwRIMObserveNextInput"}
+{"/rva":30160,"/size":32,"/vaddr":6442481104,"@id":"ZwUserAutoRotateScreen"}

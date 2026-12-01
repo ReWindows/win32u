@@ -1,5 +1,8 @@
-{"/rva":28272,"/size":32,"/vaddr":6442479216,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
-{"/rva":32112,"/size":32,"/vaddr":6442483056,"@id":"ZwUserDrawMenuBarTemp"}
-{"/rva":4144,"/size":32,"/vaddr":6442455088,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
-{"/rva":33744,"/size":32,"/vaddr":6442484688,"@id":"ZwUserGetPhysicalDeviceRect"}
-{"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserHidePointerContactVisualization"}
+{"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":23728,"/size":0,"/vaddr":6442474672,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"NtRIMGetSourceProcessId"}
+{"/rva":26640,"/size":32,"/vaddr":6442477584,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
+{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwUserDrawMenuBarTemp"}
+{"/rva":4112,"/size":32,"/vaddr":6442455056,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
+{"/rva":33360,"/size":32,"/vaddr":6442484304,"@id":"ZwUserGetPhysicalDeviceRect"}
+{"/rva":34576,"/size":32,"/vaddr":6442485520,"@id":"ZwUserHidePointerContactVisualization"}

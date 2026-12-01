@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":32,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiEngDeletePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":32,"@id":"NtUserGetWindowCompositionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":32,"@id":"NtUserRegisterEdgy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":32,"@id":"NtGdiEngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":32,"@id":"NtUserGetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"NtUserRegisterEdgy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":32,"@id":"NtUserSetDialogControlDpiChangeBehavior"}

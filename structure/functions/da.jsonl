@@ -1,2 +1,3 @@
+{"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitSignalSyncObjectsToHwQueue","ZwGdiDdDDISubmitSignalSyncObjectsToHwQueue"]}
 {"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers","ZwGdiSwapBuffers"]}
 {"@id":"NtRIMUpdateInputObserverRegistration","symbol_ids":["NtRIMUpdateInputObserverRegistration","ZwRIMUpdateInputObserverRegistration"]}

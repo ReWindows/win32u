@@ -1,9 +1,8 @@
-{"/rva":13776,"/size":0,"/vaddr":6442464720,"@id":"NtDCompositionCreateConnection"}
-{"/rva":13104,"/size":0,"/vaddr":6442464048,"@id":"NtGdiSetBitmapDimension"}
-{"/rva":9232,"/size":0,"/vaddr":6442460176,"@id":"NtUserDestroyWindow"}
-{"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"NtUserSetInteractiveControlFocus"}
-{"/rva":19600,"/size":32,"/vaddr":6442470544,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/rva":23440,"/size":32,"/vaddr":6442474384,"@id":"ZwGdiDvpGetVideoPortConnectInfo"}
-{"/rva":29328,"/size":32,"/vaddr":6442480272,"@id":"ZwGdiUpdateColors"}
-{"/rva":31472,"/size":32,"/vaddr":6442482416,"@id":"ZwUserCreateWindowStation"}
-{"/rva":38224,"/size":32,"/vaddr":6442489168,"@id":"ZwUserSetFeatureReportResponse"}
+{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtDCompositionCreateConnection"}
+{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"NtGdiSetBitmapDimension"}
+{"/rva":9136,"/size":0,"/vaddr":6442460080,"@id":"NtUserDestroyWindow"}
+{"/rva":38256,"/size":0,"/vaddr":6442489200,"@id":"NtUserSetInteractiveControlFocus"}
+{"/rva":19248,"/size":32,"/vaddr":6442470192,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/rva":27792,"/size":32,"/vaddr":6442478736,"@id":"ZwGdiUpdateColors"}
+{"/rva":30928,"/size":32,"/vaddr":6442481872,"@id":"ZwUserCreateWindowStation"}
+{"/rva":38096,"/size":32,"/vaddr":6442489040,"@id":"ZwUserSetFeatureReportResponse"}

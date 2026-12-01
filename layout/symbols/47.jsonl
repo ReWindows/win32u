@@ -1,8 +1,8 @@
-{"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
-{"/rva":21488,"/size":0,"/vaddr":6442472432,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/rva":36560,"/size":0,"/vaddr":6442487504,"@id":"NtUserPrintWindow"}
-{"/rva":12400,"/size":0,"/vaddr":6442463344,"@id":"NtUserSetWindowsHookAW"}
-{"/rva":39504,"/size":0,"/vaddr":6442490448,"@id":"NtUserSlicerControl"}
-{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"ZwGdiDdDDICreateAllocation"}
-{"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"ZwUserSetInternalWindowPos"}
-{"/rva":39696,"/size":32,"/vaddr":6442490640,"@id":"ZwUserTransformPoint"}
+{"/rva":20144,"/size":0,"/vaddr":6442471088,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":21328,"/size":0,"/vaddr":6442472272,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"NtUserPrintWindow"}
+{"/rva":12016,"/size":0,"/vaddr":6442462960,"@id":"NtUserSetWindowsHookAW"}
+{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"NtUserSlicerControl"}
+{"/rva":16720,"/size":32,"/vaddr":6442467664,"@id":"ZwGdiDdDDICreateAllocation"}
+{"/rva":38320,"/size":32,"/vaddr":6442489264,"@id":"ZwUserSetInternalWindowPos"}
+{"/rva":39568,"/size":32,"/vaddr":6442490512,"@id":"ZwUserTransformPoint"}

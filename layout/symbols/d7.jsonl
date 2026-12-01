@@ -1,5 +1,5 @@
-{"/rva":15408,"/size":0,"/vaddr":6442466352,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":20240,"/size":0,"/vaddr":6442471184,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/rva":28112,"/size":0,"/vaddr":6442479056,"@id":"NtGdiResizePalette"}
-{"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/rva":19920,"/size":32,"/vaddr":6442470864,"@id":"ZwGdiDdDDIPollDisplayChildren"}
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":19888,"/size":0,"/vaddr":6442470832,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiResizePalette"}
+{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":19568,"/size":32,"/vaddr":6442470512,"@id":"ZwGdiDdDDIPollDisplayChildren"}

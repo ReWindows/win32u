@@ -1,8 +1,8 @@
-{"/rva":15888,"/size":0,"/vaddr":6442466832,"@id":"NtGdiCreateBitmapFromDxSurface2"}
-{"/rva":28272,"/size":0,"/vaddr":6442479216,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/rva":37552,"/size":0,"/vaddr":6442488496,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/rva":37616,"/size":0,"/vaddr":6442488560,"@id":"NtUserReportInertia"}
-{"/rva":18704,"/size":32,"/vaddr":6442469648,"@id":"ZwGdiDdDDIGetRuntimeData"}
-{"/rva":27408,"/size":32,"/vaddr":6442478352,"@id":"ZwGdiMakeInfoDC"}
-{"/rva":30704,"/size":32,"/vaddr":6442481648,"@id":"ZwUserAddClipboardFormatListener"}
-{"/rva":5296,"/size":32,"/vaddr":6442456240,"@id":"ZwUserCallHwndLock"}
+{"/rva":15632,"/size":0,"/vaddr":6442466576,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":26640,"/size":0,"/vaddr":6442477584,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":37392,"/size":0,"/vaddr":6442488336,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/rva":37456,"/size":0,"/vaddr":6442488400,"@id":"NtUserReportInertia"}
+{"/rva":18320,"/size":32,"/vaddr":6442469264,"@id":"ZwGdiDdDDIGetRuntimeData"}
+{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiMakeInfoDC"}
+{"/rva":30064,"/size":32,"/vaddr":6442481008,"@id":"ZwUserAddClipboardFormatListener"}
+{"/rva":5264,"/size":32,"/vaddr":6442456208,"@id":"ZwUserCallHwndLock"}

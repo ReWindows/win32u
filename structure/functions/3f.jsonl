@@ -2,3 +2,4 @@
 {"@id":"NtGdiDdDDIGetDeviceState","symbol_ids":["NtGdiDdDDIGetDeviceState","ZwGdiDdDDIGetDeviceState"]}
 {"@id":"NtGdiDdDDIGetPresentQueueEvent","symbol_ids":["NtGdiDdDDIGetPresentQueueEvent","ZwGdiDdDDIGetPresentQueueEvent"]}
 {"@id":"NtUserGetPointerType","symbol_ids":["NtUserGetPointerType","ZwUserGetPointerType"]}
+{"@id":"NtUserIsResizeLayoutSynchronizationEnabled","symbol_ids":["NtUserIsResizeLayoutSynchronizationEnabled","ZwUserIsResizeLayoutSynchronizationEnabled"]}

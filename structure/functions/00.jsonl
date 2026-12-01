@@ -1,4 +1,3 @@
-{"@id":"NtGdiDdGetFlipStatus","symbol_ids":["NtGdiDdGetFlipStatus","ZwGdiDdGetFlipStatus"]}
 {"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion","ZwGdiPtInRegion"]}
 {"@id":"NtUserGetKeyboardLayoutName","symbol_ids":["NtUserGetKeyboardLayoutName","ZwUserGetKeyboardLayoutName"]}
 {"@id":"NtUserInitializeInputDeviceInjection","symbol_ids":["NtUserInitializeInputDeviceInjection","ZwUserInitializeInputDeviceInjection"]}

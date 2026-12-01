@@ -1,9 +1,7 @@
-{"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtGdiDdCanCreateSurface"}
-{"/rva":5936,"/size":0,"/vaddr":6442456880,"@id":"NtGdiGetDCObject"}
-{"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"NtUserQuerySendMessage"}
-{"/rva":38192,"/size":0,"/vaddr":6442489136,"@id":"NtUserSetFallbackForeground"}
-{"/rva":11408,"/size":0,"/vaddr":6442462352,"@id":"NtUserSetWindowPlacement"}
-{"/rva":16208,"/size":32,"/vaddr":6442467152,"@id":"ZwGdiD3dContextCreate"}
-{"/rva":26704,"/size":32,"/vaddr":6442477648,"@id":"ZwGdiGetPhysicalMonitorDescription"}
-{"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"ZwUserRegisterClassExWOW"}
-{"/rva":5520,"/size":32,"/vaddr":6442456464,"@id":"ZwUserVkKeyScanEx"}
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"NtGdiGetDCObject"}
+{"/rva":36624,"/size":0,"/vaddr":6442487568,"@id":"NtUserQuerySendMessage"}
+{"/rva":38064,"/size":0,"/vaddr":6442489008,"@id":"NtUserSetFallbackForeground"}
+{"/rva":11024,"/size":0,"/vaddr":6442461968,"@id":"NtUserSetWindowPlacement"}
+{"/rva":25072,"/size":32,"/vaddr":6442476016,"@id":"ZwGdiGetPhysicalMonitorDescription"}
+{"/rva":9584,"/size":32,"/vaddr":6442460528,"@id":"ZwUserRegisterClassExWOW"}
+{"/rva":5488,"/size":32,"/vaddr":6442456432,"@id":"ZwUserVkKeyScanEx"}

@@ -1,6 +1,4 @@
-{"/rva":20016,"/size":0,"/vaddr":6442470960,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/rva":22352,"/size":0,"/vaddr":6442473296,"@id":"NtGdiDdGetInternalMoCompInfo"}
-{"/rva":35632,"/size":0,"/vaddr":6442486576,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"NtUserSwitchDesktop"}
-{"/rva":20016,"/size":32,"/vaddr":6442470960,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/rva":22480,"/size":32,"/vaddr":6442473424,"@id":"ZwGdiDdGetScanLine"}
+{"/rva":19664,"/size":0,"/vaddr":6442470608,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":35344,"/size":0,"/vaddr":6442486288,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/rva":39440,"/size":0,"/vaddr":6442490384,"@id":"NtUserSwitchDesktop"}
+{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay2"}

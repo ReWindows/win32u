@@ -1,5 +1,5 @@
-{"/rva":8240,"/size":0,"/vaddr":6442459184,"@id":"NtGdiOffsetRgn"}
-{"/rva":6448,"/size":0,"/vaddr":6442457392,"@id":"NtUserGetCPD"}
-{"/rva":33360,"/size":32,"/vaddr":6442484304,"@id":"ZwUserGetImeInfoEx"}
-{"/rva":33968,"/size":32,"/vaddr":6442484912,"@id":"ZwUserGetPointerFrameArrivalTimes"}
-{"/rva":35280,"/size":32,"/vaddr":6442486224,"@id":"ZwUserInitializePointerDeviceInjection"}
+{"/rva":8144,"/size":0,"/vaddr":6442459088,"@id":"NtGdiOffsetRgn"}
+{"/rva":6416,"/size":0,"/vaddr":6442457360,"@id":"NtUserGetCPD"}
+{"/rva":32944,"/size":32,"/vaddr":6442483888,"@id":"ZwUserGetImeInfoEx"}
+{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserGetPointerFrameArrivalTimes"}
+{"/rva":34960,"/size":32,"/vaddr":6442485904,"@id":"ZwUserInitializePointerDeviceInjection"}

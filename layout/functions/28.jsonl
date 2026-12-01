@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19056,"/size":32,"@id":"NtGdiDdDDIMarkDeviceAsError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":32,"@id":"NtGdiDdGetDxHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11248,"/size":32,"@id":"NtUserDestroyMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5328,"/size":32,"@id":"NtUserGetProcessWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":32,"@id":"NtGdiDdDDIMarkDeviceAsError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":32,"@id":"NtUserDestroyMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":32,"@id":"NtUserGetProcessWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38288,"/size":32,"@id":"NtUserSetInteractiveCtrlRotationAngle"}

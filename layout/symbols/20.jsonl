@@ -1,7 +1,8 @@
-{"/rva":18832,"/size":0,"/vaddr":6442469776,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/rva":21744,"/size":0,"/vaddr":6442472688,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
-{"/rva":31088,"/size":0,"/vaddr":6442482032,"@id":"NtUserChangeWindowMessageFilterEx"}
-{"/rva":31664,"/size":0,"/vaddr":6442482608,"@id":"NtUserDestroyInputContext"}
-{"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiCombineTransform"}
-{"/rva":34704,"/size":32,"/vaddr":6442485648,"@id":"ZwUserGetWindowDisplayAffinity"}
-{"/rva":37424,"/size":32,"/vaddr":6442488368,"@id":"ZwUserRemoteConnect"}
+{"/rva":18448,"/size":0,"/vaddr":6442469392,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":30480,"/size":0,"/vaddr":6442481424,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"NtUserDestroyInputContext"}
+{"/rva":11472,"/size":32,"/vaddr":6442462416,"@id":"ZwGdiCombineTransform"}
+{"/rva":34352,"/size":32,"/vaddr":6442485296,"@id":"ZwUserGetWindowDisplayAffinity"}
+{"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"ZwUserRemoteConnect"}
+{"/rva":41224,"/size":0,"/vaddr":6442492168,"@id":"__guard_ss_verify_failure_fptr"}
