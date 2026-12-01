@@ -1,0 +1,7 @@
+{"/rva":14368,"/size":0,"/vaddr":6442465312,"@id":"NtDCompositionEnableMMCSS"}
+{"/rva":17728,"/size":0,"/vaddr":6442468672,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":12576,"/size":0,"/vaddr":6442463520,"@id":"NtGdiCloseFigure"}
+{"/rva":34080,"/size":0,"/vaddr":6442485024,"@id":"NtSetCursorInputSpace"}
+{"/rva":44320,"/size":32,"/vaddr":6442495264,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":47840,"/size":32,"/vaddr":6442498784,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":51040,"/size":32,"/vaddr":6442501984,"@id":"ZwUserUserPowerCalloutWorker"}

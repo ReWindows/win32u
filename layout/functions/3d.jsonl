@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14880,"/size":32,"@id":"NtDCompositionRegisterThumbnailVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19232,"/size":32,"@id":"NtGdiDdDDICreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29504,"/size":32,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":32,"@id":"NtGdiXFORMOBJ_bApplyXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9568,"/size":32,"@id":"NtUserCalcMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":32,"@id":"NtUserEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":32,"@id":"NtUserMNDragOver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":32,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":32,"@id":"NtUserRealWaitMessageEx"}

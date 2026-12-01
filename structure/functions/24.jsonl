@@ -1,0 +1,9 @@
+{"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenBundleObjectNtHandleFromName","ZwGdiDdDDIOpenBundleObjectNtHandleFromName"]}
+{"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc","ZwGdiEndDoc"]}
+{"@id":"NtGdiEngAssociateSurface","symbol_ids":["NtGdiEngAssociateSurface","ZwGdiEngAssociateSurface"]}
+{"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw","ZwGdiPolyDraw"]}
+{"@id":"NtGdiRemoveMergeFont","symbol_ids":["NtGdiRemoveMergeFont","ZwGdiRemoveMergeFont"]}
+{"@id":"NtUserAutoRotateScreen","symbol_ids":["NtUserAutoRotateScreen","ZwUserAutoRotateScreen"]}
+{"@id":"NtUserGetIconSize","symbol_ids":["NtUserGetIconSize","ZwUserGetIconSize"]}
+{"@id":"NtUserGetInteractiveControlDeviceInfo","symbol_ids":["NtUserGetInteractiveControlDeviceInfo","ZwUserGetInteractiveControlDeviceInfo"]}
+{"@id":"NtUserGetMessagePos","symbol_ids":["NtUserGetMessagePos","ZwUserGetMessagePos"]}

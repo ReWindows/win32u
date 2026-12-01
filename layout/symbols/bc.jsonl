@@ -1,0 +1,10 @@
+{"/rva":19264,"/size":0,"/vaddr":6442470208,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/rva":24608,"/size":0,"/vaddr":6442475552,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/rva":4256,"/size":0,"/vaddr":6442455200,"@id":"NtUserCallHwndLockSafe"}
+{"/rva":35264,"/size":0,"/vaddr":6442486208,"@id":"NtUserCheckImeShowStatusInThread"}
+{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"NtUserGetCaretPos"}
+{"/rva":42624,"/size":0,"/vaddr":6442493568,"@id":"NtUserInjectKeyboardInput"}
+{"/rva":28992,"/size":32,"/vaddr":6442479936,"@id":"ZwGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":31040,"/size":32,"/vaddr":6442481984,"@id":"ZwKSTWait"}
+{"/rva":47488,"/size":32,"/vaddr":6442498432,"@id":"ZwUserSetDialogSystemMenu"}
+{"/rva":53264,"/size":0,"/vaddr":6442504208,"@id":"_load_config_used"}

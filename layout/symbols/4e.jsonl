@@ -1,0 +1,10 @@
+{"/rva":14144,"/size":0,"/vaddr":6442465088,"@id":"NtDCompositionCreateDwmChannel"}
+{"/rva":28064,"/size":0,"/vaddr":6442479008,"@id":"NtGdiGetPublicFontTableChangeCookie"}
+{"/rva":39648,"/size":0,"/vaddr":6442490592,"@id":"NtUserGetKeyboardLayout"}
+{"/rva":43840,"/size":0,"/vaddr":6442494784,"@id":"NtUserMenuItemFromPoint"}
+{"/rva":29024,"/size":32,"/vaddr":6442479968,"@id":"ZwGdiPATHOBJ_vGetBounds"}
+{"/rva":8416,"/size":32,"/vaddr":6442459360,"@id":"ZwGdiTransformPoints"}
+{"/rva":12512,"/size":32,"/vaddr":6442463456,"@id":"ZwUserDestroyAcceleratorTable"}
+{"/rva":38496,"/size":32,"/vaddr":6442489440,"@id":"ZwUserGetClipboardViewer"}
+{"/rva":40352,"/size":32,"/vaddr":6442491296,"@id":"ZwUserGetPointerInfoList"}
+{"/rva":49664,"/size":32,"/vaddr":6442500608,"@id":"ZwUserSetWindowStationUser"}

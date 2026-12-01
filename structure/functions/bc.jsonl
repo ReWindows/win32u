@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDICreateContextVirtual","symbol_ids":["NtGdiDdDDICreateContextVirtual","ZwGdiDdDDICreateContextVirtual"]}
+{"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObjectFromGpu","ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
+{"@id":"NtUserCheckImeShowStatusInThread","symbol_ids":["NtUserCheckImeShowStatusInThread","ZwUserCheckImeShowStatusInThread"]}
+{"@id":"NtUserGetCaretPos","symbol_ids":["NtUserGetCaretPos","ZwUserGetCaretPos"]}
+{"@id":"NtUserInjectKeyboardInput","symbol_ids":["NtUserInjectKeyboardInput","ZwUserInjectKeyboardInput"]}

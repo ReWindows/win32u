@@ -1,0 +1,6 @@
+{"/rva":24960,"/size":0,"/vaddr":6442475904,"@id":"NtGdiDrawEscape"}
+{"/rva":28992,"/size":0,"/vaddr":6442479936,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":32576,"/size":0,"/vaddr":6442483520,"@id":"NtModerncoreRegisterEnhancedNavigationWindowHandle"}
+{"/rva":48800,"/size":0,"/vaddr":6442499744,"@id":"NtUserSetProgmanWindow"}
+{"/rva":43520,"/size":32,"/vaddr":6442494464,"@id":"ZwUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":5568,"/size":32,"/vaddr":6442456512,"@id":"ZwUserWindowFromPoint"}

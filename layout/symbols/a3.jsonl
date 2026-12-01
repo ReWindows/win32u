@@ -1,0 +1,13 @@
+{"/rva":18560,"/size":0,"/vaddr":6442469504,"@id":"NtGdiDdCreateFullscreenSprite"}
+{"/rva":18720,"/size":0,"/vaddr":6442469664,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
+{"/rva":20608,"/size":0,"/vaddr":6442471552,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
+{"/rva":11552,"/size":0,"/vaddr":6442462496,"@id":"NtUserSetActiveWindow"}
+{"/rva":47552,"/size":0,"/vaddr":6442498496,"@id":"NtUserSetDisplayConfig"}
+{"/rva":21152,"/size":32,"/vaddr":6442472096,"@id":"ZwGdiDdDDIGetSharedPrimaryHandle"}
+{"/rva":23552,"/size":32,"/vaddr":6442474496,"@id":"ZwGdiDdDDISetMemoryBudgetTarget"}
+{"/rva":8448,"/size":32,"/vaddr":6442459392,"@id":"ZwGdiGetDCPoint"}
+{"/rva":36160,"/size":32,"/vaddr":6442487104,"@id":"ZwUserDWP_GetEnabledPopupOffset"}
+{"/rva":37920,"/size":32,"/vaddr":6442488864,"@id":"ZwUserEndMenu"}
+{"/rva":41984,"/size":32,"/vaddr":6442492928,"@id":"ZwUserHiliteMenuItem"}
+{"/rva":43168,"/size":32,"/vaddr":6442494112,"@id":"ZwUserLW_LoadFonts"}
+{"/rva":45344,"/size":32,"/vaddr":6442496288,"@id":"ZwUserRegisterRawInputDevices"}

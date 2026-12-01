@@ -1,0 +1,10 @@
+{"@id":"NtDCompositionBeginFrame","symbol_ids":["NtDCompositionBeginFrame","ZwDCompositionBeginFrame"]}
+{"@id":"NtGdiGetUFIPathname","symbol_ids":["NtGdiGetUFIPathname","ZwGdiGetUFIPathname"]}
+{"@id":"NtGdiPolyPatBlt","symbol_ids":["NtGdiPolyPatBlt","ZwGdiPolyPatBlt"]}
+{"@id":"NtMITSynthesizeTouchInput","symbol_ids":["NtMITSynthesizeTouchInput","ZwMITSynthesizeTouchInput"]}
+{"@id":"NtRIMRegisterForInputEx","symbol_ids":["NtRIMRegisterForInputEx","ZwRIMRegisterForInputEx"]}
+{"@id":"NtUserCancelQueueEventCompletionPacket","symbol_ids":["NtUserCancelQueueEventCompletionPacket","ZwUserCancelQueueEventCompletionPacket"]}
+{"@id":"NtUserCloseDesktop","symbol_ids":["NtUserCloseDesktop","ZwUserCloseDesktop"]}
+{"@id":"NtUserDeferWindowPosAndBand","symbol_ids":["NtUserDeferWindowPosAndBand","ZwUserDeferWindowPosAndBand"]}
+{"@id":"NtUserGetUniformSpaceMapping","symbol_ids":["NtUserGetUniformSpaceMapping","ZwUserGetUniformSpaceMapping"]}
+{"@id":"NtUserRegisterServicesProcess","symbol_ids":["NtUserRegisterServicesProcess","ZwUserRegisterServicesProcess"]}

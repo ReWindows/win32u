@@ -1,0 +1,5 @@
+{"@id":"NtGdiCreateMetafileDC","symbol_ids":["NtGdiCreateMetafileDC","ZwGdiCreateMetafileDC"]}
+{"@id":"NtGdiEngEraseSurface","symbol_ids":["NtGdiEngEraseSurface","ZwGdiEngEraseSurface"]}
+{"@id":"NtUserAllowSetForegroundWindow","symbol_ids":["NtUserAllowSetForegroundWindow","ZwUserAllowSetForegroundWindow"]}
+{"@id":"NtUserCtxDisplayIOCtl","symbol_ids":["NtUserCtxDisplayIOCtl","ZwUserCtxDisplayIOCtl"]}
+{"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated","symbol_ids":["NtUserSetFullscreenMagnifierOffsetsDWMUpdated","ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"]}

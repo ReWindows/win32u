@@ -1,0 +1,15 @@
+{"/rva":35776,"/size":0,"/vaddr":6442486720,"@id":"NtUserCreateBaseWindow"}
+{"/rva":37024,"/size":0,"/vaddr":6442487968,"@id":"NtUserDrainThreadCoreMessagingCompletions"}
+{"/rva":9120,"/size":0,"/vaddr":6442460064,"@id":"NtUserFillWindow"}
+{"/rva":41472,"/size":0,"/vaddr":6442492416,"@id":"NtUserGetWindowCompositionAttribute"}
+{"/rva":41696,"/size":0,"/vaddr":6442492640,"@id":"NtUserGetWindowRgnEx"}
+{"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"NtUserLockCursor"}
+{"/rva":47168,"/size":0,"/vaddr":6442498112,"@id":"NtUserSetClassWord"}
+{"/rva":21440,"/size":32,"/vaddr":6442472384,"@id":"ZwGdiDdDDIMakeResident"}
+{"/rva":21600,"/size":32,"/vaddr":6442472544,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":26304,"/size":32,"/vaddr":6442477248,"@id":"ZwGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":11520,"/size":32,"/vaddr":6442462464,"@id":"ZwUserConsoleControl"}
+{"/rva":40000,"/size":32,"/vaddr":6442490944,"@id":"ZwUserGetOemBitmapSize"}
+{"/rva":41280,"/size":32,"/vaddr":6442492224,"@id":"ZwUserGetUniformSpaceMapping"}
+{"/rva":45120,"/size":32,"/vaddr":6442496064,"@id":"ZwUserRegisterGhostWindow"}
+{"/rva":46400,"/size":32,"/vaddr":6442497344,"@id":"ZwUserRemoveInjectionDevice"}

@@ -1,0 +1,11 @@
+{"/rva":15040,"/size":0,"/vaddr":6442465984,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/rva":25856,"/size":0,"/vaddr":6442476800,"@id":"NtGdiEngPaint"}
+{"/rva":9248,"/size":0,"/vaddr":6442460192,"@id":"NtUserNotifyProcessCreate"}
+{"/rva":46784,"/size":0,"/vaddr":6442497728,"@id":"NtUserSetActivationFilter"}
+{"/rva":15040,"/size":32,"/vaddr":6442465984,"@id":"ZwDCompositionSetChannelCommitCompletionEvent"}
+{"/rva":18624,"/size":32,"/vaddr":6442469568,"@id":"ZwGdiDdDDIAcquireKeyedMutex"}
+{"/rva":23072,"/size":32,"/vaddr":6442474016,"@id":"ZwGdiDdDDIReleaseKeyedMutex"}
+{"/rva":27840,"/size":32,"/vaddr":6442478784,"@id":"ZwGdiGetOPMRandomNumber"}
+{"/rva":33248,"/size":32,"/vaddr":6442484192,"@id":"ZwRIMEnableMonitorMappingForDevice"}
+{"/rva":9440,"/size":32,"/vaddr":6442460384,"@id":"ZwUserGetScrollBarInfo"}
+{"/rva":45472,"/size":32,"/vaddr":6442496416,"@id":"ZwUserRegisterShellPTPListener"}

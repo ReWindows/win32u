@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13920,"/size":32,"@id":"NtDCompositionCommitChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16960,"/size":32,"@id":"NtFlipObjectQueryLostEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32640,"/size":32,"@id":"NtModerncoreSetNavigationServiceSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32864,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7968,"/size":32,"@id":"NtUserInternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46464,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}

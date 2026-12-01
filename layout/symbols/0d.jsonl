@@ -1,0 +1,15 @@
+{"/rva":14048,"/size":0,"/vaddr":6442464992,"@id":"NtDCompositionCreateAndBindSharedSection"}
+{"/rva":15904,"/size":0,"/vaddr":6442466848,"@id":"NtDxgkEnumAdapters3"}
+{"/rva":26752,"/size":0,"/vaddr":6442477696,"@id":"NtGdiGetBoundsRect"}
+{"/rva":27456,"/size":0,"/vaddr":6442478400,"@id":"NtGdiGetFontFileInfo"}
+{"/rva":7136,"/size":0,"/vaddr":6442458080,"@id":"NtGdiPolyPolyDraw"}
+{"/rva":6816,"/size":0,"/vaddr":6442457760,"@id":"NtUserFindExistingCursorIcon"}
+{"/rva":38432,"/size":0,"/vaddr":6442489376,"@id":"NtUserGetClipCursor"}
+{"/rva":18720,"/size":32,"/vaddr":6442469664,"@id":"ZwGdiDdDDIAddSurfaceToSwapChain"}
+{"/rva":9056,"/size":32,"/vaddr":6442460000,"@id":"ZwGdiDeleteClientObj"}
+{"/rva":5600,"/size":32,"/vaddr":6442456544,"@id":"ZwUserCallMsgFilter"}
+{"/rva":35840,"/size":32,"/vaddr":6442486784,"@id":"ZwUserCreateDesktopEx"}
+{"/rva":41504,"/size":32,"/vaddr":6442492448,"@id":"ZwUserGetWindowCompositionInfo"}
+{"/rva":41888,"/size":32,"/vaddr":6442492832,"@id":"ZwUserHardErrorControl"}
+{"/rva":45632,"/size":32,"/vaddr":6442496576,"@id":"ZwUserRegisterTouchPadCapable"}
+{"/rva":49312,"/size":32,"/vaddr":6442500256,"@id":"ZwUserSetWaitForQueueAttach"}

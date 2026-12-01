@@ -1,0 +1,10 @@
+{"/rva":10240,"/size":0,"/vaddr":6442461184,"@id":"NtUserGetAncestor"}
+{"/rva":9920,"/size":0,"/vaddr":6442460864,"@id":"NtUserOpenDesktop"}
+{"/rva":6592,"/size":0,"/vaddr":6442457536,"@id":"NtUserRegisterWindowMessage"}
+{"/rva":25056,"/size":32,"/vaddr":6442476000,"@id":"ZwGdiEnableEudc"}
+{"/rva":26240,"/size":32,"/vaddr":6442477184,"@id":"ZwGdiEudcLoadUnloadLink"}
+{"/rva":28704,"/size":32,"/vaddr":6442479648,"@id":"ZwGdiMakeObjectUnXferable"}
+{"/rva":6464,"/size":32,"/vaddr":6442457408,"@id":"ZwGdiRectVisible"}
+{"/rva":43360,"/size":32,"/vaddr":6442494304,"@id":"ZwUserLockCursor"}
+{"/rva":46080,"/size":32,"/vaddr":6442497024,"@id":"ZwUserRemoteReconnect"}
+{"/rva":50720,"/size":32,"/vaddr":6442501664,"@id":"ZwUserUpdateInputContext"}

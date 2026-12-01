@@ -1,0 +1,12 @@
+{"/rva":23200,"/size":0,"/vaddr":6442474144,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":24032,"/size":0,"/vaddr":6442474976,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":37664,"/size":0,"/vaddr":6442488608,"@id":"NtUserEnableResizeLayoutSynchronization"}
+{"/rva":41248,"/size":0,"/vaddr":6442492192,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":42240,"/size":0,"/vaddr":6442493184,"@id":"NtUserInitTask"}
+{"/rva":43168,"/size":0,"/vaddr":6442494112,"@id":"NtUserLW_LoadFonts"}
+{"/rva":23424,"/size":32,"/vaddr":6442474368,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":24576,"/size":32,"/vaddr":6442475520,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":25536,"/size":32,"/vaddr":6442476480,"@id":"ZwGdiEngDeleteClip"}
+{"/rva":26272,"/size":32,"/vaddr":6442477216,"@id":"ZwGdiExtFloodFill"}
+{"/rva":27808,"/size":32,"/vaddr":6442478752,"@id":"ZwGdiGetOPMInformation"}
+{"/rva":29952,"/size":32,"/vaddr":6442480896,"@id":"ZwGdiSetFontXform"}

@@ -1,0 +1,7 @@
+{"@id":"NtGdiAddRemoteFontToDC","symbol_ids":["NtGdiAddRemoteFontToDC","ZwGdiAddRemoteFontToDC"]}
+{"@id":"NtGdiCreatePaletteInternal","symbol_ids":["NtGdiCreatePaletteInternal","ZwGdiCreatePaletteInternal"]}
+{"@id":"NtGdiDdDDIAcquireKeyedMutex","symbol_ids":["NtGdiDdDDIAcquireKeyedMutex","ZwGdiDdDDIAcquireKeyedMutex"]}
+{"@id":"NtGdiGetDeviceWidth","symbol_ids":["NtGdiGetDeviceWidth","ZwGdiGetDeviceWidth"]}
+{"@id":"NtUserSetGestureConfig","symbol_ids":["NtUserSetGestureConfig","ZwUserSetGestureConfig"]}
+{"@id":"NtUserSetWindowArrangement","symbol_ids":["NtUserSetWindowArrangement"]}
+{"@id":"NtUserWindowFromPoint","symbol_ids":["NtUserWindowFromPoint","ZwUserWindowFromPoint"]}

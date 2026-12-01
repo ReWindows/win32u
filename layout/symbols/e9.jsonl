@@ -1,0 +1,10 @@
+{"/rva":17984,"/size":0,"/vaddr":6442468928,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":19296,"/size":0,"/vaddr":6442470240,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":29664,"/size":0,"/vaddr":6442480608,"@id":"NtGdiScaleViewportExtEx"}
+{"/rva":30560,"/size":0,"/vaddr":6442481504,"@id":"NtGdiUnloadPrinterDriver"}
+{"/rva":34176,"/size":0,"/vaddr":6442485120,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":51232,"/size":0,"/vaddr":6442502176,"@id":"NtUserWaitForInputIdle"}
+{"/rva":9664,"/size":32,"/vaddr":6442460608,"@id":"ZwGdiCreateDIBSection"}
+{"/rva":18112,"/size":32,"/vaddr":6442469056,"@id":"ZwGdiCreateEllipticRgn"}
+{"/rva":24960,"/size":32,"/vaddr":6442475904,"@id":"ZwGdiDrawEscape"}
+{"/rva":34624,"/size":32,"/vaddr":6442485568,"@id":"ZwUserAllowForegroundActivation"}

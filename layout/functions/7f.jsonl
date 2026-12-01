@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":32,"@id":"NtGdiGetDhpdev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30784,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":32,"@id":"NtModerncoreBeginLayoutUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5888,"/size":32,"@id":"NtUserCallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40480,"/size":32,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45984,"/size":32,"@id":"NtUserRemoteNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":32,"@id":"NtUserRemoveQueueCompletion"}

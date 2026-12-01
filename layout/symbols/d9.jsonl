@@ -1,0 +1,8 @@
+{"/rva":15232,"/size":0,"/vaddr":6442466176,"@id":"NtDCompositionSuspendAnimations"}
+{"/rva":16832,"/size":0,"/vaddr":6442467776,"@id":"NtFlipObjectOpen"}
+{"/rva":21856,"/size":0,"/vaddr":6442472800,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":6368,"/size":0,"/vaddr":6442457312,"@id":"NtUserSetScrollInfo"}
+{"/rva":33504,"/size":32,"/vaddr":6442484448,"@id":"ZwRIMObserveNextInput"}
+{"/rva":34784,"/size":32,"/vaddr":6442485728,"@id":"ZwUserAutoRotateScreen"}
+{"/rva":36416,"/size":32,"/vaddr":6442487360,"@id":"ZwUserDestroyCaret"}
+{"/rva":44832,"/size":32,"/vaddr":6442495776,"@id":"ZwUserRealizePalette"}

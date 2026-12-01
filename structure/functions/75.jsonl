@@ -1,0 +1,4 @@
+{"@id":"NtGdiCreateClientObj","symbol_ids":["NtGdiCreateClientObj","ZwGdiCreateClientObj"]}
+{"@id":"NtGdiEngStretchBltROP","symbol_ids":["NtGdiEngStretchBltROP","ZwGdiEngStretchBltROP"]}
+{"@id":"NtMITConfigureVirtualTouchpad","symbol_ids":["NtMITConfigureVirtualTouchpad","ZwMITConfigureVirtualTouchpad"]}
+{"@id":"NtUserGetKeyNameText","symbol_ids":["NtUserGetKeyNameText","ZwUserGetKeyNameText"]}

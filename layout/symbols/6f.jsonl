@@ -1,0 +1,14 @@
+{"/rva":14464,"/size":0,"/vaddr":6442465408,"@id":"NtDCompositionGetConnectionBatch"}
+{"/rva":21440,"/size":0,"/vaddr":6442472384,"@id":"NtGdiDdDDIMakeResident"}
+{"/rva":24992,"/size":0,"/vaddr":6442475936,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/rva":27168,"/size":0,"/vaddr":6442478112,"@id":"NtGdiGetDeviceCapsAll"}
+{"/rva":29088,"/size":0,"/vaddr":6442480032,"@id":"NtGdiPlgBlt"}
+{"/rva":36032,"/size":0,"/vaddr":6442486976,"@id":"NtUserCreateSystemThreads"}
+{"/rva":43872,"/size":0,"/vaddr":6442494816,"@id":"NtUserMessageBeep"}
+{"/rva":17920,"/size":32,"/vaddr":6442468864,"@id":"ZwGdiColorCorrectPalette"}
+{"/rva":26720,"/size":32,"/vaddr":6442477664,"@id":"ZwGdiGetBitmapDpiScaleValue"}
+{"/rva":35040,"/size":32,"/vaddr":6442485984,"@id":"ZwUserCalculatePopupWindowPosition"}
+{"/rva":36128,"/size":32,"/vaddr":6442487072,"@id":"ZwUserCtxDisplayIOCtl"}
+{"/rva":38752,"/size":32,"/vaddr":6442489696,"@id":"ZwUserGetDManipHookInitFunction"}
+{"/rva":44576,"/size":32,"/vaddr":6442495520,"@id":"ZwUserPromotePointer"}
+{"/rva":5344,"/size":32,"/vaddr":6442456288,"@id":"ZwUserTranslateMessage"}

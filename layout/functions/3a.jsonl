@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16992,"/size":32,"@id":"NtFlipObjectQueryNextMessageToProducer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12416,"/size":32,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":32,"@id":"NtMITProcessDelegateCapturedPointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":32,"@id":"NtUserDragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5248,"/size":32,"@id":"NtUserGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":32,"@id":"NtUserGetDesktopVisualTransform"}

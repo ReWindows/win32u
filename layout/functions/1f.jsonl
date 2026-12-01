@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17760,"/size":32,"@id":"NtGdiCancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":32,"@id":"NtGdiOffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36640,"/size":32,"@id":"NtUserDisableProcessWindowsGhosting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":32,"@id":"NtUserGetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":32,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41984,"/size":32,"@id":"NtUserHiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":32,"@id":"NtUserRegisterHotKey"}

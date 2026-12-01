@@ -1,0 +1,12 @@
+{"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"NtDCompositionSetDebugCounter"}
+{"/rva":18976,"/size":0,"/vaddr":6442469920,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":4304,"/size":0,"/vaddr":6442455248,"@id":"NtUserCallHwndParamLock"}
+{"/rva":16928,"/size":32,"/vaddr":6442467872,"@id":"ZwFlipObjectQueryEndpointConnected"}
+{"/rva":17696,"/size":32,"/vaddr":6442468640,"@id":"ZwGdiCLIPOBJ_cEnumStart"}
+{"/rva":8960,"/size":32,"/vaddr":6442459904,"@id":"ZwGdiCreateRectRgn"}
+{"/rva":22784,"/size":32,"/vaddr":6442473728,"@id":"ZwGdiDdDDIQueryProtectedSessionStatus"}
+{"/rva":23648,"/size":32,"/vaddr":6442474592,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":27936,"/size":32,"/vaddr":6442478880,"@id":"ZwGdiGetPerBandInfo"}
+{"/rva":32512,"/size":32,"/vaddr":6442483456,"@id":"ZwModerncoreIsResizeLayoutSynchronizationEnabled"}
+{"/rva":32736,"/size":32,"/vaddr":6442483680,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
+{"/rva":51576,"/size":0,"/vaddr":6442502520,"@id":"gDispatchTableValues"}

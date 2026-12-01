@@ -1,0 +1,11 @@
+{"/rva":124320,"/size":0,"/vaddr":6442575264,"@id":"HotPatchSpareGlobals"}
+{"/rva":34240,"/size":0,"/vaddr":6442485184,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/rva":7200,"/size":0,"/vaddr":6442458144,"@id":"NtUserEnumDisplayMonitors"}
+{"/rva":38144,"/size":0,"/vaddr":6442489088,"@id":"NtUserFrostCrashedWindow"}
+{"/rva":40224,"/size":0,"/vaddr":6442491168,"@id":"NtUserGetPointerDeviceProperties"}
+{"/rva":5088,"/size":0,"/vaddr":6442456032,"@id":"NtUserInvalidateRect"}
+{"/rva":43488,"/size":0,"/vaddr":6442494432,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":10880,"/size":0,"/vaddr":6442461824,"@id":"NtUserSetWindowRgn"}
+{"/rva":6496,"/size":32,"/vaddr":6442457440,"@id":"ZwGdiCombineRgn"}
+{"/rva":29504,"/size":32,"/vaddr":6442480448,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":44032,"/size":32,"/vaddr":6442494976,"@id":"ZwUserNavigateFocus"}

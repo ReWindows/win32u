@@ -1,0 +1,7 @@
+{"/rva":11520,"/size":0,"/vaddr":6442462464,"@id":"NtUserConsoleControl"}
+{"/rva":4992,"/size":0,"/vaddr":6442455936,"@id":"NtUserGetThreadState"}
+{"/rva":44896,"/size":0,"/vaddr":6442495840,"@id":"NtUserRedrawFrame"}
+{"/rva":8192,"/size":0,"/vaddr":6442459136,"@id":"NtUserScrollDC"}
+{"/rva":20736,"/size":32,"/vaddr":6442471680,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":6656,"/size":32,"/vaddr":6442457600,"@id":"ZwGdiSelectFont"}
+{"/rva":42176,"/size":32,"/vaddr":6442493120,"@id":"ZwUserInitAnsiOem"}

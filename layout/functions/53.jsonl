@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21376,"/size":32,"@id":"NtGdiDdDDILock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":32,"@id":"NtGdiGetPerBandInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":32,"@id":"NtUserFlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40512,"/size":32,"@id":"NtUserGetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41952,"/size":32,"@id":"NtUserHidePointerContactVisualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42112,"/size":32,"@id":"NtUserImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42816,"/size":32,"@id":"NtUserInternalToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":32,"@id":"NtUserSendInteractiveControlHapticsReport"}

@@ -1,0 +1,7 @@
+{"@id":"NtGdiCreateBitmapFromDxSurface","symbol_ids":["NtGdiCreateBitmapFromDxSurface","ZwGdiCreateBitmapFromDxSurface"]}
+{"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection","ZwGdiCreateDIBSection"]}
+{"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor","ZwGdiGetNearestColor"]}
+{"@id":"NtUserAllowForegroundActivation","symbol_ids":["NtUserAllowForegroundActivation","ZwUserAllowForegroundActivation"]}
+{"@id":"NtUserCreateDCompositionHwndTarget","symbol_ids":["NtUserCreateDCompositionHwndTarget","ZwUserCreateDCompositionHwndTarget"]}
+{"@id":"NtUserGetProcessDefaultLayout","symbol_ids":["NtUserGetProcessDefaultLayout","ZwUserGetProcessDefaultLayout"]}
+{"@id":"NtUserWaitAvailableMessageEx","symbol_ids":["NtUserWaitAvailableMessageEx","ZwUserWaitAvailableMessageEx"]}

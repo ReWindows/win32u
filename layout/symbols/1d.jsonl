@@ -1,0 +1,13 @@
+{"/rva":7936,"/size":0,"/vaddr":6442458880,"@id":"NtGdiDrawStream"}
+{"/rva":28480,"/size":0,"/vaddr":6442479424,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":31520,"/size":0,"/vaddr":6442482464,"@id":"NtMITPostWindowEventMessage"}
+{"/rva":35552,"/size":0,"/vaddr":6442486496,"@id":"NtUserClearWindowState"}
+{"/rva":37408,"/size":0,"/vaddr":6442488352,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/rva":40672,"/size":0,"/vaddr":6442491616,"@id":"NtUserGetQueueStatus"}
+{"/rva":21376,"/size":32,"/vaddr":6442472320,"@id":"ZwGdiDdDDILock"}
+{"/rva":28032,"/size":32,"/vaddr":6442478976,"@id":"ZwGdiGetProcessSessionFonts"}
+{"/rva":32224,"/size":32,"/vaddr":6442483168,"@id":"ZwModerncoreCreateDCompositionHwndTarget"}
+{"/rva":39040,"/size":32,"/vaddr":6442489984,"@id":"ZwUserGetExtendedPointerDeviceProperty"}
+{"/rva":40224,"/size":32,"/vaddr":6442491168,"@id":"ZwUserGetPointerDeviceProperties"}
+{"/rva":41056,"/size":32,"/vaddr":6442492000,"@id":"ZwUserGetSysMenuOffset"}
+{"/rva":47232,"/size":32,"/vaddr":6442498176,"@id":"ZwUserSetCoreWindowPartner"}

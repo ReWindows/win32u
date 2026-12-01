@@ -1,0 +1,10 @@
+{"/rva":16064,"/size":0,"/vaddr":6442467008,"@id":"NtDxgkOutputDuplPresentToHwQueue"}
+{"/rva":17696,"/size":0,"/vaddr":6442468640,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":30656,"/size":0,"/vaddr":6442481600,"@id":"NtGdiUpdateTransform"}
+{"/rva":31232,"/size":0,"/vaddr":6442482176,"@id":"NtMITDisableMouseIntercept"}
+{"/rva":36192,"/size":0,"/vaddr":6442487136,"@id":"NtUserDeferWindowDpiChanges"}
+{"/rva":15072,"/size":32,"/vaddr":6442466016,"@id":"ZwDCompositionSetChannelConnectionId"}
+{"/rva":28128,"/size":32,"/vaddr":6442479072,"@id":"ZwGdiGetServerMetaFileBits"}
+{"/rva":46208,"/size":32,"/vaddr":6442497152,"@id":"ZwUserRemoteShadowSetup"}
+{"/rva":49216,"/size":32,"/vaddr":6442500160,"@id":"ZwUserSetThreadLayoutHandles"}
+{"/rva":50240,"/size":32,"/vaddr":6442501184,"@id":"ZwUserTestForInteractiveUser"}

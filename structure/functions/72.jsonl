@@ -1,0 +1,3 @@
+{"@id":"NtGdiGetSystemPaletteUse","symbol_ids":["NtGdiGetSystemPaletteUse","ZwGdiGetSystemPaletteUse"]}
+{"@id":"NtUserGetUpdateRgn","symbol_ids":["NtUserGetUpdateRgn","ZwUserGetUpdateRgn"]}
+{"@id":"NtUserSetProcessMousewheelRoutingMode","symbol_ids":["NtUserSetProcessMousewheelRoutingMode","ZwUserSetProcessMousewheelRoutingMode"]}

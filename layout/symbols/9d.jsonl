@@ -1,0 +1,14 @@
+{"/rva":14560,"/size":0,"/vaddr":6442465504,"@id":"NtDCompositionGetFrameIdFromBatchId"}
+{"/rva":21920,"/size":0,"/vaddr":6442472864,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
+{"/rva":8992,"/size":0,"/vaddr":6442459936,"@id":"NtGdiGetDIBitsInternal"}
+{"/rva":29408,"/size":0,"/vaddr":6442480352,"@id":"NtGdiRoundRect"}
+{"/rva":32288,"/size":0,"/vaddr":6442483232,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
+{"/rva":34944,"/size":0,"/vaddr":6442485888,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/rva":37056,"/size":0,"/vaddr":6442488000,"@id":"NtUserDrawAnimatedRects"}
+{"/rva":8224,"/size":0,"/vaddr":6442459168,"@id":"NtUserGetObjectInformation"}
+{"/rva":18016,"/size":32,"/vaddr":6442468960,"@id":"ZwGdiCreateBitmapFromDxSurface"}
+{"/rva":34400,"/size":32,"/vaddr":6442485344,"@id":"ZwTokenManagerThread"}
+{"/rva":41248,"/size":32,"/vaddr":6442492192,"@id":"ZwUserGetTouchValidationStatus"}
+{"/rva":43104,"/size":32,"/vaddr":6442494048,"@id":"ZwUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":10880,"/size":32,"/vaddr":6442461824,"@id":"ZwUserSetWindowRgn"}
+{"/rva":53608,"/size":0,"/vaddr":6442504552,"@id":"__imp_RtlLookupFunctionEntry"}

@@ -1,0 +1,9 @@
+{"/rva":10208,"/size":0,"/vaddr":6442461152,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/rva":22624,"/size":0,"/vaddr":6442473568,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/rva":26304,"/size":0,"/vaddr":6442477248,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":29472,"/size":0,"/vaddr":6442480416,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/rva":43552,"/size":0,"/vaddr":6442494496,"@id":"NtUserLogicalToPhysicalPoint"}
+{"/rva":48320,"/size":0,"/vaddr":6442499264,"@id":"NtUserSetMessageExtraInfo"}
+{"/rva":7264,"/size":0,"/vaddr":6442458208,"@id":"NtUserSetProp"}
+{"/rva":44896,"/size":32,"/vaddr":6442495840,"@id":"ZwUserRedrawFrame"}
+{"/rva":7072,"/size":32,"/vaddr":6442458016,"@id":"ZwUserRemoveProp"}

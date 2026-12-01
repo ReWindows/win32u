@@ -1,0 +1,7 @@
+{"/rva":21568,"/size":32,"/vaddr":6442472512,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":12960,"/size":32,"/vaddr":6442463904,"@id":"ZwUserDdeInitialize"}
+{"/rva":42400,"/size":32,"/vaddr":6442493344,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":42688,"/size":32,"/vaddr":6442493632,"@id":"ZwUserInjectPointerInput"}
+{"/rva":42848,"/size":32,"/vaddr":6442493792,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
+{"/rva":45760,"/size":32,"/vaddr":6442496704,"@id":"ZwUserReleaseCapture"}
+{"/rva":47456,"/size":32,"/vaddr":6442498400,"@id":"ZwUserSetDialogPointer"}

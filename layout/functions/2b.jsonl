@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17056,"/size":32,"@id":"NtFlipObjectRemoveContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29344,"/size":32,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31712,"/size":32,"@id":"NtMITSetInputObservationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48512,"/size":32,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":32,"@id":"NtUserTranslateMessage"}

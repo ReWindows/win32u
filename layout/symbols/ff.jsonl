@@ -1,0 +1,12 @@
+{"/rva":16640,"/size":0,"/vaddr":6442467584,"@id":"NtFlipObjectConsumerEndProcessPresent"}
+{"/rva":16928,"/size":0,"/vaddr":6442467872,"@id":"NtFlipObjectQueryEndpointConnected"}
+{"/rva":19744,"/size":0,"/vaddr":6442470688,"@id":"NtGdiDdDDIDestroyAllocation2"}
+{"/rva":8896,"/size":0,"/vaddr":6442459840,"@id":"NtUserSendInput"}
+{"/rva":7424,"/size":0,"/vaddr":6442458368,"@id":"NtUserSetFocus"}
+{"/rva":49120,"/size":0,"/vaddr":6442500064,"@id":"NtUserSetTargetForResourceBrokering"}
+{"/rva":26624,"/size":32,"/vaddr":6442477568,"@id":"ZwGdiForceUFIMapping"}
+{"/rva":29376,"/size":32,"/vaddr":6442480320,"@id":"ZwGdiResizePalette"}
+{"/rva":30912,"/size":32,"/vaddr":6442481856,"@id":"ZwInputSpaceRegionFromPoint"}
+{"/rva":41664,"/size":32,"/vaddr":6442492608,"@id":"ZwUserGetWindowProcessHandle"}
+{"/rva":43456,"/size":32,"/vaddr":6442494400,"@id":"ZwUserLockWorkStation"}
+{"/rva":43680,"/size":32,"/vaddr":6442494624,"@id":"ZwUserMagGetContextInformation"}

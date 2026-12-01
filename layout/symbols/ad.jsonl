@@ -1,0 +1,8 @@
+{"/rva":8256,"/size":0,"/vaddr":6442459200,"@id":"NtGdiCreateBitmap"}
+{"/rva":18912,"/size":0,"/vaddr":6442469856,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":25408,"/size":0,"/vaddr":6442476352,"@id":"NtGdiEngCreateClip"}
+{"/rva":13184,"/size":0,"/vaddr":6442464128,"@id":"NtUserEnumDisplaySettings"}
+{"/rva":23040,"/size":32,"/vaddr":6442473984,"@id":"ZwGdiDdDDIReclaimAllocations2"}
+{"/rva":24288,"/size":32,"/vaddr":6442475232,"@id":"ZwGdiDdDDITrimProcessCommitment"}
+{"/rva":44384,"/size":32,"/vaddr":6442495328,"@id":"ZwUserPostKeyboardInputMessage"}
+{"/rva":48896,"/size":32,"/vaddr":6442499840,"@id":"ZwUserSetShellWindowEx"}

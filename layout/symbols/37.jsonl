@@ -1,0 +1,14 @@
+{"/rva":13824,"/size":0,"/vaddr":6442464768,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
+{"/rva":22208,"/size":0,"/vaddr":6442473152,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/rva":22272,"/size":0,"/vaddr":6442473216,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
+{"/rva":38496,"/size":0,"/vaddr":6442489440,"@id":"NtUserGetClipboardViewer"}
+{"/rva":40832,"/size":0,"/vaddr":6442491776,"@id":"NtUserGetRawInputDeviceList"}
+{"/rva":41728,"/size":0,"/vaddr":6442492672,"@id":"NtUserGetWindowThreadProcessId"}
+{"/rva":45856,"/size":0,"/vaddr":6442496800,"@id":"NtUserRemoteConnect"}
+{"/rva":47040,"/size":0,"/vaddr":6442497984,"@id":"NtUserSetCancelRotationDelayHintWindow"}
+{"/rva":14432,"/size":32,"/vaddr":6442465376,"@id":"ZwDCompositionGetChannels"}
+{"/rva":23360,"/size":32,"/vaddr":6442474304,"@id":"ZwGdiDdDDISetContextSchedulingPriority"}
+{"/rva":27232,"/size":32,"/vaddr":6442478176,"@id":"ZwGdiGetDhpdev"}
+{"/rva":13120,"/size":32,"/vaddr":6442464064,"@id":"ZwGdiGetSystemPaletteUse"}
+{"/rva":5536,"/size":32,"/vaddr":6442456480,"@id":"ZwUserRedrawWindow"}
+{"/rva":50688,"/size":32,"/vaddr":6442501632,"@id":"ZwUserUpdateDefaultDesktopThumbnail"}

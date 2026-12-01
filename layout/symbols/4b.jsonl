@@ -1,0 +1,16 @@
+{"/rva":21760,"/size":0,"/vaddr":6442472704,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":10016,"/size":0,"/vaddr":6442460960,"@id":"NtGdiExtCreatePen"}
+{"/rva":26464,"/size":0,"/vaddr":6442477408,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":28672,"/size":0,"/vaddr":6442479616,"@id":"NtGdiMakeInfoDC"}
+{"/rva":12320,"/size":0,"/vaddr":6442463264,"@id":"NtUserEmptyClipboard"}
+{"/rva":47808,"/size":0,"/vaddr":6442498752,"@id":"NtUserSetForegroundWindowForApplication"}
+{"/rva":23456,"/size":32,"/vaddr":6442474400,"@id":"ZwGdiDdDDISetFSEBlock"}
+{"/rva":28320,"/size":32,"/vaddr":6442479264,"@id":"ZwGdiGetUFI"}
+{"/rva":34208,"/size":32,"/vaddr":6442485152,"@id":"ZwTokenManagerCreateCompositionTokenHandle"}
+{"/rva":8672,"/size":32,"/vaddr":6442459616,"@id":"ZwUserGetControlBrush"}
+{"/rva":39936,"/size":32,"/vaddr":6442490880,"@id":"ZwUserGetModernAppWindow"}
+{"/rva":40256,"/size":32,"/vaddr":6442491200,"@id":"ZwUserGetPointerDeviceRects"}
+{"/rva":47040,"/size":32,"/vaddr":6442497984,"@id":"ZwUserSetCancelRotationDelayHintWindow"}
+{"/rva":49504,"/size":32,"/vaddr":6442500448,"@id":"ZwUserSetWindowDisplayAffinity"}
+{"/rva":11808,"/size":32,"/vaddr":6442462752,"@id":"ZwUserSetWindowWord"}
+{"/rva":50560,"/size":32,"/vaddr":6442501504,"@id":"ZwUserUnregisterHotKey"}

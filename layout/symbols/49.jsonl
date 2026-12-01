@@ -1,0 +1,12 @@
+{"/rva":23552,"/size":0,"/vaddr":6442474496,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
+{"/rva":7456,"/size":0,"/vaddr":6442458400,"@id":"NtGdiExtGetObjectW"}
+{"/rva":6912,"/size":0,"/vaddr":6442457856,"@id":"NtGdiLineTo"}
+{"/rva":4256,"/size":48,"/vaddr":6442455200,"@id":"NtUserCallHwndSafe"}
+{"/rva":35360,"/size":0,"/vaddr":6442486304,"@id":"NtUserCheckWindowThreadDesktop"}
+{"/rva":8704,"/size":0,"/vaddr":6442459648,"@id":"NtUserGetClassName"}
+{"/rva":47616,"/size":0,"/vaddr":6442498560,"@id":"NtUserSetDoubleClickTime"}
+{"/rva":12640,"/size":0,"/vaddr":6442463584,"@id":"NtUserSetMenuDefaultItem"}
+{"/rva":16736,"/size":32,"/vaddr":6442467680,"@id":"ZwFlipObjectCreate"}
+{"/rva":18944,"/size":32,"/vaddr":6442469888,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/rva":22464,"/size":32,"/vaddr":6442473408,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay"}
+{"/rva":53680,"/size":0,"/vaddr":6442504624,"@id":"__guard_fids_table"}

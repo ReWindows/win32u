@@ -1,0 +1,13 @@
+{"/rva":17152,"/size":0,"/vaddr":6442468096,"@id":"NtGdiAbortDoc"}
+{"/rva":7520,"/size":0,"/vaddr":6442458464,"@id":"NtGdiCreateCompatibleDC"}
+{"/rva":18816,"/size":0,"/vaddr":6442469760,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":8864,"/size":0,"/vaddr":6442459808,"@id":"NtGdiStretchDIBitsInternal"}
+{"/rva":31584,"/size":0,"/vaddr":6442482528,"@id":"NtMITPrepareSendInputMessage"}
+{"/rva":32096,"/size":0,"/vaddr":6442483040,"@id":"NtMinQPeekForInput"}
+{"/rva":40160,"/size":0,"/vaddr":6442491104,"@id":"NtUserGetPointerDeviceInputSpace"}
+{"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":48416,"/size":0,"/vaddr":6442499360,"@id":"NtUserSetMonitorWorkArea"}
+{"/rva":31168,"/size":32,"/vaddr":6442482112,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
+{"/rva":38016,"/size":32,"/vaddr":6442488960,"@id":"ZwUserEvent"}
+{"/rva":41760,"/size":32,"/vaddr":6442492704,"@id":"ZwUserGetWindowTrackInfoAsync"}
+{"/rva":51008,"/size":32,"/vaddr":6442501952,"@id":"ZwUserUserHandleGrantAccess"}

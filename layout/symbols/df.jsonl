@@ -1,0 +1,11 @@
+{"/rva":18880,"/size":0,"/vaddr":6442469824,"@id":"NtGdiDdDDICheckMonitorPowerState"}
+{"/rva":27648,"/size":0,"/vaddr":6442478592,"@id":"NtGdiGetKerningPairs"}
+{"/rva":29696,"/size":0,"/vaddr":6442480640,"@id":"NtGdiScaleWindowExtEx"}
+{"/rva":36992,"/size":0,"/vaddr":6442487936,"@id":"NtUserDragObject"}
+{"/rva":10400,"/size":0,"/vaddr":6442461344,"@id":"NtUserEnableScrollBar"}
+{"/rva":41056,"/size":0,"/vaddr":6442492000,"@id":"NtUserGetSysMenuOffset"}
+{"/rva":49312,"/size":0,"/vaddr":6442500256,"@id":"NtUserSetWaitForQueueAttach"}
+{"/rva":27424,"/size":32,"/vaddr":6442478368,"@id":"ZwGdiGetFontFileData"}
+{"/rva":38432,"/size":32,"/vaddr":6442489376,"@id":"ZwUserGetClipCursor"}
+{"/rva":39552,"/size":32,"/vaddr":6442490496,"@id":"ZwUserGetInteractiveCtrlSupportedWaveforms"}
+{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserSoundSentry"}

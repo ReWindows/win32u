@@ -1,0 +1,11 @@
+{"/rva":17376,"/size":0,"/vaddr":6442468320,"@id":"NtGdiAngleArc"}
+{"/rva":5376,"/size":0,"/vaddr":6442456320,"@id":"NtUserGetProp"}
+{"/rva":43424,"/size":0,"/vaddr":6442494368,"@id":"NtUserLockWindowStation"}
+{"/rva":16256,"/size":32,"/vaddr":6442467200,"@id":"ZwDxgkSubmitPresentToHwQueue"}
+{"/rva":16608,"/size":32,"/vaddr":6442467552,"@id":"ZwFlipObjectConsumerBeginProcessPresent"}
+{"/rva":20768,"/size":32,"/vaddr":6442471712,"@id":"ZwGdiDdDDIGetMultisampleMethodList"}
+{"/rva":27264,"/size":32,"/vaddr":6442478208,"@id":"ZwGdiGetETM"}
+{"/rva":29728,"/size":32,"/vaddr":6442480672,"@id":"ZwGdiSelectBrush"}
+{"/rva":5248,"/size":32,"/vaddr":6442456192,"@id":"ZwUserGetDC"}
+{"/rva":50176,"/size":32,"/vaddr":6442501120,"@id":"ZwUserSwitchToThisWindow"}
+{"/rva":51072,"/size":32,"/vaddr":6442502016,"@id":"ZwUserValidateHandleSecure"}

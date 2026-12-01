@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15040,"/size":32,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":32,"@id":"NtGdiEngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9248,"/size":32,"@id":"NtUserNotifyProcessCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":32,"@id":"NtUserSetActivationFilter"}

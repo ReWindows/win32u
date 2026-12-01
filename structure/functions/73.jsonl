@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIOpenAdapterFromLuid","symbol_ids":["NtGdiDdDDIOpenAdapterFromLuid","ZwGdiDdDDIOpenAdapterFromLuid"]}
+{"@id":"NtGdiGetStats","symbol_ids":["NtGdiGetStats","ZwGdiGetStats"]}
+{"@id":"NtModerncoreIdleTimerThread","symbol_ids":["NtModerncoreIdleTimerThread","ZwModerncoreIdleTimerThread"]}
+{"@id":"NtUserSetSharedWindowData","symbol_ids":["NtUserSetSharedWindowData","ZwUserSetSharedWindowData"]}
+{"@id":"NtUserSetWindowDisplayAffinity","symbol_ids":["NtUserSetWindowDisplayAffinity","ZwUserSetWindowDisplayAffinity"]}

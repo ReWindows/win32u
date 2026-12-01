@@ -1,0 +1,13 @@
+{"/rva":16288,"/size":0,"/vaddr":6442467232,"@id":"NtDxgkUnpinResources"}
+{"/rva":21568,"/size":0,"/vaddr":6442472512,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtUserEnablePerMonitorMenuScaling"}
+{"/rva":44352,"/size":0,"/vaddr":6442495296,"@id":"NtUserPlayEventSound"}
+{"/rva":5856,"/size":0,"/vaddr":6442456800,"@id":"NtUserSelectPalette"}
+{"/rva":17280,"/size":32,"/vaddr":6442468224,"@id":"ZwGdiAddInitialFonts"}
+{"/rva":5184,"/size":32,"/vaddr":6442456128,"@id":"ZwGdiBitBlt"}
+{"/rva":23488,"/size":32,"/vaddr":6442474432,"@id":"ZwGdiDdDDISetGammaRamp"}
+{"/rva":29664,"/size":32,"/vaddr":6442480608,"@id":"ZwGdiScaleViewportExtEx"}
+{"/rva":37568,"/size":32,"/vaddr":6442488512,"@id":"ZwUserEnableMouseInPointerForWindow"}
+{"/rva":12768,"/size":32,"/vaddr":6442463712,"@id":"ZwUserLockWindowUpdate"}
+{"/rva":46528,"/size":32,"/vaddr":6442497472,"@id":"ZwUserReportInertia"}
+{"/rva":47776,"/size":32,"/vaddr":6442498720,"@id":"ZwUserSetForegroundWindow"}

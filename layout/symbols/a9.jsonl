@@ -1,0 +1,8 @@
+{"/rva":11712,"/size":0,"/vaddr":6442462656,"@id":"NtGdiSetMiterLimit"}
+{"/rva":33184,"/size":0,"/vaddr":6442484128,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":33632,"/size":0,"/vaddr":6442484576,"@id":"NtRIMQueryDevicePath"}
+{"/rva":36416,"/size":0,"/vaddr":6442487360,"@id":"NtUserDestroyCaret"}
+{"/rva":47776,"/size":0,"/vaddr":6442498720,"@id":"NtUserSetForegroundWindow"}
+{"/rva":11456,"/size":32,"/vaddr":6442462400,"@id":"ZwUserDestroyMenu"}
+{"/rva":46272,"/size":32,"/vaddr":6442497216,"@id":"ZwUserRemoteShadowStop"}
+{"/rva":47808,"/size":32,"/vaddr":6442498752,"@id":"ZwUserSetForegroundWindowForApplication"}

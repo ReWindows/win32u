@@ -1,0 +1,6 @@
+{"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain","symbol_ids":["NtGdiDdDDIRemoveSurfaceFromSwapChain","ZwGdiDdDDIRemoveSurfaceFromSwapChain"]}
+{"@id":"NtGdiDdDDISignalSynchronizationObject","symbol_ids":["NtGdiDdDDISignalSynchronizationObject","ZwGdiDdDDISignalSynchronizationObject"]}
+{"@id":"NtUserEnableResizeLayoutSynchronization","symbol_ids":["NtUserEnableResizeLayoutSynchronization","ZwUserEnableResizeLayoutSynchronization"]}
+{"@id":"NtUserGetTouchValidationStatus","symbol_ids":["NtUserGetTouchValidationStatus","ZwUserGetTouchValidationStatus"]}
+{"@id":"NtUserInitTask","symbol_ids":["NtUserInitTask","ZwUserInitTask"]}
+{"@id":"NtUserLW_LoadFonts","symbol_ids":["NtUserLW_LoadFonts","ZwUserLW_LoadFonts"]}

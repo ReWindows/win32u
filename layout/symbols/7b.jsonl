@@ -1,0 +1,8 @@
+{"/rva":14592,"/size":0,"/vaddr":6442465536,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/rva":15648,"/size":0,"/vaddr":6442466592,"@id":"NtDuplicateCompositionInputSink"}
+{"/rva":24704,"/size":0,"/vaddr":6442475648,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":6272,"/size":0,"/vaddr":6442457216,"@id":"NtUserNotifyWinEvent"}
+{"/rva":23808,"/size":32,"/vaddr":6442474752,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":8384,"/size":32,"/vaddr":6442459328,"@id":"ZwGdiGetNearestColor"}
+{"/rva":12000,"/size":32,"/vaddr":6442462944,"@id":"ZwUserPaintMenuBar"}
+{"/rva":51232,"/size":32,"/vaddr":6442502176,"@id":"ZwUserWaitForInputIdle"}

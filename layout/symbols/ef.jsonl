@@ -1,0 +1,14 @@
+{"/rva":14240,"/size":0,"/vaddr":6442465184,"@id":"NtDCompositionDestroyChannel"}
+{"/rva":6208,"/size":0,"/vaddr":6442457152,"@id":"NtGdiGetRandomRgn"}
+{"/rva":43456,"/size":0,"/vaddr":6442494400,"@id":"NtUserLockWorkStation"}
+{"/rva":46080,"/size":0,"/vaddr":6442497024,"@id":"NtUserRemoteReconnect"}
+{"/rva":47296,"/size":0,"/vaddr":6442498240,"@id":"NtUserSetCursorIconDataEx"}
+{"/rva":9600,"/size":0,"/vaddr":6442460544,"@id":"NtUserThunkedMenuItemInfo"}
+{"/rva":13984,"/size":32,"/vaddr":6442464928,"@id":"ZwDCompositionConfirmFrame"}
+{"/rva":10432,"/size":32,"/vaddr":6442461376,"@id":"ZwGdiCreateSolidBrush"}
+{"/rva":20704,"/size":32,"/vaddr":6442471648,"@id":"ZwGdiDdDDIGetMemoryBudgetTarget"}
+{"/rva":21728,"/size":32,"/vaddr":6442472672,"@id":"ZwGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":30016,"/size":32,"/vaddr":6442480960,"@id":"ZwGdiSetLinkedUFIs"}
+{"/rva":36032,"/size":32,"/vaddr":6442486976,"@id":"ZwUserCreateSystemThreads"}
+{"/rva":37760,"/size":32,"/vaddr":6442488704,"@id":"ZwUserEnableSoftwareCursorForScreenCapture"}
+{"/rva":53664,"/size":0,"/vaddr":6442504608,"@id":"__guard_xfg_dispatch_icall_fptr"}

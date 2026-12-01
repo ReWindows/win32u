@@ -1,0 +1,5 @@
+{"/rva":6336,"/size":0,"/vaddr":6442457280,"@id":"NtUserIsClipboardFormatAvailable"}
+{"/rva":30144,"/size":32,"/vaddr":6442481088,"@id":"ZwGdiSetPixelFormat"}
+{"/rva":11744,"/size":32,"/vaddr":6442462688,"@id":"ZwGdiSetVirtualResolution"}
+{"/rva":43936,"/size":32,"/vaddr":6442494880,"@id":"ZwUserMinMaximize"}
+{"/rva":53632,"/size":0,"/vaddr":6442504576,"@id":"ntdll_NULL_THUNK_DATA"}

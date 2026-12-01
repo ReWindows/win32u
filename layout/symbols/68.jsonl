@@ -1,0 +1,15 @@
+{"/rva":15520,"/size":0,"/vaddr":6442466464,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/rva":24000,"/size":0,"/vaddr":6442474944,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":25760,"/size":0,"/vaddr":6442476704,"@id":"NtGdiEngLineTo"}
+{"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"NtUpdateInputSinkTransforms"}
+{"/rva":40928,"/size":0,"/vaddr":6442491872,"@id":"NtUserGetRequiredCursorSizes"}
+{"/rva":42560,"/size":0,"/vaddr":6442493504,"@id":"NtUserInjectGenericHidInput"}
+{"/rva":10816,"/size":0,"/vaddr":6442461760,"@id":"NtUserInvalidateRgn"}
+{"/rva":47392,"/size":0,"/vaddr":6442498336,"@id":"NtUserSetDesktopVisualInputSink"}
+{"/rva":51424,"/size":0,"/vaddr":6442502368,"@id":"NtUserZapActiveAndFocus"}
+{"/rva":17856,"/size":32,"/vaddr":6442468800,"@id":"ZwGdiClearBitmapAttributes"}
+{"/rva":32320,"/size":32,"/vaddr":6442483264,"@id":"ZwModerncoreDestroyGDIHwndTarget"}
+{"/rva":34240,"/size":32,"/vaddr":6442485184,"@id":"ZwTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/rva":6592,"/size":32,"/vaddr":6442457536,"@id":"ZwUserRegisterWindowMessage"}
+{"/rva":46848,"/size":32,"/vaddr":6442497792,"@id":"ZwUserSetAdditionalForegroundBoostProcesses"}
+{"/rva":48608,"/size":32,"/vaddr":6442499552,"@id":"ZwUserSetProcessDpiAwarenessContext"}

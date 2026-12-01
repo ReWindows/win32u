@@ -1,0 +1,8 @@
+{"@id":"NtGdiAddFontMemResourceEx","symbol_ids":["NtGdiAddFontMemResourceEx","ZwGdiAddFontMemResourceEx"]}
+{"@id":"NtGdiDdDDICreateOverlay","symbol_ids":["NtGdiDdDDICreateOverlay","ZwGdiDdDDICreateOverlay"]}
+{"@id":"NtGdiSetFontXform","symbol_ids":["NtGdiSetFontXform","ZwGdiSetFontXform"]}
+{"@id":"NtModerncoreIsResizeLayoutSynchronizationEnabled","symbol_ids":["NtModerncoreIsResizeLayoutSynchronizationEnabled","ZwModerncoreIsResizeLayoutSynchronizationEnabled"]}
+{"@id":"NtQueryCompositionInputIsImplicit","symbol_ids":["NtQueryCompositionInputIsImplicit","ZwQueryCompositionInputIsImplicit"]}
+{"@id":"NtUserGetUpdateRect","symbol_ids":["NtUserGetUpdateRect","ZwUserGetUpdateRect"]}
+{"@id":"NtUserGetUpdatedClipboardFormats","symbol_ids":["NtUserGetUpdatedClipboardFormats","ZwUserGetUpdatedClipboardFormats"]}
+{"@id":"NtUserSetWindowLong","symbol_ids":["NtUserSetWindowLong","ZwUserSetWindowLong"]}

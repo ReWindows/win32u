@@ -1,0 +1,11 @@
+{"/rva":21696,"/size":0,"/vaddr":6442472640,"@id":"NtGdiDdDDIOfferAllocations"}
+{"/rva":34688,"/size":0,"/vaddr":6442485632,"@id":"NtUserArrangeIconicWindows"}
+{"/rva":35872,"/size":0,"/vaddr":6442486816,"@id":"NtUserCreateEmptyCursorObject"}
+{"/rva":38336,"/size":0,"/vaddr":6442489280,"@id":"NtUserGetCIMSSM"}
+{"/rva":9376,"/size":0,"/vaddr":6442460320,"@id":"NtUserSetThreadDesktop"}
+{"/rva":17792,"/size":32,"/vaddr":6442468736,"@id":"ZwGdiChangeGhostFont"}
+{"/rva":7520,"/size":32,"/vaddr":6442458464,"@id":"ZwGdiCreateCompatibleDC"}
+{"/rva":19296,"/size":32,"/vaddr":6442470240,"@id":"ZwGdiDdDDICreateDCFromMemory"}
+{"/rva":25152,"/size":32,"/vaddr":6442476096,"@id":"ZwGdiEndPage"}
+{"/rva":29408,"/size":32,"/vaddr":6442480352,"@id":"ZwGdiRoundRect"}
+{"/rva":5152,"/size":32,"/vaddr":6442456096,"@id":"ZwUserMessageCall"}
