@@ -1,0 +1,9 @@
+{"/rva":12976,"/size":0,"/vaddr":6442463920,"@id":"NtBindCompositionSurface"}
+{"/rva":8208,"/size":0,"/vaddr":6442459152,"@id":"NtGdiGetTextFaceW"}
+{"/rva":5808,"/size":0,"/vaddr":6442456752,"@id":"NtUserCreateCaret"}
+{"/rva":16432,"/size":32,"/vaddr":6442467376,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
+{"/rva":20720,"/size":32,"/vaddr":6442471664,"@id":"ZwGdiDdDDISetQueuedLimit"}
+{"/rva":12304,"/size":32,"/vaddr":6442463248,"@id":"ZwGdiEndPath"}
+{"/rva":9968,"/size":32,"/vaddr":6442460912,"@id":"ZwUserDeleteMenu"}
+{"/rva":5648,"/size":32,"/vaddr":6442456592,"@id":"ZwUserNotifyWinEvent"}
+{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"__guard_ss_verify_failure_rdx"}

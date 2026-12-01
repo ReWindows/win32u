@@ -1,0 +1,3 @@
+{"@id":"NtRIMAddInputObserver","symbol_ids":["NtRIMAddInputObserver","ZwRIMAddInputObserver"]}
+{"@id":"NtUserGhostWindowFromHungWindow","symbol_ids":["NtUserGhostWindowFromHungWindow","ZwUserGhostWindowFromHungWindow"]}
+{"@id":"NtUserSetThreadState","symbol_ids":["NtUserSetThreadState","ZwUserSetThreadState"]}

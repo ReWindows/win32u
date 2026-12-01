@@ -1,0 +1,12 @@
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/rva":9520,"/size":0,"/vaddr":6442460464,"@id":"NtUserBuildNameList"}
+{"/rva":4880,"/size":0,"/vaddr":6442455824,"@id":"NtUserCallMsgFilter"}
+{"/rva":6768,"/size":0,"/vaddr":6442457712,"@id":"NtUserExcludeUpdateRgn"}
+{"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtUserGetAtomName"}
+{"/rva":5200,"/size":0,"/vaddr":6442456144,"@id":"NtUserHideCaret"}
+{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"NtUserSetAppImeLevel"}
+{"/rva":39536,"/size":0,"/vaddr":6442490480,"@id":"NtUserTrackPopupMenuEx"}
+{"/rva":15792,"/size":32,"/vaddr":6442466736,"@id":"ZwGdiCreateOPMProtectedOutput"}
+{"/rva":23664,"/size":32,"/vaddr":6442474608,"@id":"ZwGdiFrameRgn"}
+{"/rva":36016,"/size":32,"/vaddr":6442486960,"@id":"ZwUserMagSetContextInformation"}
+{"/rva":39600,"/size":32,"/vaddr":6442490544,"@id":"ZwUserTransformRect"}

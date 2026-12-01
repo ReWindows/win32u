@@ -1,0 +1,7 @@
+{"@id":"NtDCompositionAddCrossDeviceVisualChild","symbol_ids":["NtDCompositionAddCrossDeviceVisualChild","ZwDCompositionAddCrossDeviceVisualChild"]}
+{"@id":"NtGdiDdDDIOpenSynchronizationObject","symbol_ids":["NtGdiDdDDIOpenSynchronizationObject","ZwGdiDdDDIOpenSynchronizationObject"]}
+{"@id":"NtGdiDdDDIOutputDuplGetMetaData","symbol_ids":["NtGdiDdDDIOutputDuplGetMetaData","ZwGdiDdDDIOutputDuplGetMetaData"]}
+{"@id":"NtGdiGetDeviceGammaRamp","symbol_ids":["NtGdiGetDeviceGammaRamp","ZwGdiGetDeviceGammaRamp"]}
+{"@id":"NtUserGetClipboardViewer","symbol_ids":["NtUserGetClipboardViewer","ZwUserGetClipboardViewer"]}
+{"@id":"NtUserGetRawInputDeviceList","symbol_ids":["NtUserGetRawInputDeviceList","ZwUserGetRawInputDeviceList"]}
+{"@id":"NtUserRemoteConnect","symbol_ids":["NtUserRemoteConnect","ZwUserRemoteConnect"]}

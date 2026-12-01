@@ -1,0 +1,6 @@
+{"/rva":23056,"/size":0,"/vaddr":6442474000,"@id":"NtGdiEngStrokePath"}
+{"/rva":23504,"/size":0,"/vaddr":6442474448,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":31536,"/size":0,"/vaddr":6442482480,"@id":"NtUserDrawCaptionTemp"}
+{"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwGdiAlphaBlend"}
+{"/rva":28944,"/size":32,"/vaddr":6442479888,"@id":"ZwRIMAddInputObserver"}
+{"/rva":11248,"/size":32,"/vaddr":6442462192,"@id":"ZwUserGetClipboardFormatName"}

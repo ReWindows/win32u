@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17840,"/size":32,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28592,"/size":32,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":32,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":32,"@id":"NtUserDwmKernelStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":32,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}

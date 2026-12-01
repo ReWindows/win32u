@@ -1,0 +1,12 @@
+{"/rva":13104,"/size":0,"/vaddr":6442464048,"@id":"NtCreateCompositionSurfaceHandle"}
+{"/rva":18896,"/size":0,"/vaddr":6442469840,"@id":"NtGdiDdDDINetDispStopSessions"}
+{"/rva":4496,"/size":0,"/vaddr":6442455440,"@id":"NtGdiGetCharSet"}
+{"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"NtSetCompositionSurfaceAnalogExclusive"}
+{"/rva":9968,"/size":0,"/vaddr":6442460912,"@id":"NtUserDeleteMenu"}
+{"/rva":33104,"/size":0,"/vaddr":6442484048,"@id":"NtUserGetInternalWindowPos"}
+{"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"NtUserHardErrorControl"}
+{"/rva":6320,"/size":0,"/vaddr":6442457264,"@id":"NtUserSystemParametersInfo"}
+{"/rva":39664,"/size":0,"/vaddr":6442490608,"@id":"NtUserUnloadKeyboardLayout"}
+{"/rva":30000,"/size":32,"/vaddr":6442480944,"@id":"ZwUserAcquireIAMKey"}
+{"/rva":33776,"/size":32,"/vaddr":6442484720,"@id":"ZwUserGetProcessDpiAwarenessContext"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserRemoteRedrawRectangle"}

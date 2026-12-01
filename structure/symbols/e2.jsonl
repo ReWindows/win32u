@@ -1,0 +1,1 @@
+{"@id":"NtGdiRemoveFontMemResourceEx","confidence":"certain","coverage":"auto","exported":true,"id":"NtGdiRemoveFontMemResourceEx","is_code":true,"kind":"c-func","library":false,"mangled":"NtGdiRemoveFontMemResourceEx","ordinal":502,"provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

@@ -1,0 +1,5 @@
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":19888,"/size":0,"/vaddr":6442470832,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiResizePalette"}
+{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":19568,"/size":32,"/vaddr":6442470512,"@id":"ZwGdiDdDDIPollDisplayChildren"}

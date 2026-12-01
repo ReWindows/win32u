@@ -1,0 +1,6 @@
+{"/rva":6960,"/size":0,"/vaddr":6442457904,"@id":"NtGdiCreatePen"}
+{"/rva":18736,"/size":0,"/vaddr":6442469680,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/rva":18960,"/size":0,"/vaddr":6442469904,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":5840,"/size":0,"/vaddr":6442456784,"@id":"NtGdiRectVisible"}
+{"/rva":5520,"/size":32,"/vaddr":6442456464,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
+{"/rva":34256,"/size":32,"/vaddr":6442485200,"@id":"ZwUserGetWindowBand"}

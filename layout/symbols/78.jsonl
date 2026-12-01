@@ -1,0 +1,4 @@
+{"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"NtGdiCreateMetafileDC"}
+{"/rva":22704,"/size":0,"/vaddr":6442473648,"@id":"NtGdiEngEraseSurface"}
+{"/rva":30960,"/size":0,"/vaddr":6442481904,"@id":"NtUserCtxDisplayIOCtl"}
+{"/rva":31312,"/size":32,"/vaddr":6442482256,"@id":"ZwUserDisplayConfigSetDeviceInfo"}

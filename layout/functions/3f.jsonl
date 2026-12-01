@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17936,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":32,"@id":"NtUserGetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}

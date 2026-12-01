@@ -1,0 +1,11 @@
+{"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/rva":18128,"/size":0,"/vaddr":6442469072,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
+{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/rva":7920,"/size":0,"/vaddr":6442458864,"@id":"NtUserCreateWindowEx"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetOwnerTransformedMonitorRect"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"NtUserInjectTouchInput"}
+{"/rva":35888,"/size":0,"/vaddr":6442486832,"@id":"NtUserMNDragLeave"}
+{"/rva":39600,"/size":0,"/vaddr":6442490544,"@id":"NtUserTransformRect"}
+{"/rva":28688,"/size":32,"/vaddr":6442479632,"@id":"ZwQueryCompositionInputQueueAndTransform"}
+{"/rva":12464,"/size":32,"/vaddr":6442463408,"@id":"ZwUserCountClipboardFormats"}
+{"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwUserGetAutoRotationState"}

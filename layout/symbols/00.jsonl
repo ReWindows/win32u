@@ -1,0 +1,9 @@
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"NtGdiPtInRegion"}
+{"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtUserGetKeyboardLayoutName"}
+{"/rva":34928,"/size":0,"/vaddr":6442485872,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/rva":26704,"/size":32,"/vaddr":6442477648,"@id":"ZwGdiScaleRgn"}
+{"/rva":27248,"/size":32,"/vaddr":6442478192,"@id":"ZwGdiSetPUMPDOBJ"}
+{"/rva":32272,"/size":32,"/vaddr":6442483216,"@id":"ZwUserGetCIMSSM"}
+{"/rva":33712,"/size":32,"/vaddr":6442484656,"@id":"ZwUserGetPrecisionTouchPadConfiguration"}
+{"/rva":41232,"/size":0,"/vaddr":6442492176,"@id":"__guard_ss_verify_sp_fptr"}

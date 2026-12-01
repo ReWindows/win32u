@@ -1,0 +1,7 @@
+{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"NtGdiDdDDIQueryFSEBlock"}
+{"/rva":24176,"/size":32,"/vaddr":6442475120,"@id":"ZwGdiGetDeviceCaps"}
+{"/rva":24464,"/size":32,"/vaddr":6442475408,"@id":"ZwGdiGetEudcTimeStampEx"}
+{"/rva":25104,"/size":32,"/vaddr":6442476048,"@id":"ZwGdiGetPhysicalMonitors"}
+{"/rva":31504,"/size":32,"/vaddr":6442482448,"@id":"ZwUserDrawCaption"}
+{"/rva":12624,"/size":32,"/vaddr":6442463568,"@id":"ZwUserEnumDisplaySettings"}
+{"/rva":7088,"/size":32,"/vaddr":6442458032,"@id":"ZwUserMapVirtualKeyEx"}

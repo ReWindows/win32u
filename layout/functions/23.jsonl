@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":32,"@id":"NtDCompositionCreateSharedVisualHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":32,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtUserGetTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":32,"@id":"NtUserSetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40464,"/size":80,"@id":"__guard_ss_verify_failure_default"}

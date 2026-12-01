@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18256,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":32,"@id":"NtMITBindInputTypeToMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtMITWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":32,"@id":"NtUserBuildHimcList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

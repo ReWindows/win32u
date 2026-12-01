@@ -1,0 +1,9 @@
+{"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"NtGdiAnyLinkedFonts"}
+{"/rva":19088,"/size":0,"/vaddr":6442470032,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
+{"/rva":5008,"/size":0,"/vaddr":6442455952,"@id":"NtUserEndPaint"}
+{"/rva":27056,"/size":32,"/vaddr":6442478000,"@id":"ZwGdiSetDeviceGammaRamp"}
+{"/rva":8688,"/size":32,"/vaddr":6442459632,"@id":"ZwUserGetTitleBarInfo"}
+{"/rva":36176,"/size":32,"/vaddr":6442487120,"@id":"ZwUserNotifyIMEStatus"}
+{"/rva":4720,"/size":32,"/vaddr":6442455664,"@id":"ZwUserQueryWindow"}
+{"/rva":10480,"/size":32,"/vaddr":6442461424,"@id":"ZwUserSetClipboardData"}
+{"/rva":5392,"/size":32,"/vaddr":6442456336,"@id":"ZwUserShowCaret"}

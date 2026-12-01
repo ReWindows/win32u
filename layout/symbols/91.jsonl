@@ -1,0 +1,6 @@
+{"/rva":27312,"/size":0,"/vaddr":6442478256,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
+{"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":15824,"/size":32,"/vaddr":6442466768,"@id":"ZwGdiCreateOPMProtectedOutputs"}
+{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDestroyOPMProtectedOutput"}
+{"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiGetBitmapDimension"}
+{"/rva":34064,"/size":32,"/vaddr":6442485008,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}

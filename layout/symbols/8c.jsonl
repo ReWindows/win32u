@@ -1,0 +1,7 @@
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/rva":31696,"/size":0,"/vaddr":6442482640,"@id":"NtUserDwmKernelStartup"}
+{"/rva":35600,"/size":0,"/vaddr":6442486544,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":5104,"/size":32,"/vaddr":6442456048,"@id":"ZwUserBuildHwndList"}
+{"/rva":5744,"/size":32,"/vaddr":6442456688,"@id":"ZwUserSetScrollInfo"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":8368,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":32,"@id":"NtMITSynthesizeMouseWheel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtUserGetObjectInformation"}

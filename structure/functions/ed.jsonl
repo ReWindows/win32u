@@ -1,0 +1,6 @@
+{"@id":"NtGdiGradientFill","symbol_ids":["NtGdiGradientFill","ZwGdiGradientFill"]}
+{"@id":"NtMITUpdateInputGlobals","symbol_ids":["NtMITUpdateInputGlobals","ZwMITUpdateInputGlobals"]}
+{"@id":"NtRIMDeviceIoControl","symbol_ids":["NtRIMDeviceIoControl","ZwRIMDeviceIoControl"]}
+{"@id":"NtUserEnumDisplayDevices","symbol_ids":["NtUserEnumDisplayDevices","ZwUserEnumDisplayDevices"]}
+{"@id":"NtUserGetControlColor","symbol_ids":["NtUserGetControlColor","ZwUserGetControlColor"]}
+{"@id":"NtUserSetWindowLongPtr","symbol_ids":["NtUserSetWindowLongPtr","ZwUserSetWindowLongPtr"]}

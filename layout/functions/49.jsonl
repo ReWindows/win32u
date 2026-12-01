@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":32,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":32,"@id":"NtGdiExtGetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6288,"/size":32,"@id":"NtGdiLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":32,"@id":"NtUserGetClassName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12048,"/size":32,"@id":"NtUserSetMenuDefaultItem"}

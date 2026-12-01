@@ -1,0 +1,8 @@
+{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtGdiDdDDIDestroyContext"}
+{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
+{"/rva":33328,"/size":0,"/vaddr":6442484272,"@id":"NtUserGetMouseMovePointsEx"}
+{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"NtUserMapVirtualKeyEx"}
+{"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"NtUserUnhookWindowsHookEx"}
+{"/rva":15728,"/size":32,"/vaddr":6442466672,"@id":"ZwGdiCreateHatchBrushInternal"}
+{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwUserEnableMouseInputForCursorSuppression"}
+{"/rva":37936,"/size":32,"/vaddr":6442488880,"@id":"ZwUserSetDialogControlDpiChangeBehavior"}

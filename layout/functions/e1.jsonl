@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":32,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":32,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":32,"@id":"NtUserSetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10800,"/size":32,"@id":"NtUserTrackMouseEvent"}

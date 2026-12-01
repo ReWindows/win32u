@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":32,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":32,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":32,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtUserEmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40544,"/size":16,"@id":"__guard_ss_verify_sp"}

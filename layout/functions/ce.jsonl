@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":8848,"/size":32,"@id":"NtGdiGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":32,"@id":"NtMITActivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":32,"@id":"NtUserEndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":32,"@id":"NtUserSetCursor"}

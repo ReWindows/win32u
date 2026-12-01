@@ -1,0 +1,5 @@
+{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtUserGetMessage"}
+{"/rva":22672,"/size":32,"/vaddr":6442473616,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":35920,"/size":32,"/vaddr":6442486864,"@id":"ZwUserMNDragOver"}
+{"/rva":12848,"/size":32,"/vaddr":6442463792,"@id":"ZwUserShowWindowAsync"}

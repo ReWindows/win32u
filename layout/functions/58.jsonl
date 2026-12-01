@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":32,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23600,"/size":32,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":32,"@id":"NtUserGetGuiResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":32,"@id":"NtUserGetPointerInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtUserGetRawPointerDeviceData"}

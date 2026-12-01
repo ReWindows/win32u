@@ -1,0 +1,8 @@
+{"/rva":28304,"/size":0,"/vaddr":6442479248,"@id":"NtMITEnableMouseIntercept"}
+{"/rva":4272,"/size":0,"/vaddr":6442455216,"@id":"NtUserCallOneParam"}
+{"/rva":11600,"/size":0,"/vaddr":6442462544,"@id":"NtUserGetCaretBlinkTime"}
+{"/rva":32624,"/size":0,"/vaddr":6442483568,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":13104,"/size":32,"/vaddr":6442464048,"@id":"ZwCreateCompositionSurfaceHandle"}
+{"/rva":28400,"/size":32,"/vaddr":6442479344,"@id":"ZwMITSynthesizeMouseWheel"}
+{"/rva":28432,"/size":32,"/vaddr":6442479376,"@id":"ZwMITSynthesizeTouchInput"}
+{"/rva":40176,"/size":32,"/vaddr":6442491120,"@id":"ZwUserWaitForMsgAndEvent"}

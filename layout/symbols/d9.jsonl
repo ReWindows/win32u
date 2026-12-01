@@ -1,0 +1,4 @@
+{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":5744,"/size":0,"/vaddr":6442456688,"@id":"NtUserSetScrollInfo"}
+{"/rva":29264,"/size":32,"/vaddr":6442480208,"@id":"ZwRIMObserveNextInput"}
+{"/rva":30160,"/size":32,"/vaddr":6442481104,"@id":"ZwUserAutoRotateScreen"}

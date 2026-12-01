@@ -1,0 +1,7 @@
+{"/rva":15696,"/size":0,"/vaddr":6442466640,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":7792,"/size":0,"/vaddr":6442458736,"@id":"NtGdiTransformPoints"}
+{"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"NtUserGetDpiForMonitor"}
+{"/rva":28848,"/size":32,"/vaddr":6442479792,"@id":"ZwQueryCompositionSurfaceHDRMetaData"}
+{"/rva":12112,"/size":32,"/vaddr":6442463056,"@id":"ZwUserSetWinEventHook"}
+{"/rva":9936,"/size":32,"/vaddr":6442460880,"@id":"ZwUserUnregisterClass"}

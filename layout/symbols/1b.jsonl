@@ -1,0 +1,8 @@
+{"/rva":14960,"/size":0,"/vaddr":6442465904,"@id":"NtGdiAngleArc"}
+{"/rva":4656,"/size":0,"/vaddr":6442455600,"@id":"NtUserGetProp"}
+{"/rva":35760,"/size":0,"/vaddr":6442486704,"@id":"NtUserLockWindowStation"}
+{"/rva":18064,"/size":32,"/vaddr":6442469008,"@id":"ZwGdiDdDDIGetMultisampleMethodList"}
+{"/rva":24336,"/size":32,"/vaddr":6442475280,"@id":"ZwGdiGetETM"}
+{"/rva":26832,"/size":32,"/vaddr":6442477776,"@id":"ZwGdiSelectBrush"}
+{"/rva":4528,"/size":32,"/vaddr":6442455472,"@id":"ZwUserGetDC"}
+{"/rva":40080,"/size":32,"/vaddr":6442491024,"@id":"ZwUserValidateHandleSecure"}

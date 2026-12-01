@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13136,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":32,"@id":"NtGdiDeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33840,"/size":32,"@id":"NtUserGetQueueStatusReadonly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":32,"@id":"NtUserResolveDesktopForWOW"}

@@ -1,0 +1,6 @@
+{"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings","ZwGdiDDCCISaveCurrentSettings"]}
+{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice","ZwGdiDdDDINetDispStartMiracastDisplayDevice"]}
+{"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects","ZwGdiEnumObjects"]}
+{"@id":"NtUserIsNonClientDpiScalingEnabled","symbol_ids":["NtUserIsNonClientDpiScalingEnabled","ZwUserIsNonClientDpiScalingEnabled"]}
+{"@id":"NtUserProcessInkFeedbackCommand","symbol_ids":["NtUserProcessInkFeedbackCommand","ZwUserProcessInkFeedbackCommand"]}
+{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ZwUserShowWindowAsync"]}

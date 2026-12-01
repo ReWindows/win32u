@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":32,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22480,"/size":32,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtUserGetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38992,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}

@@ -1,0 +1,9 @@
+{"/rva":18768,"/size":0,"/vaddr":6442469712,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserSelectPalette"}
+{"/rva":14864,"/size":32,"/vaddr":6442465808,"@id":"ZwGdiAddInitialFonts"}
+{"/rva":4464,"/size":32,"/vaddr":6442455408,"@id":"ZwGdiBitBlt"}
+{"/rva":20560,"/size":32,"/vaddr":6442471504,"@id":"ZwGdiDdDDISetGammaRamp"}
+{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiScaleViewportExtEx"}
+{"/rva":28496,"/size":32,"/vaddr":6442479440,"@id":"ZwMITWaitForMultipleObjectsEx"}
+{"/rva":12176,"/size":32,"/vaddr":6442463120,"@id":"ZwUserLockWindowUpdate"}
+{"/rva":37456,"/size":32,"/vaddr":6442488400,"@id":"ZwUserReportInertia"}

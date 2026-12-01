@@ -1,0 +1,5 @@
+{"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse","ZwGdiEllipse"]}
+{"@id":"NtUserDefSetText","symbol_ids":["NtUserDefSetText","ZwUserDefSetText"]}
+{"@id":"NtUserRegisterRawInputDevices","symbol_ids":["NtUserRegisterRawInputDevices","ZwUserRegisterRawInputDevices"]}
+{"@id":"NtUserSetActiveProcessForMonitor","symbol_ids":["NtUserSetActiveProcessForMonitor","ZwUserSetActiveProcessForMonitor"]}
+{"@id":"NtUserSetBrokeredForeground","symbol_ids":["NtUserSetBrokeredForeground","ZwUserSetBrokeredForeground"]}

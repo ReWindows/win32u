@@ -1,0 +1,7 @@
+{"/rva":20880,"/size":0,"/vaddr":6442471824,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":21616,"/size":0,"/vaddr":6442472560,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":10512,"/size":0,"/vaddr":6442461456,"@id":"NtUserEnableMenuItem"}
+{"/rva":8816,"/size":0,"/vaddr":6442459760,"@id":"NtUserGetScrollBarInfo"}
+{"/rva":20016,"/size":32,"/vaddr":6442470960,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":10704,"/size":32,"/vaddr":6442461648,"@id":"ZwUserGetOpenClipboardWindow"}
+{"/rva":39920,"/size":32,"/vaddr":6442490864,"@id":"ZwUserUpdateLayeredWindow"}

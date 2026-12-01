@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14128,"/size":32,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24496,"/size":32,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":32,"@id":"NtGdiSetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":32,"@id":"NtUserShutdownReasonDestroy"}

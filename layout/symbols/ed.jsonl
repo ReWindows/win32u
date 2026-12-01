@@ -1,0 +1,12 @@
+{"/rva":25488,"/size":0,"/vaddr":6442476432,"@id":"NtGdiGradientFill"}
+{"/rva":28464,"/size":0,"/vaddr":6442479408,"@id":"NtMITUpdateInputGlobals"}
+{"/rva":29008,"/size":0,"/vaddr":6442479952,"@id":"NtRIMDeviceIoControl"}
+{"/rva":11696,"/size":0,"/vaddr":6442462640,"@id":"NtUserEnumDisplayDevices"}
+{"/rva":11056,"/size":0,"/vaddr":6442462000,"@id":"NtUserGetControlColor"}
+{"/rva":40368,"/size":0,"/vaddr":6442491312,"@id":"NtUserSetWindowLongPtr"}
+{"/rva":13072,"/size":32,"/vaddr":6442464016,"@id":"ZwCreateCompositionInputSink"}
+{"/rva":14704,"/size":32,"/vaddr":6442465648,"@id":"ZwDuplicateCompositionInputSink"}
+{"/rva":21072,"/size":32,"/vaddr":6442472016,"@id":"ZwGdiDdDDISignalSynchronizationObject"}
+{"/rva":30832,"/size":32,"/vaddr":6442481776,"@id":"ZwUserCreateDCompositionHwndTarget"}
+{"/rva":31440,"/size":32,"/vaddr":6442482384,"@id":"ZwUserDragObject"}
+{"/rva":4656,"/size":32,"/vaddr":6442455600,"@id":"ZwUserGetProp"}

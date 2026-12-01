@@ -1,0 +1,7 @@
+{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":19728,"/size":32,"/vaddr":6442470672,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
+{"/rva":20432,"/size":32,"/vaddr":6442471376,"@id":"ZwGdiDdDDISetDisplayMode"}
+{"/rva":20976,"/size":32,"/vaddr":6442471920,"@id":"ZwGdiDdDDIShareObjects"}
+{"/rva":24240,"/size":32,"/vaddr":6442475184,"@id":"ZwGdiGetDeviceGammaRamp"}
+{"/rva":5808,"/size":32,"/vaddr":6442456752,"@id":"ZwUserCreateCaret"}
+{"/rva":4240,"/size":32,"/vaddr":6442455184,"@id":"ZwUserPeekMessage"}

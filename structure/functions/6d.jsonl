@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDILock2","symbol_ids":["NtGdiDdDDILock2","ZwGdiDdDDILock2"]}
+{"@id":"NtUserSetThreadLayoutHandles","symbol_ids":["NtUserSetThreadLayoutHandles","ZwUserSetThreadLayoutHandles"]}
+{"@id":"NtUserSetWinEventHook","symbol_ids":["NtUserSetWinEventHook","ZwUserSetWinEventHook"]}
+{"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","ZwUserSetWindowCompositionTransition"]}
+{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","ZwUserUpdateWindowInputSinkHints"]}

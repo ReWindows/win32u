@@ -1,0 +1,7 @@
+{"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay3","ZwGdiDdDDIPresentMultiPlaneOverlay3"]}
+{"@id":"NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["NtGdiDdNotifyFullscreenSpriteUpdate","ZwGdiDdNotifyFullscreenSpriteUpdate"]}
+{"@id":"NtUserEnableWindowResizeOptimization","symbol_ids":["NtUserEnableWindowResizeOptimization","ZwUserEnableWindowResizeOptimization"]}
+{"@id":"NtUserInitializeTouchInjection","symbol_ids":["NtUserInitializeTouchInjection","ZwUserInitializeTouchInjection"]}
+{"@id":"NtUserSetCursorContents","symbol_ids":["NtUserSetCursorContents","ZwUserSetCursorContents"]}
+{"@id":"NtUserSetDisplayMapping","symbol_ids":["NtUserSetDisplayMapping","ZwUserSetDisplayMapping"]}
+{"@id":"NtUserThunkedMenuInfo","symbol_ids":["NtUserThunkedMenuInfo","ZwUserThunkedMenuInfo"]}

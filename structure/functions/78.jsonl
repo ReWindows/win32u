@@ -1,0 +1,3 @@
+{"@id":"NtGdiCreateMetafileDC","symbol_ids":["NtGdiCreateMetafileDC","ZwGdiCreateMetafileDC"]}
+{"@id":"NtGdiEngEraseSurface","symbol_ids":["NtGdiEngEraseSurface","ZwGdiEngEraseSurface"]}
+{"@id":"NtUserCtxDisplayIOCtl","symbol_ids":["NtUserCtxDisplayIOCtl","ZwUserCtxDisplayIOCtl"]}

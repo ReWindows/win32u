@@ -1,0 +1,7 @@
+{"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"NtDCompositionGetDeletedResources"}
+{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtUserIsMouseInputEnabled"}
+{"/rva":40016,"/size":0,"/vaddr":6442490960,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/rva":22320,"/size":32,"/vaddr":6442473264,"@id":"ZwGdiEngCheckAbort"}
+{"/rva":22608,"/size":32,"/vaddr":6442473552,"@id":"ZwGdiEngDeletePalette"}
+{"/rva":40560,"/size":32,"/vaddr":6442491504,"@id":"__guard_ss_verify_sp_default"}

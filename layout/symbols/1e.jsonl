@@ -1,0 +1,10 @@
+{"/rva":22768,"/size":0,"/vaddr":6442473712,"@id":"NtGdiEngGradientFill"}
+{"/rva":28208,"/size":0,"/vaddr":6442479152,"@id":"NtMITCoreMsgKSend"}
+{"/rva":5424,"/size":0,"/vaddr":6442456368,"@id":"NtUserEndDeferWindowPosEx"}
+{"/rva":38704,"/size":0,"/vaddr":6442489648,"@id":"NtUserSetProcessUIAccessZorder"}
+{"/rva":6992,"/size":0,"/vaddr":6442457936,"@id":"NtUserShowWindow"}
+{"/rva":9936,"/size":0,"/vaddr":6442460880,"@id":"NtUserUnregisterClass"}
+{"/rva":40240,"/size":0,"/vaddr":6442491184,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/rva":15024,"/size":32,"/vaddr":6442465968,"@id":"ZwGdiArcInternal"}
+{"/rva":8208,"/size":32,"/vaddr":6442459152,"@id":"ZwGdiGetTextFaceW"}
+{"/rva":33680,"/size":32,"/vaddr":6442484624,"@id":"ZwUserGetPointerType"}

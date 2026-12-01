@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15376,"/size":32,"@id":"NtGdiChangeGhostFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":32,"@id":"NtGdiGetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":32,"@id":"NtUserDisableThreadIme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":32,"@id":"NtUserReleaseDwmHitTestWaiters"}

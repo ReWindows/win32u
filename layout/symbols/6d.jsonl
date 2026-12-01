@@ -1,0 +1,10 @@
+{"/rva":18608,"/size":0,"/vaddr":6442469552,"@id":"NtGdiDdDDILock2"}
+{"/rva":38896,"/size":0,"/vaddr":6442489840,"@id":"NtUserSetThreadLayoutHandles"}
+{"/rva":12112,"/size":0,"/vaddr":6442463056,"@id":"NtUserSetWinEventHook"}
+{"/rva":39024,"/size":0,"/vaddr":6442489968,"@id":"NtUserSetWindowCompositionTransition"}
+{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/rva":6608,"/size":32,"/vaddr":6442457552,"@id":"ZwGdiCreateCompatibleBitmap"}
+{"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":11728,"/size":32,"/vaddr":6442462672,"@id":"ZwUserEmptyClipboard"}
+{"/rva":36816,"/size":32,"/vaddr":6442487760,"@id":"ZwUserRegisterErrorReportingDialog"}
+{"/rva":37040,"/size":32,"/vaddr":6442487984,"@id":"ZwUserRegisterSessionPort"}

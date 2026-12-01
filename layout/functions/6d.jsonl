@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":32,"@id":"NtGdiDdDDILock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":32,"@id":"NtUserSetThreadLayoutHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12112,"/size":32,"@id":"NtUserSetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":32,"@id":"NtUserSetWindowCompositionTransition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserUpdateWindowInputSinkHints"}

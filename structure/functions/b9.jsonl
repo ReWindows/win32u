@@ -1,0 +1,9 @@
+{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC","ZwGdiAddEmbFontToDC"]}
+{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
+{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2","ZwGdiDdDDIWaitForVerticalBlankEvent2"]}
+{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment","ZwGdiSetColorAdjustment"]}
+{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState","ZwGdiSetUMPDSandboxState"]}
+{"@id":"NtQueryCompositionInputSink","symbol_ids":["NtQueryCompositionInputSink","ZwQueryCompositionInputSink"]}
+{"@id":"NtRIMGetPhysicalDeviceRect","symbol_ids":["NtRIMGetPhysicalDeviceRect","ZwRIMGetPhysicalDeviceRect"]}
+{"@id":"NtUserGetInteractiveCtrlSupportedWaveforms","symbol_ids":["NtUserGetInteractiveCtrlSupportedWaveforms","ZwUserGetInteractiveCtrlSupportedWaveforms"]}
+{"@id":"NtUserIsMouseInPointerEnabled","symbol_ids":["NtUserIsMouseInPointerEnabled","ZwUserIsMouseInPointerEnabled"]}

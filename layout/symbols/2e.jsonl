@@ -1,0 +1,8 @@
+{"/rva":11632,"/size":0,"/vaddr":6442462576,"@id":"NtGdiQueryFontAssocInfo"}
+{"/rva":34672,"/size":0,"/vaddr":6442485616,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/rva":16272,"/size":32,"/vaddr":6442467216,"@id":"ZwGdiDdDDIAcquireSwapChain"}
+{"/rva":19760,"/size":32,"/vaddr":6442470704,"@id":"ZwGdiDdDDIQueryAllocationResidency"}
+{"/rva":31760,"/size":32,"/vaddr":6442482704,"@id":"ZwUserEnableChildWindowDpiMessage"}
+{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserRegisterManipulationThread"}
+{"/rva":10992,"/size":32,"/vaddr":6442461936,"@id":"ZwUserSetInformationThread"}
+{"/rva":39952,"/size":32,"/vaddr":6442490896,"@id":"ZwUserUpdatePerUserSystemParameters"}

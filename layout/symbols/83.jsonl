@@ -1,0 +1,11 @@
+{"/rva":15440,"/size":0,"/vaddr":6442466384,"@id":"NtGdiClearBitmapAttributes"}
+{"/rva":15664,"/size":0,"/vaddr":6442466608,"@id":"NtGdiCreateColorTransform"}
+{"/rva":16656,"/size":0,"/vaddr":6442467600,"@id":"NtGdiDdDDICloseAdapter"}
+{"/rva":8048,"/size":0,"/vaddr":6442458992,"@id":"NtUserGetControlBrush"}
+{"/rva":38768,"/size":0,"/vaddr":6442489712,"@id":"NtUserSetSysColors"}
+{"/rva":15568,"/size":32,"/vaddr":6442466512,"@id":"ZwGdiConvertMetafileRect"}
+{"/rva":24144,"/size":32,"/vaddr":6442475088,"@id":"ZwGdiGetDCDpiScaleValue"}
+{"/rva":9392,"/size":32,"/vaddr":6442460336,"@id":"ZwUserGetAtomName"}
+{"/rva":32528,"/size":32,"/vaddr":6442483472,"@id":"ZwUserGetCursorInfo"}
+{"/rva":37104,"/size":32,"/vaddr":6442488048,"@id":"ZwUserRegisterTasklist"}
+{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserSetClassLongPtr"}

@@ -1,0 +1,6 @@
+{"/rva":33456,"/size":0,"/vaddr":6442484400,"@id":"NtUserGetPointerDeviceCursors"}
+{"/rva":37968,"/size":0,"/vaddr":6442488912,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/rva":30736,"/size":32,"/vaddr":6442481680,"@id":"ZwUserCompositionInputSinkLuidFromPoint"}
+{"/rva":8176,"/size":32,"/vaddr":6442459120,"@id":"ZwUserDefSetText"}
+{"/rva":33008,"/size":32,"/vaddr":6442483952,"@id":"ZwUserGetInteractiveControlDeviceInfo"}
+{"/rva":35280,"/size":32,"/vaddr":6442486224,"@id":"ZwUserInteractiveControlQueryUsage"}

@@ -1,0 +1,12 @@
+{"/rva":14800,"/size":0,"/vaddr":6442465744,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":18800,"/size":0,"/vaddr":6442469744,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/rva":26992,"/size":0,"/vaddr":6442477936,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":27472,"/size":0,"/vaddr":6442478416,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"NtQueryCompositionInputSink"}
+{"/rva":29200,"/size":0,"/vaddr":6442480144,"@id":"NtRIMGetPhysicalDeviceRect"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"NtUserGetInteractiveCtrlSupportedWaveforms"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtUserIsMouseInPointerEnabled"}
+{"/rva":13808,"/size":32,"/vaddr":6442464752,"@id":"ZwDCompositionGetConnectionBatch"}
+{"/rva":17328,"/size":32,"/vaddr":6442468272,"@id":"ZwGdiDdDDIDestroyHwContext"}
+{"/rva":7888,"/size":32,"/vaddr":6442458832,"@id":"ZwGdiGetTextMetricsW"}

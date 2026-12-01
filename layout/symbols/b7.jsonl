@@ -1,0 +1,10 @@
+{"/rva":13616,"/size":0,"/vaddr":6442464560,"@id":"NtDCompositionDiscardFrame"}
+{"/rva":14576,"/size":0,"/vaddr":6442465520,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
+{"/rva":22960,"/size":0,"/vaddr":6442473904,"@id":"NtGdiEngStretchBlt"}
+{"/rva":7504,"/size":0,"/vaddr":6442458448,"@id":"NtGdiMaskBlt"}
+{"/rva":33808,"/size":0,"/vaddr":6442484752,"@id":"NtUserGetProcessUIContextInformation"}
+{"/rva":34064,"/size":0,"/vaddr":6442485008,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":28784,"/size":32,"/vaddr":6442479728,"@id":"ZwQueryCompositionInputSinkViewId"}
+{"/rva":6192,"/size":32,"/vaddr":6442457136,"@id":"ZwUserFindExistingCursorIcon"}
+{"/rva":35632,"/size":32,"/vaddr":6442486576,"@id":"ZwUserLayoutCompleted"}
+{"/rva":37520,"/size":32,"/vaddr":6442488464,"@id":"ZwUserSendEventMessage"}

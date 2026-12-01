@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":32,"@id":"NtGdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":32,"@id":"NtMITUpdateInputGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":32,"@id":"NtRIMDeviceIoControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":32,"@id":"NtUserEnumDisplayDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11056,"/size":32,"@id":"NtUserGetControlColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":48,"@id":"NtUserSetWindowLongPtr"}

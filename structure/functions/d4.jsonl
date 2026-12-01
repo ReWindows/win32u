@@ -1,0 +1,4 @@
+{"@id":"NtGdiBeginGdiRendering","symbol_ids":["NtGdiBeginGdiRendering","ZwGdiBeginGdiRendering"]}
+{"@id":"NtUserInternalGetWindowIcon","symbol_ids":["NtUserInternalGetWindowIcon","ZwUserInternalGetWindowIcon"]}
+{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","ZwUserQueryBSDRWindow"]}
+{"@id":"NtUserRegisterShellPTPListener","symbol_ids":["NtUserRegisterShellPTPListener","ZwUserRegisterShellPTPListener"]}

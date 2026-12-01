@@ -1,0 +1,15 @@
+{"/rva":21392,"/size":0,"/vaddr":6442472336,"@id":"NtGdiDdDDIUnlock2"}
+{"/rva":25936,"/size":0,"/vaddr":6442476880,"@id":"NtGdiMoveTo"}
+{"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/rva":29872,"/size":0,"/vaddr":6442480816,"@id":"NtTokenManagerOpenSectionAndEvents"}
+{"/rva":30512,"/size":0,"/vaddr":6442481456,"@id":"NtUserCheckAccessForIntegrityLevel"}
+{"/rva":40080,"/size":0,"/vaddr":6442491024,"@id":"NtUserValidateHandleSecure"}
+{"/rva":17648,"/size":32,"/vaddr":6442468592,"@id":"ZwGdiDdDDIEvict"}
+{"/rva":7312,"/size":32,"/vaddr":6442458256,"@id":"ZwGdiDrawStream"}
+{"/rva":25872,"/size":32,"/vaddr":6442476816,"@id":"ZwGdiMirrorWindowOrg"}
+{"/rva":26160,"/size":32,"/vaddr":6442477104,"@id":"ZwGdiPathToRegion"}
+{"/rva":11088,"/size":32,"/vaddr":6442462032,"@id":"ZwGdiSetMetaRgn"}
+{"/rva":27728,"/size":32,"/vaddr":6442478672,"@id":"ZwGdiUnloadPrinterDriver"}
+{"/rva":29808,"/size":32,"/vaddr":6442480752,"@id":"ZwTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/rva":32208,"/size":32,"/vaddr":6442483152,"@id":"ZwUserGetAppImeLevel"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserSetWindowArrangement"}

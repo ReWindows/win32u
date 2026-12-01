@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14672,"/size":32,"@id":"NtDesktopCaptureBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":32,"@id":"NtGdiEudcLoadUnloadLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"NtGdiGetColorSpaceforBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":32,"@id":"NtGdiGetSpoolMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":32,"@id":"NtMITDeactivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":32,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31728,"/size":32,"@id":"NtUserDwmValidateWindow"}

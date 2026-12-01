@@ -1,0 +1,8 @@
+{"/rva":14928,"/size":0,"/vaddr":6442465872,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":31152,"/size":0,"/vaddr":6442482096,"@id":"NtUserDisableImmersiveOwner"}
+{"/rva":6928,"/size":0,"/vaddr":6442457872,"@id":"NtUserGetClipboardSequenceNumber"}
+{"/rva":37360,"/size":0,"/vaddr":6442488304,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"NtUserSetChildWindowNoActivate"}
+{"/rva":11216,"/size":0,"/vaddr":6442462160,"@id":"NtUserSetWindowWord"}
+{"/rva":39280,"/size":0,"/vaddr":6442490224,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/rva":13200,"/size":32,"/vaddr":6442464144,"@id":"ZwDCompositionBeginFrame"}
