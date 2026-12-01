@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13200,"/size":32,"@id":"NtGdiDeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":32,"@id":"NtUserGetQueueStatusReadonly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46736,"/size":32,"@id":"NtUserResolveDesktopForWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":32,"@id":"NtUserSetDialogSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13216,"/size":32,"@id":"NtGdiDeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40832,"/size":32,"@id":"NtUserGetQueueStatusReadonly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":32,"@id":"NtUserResolveDesktopForWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":32,"@id":"NtUserSetDialogSystemMenu"}

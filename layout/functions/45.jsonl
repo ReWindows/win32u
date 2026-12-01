@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":32,"@id":"NtDxgkDisplayMuxSwitchExecute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16720,"/size":32,"@id":"NtFlipObjectQueryBufferAvailableEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDICreateSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":32,"@id":"NtGdiEngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":32,"@id":"NtGdiSelectFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":32,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":32,"@id":"NtDxgkDisplayMuxSwitchExecute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16736,"/size":32,"@id":"NtFlipObjectQueryBufferAvailableEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19456,"/size":32,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21984,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":32,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6400,"/size":32,"@id":"NtGdiSelectFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":32,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}

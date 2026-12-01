@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":32,"@id":"NtGdiEngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":32,"@id":"NtGdiSelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":32,"@id":"NtUserGetPhysicalDeviceRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserGetQueueIocp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":32,"@id":"NtUserGetSystemDpiForProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":32,"@id":"NtUserOpenThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":32,"@id":"NtGdiEngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29696,"/size":32,"@id":"NtGdiSelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40160,"/size":32,"@id":"NtUserGetPhysicalDeviceRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40768,"/size":32,"@id":"NtUserGetQueueIocp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"NtUserGetSystemDpiForProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44256,"/size":32,"@id":"NtUserOpenThreadDesktop"}

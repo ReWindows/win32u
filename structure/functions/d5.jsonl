@@ -2,5 +2,6 @@
 {"@id":"NtGdiDdDDIRender","symbol_ids":["NtGdiDdDDIRender","ZwGdiDdDDIRender"]}
 {"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates","symbol_ids":["NtTokenManagerGetAnalogExclusiveSurfaceUpdates","ZwTokenManagerGetAnalogExclusiveSurfaceUpdates"]}
 {"@id":"NtUserMarkWindowForRawMouse","symbol_ids":["NtUserMarkWindowForRawMouse","ZwUserMarkWindowForRawMouse"]}
+{"@id":"NtUserRegisterTouchpadCapableWindow","symbol_ids":["NtUserRegisterTouchpadCapableWindow","ZwUserRegisterTouchpadCapableWindow"]}
 {"@id":"NtUserSendEventMessage","symbol_ids":["NtUserSendEventMessage","ZwUserSendEventMessage"]}
 {"@id":"NtUserUndelegateInput","symbol_ids":["NtUserUndelegateInput","ZwUserUndelegateInput"]}

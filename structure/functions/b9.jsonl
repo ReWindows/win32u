@@ -1,3 +1,4 @@
+{"@id":"ABI_Get_ForegroundWindow","symbol_ids":["ABI_Get_ForegroundWindow"]}
 {"@id":"NtDxgkDisplayMuxSwitchPrepare","symbol_ids":["NtDxgkDisplayMuxSwitchPrepare","ZwDxgkDisplayMuxSwitchPrepare"]}
 {"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC","ZwGdiAddEmbFontToDC"]}
 {"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
