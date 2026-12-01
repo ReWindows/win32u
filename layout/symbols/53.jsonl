@@ -14,4 +14,4 @@
 {"/rva":6848,"/size":32,"/vaddr":6442457792,"@id":"ZwUserDispatchMessage"}
 {"/rva":38848,"/size":32,"/vaddr":6442489792,"@id":"ZwUserGetComboBoxInfo"}
 {"/rva":41760,"/size":32,"/vaddr":6442492704,"@id":"ZwUserGetWindowCompositionAttribute"}
-{"/rva":50144,"/size":32,"/vaddr":6442501088,"@id":"ZwUserShowSystemCursor"}
+{"/rva":50240,"/size":32,"/vaddr":6442501184,"@id":"ZwUserShowSystemCursor"}

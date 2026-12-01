@@ -4,3 +4,4 @@
 {"@id":"NtGdiDdDDIGetSharedPrimaryHandle","symbol_ids":["NtGdiDdDDIGetSharedPrimaryHandle","ZwGdiDdDDIGetSharedPrimaryHandle"]}
 {"@id":"NtUserCloseClipboard","symbol_ids":["NtUserCloseClipboard","ZwUserCloseClipboard"]}
 {"@id":"NtUserGetAutoRotationState","symbol_ids":["NtUserGetAutoRotationState","ZwUserGetAutoRotationState"]}
+{"@id":"NtUserShellHandwritingUndelegateInput","symbol_ids":["NtUserShellHandwritingUndelegateInput","ZwUserShellHandwritingUndelegateInput"]}

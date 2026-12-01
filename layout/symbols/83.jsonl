@@ -11,5 +11,5 @@
 {"/rva":38976,"/size":32,"/vaddr":6442489920,"@id":"ZwUserGetCursorInfo"}
 {"/rva":45760,"/size":32,"/vaddr":6442496704,"@id":"ZwUserRegisterShellHookWindow"}
 {"/rva":45888,"/size":32,"/vaddr":6442496832,"@id":"ZwUserRegisterTasklist"}
-{"/rva":51712,"/size":32,"/vaddr":6442502656,"@id":"ZwUserSetClassLongPtr"}
-{"/rva":51264,"/size":32,"/vaddr":6442502208,"@id":"ZwUserUpdateWindows"}
+{"/rva":51808,"/size":32,"/vaddr":6442502752,"@id":"ZwUserSetClassLongPtr"}
+{"/rva":51360,"/size":32,"/vaddr":6442502304,"@id":"ZwUserUpdateWindows"}

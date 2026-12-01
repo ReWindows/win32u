@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41856,"/size":32,"@id":"NtUserGetWindowDisplayAffinity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":32,"@id":"NtUserOpenInputDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46208,"/size":32,"@id":"NtUserRemoteConsoleShadowStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":32,"@id":"NtUserTransformPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":32,"@id":"NtUserTransformPoint"}

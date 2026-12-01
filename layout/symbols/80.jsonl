@@ -4,7 +4,7 @@
 {"/rva":42304,"/size":0,"/vaddr":6442493248,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":42912,"/size":0,"/vaddr":6442493856,"@id":"NtUserInjectMouseInput"}
 {"/rva":48000,"/size":0,"/vaddr":6442498944,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/rva":50848,"/size":0,"/vaddr":6442501792,"@id":"NtUserUnregisterHotKey"}
+{"/rva":50944,"/size":0,"/vaddr":6442501888,"@id":"NtUserUnregisterHotKey"}
 {"/rva":22144,"/size":32,"/vaddr":6442473088,"@id":"ZwGdiDdDDIOpenBundleObjectNtHandleFromName"}
 {"/rva":23552,"/size":32,"/vaddr":6442474496,"@id":"ZwGdiDdDDIRender"}
 {"/rva":5344,"/size":32,"/vaddr":6442456288,"@id":"ZwUserGetKeyState"}

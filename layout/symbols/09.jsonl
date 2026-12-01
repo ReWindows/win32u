@@ -8,5 +8,5 @@
 {"/rva":13600,"/size":32,"/vaddr":6442464544,"@id":"ZwGdiSetFontEnumeration"}
 {"/rva":42400,"/size":32,"/vaddr":6442493344,"@id":"ZwUserImpersonateDdeClientWindow"}
 {"/rva":45920,"/size":32,"/vaddr":6442496864,"@id":"ZwUserRegisterTouchHitTestingWindow"}
-{"/rva":50784,"/size":32,"/vaddr":6442501728,"@id":"ZwUserUnloadKeyboardLayout"}
-{"/rva":51552,"/size":32,"/vaddr":6442502496,"@id":"ZwUserWindowFromDC"}
+{"/rva":50880,"/size":32,"/vaddr":6442501824,"@id":"ZwUserUnloadKeyboardLayout"}
+{"/rva":51648,"/size":32,"/vaddr":6442502592,"@id":"ZwUserWindowFromDC"}

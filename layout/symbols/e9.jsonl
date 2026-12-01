@@ -3,7 +3,7 @@
 {"/rva":29984,"/size":0,"/vaddr":6442480928,"@id":"NtGdiScaleViewportExtEx"}
 {"/rva":30880,"/size":0,"/vaddr":6442481824,"@id":"NtGdiUnloadPrinterDriver"}
 {"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
-{"/rva":51456,"/size":0,"/vaddr":6442502400,"@id":"NtUserWaitForInputIdle"}
+{"/rva":51552,"/size":0,"/vaddr":6442502496,"@id":"NtUserWaitForInputIdle"}
 {"/rva":9952,"/size":32,"/vaddr":6442460896,"@id":"ZwGdiCreateDIBSection"}
 {"/rva":18432,"/size":32,"/vaddr":6442469376,"@id":"ZwGdiCreateEllipticRgn"}
 {"/rva":25280,"/size":32,"/vaddr":6442476224,"@id":"ZwGdiDrawEscape"}

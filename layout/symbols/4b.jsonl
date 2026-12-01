@@ -13,4 +13,4 @@
 {"/rva":47328,"/size":32,"/vaddr":6442498272,"@id":"ZwUserSetCancelRotationDelayHintWindow"}
 {"/rva":49760,"/size":32,"/vaddr":6442500704,"@id":"ZwUserSetWindowDisplayAffinity"}
 {"/rva":12096,"/size":32,"/vaddr":6442463040,"@id":"ZwUserSetWindowWord"}
-{"/rva":50848,"/size":32,"/vaddr":6442501792,"@id":"ZwUserUnregisterHotKey"}
+{"/rva":50944,"/size":32,"/vaddr":6442501888,"@id":"ZwUserUnregisterHotKey"}

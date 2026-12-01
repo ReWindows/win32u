@@ -6,7 +6,7 @@
 {"/rva":30432,"/size":0,"/vaddr":6442481376,"@id":"NtGdiSetPUMPDOBJ"}
 {"/rva":7616,"/size":0,"/vaddr":6442458560,"@id":"NtUserSBGetParms"}
 {"/rva":49344,"/size":0,"/vaddr":6442500288,"@id":"NtUserSetTSFEventState"}
-{"/rva":50112,"/size":0,"/vaddr":6442501056,"@id":"NtUserShowStartGlass"}
+{"/rva":50208,"/size":0,"/vaddr":6442501152,"@id":"NtUserShowStartGlass"}
 {"/rva":17856,"/size":32,"/vaddr":6442468800,"@id":"ZwGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":25056,"/size":32,"/vaddr":6442476000,"@id":"ZwGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":25312,"/size":32,"/vaddr":6442476256,"@id":"ZwGdiDwmCreatedBitmapRemotingOutput"}
@@ -15,4 +15,4 @@
 {"/rva":39776,"/size":32,"/vaddr":6442490720,"@id":"ZwUserGetInputLocaleInfo"}
 {"/rva":42784,"/size":32,"/vaddr":6442493728,"@id":"ZwUserInjectDeviceInput"}
 {"/rva":46592,"/size":32,"/vaddr":6442497536,"@id":"ZwUserRemoteStopScreenUpdates"}
-{"/rva":121788,"/size":0,"/vaddr":6442572732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":121952,"/size":0,"/vaddr":6442572896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}

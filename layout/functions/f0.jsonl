@@ -7,4 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44640,"/size":32,"@id":"NtUserPostKeyboardInputMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44768,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":32,"@id":"NtUserSetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":32,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13696,"/size":32,"@id":"NtUserShowWindowAsync"}

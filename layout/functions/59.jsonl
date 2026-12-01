@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":32,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"NtUserShutdownReasonDestroy"}

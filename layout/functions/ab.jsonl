@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39104,"/size":32,"@id":"NtUserGetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46560,"/size":32,"@id":"NtUserRemoteShadowStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49664,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":32,"@id":"NtUserUpdateWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51360,"/size":32,"@id":"NtUserUpdateWindows"}

@@ -10,4 +10,4 @@
 {"/rva":21568,"/size":32,"/vaddr":6442472512,"@id":"ZwGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
 {"/rva":27808,"/size":32,"/vaddr":6442478752,"@id":"ZwGdiGetFontResourceInfoInternalW"}
 {"/rva":47584,"/size":32,"/vaddr":6442498528,"@id":"ZwUserSetCursorPos"}
-{"/rva":49952,"/size":32,"/vaddr":6442500896,"@id":"ZwUserShellMigrateWindow"}
+{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserShellMigrateWindow"}

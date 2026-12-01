@@ -5,7 +5,7 @@
 {"/rva":32480,"/size":0,"/vaddr":6442483424,"@id":"NtMinQSuspendInputProcessing"}
 {"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"NtUserGetInputLocaleInfo"}
 {"/rva":49216,"/size":0,"/vaddr":6442500160,"@id":"NtUserSetSysMenu"}
-{"/rva":50144,"/size":0,"/vaddr":6442501088,"@id":"NtUserShowSystemCursor"}
+{"/rva":50240,"/size":0,"/vaddr":6442501184,"@id":"NtUserShowSystemCursor"}
 {"/rva":17888,"/size":32,"/vaddr":6442468832,"@id":"ZwGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":18368,"/size":32,"/vaddr":6442469312,"@id":"ZwGdiCreateBitmapFromDxSurface2"}
 {"/rva":20864,"/size":32,"/vaddr":6442471808,"@id":"ZwGdiDdDDIGetContextInProcessSchedulingPriority"}

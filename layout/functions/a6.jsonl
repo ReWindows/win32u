@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":32,"@id":"NtUserGetInternalWindowPos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42176,"/size":32,"@id":"NtUserHardErrorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7232,"/size":32,"@id":"NtUserSystemParametersInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50784,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":32,"@id":"NtUserWindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":32,"@id":"NtUserWindowFromDC"}
