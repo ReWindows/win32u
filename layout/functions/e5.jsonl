@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":32,"@id":"NtFlipObjectEnablePresentStatisticsType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18128,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":32,"@id":"NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27120,"/size":32,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27184,"/size":32,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7056,"/size":32,"@id":"NtUserSBGetParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49200,"/size":32,"@id":"NtUserSetTSFEventState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50160,"/size":32,"@id":"NtUserShowStartGlass"}

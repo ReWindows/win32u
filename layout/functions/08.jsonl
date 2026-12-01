@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":32,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":32,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":32,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":32,"@id":"NtMITPostMouseInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40592,"/size":32,"@id":"NtUserGetProcessDpiAwarenessContext"}

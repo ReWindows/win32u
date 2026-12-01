@@ -1,0 +1,12 @@
+{"/rva":13680,"/size":0,"/vaddr":6442464624,"@id":"NtDCompositionCommitChannel"}
+{"/rva":16784,"/size":0,"/vaddr":6442467728,"@id":"NtFlipObjectQueryLostEvent"}
+{"/rva":32592,"/size":0,"/vaddr":6442483536,"@id":"NtModerncoreSetNavigationServiceSid"}
+{"/rva":32816,"/size":0,"/vaddr":6442483760,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/rva":7696,"/size":0,"/vaddr":6442458640,"@id":"NtUserInternalGetWindowText"}
+{"/rva":44272,"/size":0,"/vaddr":6442495216,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":46576,"/size":0,"/vaddr":6442497520,"@id":"NtUserRemoveVisualIdentifier"}
+{"/rva":49872,"/size":0,"/vaddr":6442500816,"@id":"NtUserShellForegroundBoostProcess"}
+{"/rva":8592,"/size":32,"/vaddr":6442459536,"@id":"ZwGdiStretchDIBitsInternal"}
+{"/rva":35792,"/size":32,"/vaddr":6442486736,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":50032,"/size":32,"/vaddr":6442500976,"@id":"ZwUserShellRegisterHotKey"}
+{"/rva":6512,"/size":32,"/vaddr":6442457456,"@id":"ZwUserShowScrollBar"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":32,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"NtUserCreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":32,"@id":"NtUserNotifyIMEStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}

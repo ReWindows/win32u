@@ -1,0 +1,8 @@
+{"@id":"NtDCompositionGetStatistics","symbol_ids":["NtDCompositionGetStatistics","ZwDCompositionGetStatistics"]}
+{"@id":"NtGdiDdDDIEvict","symbol_ids":["NtGdiDdDDIEvict","ZwGdiDdDDIEvict"]}
+{"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW","ZwGdiRemoveFontResourceW"]}
+{"@id":"NtUserOpenWindowStation","symbol_ids":["NtUserOpenWindowStation","ZwUserOpenWindowStation"]}
+{"@id":"NtUserRemoveInjectionDevice","symbol_ids":["NtUserRemoveInjectionDevice","ZwUserRemoveInjectionDevice"]}
+{"@id":"NtUserReplyMessage","symbol_ids":["NtUserReplyMessage","ZwUserReplyMessage"]}
+{"@id":"NtUserScheduleDispatchNotification","symbol_ids":["NtUserScheduleDispatchNotification","ZwUserScheduleDispatchNotification"]}
+{"@id":"NtUserSetSystemTimer","symbol_ids":["NtUserSetSystemTimer","ZwUserSetSystemTimer"]}

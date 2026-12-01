@@ -1,0 +1,15 @@
+{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtConfigureInputSpace"}
+{"/rva":11792,"/size":0,"/vaddr":6442462736,"@id":"NtGdiCombineTransform"}
+{"/rva":19856,"/size":0,"/vaddr":6442470800,"@id":"NtGdiDdDDIDestroyPagingQueue"}
+{"/rva":23568,"/size":0,"/vaddr":6442474512,"@id":"NtGdiDdDDISetStablePowerState"}
+{"/rva":24336,"/size":0,"/vaddr":6442475280,"@id":"NtGdiDdDDIWaitForIdle"}
+{"/rva":24592,"/size":0,"/vaddr":6442475536,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"NtGdiEngPlgBlt"}
+{"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"NtGdiGetCertificateByHandle"}
+{"/rva":27408,"/size":0,"/vaddr":6442478352,"@id":"NtGdiGetGlyphIndicesW"}
+{"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"NtModerncoreGetNavigationWindowVisual"}
+{"/rva":39760,"/size":0,"/vaddr":6442490704,"@id":"NtUserGetKeyboardType"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserRegisterUserHungAppHandlers"}
+{"/rva":10704,"/size":0,"/vaddr":6442461648,"@id":"NtUserValidateRect"}
+{"/rva":19856,"/size":32,"/vaddr":6442470800,"@id":"ZwGdiDdDDIDestroyPagingQueue"}
+{"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwMITUninitMinuserThread"}

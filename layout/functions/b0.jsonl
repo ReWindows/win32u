@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":32,"@id":"NtDxgkCreateDoorbell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":32,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtGdiInit2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":32,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":32,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":32,"@id":"NtUserInternalStartMoveSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":32,"@id":"NtUserPeekMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48240,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50512,"/size":32,"@id":"NtUserSwapMouseButton"}

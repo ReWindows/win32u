@@ -1,0 +1,13 @@
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtDxgkCheckSinglePlaneForMultiPlaneOverlaySupport"}
+{"/rva":20272,"/size":0,"/vaddr":6442471216,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":25456,"/size":0,"/vaddr":6442476400,"@id":"NtGdiEngDeletePath"}
+{"/rva":41552,"/size":0,"/vaddr":6442492496,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":45136,"/size":0,"/vaddr":6442496080,"@id":"NtUserRegisterEdgy"}
+{"/rva":47536,"/size":0,"/vaddr":6442498480,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":28400,"/size":32,"/vaddr":6442479344,"@id":"ZwGdiHT_Get8BPPMaskPalette"}
+{"/rva":36048,"/size":32,"/vaddr":6442486992,"@id":"ZwUserCsDdeUninitialize"}
+{"/rva":9136,"/size":32,"/vaddr":6442460080,"@id":"ZwUserGetDCEx"}
+{"/rva":42192,"/size":32,"/vaddr":6442493136,"@id":"ZwUserInheritWindowMonitor"}
+{"/rva":42960,"/size":32,"/vaddr":6442493904,"@id":"ZwUserIsResizeLayoutSynchronizationEnabled"}
+{"/rva":46864,"/size":32,"/vaddr":6442497808,"@id":"ZwUserSendInteractiveControlHapticsReport"}
+{"/rva":53592,"/size":0,"/vaddr":6442504536,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

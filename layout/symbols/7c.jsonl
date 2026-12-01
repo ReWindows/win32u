@@ -1,0 +1,16 @@
+{"/rva":19952,"/size":0,"/vaddr":6442470896,"@id":"NtGdiDdDDIDispMgrCreate"}
+{"/rva":20016,"/size":0,"/vaddr":6442470960,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
+{"/rva":27888,"/size":0,"/vaddr":6442478832,"@id":"NtGdiGetPhysicalMonitors"}
+{"/rva":33488,"/size":0,"/vaddr":6442484432,"@id":"NtRIMOnAsyncPnpWorkNotification"}
+{"/rva":33968,"/size":0,"/vaddr":6442484912,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/rva":45744,"/size":0,"/vaddr":6442496688,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/rva":48560,"/size":0,"/vaddr":6442499504,"@id":"NtUserSetMouseInputRateLimitingTimer"}
+{"/rva":25328,"/size":32,"/vaddr":6442476272,"@id":"ZwGdiEngCreateDeviceSurface"}
+{"/rva":25616,"/size":32,"/vaddr":6442476560,"@id":"ZwGdiEngLineTo"}
+{"/rva":33328,"/size":32,"/vaddr":6442484272,"@id":"ZwRIMGetDeviceProperties"}
+{"/rva":34672,"/size":32,"/vaddr":6442485616,"@id":"ZwUserAssociateInputContext"}
+{"/rva":36336,"/size":32,"/vaddr":6442487280,"@id":"ZwUserDestroyActivationObject"}
+{"/rva":49360,"/size":32,"/vaddr":6442500304,"@id":"ZwUserSetThreadQueueMergeSetting"}
+{"/rva":8944,"/size":32,"/vaddr":6442459888,"@id":"ZwUserSetWindowsHookEx"}
+{"/rva":6672,"/size":32,"/vaddr":6442457616,"@id":"ZwUserSystemParametersInfo"}
+{"/rva":51904,"/size":64,"/vaddr":6442502848,"@id":"__security_check_cookie"}

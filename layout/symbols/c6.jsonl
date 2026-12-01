@@ -1,0 +1,12 @@
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtGdiCreateDIBSection"}
+{"/rva":8112,"/size":0,"/vaddr":6442459056,"@id":"NtGdiGetNearestColor"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserAllowForegroundActivation"}
+{"/rva":35728,"/size":0,"/vaddr":6442486672,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/rva":40560,"/size":0,"/vaddr":6442491504,"@id":"NtUserGetProcessDefaultLayout"}
+{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":13328,"/size":32,"/vaddr":6442464272,"@id":"ZwCompositionInputThread"}
+{"/rva":13552,"/size":32,"/vaddr":6442464496,"@id":"ZwCreateImplicitCompositionInputSink"}
+{"/rva":26224,"/size":32,"/vaddr":6442477168,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":40784,"/size":32,"/vaddr":6442491728,"@id":"ZwUserGetRawInputBuffer"}
+{"/rva":46000,"/size":32,"/vaddr":6442496944,"@id":"ZwUserRemoteConnectState"}

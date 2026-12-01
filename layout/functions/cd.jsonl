@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17872,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":32,"@id":"NtModerncoreCreateGDIHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46640,"/size":32,"@id":"NtUserReportInertia"}

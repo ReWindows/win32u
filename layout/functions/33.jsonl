@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserGetClassIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8944,"/size":32,"@id":"NtUserSetWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":32,"@id":"NtUserUpdateWindow"}

@@ -1,0 +1,10 @@
+{"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse","ZwGdiEllipse"]}
+{"@id":"NtMITGetCursorUpdateHandle","symbol_ids":["NtMITGetCursorUpdateHandle","ZwMITGetCursorUpdateHandle"]}
+{"@id":"NtUserDefSetText","symbol_ids":["NtUserDefSetText","ZwUserDefSetText"]}
+{"@id":"NtUserGetWindowProcessHandle","symbol_ids":["NtUserGetWindowProcessHandle","ZwUserGetWindowProcessHandle"]}
+{"@id":"NtUserRegisterRawInputDevices","symbol_ids":["NtUserRegisterRawInputDevices","ZwUserRegisterRawInputDevices"]}
+{"@id":"NtUserRegisterShellHookWindow","symbol_ids":["NtUserRegisterShellHookWindow","ZwUserRegisterShellHookWindow"]}
+{"@id":"NtUserSetActiveProcessForMonitor","symbol_ids":["NtUserSetActiveProcessForMonitor","ZwUserSetActiveProcessForMonitor"]}
+{"@id":"NtUserSetBrokeredForeground","symbol_ids":["NtUserSetBrokeredForeground","ZwUserSetBrokeredForeground"]}
+{"@id":"NtUserSetModernAppWindow","symbol_ids":["NtUserSetModernAppWindow","ZwUserSetModernAppWindow"]}
+{"@id":"NtUserSetThreadQueueMergeSetting","symbol_ids":["NtUserSetThreadQueueMergeSetting","ZwUserSetThreadQueueMergeSetting"]}

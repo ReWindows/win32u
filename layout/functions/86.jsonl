@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26640,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":32,"@id":"NtGdiInvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":32,"@id":"NtUserPostThreadMessage"}

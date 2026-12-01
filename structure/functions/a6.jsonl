@@ -1,0 +1,9 @@
+{"@id":"NtCreateCompositionSurfaceHandle","symbol_ids":["NtCreateCompositionSurfaceHandle","ZwCreateCompositionSurfaceHandle"]}
+{"@id":"NtGdiDdDDIQueryProtectedSessionStatus","symbol_ids":["NtGdiDdDDIQueryProtectedSessionStatus","ZwGdiDdDDIQueryProtectedSessionStatus"]}
+{"@id":"NtGdiGetCharSet","symbol_ids":["NtGdiGetCharSet","ZwGdiGetCharSet"]}
+{"@id":"NtSetCompositionSurfaceAnalogExclusive","symbol_ids":["NtSetCompositionSurfaceAnalogExclusive","ZwSetCompositionSurfaceAnalogExclusive"]}
+{"@id":"NtUserDeleteMenu","symbol_ids":["NtUserDeleteMenu","ZwUserDeleteMenu"]}
+{"@id":"NtUserHardErrorControl","symbol_ids":["NtUserHardErrorControl","ZwUserHardErrorControl"]}
+{"@id":"NtUserSystemParametersInfo","symbol_ids":["NtUserSystemParametersInfo","ZwUserSystemParametersInfo"]}
+{"@id":"NtUserUnloadKeyboardLayout","symbol_ids":["NtUserUnloadKeyboardLayout","ZwUserUnloadKeyboardLayout"]}
+{"@id":"NtUserWindowFromDC","symbol_ids":["NtUserWindowFromDC","ZwUserWindowFromDC"]}

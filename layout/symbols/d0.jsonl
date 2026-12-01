@@ -1,0 +1,14 @@
+{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"NtGdiMonoBitmap"}
+{"/rva":31824,"/size":0,"/vaddr":6442482768,"@id":"NtMITSynthesizeMouseInput"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"NtUnBindCompositionSurface"}
+{"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":43216,"/size":0,"/vaddr":6442494160,"@id":"NtUserLayoutCompleted"}
+{"/rva":12496,"/size":0,"/vaddr":6442463440,"@id":"NtUserLockWindowUpdate"}
+{"/rva":48720,"/size":0,"/vaddr":6442499664,"@id":"NtUserSetProcessInteractionFlags"}
+{"/rva":22736,"/size":32,"/vaddr":6442473680,"@id":"ZwGdiDdDDIQueryStatistics"}
+{"/rva":6416,"/size":32,"/vaddr":6442457360,"@id":"ZwGdiRestoreDC"}
+{"/rva":31920,"/size":32,"/vaddr":6442482864,"@id":"ZwMITUpdateInputGlobals"}
+{"/rva":35120,"/size":32,"/vaddr":6442486064,"@id":"ZwUserChangeWindowMessageFilter"}
+{"/rva":36720,"/size":32,"/vaddr":6442487664,"@id":"ZwUserDoInitMessagePumpHook"}
+{"/rva":44912,"/size":32,"/vaddr":6442495856,"@id":"ZwUserReassociateQueueEventCompletionPacket"}
+{"/rva":50320,"/size":32,"/vaddr":6442501264,"@id":"ZwUserSignalRedirectionStartComplete"}

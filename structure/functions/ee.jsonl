@@ -1,0 +1,12 @@
+{"@id":"NtConfigureInputSpace","symbol_ids":["NtConfigureInputSpace","ZwConfigureInputSpace"]}
+{"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform","ZwGdiCombineTransform"]}
+{"@id":"NtGdiDdDDIDestroyPagingQueue","symbol_ids":["NtGdiDdDDIDestroyPagingQueue","ZwGdiDdDDIDestroyPagingQueue"]}
+{"@id":"NtGdiDdDDISetStablePowerState","symbol_ids":["NtGdiDdDDISetStablePowerState","ZwGdiDdDDISetStablePowerState"]}
+{"@id":"NtGdiDdDDIWaitForIdle","symbol_ids":["NtGdiDdDDIWaitForIdle","ZwGdiDdDDIWaitForIdle"]}
+{"@id":"NtGdiDdQueryVisRgnUniqueness","symbol_ids":["NtGdiDdQueryVisRgnUniqueness","ZwGdiDdQueryVisRgnUniqueness"]}
+{"@id":"NtGdiEngPlgBlt","symbol_ids":["NtGdiEngPlgBlt","ZwGdiEngPlgBlt"]}
+{"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle","ZwGdiGetCertificateByHandle"]}
+{"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
+{"@id":"NtModerncoreGetNavigationWindowVisual","symbol_ids":["NtModerncoreGetNavigationWindowVisual","ZwModerncoreGetNavigationWindowVisual"]}
+{"@id":"NtUserGetKeyboardType","symbol_ids":["NtUserGetKeyboardType","ZwUserGetKeyboardType"]}
+{"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}

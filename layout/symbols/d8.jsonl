@@ -1,0 +1,5 @@
+{"/rva":25040,"/size":0,"/vaddr":6442475984,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":47024,"/size":0,"/vaddr":6442497968,"@id":"NtUserSetAutoRotation"}
+{"/rva":25040,"/size":32,"/vaddr":6442475984,"@id":"ZwGdiEngAlphaBlend"}
+{"/rva":5712,"/size":32,"/vaddr":6442456656,"@id":"ZwUserGetProcessWindowStation"}

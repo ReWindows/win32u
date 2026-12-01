@@ -1,0 +1,10 @@
+{"/rva":17296,"/size":0,"/vaddr":6442468240,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":41232,"/size":0,"/vaddr":6442492176,"@id":"NtUserGetTopLevelWindow"}
+{"/rva":44336,"/size":0,"/vaddr":6442495280,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/rva":10800,"/size":0,"/vaddr":6442461744,"@id":"NtUserSetClipboardData"}
+{"/rva":15792,"/size":32,"/vaddr":6442466736,"@id":"ZwDxgkIsFeatureEnabled"}
+{"/rva":21712,"/size":32,"/vaddr":6442472656,"@id":"ZwGdiDdDDIOpenKeyedMutex2"}
+{"/rva":5936,"/size":32,"/vaddr":6442456880,"@id":"ZwGdiGetRandomRgn"}
+{"/rva":28848,"/size":32,"/vaddr":6442479792,"@id":"ZwGdiPATHOBJ_bEnumClipLines"}
+{"/rva":35408,"/size":32,"/vaddr":6442486352,"@id":"ZwUserClearForeground"}
+{"/rva":5456,"/size":32,"/vaddr":6442456400,"@id":"ZwUserEndPaint"}

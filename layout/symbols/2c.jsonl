@@ -1,0 +1,13 @@
+{"/rva":13776,"/size":0,"/vaddr":6442464720,"@id":"NtDCompositionConnectPipe"}
+{"/rva":22064,"/size":0,"/vaddr":6442473008,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"NtGdiEngCheckAbort"}
+{"/rva":30256,"/size":0,"/vaddr":6442481200,"@id":"NtGdiStartDoc"}
+{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/rva":43760,"/size":0,"/vaddr":6442494704,"@id":"NtUserMapDesktopObject"}
+{"/rva":47472,"/size":0,"/vaddr":6442498416,"@id":"NtUserSetDesktopColorTransform"}
+{"/rva":48752,"/size":0,"/vaddr":6442499696,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"NtUserUnhookWinEvent"}
+{"/rva":21040,"/size":32,"/vaddr":6442471984,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
+{"/rva":25232,"/size":32,"/vaddr":6442476176,"@id":"ZwGdiEngCreateBitmap"}
+{"/rva":29616,"/size":32,"/vaddr":6442480560,"@id":"ZwGdiScaleWindowExtEx"}
+{"/rva":48592,"/size":32,"/vaddr":6442499536,"@id":"ZwUserSetMsgBox"}

@@ -1,0 +1,8 @@
+{"@id":"NtDCompositionCommitChannel","symbol_ids":["NtDCompositionCommitChannel","ZwDCompositionCommitChannel"]}
+{"@id":"NtFlipObjectQueryLostEvent","symbol_ids":["NtFlipObjectQueryLostEvent","ZwFlipObjectQueryLostEvent"]}
+{"@id":"NtModerncoreSetNavigationServiceSid","symbol_ids":["NtModerncoreSetNavigationServiceSid","ZwModerncoreSetNavigationServiceSid"]}
+{"@id":"NtQueryCompositionInputQueueAndTransform","symbol_ids":["NtQueryCompositionInputQueueAndTransform","ZwQueryCompositionInputQueueAndTransform"]}
+{"@id":"NtUserInternalGetWindowText","symbol_ids":["NtUserInternalGetWindowText","ZwUserInternalGetWindowText"]}
+{"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","ZwUserPerMonitorDPIPhysicalToLogicalPoint"]}
+{"@id":"NtUserRemoveVisualIdentifier","symbol_ids":["NtUserRemoveVisualIdentifier","ZwUserRemoveVisualIdentifier"]}
+{"@id":"NtUserShellForegroundBoostProcess","symbol_ids":["NtUserShellForegroundBoostProcess","ZwUserShellForegroundBoostProcess"]}

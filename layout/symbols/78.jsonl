@@ -1,0 +1,8 @@
+{"/rva":18000,"/size":0,"/vaddr":6442468944,"@id":"NtGdiCreateMetafileDC"}
+{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"NtGdiEngEraseSurface"}
+{"/rva":34576,"/size":0,"/vaddr":6442485520,"@id":"NtUserAllowSetForegroundWindow"}
+{"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"NtUserCtxDisplayIOCtl"}
+{"/rva":47952,"/size":0,"/vaddr":6442498896,"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserDisplayConfigSetDeviceInfo"}
+{"/rva":45904,"/size":32,"/vaddr":6442496848,"@id":"ZwUserReleaseDC"}
+{"/rva":46064,"/size":32,"/vaddr":6442497008,"@id":"ZwUserRemoteDisconnect"}

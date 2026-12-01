@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":32,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":32,"@id":"NtRIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":32,"@id":"NtUserQueryBSDRWindow"}

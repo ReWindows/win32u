@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13360,"/size":32,"@id":"NtCompositionSetDropTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":32,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"NtGdiEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":32,"@id":"NtUserBuildPropList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46320,"/size":32,"@id":"NtUserRemoteShadowSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":32,"@id":"NtUserSetDialogPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":32,"@id":"NtUserSwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":32,"@id":"NtUserUnlockWindowStation"}

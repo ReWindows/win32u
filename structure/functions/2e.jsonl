@@ -1,0 +1,7 @@
+{"@id":"NtDxgkDispMgrOperation","symbol_ids":["NtDxgkDispMgrOperation","ZwDxgkDispMgrOperation"]}
+{"@id":"NtDxgkGetProperties","symbol_ids":["NtDxgkGetProperties","ZwDxgkGetProperties"]}
+{"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo","ZwGdiQueryFontAssocInfo"]}
+{"@id":"NtUserDoUninitMessagePumpHook","symbol_ids":["NtUserDoUninitMessagePumpHook","ZwUserDoUninitMessagePumpHook"]}
+{"@id":"NtUserHwndQueryRedirectionInfo","symbol_ids":["NtUserHwndQueryRedirectionInfo","ZwUserHwndQueryRedirectionInfo"]}
+{"@id":"NtUserRemoteShadowCleanup","symbol_ids":["NtUserRemoteShadowCleanup","ZwUserRemoteShadowCleanup"]}
+{"@id":"NtUserSetWindowMessageCapability","symbol_ids":["NtUserSetWindowMessageCapability","ZwUserSetWindowMessageCapability"]}

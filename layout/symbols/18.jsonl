@@ -1,0 +1,11 @@
+{"/rva":21168,"/size":0,"/vaddr":6442472112,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/rva":6480,"/size":0,"/vaddr":6442457424,"@id":"NtUserGetForegroundWindow"}
+{"/rva":47440,"/size":0,"/vaddr":6442498384,"@id":"NtUserSetCursorPos"}
+{"/rva":14768,"/size":32,"/vaddr":6442465712,"@id":"ZwDCompositionSetChildRootVisual"}
+{"/rva":23504,"/size":32,"/vaddr":6442474448,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/rva":24304,"/size":32,"/vaddr":6442475248,"@id":"ZwGdiDdDDIUpdateOverlay"}
+{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiEngStretchBlt"}
+{"/rva":30960,"/size":32,"/vaddr":6442481904,"@id":"ZwKSTInitialize"}
+{"/rva":42864,"/size":32,"/vaddr":6442493808,"@id":"ZwUserIsMouseInPointerEnabled"}
+{"/rva":44144,"/size":32,"/vaddr":6442495088,"@id":"ZwUserNotifyOverlayWindow"}
+{"/rva":12112,"/size":32,"/vaddr":6442463056,"@id":"ZwUserRemoveMenu"}

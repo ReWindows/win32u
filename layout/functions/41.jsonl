@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":32,"@id":"NtGdiDdDDIUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":32,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4603,"/size":12,"@id":"NtTerminateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":32,"@id":"NtUserValidateHandleSecure"}

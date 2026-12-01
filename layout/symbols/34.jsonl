@@ -1,0 +1,13 @@
+{"/rva":19280,"/size":0,"/vaddr":6442470224,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":11152,"/size":0,"/vaddr":6442462096,"@id":"NtGdiGetTransform"}
+{"/rva":10032,"/size":0,"/vaddr":6442460976,"@id":"NtGdiSetBitmapBits"}
+{"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtUserGetKeyboardState"}
+{"/rva":46960,"/size":0,"/vaddr":6442497904,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
+{"/rva":51184,"/size":0,"/vaddr":6442502128,"@id":"NtUserUpdateLayeredWindow"}
+{"/rva":15120,"/size":32,"/vaddr":6442466064,"@id":"ZwDxgkCancelPresents"}
+{"/rva":18672,"/size":32,"/vaddr":6442469616,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
+{"/rva":22576,"/size":32,"/vaddr":6442473520,"@id":"ZwGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
+{"/rva":26064,"/size":32,"/vaddr":6442477008,"@id":"ZwGdiEnumObjects"}
+{"/rva":32944,"/size":32,"/vaddr":6442483888,"@id":"ZwQueryCompositionSurfaceBinding"}
+{"/rva":11120,"/size":32,"/vaddr":6442462064,"@id":"ZwUserTrackMouseEvent"}

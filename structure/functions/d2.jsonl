@@ -1,0 +1,9 @@
+{"@id":"NtGdiDdDDIAdjustFullscreenGamma","symbol_ids":["NtGdiDdDDIAdjustFullscreenGamma","ZwGdiDdDDIAdjustFullscreenGamma"]}
+{"@id":"NtGdiDdDDIGetPostCompositionCaps","symbol_ids":["NtGdiDdDDIGetPostCompositionCaps","ZwGdiDdDDIGetPostCompositionCaps"]}
+{"@id":"NtGdiDdDDIQueryClockCalibration","symbol_ids":["NtGdiDdDDIQueryClockCalibration","ZwGdiDdDDIQueryClockCalibration"]}
+{"@id":"NtUserCreateWindowEx","symbol_ids":["NtUserCreateWindowEx","ZwUserCreateWindowEx"]}
+{"@id":"NtUserGetOwnerTransformedMonitorRect","symbol_ids":["NtUserGetOwnerTransformedMonitorRect","ZwUserGetOwnerTransformedMonitorRect"]}
+{"@id":"NtUserInjectTouchInput","symbol_ids":["NtUserInjectTouchInput","ZwUserInjectTouchInput"]}
+{"@id":"NtUserMNDragLeave","symbol_ids":["NtUserMNDragLeave","ZwUserMNDragLeave"]}
+{"@id":"NtUserNlsKbdSendIMENotification","symbol_ids":["NtUserNlsKbdSendIMENotification","ZwUserNlsKbdSendIMENotification"]}
+{"@id":"NtUserTransformRect","symbol_ids":["NtUserTransformRect","ZwUserTransformRect"]}

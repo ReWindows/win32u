@@ -1,0 +1,15 @@
+{"/rva":15056,"/size":0,"/vaddr":6442466000,"@id":"NtDesktopCaptureBits"}
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDICreateBundleObject"}
+{"/rva":26096,"/size":0,"/vaddr":6442477040,"@id":"NtGdiEudcLoadUnloadLink"}
+{"/rva":26896,"/size":0,"/vaddr":6442477840,"@id":"NtGdiGetColorSpaceforBitmap"}
+{"/rva":28048,"/size":0,"/vaddr":6442478992,"@id":"NtGdiGetSpoolMessage"}
+{"/rva":31152,"/size":0,"/vaddr":6442482096,"@id":"NtMITDeactivateInputProcessing"}
+{"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
+{"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"NtUserDestroyActivationObject"}
+{"/rva":37328,"/size":0,"/vaddr":6442488272,"@id":"NtUserDwmValidateWindow"}
+{"/rva":43280,"/size":0,"/vaddr":6442494224,"@id":"NtUserLoadCursorsAndIcons"}
+{"/rva":43920,"/size":0,"/vaddr":6442494864,"@id":"NtUserMinInitialize"}
+{"/rva":12304,"/size":32,"/vaddr":6442463248,"@id":"ZwGdiCloseFigure"}
+{"/rva":29008,"/size":32,"/vaddr":6442479952,"@id":"ZwGdiPlgBlt"}
+{"/rva":36144,"/size":32,"/vaddr":6442487088,"@id":"ZwUserDeferWindowDpiChanges"}
+{"/rva":46896,"/size":32,"/vaddr":6442497840,"@id":"ZwUserSetActivationFilter"}

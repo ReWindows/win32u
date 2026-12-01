@@ -1,0 +1,4 @@
+{"@id":"NtGdiCreateOPMProtectedOutput","symbol_ids":["NtGdiCreateOPMProtectedOutput","ZwGdiCreateOPMProtectedOutput"]}
+{"@id":"NtGdiDdDDIUnlock","symbol_ids":["NtGdiDdDDIUnlock","ZwGdiDdDDIUnlock"]}
+{"@id":"NtUserGetIMEShowStatus","symbol_ids":["NtUserGetIMEShowStatus","ZwUserGetIMEShowStatus"]}
+{"@id":"NtUserModifyUserStartupInfoFlags","symbol_ids":["NtUserModifyUserStartupInfoFlags","ZwUserModifyUserStartupInfoFlags"]}

@@ -1,0 +1,9 @@
+{"/rva":10512,"/size":0,"/vaddr":6442461456,"@id":"NtGdiGetCharWidthW"}
+{"/rva":30992,"/size":0,"/vaddr":6442481936,"@id":"NtKSTWait"}
+{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"NtMITSetInputCallbacks"}
+{"/rva":40112,"/size":0,"/vaddr":6442491056,"@id":"NtUserGetPointerCursorId"}
+{"/rva":16336,"/size":32,"/vaddr":6442467280,"@id":"ZwFlipObjectAddPoolBuffer"}
+{"/rva":20048,"/size":32,"/vaddr":6442470992,"@id":"ZwGdiDdDDIEnumAdapters"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserDwmLockScreenUpdates"}
+{"/rva":11600,"/size":32,"/vaddr":6442462544,"@id":"ZwUserRealInternalGetMessage"}
+{"/rva":51968,"/size":48,"/vaddr":6442502912,"@id":"_guard_dispatch_icall_nop"}

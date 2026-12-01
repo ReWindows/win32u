@@ -1,0 +1,10 @@
+{"/rva":24784,"/size":0,"/vaddr":6442475728,"@id":"NtGdiDoBanding"}
+{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":31760,"/size":0,"/vaddr":6442482704,"@id":"NtMITSetLastInputRecipient"}
+{"/rva":26416,"/size":32,"/vaddr":6442477360,"@id":"ZwGdiFlattenPath"}
+{"/rva":29840,"/size":32,"/vaddr":6442480784,"@id":"ZwGdiSetColorSpace"}
+{"/rva":33296,"/size":32,"/vaddr":6442484240,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
+{"/rva":33520,"/size":32,"/vaddr":6442484464,"@id":"ZwRIMOnPnpNotification"}
+{"/rva":42768,"/size":32,"/vaddr":6442493712,"@id":"ZwUserInternalStartMoveSize"}
+{"/rva":7920,"/size":32,"/vaddr":6442458864,"@id":"ZwUserScrollDC"}
+{"/rva":50608,"/size":32,"/vaddr":6442501552,"@id":"ZwUserSystemParametersInfoForDpi"}

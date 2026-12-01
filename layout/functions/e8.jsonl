@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24144,"/size":32,"@id":"NtGdiDdDDIUnOrderedPresentSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":32,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserEnableWindowResizeOptimization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":32,"@id":"NtUserGetDwmCursorShape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":32,"@id":"NtUserInitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":32,"@id":"NtUserIsWindowDisplayChangeSuppressed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47184,"/size":32,"@id":"NtUserSetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":32,"@id":"NtUserSetDisplayMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":32,"@id":"NtUserThunkedMenuInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51504,"/size":32,"@id":"NtUserValidateRgn"}

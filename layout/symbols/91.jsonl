@@ -1,0 +1,11 @@
+{"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"NtDxgkVailDisconnect"}
+{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtMapVisualRelativePoints"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":18064,"/size":32,"/vaddr":6442469008,"@id":"ZwGdiCreateOPMProtectedOutputs"}
+{"/rva":24688,"/size":32,"/vaddr":6442475632,"@id":"ZwGdiDestroyOPMProtectedOutput"}
+{"/rva":12176,"/size":32,"/vaddr":6442463120,"@id":"ZwGdiGetBitmapDimension"}
+{"/rva":31088,"/size":32,"/vaddr":6442482032,"@id":"ZwMITConfigureVirtualTouchpad"}
+{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserCheckImeShowStatusInThread"}
+{"/rva":41008,"/size":32,"/vaddr":6442491952,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":44080,"/size":32,"/vaddr":6442495024,"@id":"ZwUserNlsKbdSendIMENotification"}
+{"/rva":53632,"/size":0,"/vaddr":6442504576,"@id":"__imp_NtTerminateProcess"}

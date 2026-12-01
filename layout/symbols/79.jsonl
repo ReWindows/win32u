@@ -1,0 +1,11 @@
+{"/rva":28688,"/size":0,"/vaddr":6442479632,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":31312,"/size":0,"/vaddr":6442482256,"@id":"NtMITInitMinuserThread"}
+{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"NtUserGetMinuserIdForBaseWindow"}
+{"/rva":48272,"/size":0,"/vaddr":6442499216,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/rva":22416,"/size":32,"/vaddr":6442473360,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
+{"/rva":23216,"/size":32,"/vaddr":6442474160,"@id":"ZwGdiDdDDISetDisplayMode"}
+{"/rva":23760,"/size":32,"/vaddr":6442474704,"@id":"ZwGdiDdDDIShareObjects"}
+{"/rva":32560,"/size":32,"/vaddr":6442483504,"@id":"ZwModerncoreRegisterNavigationWindowHandle"}
+{"/rva":6160,"/size":32,"/vaddr":6442457104,"@id":"ZwUserCreateCaret"}
+{"/rva":41200,"/size":32,"/vaddr":6442492144,"@id":"ZwUserGetSystemDpiForProcess"}
+{"/rva":4752,"/size":32,"/vaddr":6442455696,"@id":"ZwUserPeekMessage"}

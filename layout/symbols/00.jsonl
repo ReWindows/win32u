@@ -1,0 +1,11 @@
+{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"NtGdiPtInRegion"}
+{"/rva":39728,"/size":0,"/vaddr":6442490672,"@id":"NtUserGetKeyboardLayoutName"}
+{"/rva":42416,"/size":0,"/vaddr":6442493360,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/rva":45168,"/size":0,"/vaddr":6442496112,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/rva":51440,"/size":0,"/vaddr":6442502384,"@id":"NtUserUserPowerCalloutWorker"}
+{"/rva":19504,"/size":32,"/vaddr":6442470448,"@id":"ZwGdiDdDDIDDisplayEnum"}
+{"/rva":29520,"/size":32,"/vaddr":6442480464,"@id":"ZwGdiScaleRgn"}
+{"/rva":30032,"/size":32,"/vaddr":6442480976,"@id":"ZwGdiSetPUMPDOBJ"}
+{"/rva":38352,"/size":32,"/vaddr":6442489296,"@id":"ZwUserGetCIMSSM"}
+{"/rva":46736,"/size":32,"/vaddr":6442497680,"@id":"ZwUserRestoreWindowDpiChanges"}
+{"/rva":48880,"/size":32,"/vaddr":6442499824,"@id":"ZwUserSetProgmanWindow"}

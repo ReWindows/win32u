@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":32,"@id":"NtGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":32,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":32,"@id":"NtUserKillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47312,"/size":32,"@id":"NtUserSetCoreWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4627,"/size":12,"@id":"RtlLookupFunctionEntry"}

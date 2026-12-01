@@ -1,0 +1,10 @@
+{"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"NtGdiScaleValues"}
+{"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":45776,"/size":0,"/vaddr":6442496720,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":15376,"/size":32,"/vaddr":6442466320,"@id":"ZwDxgkDispMgrOperation"}
+{"/rva":33264,"/size":32,"/vaddr":6442484208,"@id":"ZwRIMGetDevicePreparsedData"}
+{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwRIMQueryDevicePath"}
+{"/rva":34768,"/size":32,"/vaddr":6442485712,"@id":"ZwUserBeginDeferWindowPos"}
+{"/rva":37712,"/size":32,"/vaddr":6442488656,"@id":"ZwUserEnableShellWindowManagementBehavior"}
+{"/rva":7056,"/size":32,"/vaddr":6442458000,"@id":"ZwUserSBGetParms"}
+{"/rva":51216,"/size":32,"/vaddr":6442502160,"@id":"ZwUserUpdatePerUserImmEnabling"}

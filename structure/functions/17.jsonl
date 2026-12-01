@@ -1,0 +1,4 @@
+{"@id":"NtGdiMakeObjectXferable","symbol_ids":["NtGdiMakeObjectXferable","ZwGdiMakeObjectXferable"]}
+{"@id":"NtOpenCompositionSurfaceDirtyRegion","symbol_ids":["NtOpenCompositionSurfaceDirtyRegion","ZwOpenCompositionSurfaceDirtyRegion"]}
+{"@id":"NtQueryCompositionSurfaceHDRMetaData","symbol_ids":["NtQueryCompositionSurfaceHDRMetaData","ZwQueryCompositionSurfaceHDRMetaData"]}
+{"@id":"NtUserGetComboBoxInfo","symbol_ids":["NtUserGetComboBoxInfo","ZwUserGetComboBoxInfo"]}

@@ -1,0 +1,14 @@
+{"/rva":16336,"/size":0,"/vaddr":6442467280,"@id":"NtFlipObjectAddPoolBuffer"}
+{"/rva":23056,"/size":0,"/vaddr":6442474000,"@id":"NtGdiDdDDIRender"}
+{"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/rva":43824,"/size":0,"/vaddr":6442494768,"@id":"NtUserMarkWindowForRawMouse"}
+{"/rva":46832,"/size":0,"/vaddr":6442497776,"@id":"NtUserSendEventMessage"}
+{"/rva":50832,"/size":0,"/vaddr":6442501776,"@id":"NtUserUndelegateInput"}
+{"/rva":15280,"/size":32,"/vaddr":6442466224,"@id":"ZwDxgkCreateTrackedWorkload"}
+{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDIDestroyDevice"}
+{"/rva":30256,"/size":32,"/vaddr":6442481200,"@id":"ZwGdiStartDoc"}
+{"/rva":34128,"/size":32,"/vaddr":6442485072,"@id":"ZwTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ZwUserGetActiveProcessesDpis"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserGetGestureConfig"}
+{"/rva":49232,"/size":32,"/vaddr":6442500176,"@id":"ZwUserSetTargetForResourceBrokering"}
+{"/rva":49392,"/size":32,"/vaddr":6442500336,"@id":"ZwUserSetUserObjectCapability"}

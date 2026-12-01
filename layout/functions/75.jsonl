@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10224,"/size":32,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":32,"@id":"NtGdiEngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":32,"@id":"NtMITConfigureVirtualTouchpad"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":32,"@id":"NtUserGetKeyNameText"}
