@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":32,"@id":"NtRIMOnAsyncPnpWorkNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34032,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":32,"@id":"NtUserConvertToInterceptWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46032,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52288,"/size":64,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20112,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27984,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":32,"@id":"NtRIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":32,"@id":"NtUserConvertToInterceptWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52320,"/size":64,"@id":"__security_check_cookie"}

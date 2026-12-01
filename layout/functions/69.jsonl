@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":32,"@id":"NtGdiDdDDIDestroyDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23408,"/size":32,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":32,"@id":"NtModerncoreUnregisterNavigationWindowHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":32,"@id":"NtUserGetPointerInfoList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42512,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":32,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23440,"/size":32,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32720,"/size":32,"@id":"NtModerncoreUnregisterNavigationWindowHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":32,"@id":"NtUserGetPointerInfoList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42576,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp2"}

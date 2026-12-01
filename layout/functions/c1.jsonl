@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":32,"@id":"NtDxgkEnumProcesses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":32,"@id":"NtGdiCLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":32,"@id":"NtGdiEndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":32,"@id":"NtDxgkEnumProcesses"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":32,"@id":"NtGdiEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29840,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":32,"@id":"NtUserConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":32,"@id":"NtUserDeferredDesktopRotation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":32,"@id":"NtUserGetHDevName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":32,"@id":"NtUserDeferredDesktopRotation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"NtUserGetHDevName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":32,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9712,"/size":32,"@id":"NtUserSetProcessWindowStation"}

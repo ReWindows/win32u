@@ -1,8 +1,8 @@
 {"/rva":13296,"/size":0,"/vaddr":6442464240,"@id":"NtBindCompositionSurface"}
 {"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"NtGdiGetTextFaceW"}
 {"/rva":6192,"/size":0,"/vaddr":6442457136,"@id":"NtUserCreateCaret"}
-{"/rva":18768,"/size":32,"/vaddr":6442469712,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
-{"/rva":23600,"/size":32,"/vaddr":6442474544,"@id":"ZwGdiDdDDISetQueuedLimit"}
+{"/rva":18800,"/size":32,"/vaddr":6442469744,"@id":"ZwGdiDdDDICheckMonitorPowerState"}
+{"/rva":23632,"/size":32,"/vaddr":6442474576,"@id":"ZwGdiDdDDISetQueuedLimit"}
 {"/rva":12656,"/size":32,"/vaddr":6442463600,"@id":"ZwGdiEndPath"}
 {"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwUserDeleteMenu"}
 {"/rva":6032,"/size":32,"/vaddr":6442456976,"@id":"ZwUserNotifyWinEvent"}

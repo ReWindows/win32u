@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4224,"/size":32,"@id":"ABI_Get_cbwndExtraInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26704,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26736,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7792,"/size":32,"@id":"NtGdiInvertRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtUserPostThreadMessage"}
