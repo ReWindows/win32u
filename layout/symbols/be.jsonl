@@ -3,6 +3,7 @@
 {"/rva":33520,"/size":0,"/vaddr":6442484464,"@id":"NtRIMOnPnpNotification"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallNoParam"}
 {"/rva":10352,"/size":0,"/vaddr":6442461296,"@id":"NtUserScrollWindowEx"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserSuppressWindowActions"}
 {"/rva":13840,"/size":32,"/vaddr":6442464784,"@id":"ZwDCompositionCreateChannel"}
 {"/rva":9520,"/size":32,"/vaddr":6442460464,"@id":"ZwGdiCreateDIBitmapInternal"}
 {"/rva":18192,"/size":32,"/vaddr":6442469136,"@id":"ZwGdiDDCCIGetCapabilitiesString"}
