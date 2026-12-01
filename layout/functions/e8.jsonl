@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47360,"/size":32,"@id":"NtUserSetCaretBlinkTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47872,"/size":32,"@id":"NtUserSetDisplayMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12576,"/size":32,"@id":"NtUserThunkedMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":32,"@id":"NtUserValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":32,"@id":"NtUserValidateRgn"}

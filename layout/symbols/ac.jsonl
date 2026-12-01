@@ -8,4 +8,4 @@
 {"/rva":6208,"/size":32,"/vaddr":6442457152,"@id":"ZwGdiRectVisible"}
 {"/rva":43520,"/size":32,"/vaddr":6442494464,"@id":"ZwUserLockCursor"}
 {"/rva":46336,"/size":32,"/vaddr":6442497280,"@id":"ZwUserRemoteReconnect"}
-{"/rva":51296,"/size":32,"/vaddr":6442502240,"@id":"ZwUserUpdateInputContext"}
+{"/rva":51264,"/size":32,"/vaddr":6442502208,"@id":"ZwUserUpdateInputContext"}

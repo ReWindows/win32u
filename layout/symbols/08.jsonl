@@ -9,7 +9,7 @@
 {"/rva":26880,"/size":32,"/vaddr":6442477824,"@id":"ZwGdiGetCharacterPlacementW"}
 {"/rva":9824,"/size":32,"/vaddr":6442460768,"@id":"ZwGdiSetBrushOrg"}
 {"/rva":9504,"/size":32,"/vaddr":6442460448,"@id":"ZwUserDestroyWindow"}
-{"/rva":49152,"/size":32,"/vaddr":6442500096,"@id":"ZwUserSetShellChangeNotifyHWND"}
-{"/rva":50368,"/size":32,"/vaddr":6442501312,"@id":"ZwUserShowStartGlass"}
-{"/rva":51488,"/size":32,"/vaddr":6442502432,"@id":"ZwUserUpdateWindowInputSinkHints"}
+{"/rva":49120,"/size":32,"/vaddr":6442500064,"@id":"ZwUserSetShellChangeNotifyHWND"}
+{"/rva":50336,"/size":32,"/vaddr":6442501280,"@id":"ZwUserShowStartGlass"}
+{"/rva":51456,"/size":32,"/vaddr":6442502400,"@id":"ZwUserUpdateWindowInputSinkHints"}
 {"/rva":53584,"/size":0,"/vaddr":6442504528,"@id":"__imp_RaiseFailFastException"}

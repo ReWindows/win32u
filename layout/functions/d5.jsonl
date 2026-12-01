@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45920,"/size":32,"@id":"NtUserRegisterTouchpadCapableWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46976,"/size":32,"@id":"NtUserSendEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51008,"/size":32,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":32,"@id":"NtUserUndelegateInput"}

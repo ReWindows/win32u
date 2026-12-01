@@ -7,4 +7,4 @@
 {"/rva":39968,"/size":0,"/vaddr":6442490912,"@id":"NtUserGetListBoxInfo"}
 {"/rva":27584,"/size":32,"/vaddr":6442478528,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":7968,"/size":32,"/vaddr":6442458912,"@id":"ZwUserGetObjectInformation"}
-{"/rva":50560,"/size":32,"/vaddr":6442501504,"@id":"ZwUserSlicerControl"}
+{"/rva":50528,"/size":32,"/vaddr":6442501472,"@id":"ZwUserSlicerControl"}

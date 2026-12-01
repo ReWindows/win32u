@@ -4,10 +4,10 @@
 {"/rva":42176,"/size":0,"/vaddr":6442493120,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/rva":42720,"/size":0,"/vaddr":6442493664,"@id":"NtUserInjectMouseInput"}
 {"/rva":48000,"/size":0,"/vaddr":6442498944,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/rva":51136,"/size":0,"/vaddr":6442502080,"@id":"NtUserUnregisterHotKey"}
+{"/rva":51104,"/size":0,"/vaddr":6442502048,"@id":"NtUserUnregisterHotKey"}
 {"/rva":21696,"/size":32,"/vaddr":6442472640,"@id":"ZwGdiDdDDIOpenBundleObjectNtHandleFromName"}
 {"/rva":23104,"/size":32,"/vaddr":6442474048,"@id":"ZwGdiDdDDIRender"}
 {"/rva":4800,"/size":32,"/vaddr":6442455744,"@id":"ZwUserGetKeyState"}
 {"/rva":40512,"/size":32,"/vaddr":6442491456,"@id":"ZwUserGetPointerFrameTimes"}
 {"/rva":4736,"/size":32,"/vaddr":6442455680,"@id":"ZwUserGetThreadState"}
-{"/rva":49792,"/size":32,"/vaddr":6442500736,"@id":"ZwUserSetWindowCompositionTransition"}
+{"/rva":49760,"/size":32,"/vaddr":6442500704,"@id":"ZwUserSetWindowCompositionTransition"}

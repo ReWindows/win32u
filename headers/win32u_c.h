@@ -2811,8 +2811,6 @@ extern "C" {
 // Export: ZwUserSetModernAppWindow (ABI unverified)
 // Export: NtUserSetMonitorWorkArea (ABI unverified)
 // Export: ZwUserSetMonitorWorkArea (ABI unverified)
-// Export: NtUserSetMouseInputRateLimitingTimer (ABI unverified)
-// Export: ZwUserSetMouseInputRateLimitingTimer (ABI unverified)
 // Export: NtUserSetMsgBox (ABI unverified)
 // Export: ZwUserSetMsgBox (ABI unverified)
 // Export: NtUserSetObjectInformation (ABI unverified)

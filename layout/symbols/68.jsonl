@@ -6,11 +6,11 @@
 {"/rva":42624,"/size":0,"/vaddr":6442493568,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":10560,"/size":0,"/vaddr":6442461504,"@id":"NtUserInvalidateRgn"}
 {"/rva":47680,"/size":0,"/vaddr":6442498624,"@id":"NtUserSetDesktopVisualInputSink"}
-{"/rva":51904,"/size":0,"/vaddr":6442502848,"@id":"NtUserZapActiveAndFocus"}
+{"/rva":51872,"/size":0,"/vaddr":6442502816,"@id":"NtUserZapActiveAndFocus"}
 {"/rva":17728,"/size":32,"/vaddr":6442468672,"@id":"ZwGdiClearBitmapAttributes"}
 {"/rva":32320,"/size":32,"/vaddr":6442483264,"@id":"ZwModerncoreDestroyGDIHwndTarget"}
 {"/rva":34240,"/size":32,"/vaddr":6442485184,"@id":"ZwTokenManagerCreateFlipObjectReturnTokenHandle"}
 {"/rva":42816,"/size":32,"/vaddr":6442493760,"@id":"ZwUserInjectTouchpadAction"}
 {"/rva":6336,"/size":32,"/vaddr":6442457280,"@id":"ZwUserRegisterWindowMessage"}
 {"/rva":47104,"/size":32,"/vaddr":6442498048,"@id":"ZwUserSetAdditionalForegroundBoostProcesses"}
-{"/rva":48864,"/size":32,"/vaddr":6442499808,"@id":"ZwUserSetProcessDpiAwarenessContext"}
+{"/rva":48832,"/size":32,"/vaddr":6442499776,"@id":"ZwUserSetProcessDpiAwarenessContext"}

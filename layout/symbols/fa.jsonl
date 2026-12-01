@@ -10,4 +10,4 @@
 {"/rva":8288,"/size":32,"/vaddr":6442459232,"@id":"ZwUserCreateWindowEx"}
 {"/rva":47808,"/size":32,"/vaddr":6442498752,"@id":"ZwUserSetDisplayAutoRotationPreferences"}
 {"/rva":47904,"/size":32,"/vaddr":6442498848,"@id":"ZwUserSetDoubleClickTime"}
-{"/rva":49280,"/size":32,"/vaddr":6442500224,"@id":"ZwUserSetSysMenu"}
+{"/rva":49248,"/size":32,"/vaddr":6442500192,"@id":"ZwUserSetSysMenu"}

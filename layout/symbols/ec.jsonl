@@ -10,4 +10,4 @@
 {"/rva":5664,"/size":32,"/vaddr":6442456608,"@id":"ZwUserHideCaret"}
 {"/rva":43744,"/size":32,"/vaddr":6442494688,"@id":"ZwUserMNDragLeave"}
 {"/rva":8640,"/size":32,"/vaddr":6442459584,"@id":"ZwUserSendInput"}
-{"/rva":49920,"/size":32,"/vaddr":6442500864,"@id":"ZwUserSetWindowMessageCapability"}
+{"/rva":49888,"/size":32,"/vaddr":6442500832,"@id":"ZwUserSetWindowMessageCapability"}

@@ -4,4 +4,4 @@
 {"/rva":41088,"/size":32,"/vaddr":6442492032,"@id":"ZwUserGetRegisteredRawInputDevices"}
 {"/rva":41856,"/size":32,"/vaddr":6442492800,"@id":"ZwUserGetWindowRgnEx"}
 {"/rva":48640,"/size":32,"/vaddr":6442499584,"@id":"ZwUserSetMirrorRendering"}
-{"/rva":49888,"/size":32,"/vaddr":6442500832,"@id":"ZwUserSetWindowFeedbackSetting"}
+{"/rva":49856,"/size":32,"/vaddr":6442500800,"@id":"ZwUserSetWindowFeedbackSetting"}

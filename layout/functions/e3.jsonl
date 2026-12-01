@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46560,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47424,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11552,"/size":32,"@id":"NtUserSetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50432,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}

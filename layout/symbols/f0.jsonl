@@ -6,11 +6,11 @@
 {"/rva":43072,"/size":0,"/vaddr":6442494016,"@id":"NtUserIsNonClientDpiScalingEnabled"}
 {"/rva":44544,"/size":0,"/vaddr":6442495488,"@id":"NtUserPostKeyboardInputMessage"}
 {"/rva":44672,"/size":0,"/vaddr":6442495616,"@id":"NtUserProcessInkFeedbackCommand"}
-{"/rva":49472,"/size":0,"/vaddr":6442500416,"@id":"NtUserSetTaskmanWindow"}
-{"/rva":50112,"/size":0,"/vaddr":6442501056,"@id":"NtUserShellHandwritingDelegateInput"}
+{"/rva":49440,"/size":0,"/vaddr":6442500384,"@id":"NtUserSetTaskmanWindow"}
+{"/rva":50080,"/size":0,"/vaddr":6442501024,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/rva":13152,"/size":0,"/vaddr":6442464096,"@id":"NtUserShowWindowAsync"}
 {"/rva":18144,"/size":32,"/vaddr":6442469088,"@id":"ZwGdiCreateRoundRectRgn"}
 {"/rva":26080,"/size":32,"/vaddr":6442477024,"@id":"ZwGdiEnumFonts"}
 {"/rva":37120,"/size":32,"/vaddr":6442488064,"@id":"ZwUserDrawAnimatedRects"}
 {"/rva":42976,"/size":32,"/vaddr":6442493920,"@id":"ZwUserIsInterceptWindow"}
-{"/rva":49824,"/size":32,"/vaddr":6442500768,"@id":"ZwUserSetWindowContextHelpId"}
+{"/rva":49792,"/size":32,"/vaddr":6442500736,"@id":"ZwUserSetWindowContextHelpId"}

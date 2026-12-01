@@ -5,7 +5,7 @@
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserIsQueueAttached"}
 {"/rva":44256,"/size":0,"/vaddr":6442495200,"@id":"NtUserNotifyIMEStatus"}
 {"/rva":45056,"/size":0,"/vaddr":6442496000,"@id":"NtUserReassociateQueueEventCompletionPacket"}
-{"/rva":48832,"/size":0,"/vaddr":6442499776,"@id":"NtUserSetProcessDefaultLayout"}
+{"/rva":48800,"/size":0,"/vaddr":6442499744,"@id":"NtUserSetProcessDefaultLayout"}
 {"/rva":28352,"/size":32,"/vaddr":6442479296,"@id":"ZwGdiHLSurfGetInformation"}
 {"/rva":33472,"/size":32,"/vaddr":6442484416,"@id":"ZwRIMGetSourceProcessId"}
 {"/rva":46176,"/size":32,"/vaddr":6442497120,"@id":"ZwUserRemoteConsoleShadowStop"}

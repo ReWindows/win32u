@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":32,"@id":"NtGdiGetFontData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37920,"/size":32,"@id":"NtUserEnableWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11040,"/size":32,"@id":"NtUserGetOpenClipboardWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52000,"/size":32,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":32,"@id":"NtUserSetClassLongPtr"}
