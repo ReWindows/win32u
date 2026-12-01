@@ -1,8 +1,8 @@
-{"/rva":15840,"/size":0,"/vaddr":6442466784,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
-{"/rva":9056,"/size":0,"/vaddr":6442460000,"@id":"NtGdiUnrealizeObject"}
-{"/rva":33504,"/size":0,"/vaddr":6442484448,"@id":"NtRIMFreeInputBuffer"}
-{"/rva":11648,"/size":0,"/vaddr":6442462592,"@id":"NtUserRealInternalGetMessage"}
-{"/rva":15936,"/size":32,"/vaddr":6442466880,"@id":"ZwDxgkGetProperties"}
-{"/rva":34016,"/size":32,"/vaddr":6442484960,"@id":"ZwRIMSetExtendedDeviceProperty"}
-{"/rva":41184,"/size":32,"/vaddr":6442492128,"@id":"ZwUserGetRawInputData"}
-{"/rva":44736,"/size":32,"/vaddr":6442495680,"@id":"ZwUserPlayEventSound"}
+{"/rva":15920,"/size":0,"/vaddr":6442466864,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
+{"/rva":9072,"/size":0,"/vaddr":6442460016,"@id":"NtGdiUnrealizeObject"}
+{"/rva":33648,"/size":0,"/vaddr":6442484592,"@id":"NtRIMFreeInputBuffer"}
+{"/rva":11664,"/size":0,"/vaddr":6442462608,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwDxgkGetProperties"}
+{"/rva":34160,"/size":32,"/vaddr":6442485104,"@id":"ZwRIMSetExtendedDeviceProperty"}
+{"/rva":41360,"/size":32,"/vaddr":6442492304,"@id":"ZwUserGetRawInputData"}
+{"/rva":44912,"/size":32,"/vaddr":6442495856,"@id":"ZwUserPlayEventSound"}

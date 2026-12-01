@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":32,"@id":"NtGdiConvertMetafileRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":32,"@id":"NtGdiDdDDICreateDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":32,"@id":"NtGdiScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30752,"/size":32,"@id":"NtGdiUnloadPrinterDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":32,"@id":"NtUserGetKeyEventInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":32,"@id":"NtUserWaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":32,"@id":"NtGdiConvertMetafileRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19504,"/size":32,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":32,"@id":"NtGdiScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":32,"@id":"NtGdiUnloadPrinterDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetKeyEventInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":32,"@id":"NtUserWaitForInputIdle"}

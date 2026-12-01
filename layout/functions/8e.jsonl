@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23936,"/size":32,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10880,"/size":32,"@id":"NtUserEnableMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9216,"/size":32,"@id":"NtUserGetScrollBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":32,"@id":"NtUserEnableMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9232,"/size":32,"@id":"NtUserGetScrollBarInfo"}

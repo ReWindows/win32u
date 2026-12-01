@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14912,"/size":32,"@id":"NtDCompositionSetChildRootVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":32,"@id":"NtGdiCheckBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20928,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23680,"/size":32,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6848,"/size":32,"@id":"NtUserRemoveProp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49120,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":32,"@id":"NtDCompositionSetChildRootVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":32,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6864,"/size":32,"@id":"NtUserRemoveProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}

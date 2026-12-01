@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14048,"/size":32,"@id":"NtDCompositionDestroyConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20416,"/size":32,"@id":"NtGdiDdDDIExtractBundleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22624,"/size":32,"@id":"NtGdiDdDDIPresentRedirected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12832,"/size":32,"@id":"NtGdiEqualRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30464,"/size":32,"@id":"NtGdiSetTextJustification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":32,"@id":"NtUserGetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":32,"@id":"NtUserGetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":32,"@id":"NtDCompositionDestroyConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":32,"@id":"NtGdiDdDDIExtractBundleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":32,"@id":"NtGdiDdDDIPresentRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":32,"@id":"NtGdiEqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10160,"/size":32,"@id":"NtUserGetDoubleClickTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":32,"@id":"NtUserGetWinStationInfo"}

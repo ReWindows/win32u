@@ -1,7 +1,7 @@
-{"/rva":20608,"/size":0,"/vaddr":6442471552,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
-{"/rva":33024,"/size":0,"/vaddr":6442483968,"@id":"NtOpenCompositionSurfaceSectionInfo"}
-{"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
-{"/rva":37440,"/size":0,"/vaddr":6442488384,"@id":"NtUserDwmKernelStartup"}
-{"/rva":43488,"/size":0,"/vaddr":6442494432,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
-{"/rva":5600,"/size":32,"/vaddr":6442456544,"@id":"ZwUserBuildHwndList"}
-{"/rva":6144,"/size":32,"/vaddr":6442457088,"@id":"ZwUserSetScrollInfo"}
+{"/rva":20752,"/size":0,"/vaddr":6442471696,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
+{"/rva":37584,"/size":0,"/vaddr":6442488528,"@id":"NtUserDwmKernelStartup"}
+{"/rva":43664,"/size":0,"/vaddr":6442494608,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":5616,"/size":32,"/vaddr":6442456560,"@id":"ZwUserBuildHwndList"}
+{"/rva":6160,"/size":32,"/vaddr":6442457104,"@id":"ZwUserSetScrollInfo"}

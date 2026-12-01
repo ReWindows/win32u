@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23712,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8928,"/size":32,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29632,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":32,"@id":"NtUserCreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44480,"/size":32,"@id":"NtUserNotifyIMEStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49088,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8944,"/size":32,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserCreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"NtUserNotifyIMEStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49264,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}

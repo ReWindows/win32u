@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14592,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8736,"/size":32,"@id":"NtGdiCreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32544,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":32,"@id":"NtUserEnsureDpiMetricsForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40320,"/size":32,"@id":"NtUserGetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14608,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":32,"@id":"NtUserEnsureDpiMetricsForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":32,"@id":"NtUserGetModernAppWindow"}
