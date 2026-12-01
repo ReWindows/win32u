@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10208,"/size":32,"@id":"NtGdiCreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19456,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":32,"@id":"NtGdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":32,"@id":"NtUserRequestLowLatencyProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9632,"/size":32,"@id":"NtUserSetCursorIconData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48640,"/size":32,"@id":"NtUserSetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10224,"/size":32,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19600,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":32,"@id":"NtUserRequestLowLatencyProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":32,"@id":"NtUserSetCursorIconData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetInternalWindowPos"}

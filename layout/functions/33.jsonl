@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19808,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24544,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38656,"/size":32,"@id":"NtUserGetClassIcoCur"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":32,"@id":"NtUserSetWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51776,"/size":32,"@id":"NtUserUpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":32,"@id":"NtUserGetClassIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":32,"@id":"NtUserSetWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51952,"/size":32,"@id":"NtUserUpdateWindow"}
