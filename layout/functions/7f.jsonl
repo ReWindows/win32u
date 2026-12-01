@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27312,"/size":32,"@id":"NtGdiGetDhpdev"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":32,"@id":"NtModerncoreBeginLayoutUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":32,"@id":"NtGdiGetDhpdev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":32,"@id":"NtModerncoreBeginLayoutUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":32,"@id":"NtUserCallNextHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"NtUserRemoteNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47216,"/size":32,"@id":"NtUserRemoveQueueCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35824,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":32,"@id":"NtUserRemoteNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47280,"/size":32,"@id":"NtUserRemoveQueueCompletion"}

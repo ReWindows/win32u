@@ -1,8 +1,8 @@
-{"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"NtFlipObjectSetContent"}
-{"/rva":18160,"/size":0,"/vaddr":6442469104,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":21360,"/size":0,"/vaddr":6442472304,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtFlipObjectSetContent"}
+{"/rva":18224,"/size":0,"/vaddr":6442469168,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/rva":8208,"/size":0,"/vaddr":6442459152,"@id":"NtGdiTransformPoints"}
-{"/rva":39536,"/size":0,"/vaddr":6442490480,"@id":"NtUserGetDpiForMonitor"}
-{"/rva":33232,"/size":32,"/vaddr":6442484176,"@id":"ZwQueryCompositionSurfaceHDRMetaData"}
+{"/rva":39632,"/size":0,"/vaddr":6442490576,"@id":"NtUserGetDpiForMonitor"}
+{"/rva":33296,"/size":32,"/vaddr":6442484240,"@id":"ZwQueryCompositionSurfaceHDRMetaData"}
 {"/rva":12464,"/size":32,"/vaddr":6442463408,"@id":"ZwUserSetWinEventHook"}
 {"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwUserUnregisterClass"}

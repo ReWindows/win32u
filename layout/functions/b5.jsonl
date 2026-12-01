@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12208,"/size":32,"@id":"NtGdiGetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":32,"@id":"NtGdiUpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":32,"@id":"NtUserGetWindowBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetManipulationInputTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":32,"@id":"NtUserSetUserObjectCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52208,"/size":32,"@id":"NtUserUserHandleGrantAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":32,"@id":"NtGdiUpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":32,"@id":"NtUserGetWindowBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49136,"/size":32,"@id":"NtUserSetManipulationInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50288,"/size":32,"@id":"NtUserSetUserObjectCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52272,"/size":32,"@id":"NtUserUserHandleGrantAccess"}

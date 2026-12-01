@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":32,"@id":"NtGdiDdDDIOfferAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":32,"@id":"NtUserArrangeIconicWindows"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserCreateEmptyCursorObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":32,"@id":"NtUserGetCIMSSM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":32,"@id":"NtGdiDdDDIOfferAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":32,"@id":"NtUserArrangeIconicWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":32,"@id":"NtUserCreateEmptyCursorObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":32,"@id":"NtUserGetCIMSSM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":32,"@id":"NtUserSetThreadDesktop"}

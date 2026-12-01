@@ -1,7 +1,7 @@
 {"/rva":13008,"/size":0,"/vaddr":6442463952,"@id":"NtGdiExtEscape"}
-{"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":36016,"/size":0,"/vaddr":6442486960,"@id":"NtUserCreateDesktopEx"}
+{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"NtUserCreateDesktopEx"}
 {"/rva":8432,"/size":0,"/vaddr":6442459376,"@id":"NtUserToUnicodeEx"}
-{"/rva":24016,"/size":32,"/vaddr":6442474960,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
-{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwMITMinuserSetInputTransformOffset"}
-{"/rva":50128,"/size":32,"/vaddr":6442501072,"@id":"ZwUserSetThreadInputBlocked"}
+{"/rva":24080,"/size":32,"/vaddr":6442475024,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":31632,"/size":32,"/vaddr":6442482576,"@id":"ZwMITMinuserSetInputTransformOffset"}
+{"/rva":50192,"/size":32,"/vaddr":6442501136,"@id":"ZwUserSetThreadInputBlocked"}
