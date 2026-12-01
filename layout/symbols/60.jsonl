@@ -1,0 +1,11 @@
+{"/rva":14320,"/size":0,"/vaddr":6442465264,"@id":"NtDCompositionGetFrameId"}
+{"/rva":16240,"/size":0,"/vaddr":6442467184,"@id":"NtDxgkResizeRingBuffer"}
+{"/rva":23024,"/size":0,"/vaddr":6442473968,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":35216,"/size":0,"/vaddr":6442486160,"@id":"NtUserChangeDisplaySettings"}
+{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserEnableTouchPad"}
+{"/rva":38800,"/size":0,"/vaddr":6442489744,"@id":"NtUserGetCurrentDpiInfoForWindow"}
+{"/rva":20752,"/size":32,"/vaddr":6442471696,"@id":"ZwGdiDdDDIGetDisplayModeList"}
+{"/rva":6864,"/size":32,"/vaddr":6442457808,"@id":"ZwGdiDoPalette"}
+{"/rva":33168,"/size":32,"/vaddr":6442484112,"@id":"ZwQueryCompositionInputSinkLuid"}
+{"/rva":38000,"/size":32,"/vaddr":6442488944,"@id":"ZwUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":8784,"/size":32,"/vaddr":6442459728,"@id":"ZwUserGetUpdateRgn"}

@@ -1,0 +1,16 @@
+{"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/rva":22192,"/size":0,"/vaddr":6442473136,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/rva":28176,"/size":0,"/vaddr":6442479120,"@id":"NtGdiGetProcessSessionFonts"}
+{"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"NtGdiSetMetaRgn"}
+{"/rva":50832,"/size":0,"/vaddr":6442501776,"@id":"NtUserSuppressWindowDisplayChange"}
+{"/rva":13648,"/size":32,"/vaddr":6442464592,"@id":"ZwDCompositionBoostCompositorClock"}
+{"/rva":15568,"/size":32,"/vaddr":6442466512,"@id":"ZwDxgkDestroyTrackedWorkload"}
+{"/rva":18384,"/size":32,"/vaddr":6442469328,"@id":"ZwGdiCreateServerMetaFile"}
+{"/rva":27280,"/size":32,"/vaddr":6442478224,"@id":"ZwGdiGetDeviceCapsAll"}
+{"/rva":9232,"/size":32,"/vaddr":6442460176,"@id":"ZwGdiGetTextExtent"}
+{"/rva":37008,"/size":32,"/vaddr":6442487952,"@id":"ZwUserDownlevelTouchpad"}
+{"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserGetRawInputDeviceList"}
+{"/rva":42544,"/size":32,"/vaddr":6442493488,"@id":"ZwUserInitThreadCoreMessagingIocp2"}
+{"/rva":12016,"/size":32,"/vaddr":6442462960,"@id":"ZwUserProcessConnect"}
+{"/rva":52048,"/size":32,"/vaddr":6442502992,"@id":"ZwUserZapActiveAndFocus"}
+{"/rva":52336,"/size":6,"/vaddr":6442503280,"@id":"_guard_xfg_dispatch_icall_nop"}

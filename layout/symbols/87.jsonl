@@ -1,0 +1,9 @@
+{"/rva":27120,"/size":0,"/vaddr":6442478064,"@id":"NtGdiGetColorAdjustment"}
+{"/rva":13808,"/size":32,"/vaddr":6442464752,"@id":"ZwDCompositionCreateAndBindSharedSection"}
+{"/rva":14704,"/size":32,"/vaddr":6442465648,"@id":"ZwDCompositionReleaseAllResources"}
+{"/rva":14832,"/size":32,"/vaddr":6442465776,"@id":"ZwDCompositionSetBlurredWallpaperSurface"}
+{"/rva":19696,"/size":32,"/vaddr":6442470640,"@id":"ZwGdiDdDDICreateSwapChain"}
+{"/rva":30000,"/size":32,"/vaddr":6442480944,"@id":"ZwGdiSelectPen"}
+{"/rva":43696,"/size":32,"/vaddr":6442494640,"@id":"ZwUserLockSetForegroundWindow"}
+{"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwUserPostThreadMessage"}
+{"/rva":48336,"/size":32,"/vaddr":6442499280,"@id":"ZwUserSetImeHotKey"}

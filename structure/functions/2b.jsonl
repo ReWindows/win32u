@@ -1,0 +1,6 @@
+{"@id":"NtFlipObjectRemoveContent","symbol_ids":["NtFlipObjectRemoveContent","ZwFlipObjectRemoveContent"]}
+{"@id":"NtGdiResetDC","symbol_ids":["NtGdiResetDC","ZwGdiResetDC"]}
+{"@id":"NtGdiWaitForTextReady","symbol_ids":["NtGdiWaitForTextReady","ZwGdiWaitForTextReady"]}
+{"@id":"NtMITSetInputObservationState","symbol_ids":["NtMITSetInputObservationState","ZwMITSetInputObservationState"]}
+{"@id":"NtUserSetObjectInformation","symbol_ids":["NtUserSetObjectInformation","ZwUserSetObjectInformation"]}
+{"@id":"NtUserTranslateMessage","symbol_ids":["NtUserTranslateMessage","ZwUserTranslateMessage"]}

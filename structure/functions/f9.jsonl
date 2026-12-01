@@ -1,0 +1,6 @@
+{"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput","ZwGdiConfigureOPMProtectedOutput"]}
+{"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle","ZwGdiDdDDIOpenSyncObjectFromNtHandle"]}
+{"@id":"NtGdiGetProcessSessionFonts","symbol_ids":["NtGdiGetProcessSessionFonts","ZwGdiGetProcessSessionFonts"]}
+{"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn","ZwGdiSetMetaRgn"]}
+{"@id":"NtUserSuppressWindowDisplayChange","symbol_ids":["NtUserSuppressWindowDisplayChange","ZwUserSuppressWindowDisplayChange"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

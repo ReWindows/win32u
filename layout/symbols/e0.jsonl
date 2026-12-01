@@ -1,0 +1,11 @@
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtCompositionInputThread"}
+{"/rva":13872,"/size":0,"/vaddr":6442464816,"@id":"NtDCompositionCreateChannel"}
+{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"NtMITPostThreadEventMessage"}
+{"/rva":12976,"/size":0,"/vaddr":6442463920,"@id":"NtUserPaintDesktop"}
+{"/rva":14480,"/size":32,"/vaddr":6442465424,"@id":"ZwDCompositionGetStatistics"}
+{"/rva":9808,"/size":32,"/vaddr":6442460752,"@id":"ZwGdiCreatePaletteInternal"}
+{"/rva":8048,"/size":32,"/vaddr":6442458992,"@id":"ZwUserFindWindowEx"}
+{"/rva":11920,"/size":32,"/vaddr":6442462864,"@id":"ZwUserGetAltTabInfo"}
+{"/rva":7248,"/size":32,"/vaddr":6442458192,"@id":"ZwUserGetUpdateRect"}
+{"/rva":48112,"/size":32,"/vaddr":6442499056,"@id":"ZwUserSetDpiForWindow"}
+{"/rva":52080,"/size":32,"/vaddr":6442503024,"@id":"ZwValidateCompositionSurfaceHandle"}

@@ -1,0 +1,13 @@
+{"/rva":16496,"/size":0,"/vaddr":6442467440,"@id":"NtDxgkVailPromoteCompositionSurface"}
+{"/rva":18480,"/size":0,"/vaddr":6442469424,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/rva":11248,"/size":0,"/vaddr":6442462192,"@id":"NtGdiGetBitmapBits"}
+{"/rva":33488,"/size":0,"/vaddr":6442484432,"@id":"NtRIMEnableMonitorMappingForDevice"}
+{"/rva":49360,"/size":0,"/vaddr":6442500304,"@id":"NtUserSetShellChangeNotifyHWND"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserWOWCleanup"}
+{"/rva":19184,"/size":32,"/vaddr":6442470128,"@id":"ZwGdiDdDDICloseAdapter"}
+{"/rva":19856,"/size":32,"/vaddr":6442470800,"@id":"ZwGdiDdDDIDestroyContext"}
+{"/rva":9776,"/size":32,"/vaddr":6442460720,"@id":"ZwGdiExtCreatePen"}
+{"/rva":30800,"/size":32,"/vaddr":6442481744,"@id":"ZwGdiUnmapMemFont"}
+{"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwRIMDeviceIoControl"}
+{"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwUserUnhookWindowsHookEx"}

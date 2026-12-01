@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17200,"/size":32,"@id":"NtFlipObjectSetContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":32,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":32,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":32,"@id":"NtUserGetDpiForMonitor"}

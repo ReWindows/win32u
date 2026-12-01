@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":32,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16176,"/size":32,"@id":"NtDxgkRegisterVailProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19504,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40656,"/size":32,"@id":"NtUserGetPointerIdForPromotion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":32,"@id":"NtUserGetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":32,"@id":"NtUserProcessConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45296,"/size":32,"@id":"NtUserRedrawFrameAndHook"}

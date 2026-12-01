@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19920,"/size":32,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23600,"/size":32,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32912,"/size":32,"@id":"NtModerncoreUnregisterNavigationWindowHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":32,"@id":"NtUserGetPointerInfoList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42544,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp2"}

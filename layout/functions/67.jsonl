@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":32,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":32,"@id":"NtGdiDeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserGetQueueStatusReadonly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47056,"/size":32,"@id":"NtUserResolveDesktopForWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47952,"/size":32,"@id":"NtUserSetDialogSystemMenu"}

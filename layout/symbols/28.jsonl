@@ -1,0 +1,11 @@
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"NtGdiDdDDIMarkDeviceAsError"}
+{"/rva":22544,"/size":0,"/vaddr":6442473488,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/rva":11216,"/size":0,"/vaddr":6442462160,"@id":"NtUserDestroyMenu"}
+{"/rva":5744,"/size":0,"/vaddr":6442456688,"@id":"NtUserGetProcessWindowStation"}
+{"/rva":48496,"/size":0,"/vaddr":6442499440,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
+{"/rva":15120,"/size":32,"/vaddr":6442466064,"@id":"ZwDCompositionUpdatePointerCapture"}
+{"/rva":9904,"/size":32,"/vaddr":6442460848,"@id":"ZwGdiSetPixel"}
+{"/rva":30928,"/size":32,"/vaddr":6442481872,"@id":"ZwGdiWidenPath"}
+{"/rva":33776,"/size":32,"/vaddr":6442484720,"@id":"ZwRIMOnAsyncPnpWorkNotification"}
+{"/rva":40272,"/size":32,"/vaddr":6442491216,"@id":"ZwUserGetMouseMovePointsEx"}
+{"/rva":11792,"/size":32,"/vaddr":6442462736,"@id":"ZwUserSetKeyboardState"}

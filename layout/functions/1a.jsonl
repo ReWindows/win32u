@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12624,"/size":32,"@id":"NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24048,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11888,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":32,"@id":"NtUserRegisterCoreMessagingEndPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49872,"/size":32,"@id":"NtUserSetWatermarkStrings"}

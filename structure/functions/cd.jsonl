@@ -1,0 +1,5 @@
+{"@id":"NtGdiCreateBitmapFromDxSurface2","symbol_ids":["NtGdiCreateBitmapFromDxSurface2","ZwGdiCreateBitmapFromDxSurface2"]}
+{"@id":"NtGdiSTROBJ_dwGetCodePage","symbol_ids":["NtGdiSTROBJ_dwGetCodePage","ZwGdiSTROBJ_dwGetCodePage"]}
+{"@id":"NtModerncoreCreateGDIHwndTarget","symbol_ids":["NtModerncoreCreateGDIHwndTarget","ZwModerncoreCreateGDIHwndTarget"]}
+{"@id":"NtUserRemoveClipboardFormatListener","symbol_ids":["NtUserRemoveClipboardFormatListener","ZwUserRemoveClipboardFormatListener"]}
+{"@id":"NtUserReportInertia","symbol_ids":["NtUserReportInertia","ZwUserReportInertia"]}

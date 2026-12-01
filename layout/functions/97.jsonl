@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"NtDCompositionGetDeletedResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":32,"@id":"NtUserIsMouseInputEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49232,"/size":32,"@id":"NtUserSetProcessWin32Capabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51664,"/size":32,"@id":"NtUserUpdateWindowTrackingInfo"}

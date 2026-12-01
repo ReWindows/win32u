@@ -1,0 +1,13 @@
+{"/rva":16592,"/size":0,"/vaddr":6442467536,"@id":"NtFlipObjectAddPoolBuffer"}
+{"/rva":23312,"/size":0,"/vaddr":6442474256,"@id":"NtGdiDdDDIRender"}
+{"/rva":44112,"/size":0,"/vaddr":6442495056,"@id":"NtUserMarkWindowForRawMouse"}
+{"/rva":46128,"/size":0,"/vaddr":6442497072,"@id":"NtUserRegisterTouchpadCapableWindow"}
+{"/rva":47184,"/size":0,"/vaddr":6442498128,"@id":"NtUserSendEventMessage"}
+{"/rva":51184,"/size":0,"/vaddr":6442502128,"@id":"NtUserUndelegateInput"}
+{"/rva":15472,"/size":32,"/vaddr":6442466416,"@id":"ZwDxgkCreateTrackedWorkload"}
+{"/rva":19920,"/size":32,"/vaddr":6442470864,"@id":"ZwGdiDdDDIDestroyDevice"}
+{"/rva":30544,"/size":32,"/vaddr":6442481488,"@id":"ZwGdiStartDoc"}
+{"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"ZwUserGetActiveProcessesDpis"}
+{"/rva":39312,"/size":32,"/vaddr":6442490256,"@id":"ZwUserGetGestureConfig"}
+{"/rva":49616,"/size":32,"/vaddr":6442500560,"@id":"ZwUserSetTargetForResourceBrokering"}
+{"/rva":49776,"/size":32,"/vaddr":6442500720,"@id":"ZwUserSetUserObjectCapability"}

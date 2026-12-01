@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":32,"@id":"NtDCompositionGetFrameIdFromBatchId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8752,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29616,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35024,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37168,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":32,"@id":"NtUserGetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50320,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}

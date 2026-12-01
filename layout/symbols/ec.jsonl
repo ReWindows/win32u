@@ -1,0 +1,13 @@
+{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"NtUserAddClipboardFormatListener"}
+{"/rva":35440,"/size":0,"/vaddr":6442486384,"@id":"NtUserChildWindowFromPointEx"}
+{"/rva":5808,"/size":0,"/vaddr":6442456752,"@id":"NtUserSetWindowPos"}
+{"/rva":26512,"/size":32,"/vaddr":6442477456,"@id":"ZwGdiFONTOBJ_pfdg"}
+{"/rva":6896,"/size":32,"/vaddr":6442457840,"@id":"ZwGdiPolyPolyDraw"}
+{"/rva":29360,"/size":32,"/vaddr":6442480304,"@id":"ZwGdiPolyTextOutW"}
+{"/rva":29392,"/size":32,"/vaddr":6442480336,"@id":"ZwGdiPtInRegion"}
+{"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwOpenCompositionSurfaceSectionInfo"}
+{"/rva":35472,"/size":32,"/vaddr":6442486416,"@id":"ZwUserCitSetInfo"}
+{"/rva":5680,"/size":32,"/vaddr":6442456624,"@id":"ZwUserHideCaret"}
+{"/rva":43888,"/size":32,"/vaddr":6442494832,"@id":"ZwUserMNDragLeave"}
+{"/rva":8656,"/size":32,"/vaddr":6442459600,"@id":"ZwUserSendInput"}
+{"/rva":50096,"/size":32,"/vaddr":6442501040,"@id":"ZwUserSetWindowMessageCapability"}

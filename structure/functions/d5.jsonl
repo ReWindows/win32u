@@ -1,0 +1,6 @@
+{"@id":"NtFlipObjectAddPoolBuffer","symbol_ids":["NtFlipObjectAddPoolBuffer","ZwFlipObjectAddPoolBuffer"]}
+{"@id":"NtGdiDdDDIRender","symbol_ids":["NtGdiDdDDIRender","ZwGdiDdDDIRender"]}
+{"@id":"NtUserMarkWindowForRawMouse","symbol_ids":["NtUserMarkWindowForRawMouse","ZwUserMarkWindowForRawMouse"]}
+{"@id":"NtUserRegisterTouchpadCapableWindow","symbol_ids":["NtUserRegisterTouchpadCapableWindow","ZwUserRegisterTouchpadCapableWindow"]}
+{"@id":"NtUserSendEventMessage","symbol_ids":["NtUserSendEventMessage","ZwUserSendEventMessage"]}
+{"@id":"NtUserUndelegateInput","symbol_ids":["NtUserUndelegateInput","ZwUserUndelegateInput"]}

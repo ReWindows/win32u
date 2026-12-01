@@ -1,0 +1,12 @@
+{"/rva":22768,"/size":0,"/vaddr":6442473712,"@id":"NtGdiDdDDIQueryFSEBlock"}
+{"/rva":32656,"/size":0,"/vaddr":6442483600,"@id":"NtModerncoreGetResizeDCompositionSynchronizationObject"}
+{"/rva":49808,"/size":0,"/vaddr":6442500752,"@id":"NtUserSetVisible"}
+{"/rva":27248,"/size":32,"/vaddr":6442478192,"@id":"ZwGdiGetDeviceCaps"}
+{"/rva":27504,"/size":32,"/vaddr":6442478448,"@id":"ZwGdiGetEudcTimeStampEx"}
+{"/rva":28144,"/size":32,"/vaddr":6442479088,"@id":"ZwGdiGetPhysicalMonitors"}
+{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwMITGetCursorUpdateHandle"}
+{"/rva":37200,"/size":32,"/vaddr":6442488144,"@id":"ZwUserDrawCaption"}
+{"/rva":12944,"/size":32,"/vaddr":6442463888,"@id":"ZwUserEnumDisplaySettings"}
+{"/rva":7472,"/size":32,"/vaddr":6442458416,"@id":"ZwUserMapVirtualKeyEx"}
+{"/rva":47024,"/size":32,"/vaddr":6442497968,"@id":"ZwUserResetDblClk"}
+{"/rva":50320,"/size":32,"/vaddr":6442501264,"@id":"ZwUserShellHandwritingHandleDelegatedInput"}

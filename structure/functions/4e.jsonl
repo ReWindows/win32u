@@ -1,0 +1,3 @@
+{"@id":"NtGdiGetPublicFontTableChangeCookie","symbol_ids":["NtGdiGetPublicFontTableChangeCookie","ZwGdiGetPublicFontTableChangeCookie"]}
+{"@id":"NtUserGetKeyboardLayout","symbol_ids":["NtUserGetKeyboardLayout","ZwUserGetKeyboardLayout"]}
+{"@id":"NtUserMenuItemFromPoint","symbol_ids":["NtUserMenuItemFromPoint","ZwUserMenuItemFromPoint"]}

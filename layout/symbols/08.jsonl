@@ -1,0 +1,14 @@
+{"/rva":20336,"/size":0,"/vaddr":6442471280,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/rva":24528,"/size":0,"/vaddr":6442475472,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"NtGdiExtFloodFill"}
+{"/rva":27792,"/size":0,"/vaddr":6442478736,"@id":"NtGdiGetLinkedUFIs"}
+{"/rva":31696,"/size":0,"/vaddr":6442482640,"@id":"NtMITPostMouseInputMessage"}
+{"/rva":40880,"/size":0,"/vaddr":6442491824,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/rva":17232,"/size":32,"/vaddr":6442468176,"@id":"ZwGdiAbortDoc"}
+{"/rva":9392,"/size":32,"/vaddr":6442460336,"@id":"ZwGdiExcludeClipRect"}
+{"/rva":27088,"/size":32,"/vaddr":6442478032,"@id":"ZwGdiGetCharacterPlacementW"}
+{"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"ZwGdiSetBrushOrg"}
+{"/rva":9520,"/size":32,"/vaddr":6442460464,"@id":"ZwUserDestroyWindow"}
+{"/rva":49360,"/size":32,"/vaddr":6442500304,"@id":"ZwUserSetShellChangeNotifyHWND"}
+{"/rva":50544,"/size":32,"/vaddr":6442501488,"@id":"ZwUserShowStartGlass"}
+{"/rva":53592,"/size":0,"/vaddr":6442504536,"@id":"__imp_RaiseFailFastException"}

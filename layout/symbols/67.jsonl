@@ -1,0 +1,15 @@
+{"/rva":13552,"/size":0,"/vaddr":6442464496,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/rva":13232,"/size":0,"/vaddr":6442464176,"@id":"NtGdiDeleteColorSpace"}
+{"/rva":41040,"/size":0,"/vaddr":6442491984,"@id":"NtUserGetQueueStatusReadonly"}
+{"/rva":47056,"/size":0,"/vaddr":6442498000,"@id":"NtUserResolveDesktopForWOW"}
+{"/rva":47952,"/size":0,"/vaddr":6442498896,"@id":"NtUserSetDialogSystemMenu"}
+{"/rva":15792,"/size":32,"/vaddr":6442466736,"@id":"ZwDxgkEnumAdapters3"}
+{"/rva":16176,"/size":32,"/vaddr":6442467120,"@id":"ZwDxgkRegisterVailProcess"}
+{"/rva":21200,"/size":32,"/vaddr":6442472144,"@id":"ZwGdiDdDDIGetSetSwapChainMetadata"}
+{"/rva":29104,"/size":32,"/vaddr":6442480048,"@id":"ZwGdiPATHOBJ_bEnum"}
+{"/rva":32784,"/size":32,"/vaddr":6442483728,"@id":"ZwModerncoreProcessConnect"}
+{"/rva":33680,"/size":32,"/vaddr":6442484624,"@id":"ZwRIMGetPhysicalDeviceRect"}
+{"/rva":35728,"/size":32,"/vaddr":6442486672,"@id":"ZwUserConfirmResizeCommit"}
+{"/rva":40048,"/size":32,"/vaddr":6442490992,"@id":"ZwUserGetLayeredWindowAttributes"}
+{"/rva":42768,"/size":32,"/vaddr":6442493712,"@id":"ZwUserInjectGenericHidInput"}
+{"/rva":44976,"/size":32,"/vaddr":6442495920,"@id":"ZwUserQueryDisplayConfig"}

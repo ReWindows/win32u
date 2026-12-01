@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":32,"@id":"NtGdiDdDDIUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserGetIMEShowStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12752,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}

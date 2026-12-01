@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":32,"@id":"NtDCompositionGetChannels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10992,"/size":32,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":32,"@id":"NtUserAttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5904,"/size":32,"@id":"NtUserVkKeyScanEx"}

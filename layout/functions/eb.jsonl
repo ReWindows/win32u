@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14832,"/size":32,"@id":"NtDCompositionSetBlurredWallpaperSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6992,"/size":32,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":32,"@id":"NtGdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13072,"/size":32,"@id":"NtGdiSetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4816,"/size":32,"@id":"NtUserGetKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7664,"/size":32,"@id":"NtUserGetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50384,"/size":32,"@id":"NtUserShellMigrateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5392,"/size":32,"@id":"NtUserValidateTimerCallback"}

@@ -1,0 +1,10 @@
+{"/rva":35536,"/size":0,"/vaddr":6442486480,"@id":"NtUserClearWakeMask"}
+{"/rva":43952,"/size":0,"/vaddr":6442494896,"@id":"NtUserMagControl"}
+{"/rva":15536,"/size":32,"/vaddr":6442466480,"@id":"ZwDxgkDestroyDoorbell"}
+{"/rva":21072,"/size":32,"/vaddr":6442472016,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":21360,"/size":32,"/vaddr":6442472304,"@id":"ZwGdiDdDDIGetYieldPercentage"}
+{"/rva":24784,"/size":32,"/vaddr":6442475728,"@id":"ZwGdiDdDestroyFullscreenSprite"}
+{"/rva":7056,"/size":32,"/vaddr":6442458000,"@id":"ZwGdiGetTextCharsetInfo"}
+{"/rva":7632,"/size":32,"/vaddr":6442458576,"@id":"ZwUserDrawIconEx"}
+{"/rva":12304,"/size":32,"/vaddr":6442463248,"@id":"ZwUserGetGUIThreadInfo"}
+{"/rva":43024,"/size":32,"/vaddr":6442493968,"@id":"ZwUserInternalGetWindowIcon"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":16,"@id":"ABI_Get_tooltipStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24240,"/size":32,"@id":"NtGdiDdDDISubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":32,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10096,"/size":32,"@id":"NtUserCloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}

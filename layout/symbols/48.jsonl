@@ -1,0 +1,14 @@
+{"/rva":21328,"/size":0,"/vaddr":6442472272,"@id":"NtGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
+{"/rva":25808,"/size":0,"/vaddr":6442476752,"@id":"NtGdiEngFillPath"}
+{"/rva":27984,"/size":0,"/vaddr":6442478928,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/rva":5552,"/size":0,"/vaddr":6442456496,"@id":"NtUserKillTimer"}
+{"/rva":47696,"/size":0,"/vaddr":6442498640,"@id":"NtUserSetCoreWindow"}
+{"/rva":4661,"/size":12,"/vaddr":6442455605,"@id":"RtlLookupFunctionEntry"}
+{"/rva":13360,"/size":32,"/vaddr":6442464304,"@id":"ZwCompositionSetDropTarget"}
+{"/rva":14544,"/size":32,"/vaddr":6442465488,"@id":"ZwDCompositionNotifySuperWetInkWork"}
+{"/rva":17680,"/size":32,"/vaddr":6442468624,"@id":"ZwGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":24304,"/size":32,"/vaddr":6442475248,"@id":"ZwGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiEngEraseSurface"}
+{"/rva":28304,"/size":32,"/vaddr":6442479248,"@id":"ZwGdiGetSpoolMessage"}
+{"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserGetPointerDevices"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwUserOpenDesktop"}

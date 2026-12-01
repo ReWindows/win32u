@@ -1,0 +1,14 @@
+{"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/rva":22384,"/size":0,"/vaddr":6442473328,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/rva":25648,"/size":0,"/vaddr":6442476592,"@id":"NtGdiEngDeleteClip"}
+{"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"NtGdiEngDeleteSurface"}
+{"/rva":30384,"/size":0,"/vaddr":6442481328,"@id":"NtGdiSetRectRgn"}
+{"/rva":34736,"/size":0,"/vaddr":6442485680,"@id":"NtUserApplyWindowAction"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"NtUserChangeWindowMessageFilter"}
+{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"NtUserDdeInitialize"}
+{"/rva":36688,"/size":0,"/vaddr":6442487632,"@id":"NtUserDisableProcessWindowFiltering"}
+{"/rva":45040,"/size":0,"/vaddr":6442495984,"@id":"NtUserQueryInputContext"}
+{"/rva":9456,"/size":32,"/vaddr":6442460400,"@id":"ZwGdiGetDCforBitmap"}
+{"/rva":13264,"/size":32,"/vaddr":6442464208,"@id":"ZwUserActivateKeyboardLayout"}
+{"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserBeginLayoutUpdate"}
+{"/rva":35664,"/size":32,"/vaddr":6442486608,"@id":"ZwUserCompositionInputSinkViewInstanceIdFromPoint"}

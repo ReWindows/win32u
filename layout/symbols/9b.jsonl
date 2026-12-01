@@ -1,0 +1,10 @@
+{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":19728,"/size":0,"/vaddr":6442470672,"@id":"NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":7856,"/size":0,"/vaddr":6442458800,"@id":"NtGdiGetAndSetDCDword"}
+{"/rva":6736,"/size":0,"/vaddr":6442457680,"@id":"NtGdiGetAppClipBox"}
+{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"NtUserSetSystemCursor"}
+{"/rva":50160,"/size":0,"/vaddr":6442501104,"@id":"NtUserSetWindowShowState"}
+{"/rva":51024,"/size":0,"/vaddr":6442501968,"@id":"NtUserThreadMessageQueueAttached"}
+{"/rva":21744,"/size":32,"/vaddr":6442472688,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":10352,"/size":32,"/vaddr":6442461296,"@id":"ZwGdiRectInRegion"}
+{"/rva":30288,"/size":32,"/vaddr":6442481232,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}

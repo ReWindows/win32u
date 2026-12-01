@@ -1,0 +1,10 @@
+{"/rva":14000,"/size":0,"/vaddr":6442464944,"@id":"NtDCompositionCreateSynchronizationObject"}
+{"/rva":16144,"/size":0,"/vaddr":6442467088,"@id":"NtDxgkPinResources"}
+{"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/rva":17968,"/size":0,"/vaddr":6442468912,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":22800,"/size":0,"/vaddr":6442473744,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtRIMRegisterForInput"}
+{"/rva":39664,"/size":0,"/vaddr":6442490608,"@id":"NtUserGetInputEvent"}
+{"/rva":50448,"/size":0,"/vaddr":6442501392,"@id":"NtUserShellSetWindowPos"}
+{"/rva":31664,"/size":32,"/vaddr":6442482608,"@id":"ZwMITMinuserWindowDestroyed"}
+{"/rva":13136,"/size":32,"/vaddr":6442464080,"@id":"ZwUserSetClipboardViewer"}

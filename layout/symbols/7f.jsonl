@@ -1,0 +1,11 @@
+{"/rva":27344,"/size":0,"/vaddr":6442478288,"@id":"NtGdiGetDhpdev"}
+{"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":32432,"/size":0,"/vaddr":6442483376,"@id":"NtModerncoreBeginLayoutUpdate"}
+{"/rva":5648,"/size":0,"/vaddr":6442456592,"@id":"NtUserCallNextHookEx"}
+{"/rva":35664,"/size":0,"/vaddr":6442486608,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":46448,"/size":0,"/vaddr":6442497392,"@id":"NtUserRemoteNotify"}
+{"/rva":46896,"/size":0,"/vaddr":6442497840,"@id":"NtUserRemoveQueueCompletion"}
+{"/rva":13968,"/size":32,"/vaddr":6442464912,"@id":"ZwDCompositionCreateSharedResourceHandle"}
+{"/rva":7856,"/size":32,"/vaddr":6442458800,"@id":"ZwGdiGetAndSetDCDword"}
+{"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwMapVisualRelativePoints"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":32,"@id":"NtDCompositionBeginFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":32,"@id":"NtDxgkCreateHwQueueForUserModeSubmission"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":32,"@id":"NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"NtMITSynthesizeTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":32,"@id":"NtRIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserCancelQueueEventCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":32,"@id":"NtUserCloseDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":32,"@id":"NtUserGetUniformSpaceMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":32,"@id":"NtUserRegisterServicesProcess"}

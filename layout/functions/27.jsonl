@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15088,"/size":32,"@id":"NtDCompositionTelemetrySetApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17328,"/size":32,"@id":"NtGdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23408,"/size":32,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42032,"/size":32,"@id":"NtUserGetWindowTrackInfoAsync"}

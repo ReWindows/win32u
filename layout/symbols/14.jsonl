@@ -1,0 +1,11 @@
+{"/rva":20816,"/size":0,"/vaddr":6442471760,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":33712,"/size":0,"/vaddr":6442484656,"@id":"NtRIMGetSourceProcessId"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserRegisterPrecisionTouchpadWindow"}
+{"/rva":47088,"/size":0,"/vaddr":6442498032,"@id":"NtUserRestoreWindowDpiChanges"}
+{"/rva":29744,"/size":32,"/vaddr":6442480688,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserDrawMenuBarTemp"}
+{"/rva":40176,"/size":32,"/vaddr":6442491120,"@id":"ZwUserGetMessagePos"}
+{"/rva":31088,"/size":32,"/vaddr":6442482032,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
+{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserGetPhysicalDeviceRect"}
+{"/rva":42256,"/size":32,"/vaddr":6442493200,"@id":"ZwUserHidePointerContactVisualization"}
+{"/rva":43632,"/size":32,"/vaddr":6442494576,"@id":"ZwUserLoadUserApiHook"}

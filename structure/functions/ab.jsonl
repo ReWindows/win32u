@@ -1,0 +1,6 @@
+{"@id":"NtGdiDdDDIGetMemoryBudgetTarget","symbol_ids":["NtGdiDdDDIGetMemoryBudgetTarget","ZwGdiDdDDIGetMemoryBudgetTarget"]}
+{"@id":"NtGdiEngCreateDeviceBitmap","symbol_ids":["NtGdiEngCreateDeviceBitmap","ZwGdiEngCreateDeviceBitmap"]}
+{"@id":"NtUserGetDesktopID","symbol_ids":["NtUserGetDesktopID","ZwUserGetDesktopID"]}
+{"@id":"NtUserRemoteShadowStop","symbol_ids":["NtUserRemoteShadowStop","ZwUserRemoteShadowStop"]}
+{"@id":"NtUserSetWindowCompositionAttribute","symbol_ids":["NtUserSetWindowCompositionAttribute","ZwUserSetWindowCompositionAttribute"]}
+{"@id":"NtUserUpdateWindows","symbol_ids":["NtUserUpdateWindows","ZwUserUpdateWindows"]}

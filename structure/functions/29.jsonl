@@ -1,0 +1,12 @@
+{"@id":"NtFlipObjectPresentCancel","symbol_ids":["NtFlipObjectPresentCancel","ZwFlipObjectPresentCancel"]}
+{"@id":"NtGdiDdDDICreateOutputDupl","symbol_ids":["NtGdiDdDDICreateOutputDupl","ZwGdiDdDDICreateOutputDupl"]}
+{"@id":"NtGdiGetServerMetaFileBits","symbol_ids":["NtGdiGetServerMetaFileBits","ZwGdiGetServerMetaFileBits"]}
+{"@id":"NtGdiRectInRegion","symbol_ids":["NtGdiRectInRegion","ZwGdiRectInRegion"]}
+{"@id":"NtGdiStartPage","symbol_ids":["NtGdiStartPage","ZwGdiStartPage"]}
+{"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt","ZwGdiStretchBlt"]}
+{"@id":"NtUserAlterWindowStyle","symbol_ids":["NtUserAlterWindowStyle","ZwUserAlterWindowStyle"]}
+{"@id":"NtUserDwmWindowNotificationsEnabled","symbol_ids":["NtUserDwmWindowNotificationsEnabled","ZwUserDwmWindowNotificationsEnabled"]}
+{"@id":"NtUserGetCursorInfo","symbol_ids":["NtUserGetCursorInfo","ZwUserGetCursorInfo"]}
+{"@id":"NtUserGetLatestInputMessageData","symbol_ids":["NtUserGetLatestInputMessageData","ZwUserGetLatestInputMessageData"]}
+{"@id":"NtUserGrantJobUIRestrictionException","symbol_ids":["NtUserGrantJobUIRestrictionException","ZwUserGrantJobUIRestrictionException"]}
+{"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}

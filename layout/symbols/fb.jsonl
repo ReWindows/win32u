@@ -1,0 +1,12 @@
+{"/rva":23792,"/size":0,"/vaddr":6442474736,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/rva":6640,"/size":0,"/vaddr":6442457584,"@id":"NtGdiGetRegionData"}
+{"/rva":28560,"/size":0,"/vaddr":6442479504,"@id":"NtGdiHLSurfGetInformation"}
+{"/rva":5712,"/size":0,"/vaddr":6442456656,"@id":"NtGdiIntersectClipRect"}
+{"/rva":30224,"/size":0,"/vaddr":6442481168,"@id":"NtGdiSetLinkedUFIs"}
+{"/rva":31408,"/size":0,"/vaddr":6442482352,"@id":"NtMITCoreMsgKOpenConnectionTo"}
+{"/rva":41360,"/size":0,"/vaddr":6442492304,"@id":"NtUserGetSharedWindowData"}
+{"/rva":44880,"/size":0,"/vaddr":6442495824,"@id":"NtUserPromotePointer"}
+{"/rva":19728,"/size":32,"/vaddr":6442470672,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
+{"/rva":24624,"/size":32,"/vaddr":6442475568,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":24880,"/size":32,"/vaddr":6442475824,"@id":"ZwGdiDeleteColorTransform"}
+{"/rva":45328,"/size":32,"/vaddr":6442496272,"@id":"ZwUserRedrawTitle"}

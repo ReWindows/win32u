@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13488,"/size":32,"@id":"NtCreateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20304,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7824,"/size":32,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6000,"/size":32,"@id":"NtUserCopyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46512,"/size":32,"@id":"NtUserRemotePassthruEnable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9264,"/size":32,"@id":"NtUserSetWindowFNID"}

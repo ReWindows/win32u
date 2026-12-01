@@ -1,0 +1,13 @@
+{"/rva":21904,"/size":0,"/vaddr":6442472848,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"NtGdiEndDoc"}
+{"/rva":25328,"/size":0,"/vaddr":6442476272,"@id":"NtGdiEngAssociateSurface"}
+{"/rva":29328,"/size":0,"/vaddr":6442480272,"@id":"NtGdiPolyDraw"}
+{"/rva":29520,"/size":0,"/vaddr":6442480464,"@id":"NtGdiRemoveMergeFont"}
+{"/rva":34864,"/size":0,"/vaddr":6442485808,"@id":"NtUserAutoRotateScreen"}
+{"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtUserGetIconSize"}
+{"/rva":39728,"/size":0,"/vaddr":6442490672,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":40176,"/size":0,"/vaddr":6442491120,"@id":"NtUserGetMessagePos"}
+{"/rva":19632,"/size":32,"/vaddr":6442470576,"@id":"ZwGdiDdDDICreatePagingQueue"}
+{"/rva":19984,"/size":32,"/vaddr":6442470928,"@id":"ZwGdiDdDDIDestroyHwQueue"}
+{"/rva":35568,"/size":32,"/vaddr":6442486512,"@id":"ZwUserClearWindowState"}
+{"/rva":45104,"/size":32,"/vaddr":6442496048,"@id":"ZwUserRaiseLowerShellWindow"}

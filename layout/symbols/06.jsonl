@@ -1,0 +1,12 @@
+{"/rva":22064,"/size":0,"/vaddr":6442473008,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
+{"/rva":26256,"/size":0,"/vaddr":6442477200,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
+{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtQueryCompositionInputSinkLuid"}
+{"/rva":12112,"/size":0,"/vaddr":6442463056,"@id":"NtUserGetClipboardData"}
+{"/rva":16144,"/size":32,"/vaddr":6442467088,"@id":"ZwDxgkPinResources"}
+{"/rva":16464,"/size":32,"/vaddr":6442467408,"@id":"ZwDxgkVailDisconnect"}
+{"/rva":19824,"/size":32,"/vaddr":6442470768,"@id":"ZwGdiDdDDIDestroyAllocation2"}
+{"/rva":10416,"/size":32,"/vaddr":6442461360,"@id":"ZwGdiGetPixel"}
+{"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwMITSetInputCallbacks"}
+{"/rva":10576,"/size":32,"/vaddr":6442461520,"@id":"ZwUserInvalidateRgn"}
+{"/rva":48656,"/size":32,"/vaddr":6442499600,"@id":"ZwUserSetManipulationInputTarget"}

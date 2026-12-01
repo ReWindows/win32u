@@ -1,0 +1,7 @@
+{"@id":"NtDxgkUpdateTrackedWorkload","symbol_ids":["NtDxgkUpdateTrackedWorkload","ZwDxgkUpdateTrackedWorkload"]}
+{"@id":"NtFlipObjectConsumerBeginProcessPresent","symbol_ids":["NtFlipObjectConsumerBeginProcessPresent","ZwFlipObjectConsumerBeginProcessPresent"]}
+{"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette","ZwGdiColorCorrectPalette"]}
+{"@id":"NtUserGetWindowDisplayAffinity","symbol_ids":["NtUserGetWindowDisplayAffinity","ZwUserGetWindowDisplayAffinity"]}
+{"@id":"NtUserOpenInputDesktop","symbol_ids":["NtUserOpenInputDesktop","ZwUserOpenInputDesktop"]}
+{"@id":"NtUserRemoteConsoleShadowStop","symbol_ids":["NtUserRemoteConsoleShadowStop","ZwUserRemoteConsoleShadowStop"]}
+{"@id":"NtUserTransformPoint","symbol_ids":["NtUserTransformPoint","ZwUserTransformPoint"]}

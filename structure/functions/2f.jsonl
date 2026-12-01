@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIOfferAllocations","symbol_ids":["NtGdiDdDDIOfferAllocations","ZwGdiDdDDIOfferAllocations"]}
+{"@id":"NtUserArrangeIconicWindows","symbol_ids":["NtUserArrangeIconicWindows","ZwUserArrangeIconicWindows"]}
+{"@id":"NtUserCreateEmptyCursorObject","symbol_ids":["NtUserCreateEmptyCursorObject","ZwUserCreateEmptyCursorObject"]}
+{"@id":"NtUserGetCIMSSM","symbol_ids":["NtUserGetCIMSSM","ZwUserGetCIMSSM"]}
+{"@id":"NtUserSetThreadDesktop","symbol_ids":["NtUserSetThreadDesktop","ZwUserSetThreadDesktop"]}

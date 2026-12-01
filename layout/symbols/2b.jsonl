@@ -1,0 +1,8 @@
+{"/rva":17136,"/size":0,"/vaddr":6442468080,"@id":"NtFlipObjectRemoveContent"}
+{"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"NtGdiResetDC"}
+{"/rva":30896,"/size":0,"/vaddr":6442481840,"@id":"NtGdiWaitForTextReady"}
+{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtMITSetInputObservationState"}
+{"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"NtUserSetObjectInformation"}
+{"/rva":5104,"/size":0,"/vaddr":6442456048,"@id":"NtUserTranslateMessage"}
+{"/rva":17168,"/size":32,"/vaddr":6442468112,"@id":"ZwFlipObjectRemovePoolBuffer"}
+{"/rva":17968,"/size":32,"/vaddr":6442468912,"@id":"ZwGdiClearBrushAttributes"}

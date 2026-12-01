@@ -1,0 +1,7 @@
+{"/rva":19248,"/size":0,"/vaddr":6442470192,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":8816,"/size":0,"/vaddr":6442459760,"@id":"NtGdiDeleteClientObj"}
+{"/rva":26544,"/size":0,"/vaddr":6442477488,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"NtUserGetClassInfoEx"}
+{"/rva":52112,"/size":0,"/vaddr":6442503056,"@id":"NtVisualCaptureBits"}
+{"/rva":17040,"/size":32,"/vaddr":6442467984,"@id":"ZwFlipObjectQueryLostEvent"}
+{"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"ZwUserDrawMenuBar"}

@@ -1,0 +1,13 @@
+{"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"NtGdiFONTOBJ_pfdg"}
+{"/rva":27824,"/size":0,"/vaddr":6442478768,"@id":"NtGdiGetMiterLimit"}
+{"/rva":6480,"/size":0,"/vaddr":6442457424,"@id":"NtGdiSaveDC"}
+{"/rva":41904,"/size":0,"/vaddr":6442492848,"@id":"NtUserGetWindowMinimizeRect"}
+{"/rva":51216,"/size":0,"/vaddr":6442502160,"@id":"NtUserUnhookWindowsHook"}
+{"/rva":14352,"/size":32,"/vaddr":6442465296,"@id":"ZwDCompositionGetFrameIdFromBatchId"}
+{"/rva":15824,"/size":32,"/vaddr":6442466768,"@id":"ZwDxgkEnumProcesses"}
+{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"ZwGdiAddRemoteFontToDC"}
+{"/rva":12624,"/size":32,"/vaddr":6442463568,"@id":"ZwGdiBeginPath"}
+{"/rva":19504,"/size":32,"/vaddr":6442470448,"@id":"ZwGdiDdDDICreateKeyedMutex"}
+{"/rva":20048,"/size":32,"/vaddr":6442470992,"@id":"ZwGdiDdDDIDestroyOutputDupl"}
+{"/rva":31056,"/size":32,"/vaddr":6442482000,"@id":"ZwGdiXLATEOBJ_hGetColorTransform"}
+{"/rva":35952,"/size":32,"/vaddr":6442486896,"@id":"ZwUserCreateInputContext"}
