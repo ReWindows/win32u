@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":32,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiDdDDIShareObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":32,"@id":"NtGdiEnableEudc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41168,"/size":32,"@id":"NtUserGetRegisteredRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":32,"@id":"NtUserInheritWindowMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":32,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42352,"/size":32,"@id":"NtUserInheritWindowMonitor"}

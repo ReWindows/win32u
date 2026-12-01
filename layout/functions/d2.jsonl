@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":32,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8304,"/size":32,"@id":"NtUserCreateWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":32,"@id":"NtUserGetOwnerTransformedMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42896,"/size":32,"@id":"NtUserInjectTouchInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43856,"/size":32,"@id":"NtUserMNDragLeave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44336,"/size":32,"@id":"NtUserNlsKbdSendIMENotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51152,"/size":32,"@id":"NtUserTransformRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":32,"@id":"NtUserInjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43792,"/size":32,"@id":"NtUserMNDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":32,"@id":"NtUserNlsKbdSendIMENotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":32,"@id":"NtUserTransformRect"}

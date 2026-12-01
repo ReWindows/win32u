@@ -1,9 +1,9 @@
 {"/rva":17520,"/size":0,"/vaddr":6442468464,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":33808,"/size":0,"/vaddr":6442484752,"@id":"NtRIMSetExtendedDeviceProperty"}
-{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"NtUserInternalGetWindowIcon"}
-{"/rva":44912,"/size":0,"/vaddr":6442495856,"@id":"NtUserQueryBSDRWindow"}
+{"/rva":42928,"/size":0,"/vaddr":6442493872,"@id":"NtUserInternalGetWindowIcon"}
+{"/rva":44848,"/size":0,"/vaddr":6442495792,"@id":"NtUserQueryBSDRWindow"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserRegisterShellPTPListener"}
 {"/rva":13456,"/size":32,"/vaddr":6442464400,"@id":"ZwConfirmCompositionSurfaceIndependentFlipEntry"}
 {"/rva":35376,"/size":32,"/vaddr":6442486320,"@id":"ZwUserChildWindowFromPointEx"}
-{"/rva":44528,"/size":32,"/vaddr":6442495472,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":44464,"/size":32,"/vaddr":6442495408,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/rva":12496,"/size":32,"/vaddr":6442463440,"@id":"ZwUserUnhookWinEvent"}

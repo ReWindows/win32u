@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":32,"@id":"NtUserEnableMouseInPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":32,"@id":"NtUserGetClipboardAccessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":32,"@id":"NtUserGetGestureExtArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserGetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":32,"@id":"NtUserRegisterForTooltipDismissNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50800,"/size":32,"@id":"NtUserStopAndEndInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserRegisterForTooltipDismissNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserStopAndEndInertia"}

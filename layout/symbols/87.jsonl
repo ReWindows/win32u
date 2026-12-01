@@ -4,6 +4,6 @@
 {"/rva":14736,"/size":32,"/vaddr":6442465680,"@id":"ZwDCompositionSetBlurredWallpaperSurface"}
 {"/rva":19504,"/size":32,"/vaddr":6442470448,"@id":"ZwGdiDdDDICreateSwapChain"}
 {"/rva":29776,"/size":32,"/vaddr":6442480720,"@id":"ZwGdiSelectPen"}
-{"/rva":43664,"/size":32,"/vaddr":6442494608,"@id":"ZwUserLockSetForegroundWindow"}
+{"/rva":43600,"/size":32,"/vaddr":6442494544,"@id":"ZwUserLockSetForegroundWindow"}
 {"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwUserPostThreadMessage"}
-{"/rva":48336,"/size":32,"/vaddr":6442499280,"@id":"ZwUserSetImeHotKey"}
+{"/rva":48272,"/size":32,"/vaddr":6442499216,"@id":"ZwUserSetImeHotKey"}

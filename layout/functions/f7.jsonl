@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":32,"@id":"NtGdiHfontCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29712,"/size":32,"@id":"NtGdiSelectBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":32,"@id":"NtGdiSetDIBitsToDeviceInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42928,"/size":32,"@id":"NtUserInjectTouchpadAction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42864,"/size":32,"@id":"NtUserInjectTouchpadAction"}

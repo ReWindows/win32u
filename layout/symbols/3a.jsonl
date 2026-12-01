@@ -9,4 +9,4 @@
 {"/rva":28816,"/size":32,"/vaddr":6442479760,"@id":"ZwGdiMoveTo"}
 {"/rva":33904,"/size":32,"/vaddr":6442484848,"@id":"ZwRIMUpdateInputObserverRegistration"}
 {"/rva":6512,"/size":32,"/vaddr":6442457456,"@id":"ZwUserGetForegroundWindow"}
-{"/rva":46800,"/size":32,"/vaddr":6442497744,"@id":"ZwUserRemoveClipboardFormatListener"}
+{"/rva":46736,"/size":32,"/vaddr":6442497680,"@id":"ZwUserRemoveClipboardFormatListener"}

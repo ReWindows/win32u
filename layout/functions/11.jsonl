@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6288,"/size":32,"@id":"NtGdiGetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39568,"/size":32,"@id":"NtUserGetInputContainerId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":32,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44976,"/size":32,"@id":"NtUserQuerySendMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11376,"/size":32,"@id":"NtUserSetWindowPlacement"}

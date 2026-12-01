@@ -1,12 +1,12 @@
 {"/rva":15728,"/size":0,"/vaddr":6442466672,"@id":"NtDxgkGetNativeFenceLogDetail"}
 {"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtGdiAngleArc"}
 {"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserGetProp"}
-{"/rva":43696,"/size":0,"/vaddr":6442494640,"@id":"NtUserLockWindowStation"}
+{"/rva":43632,"/size":0,"/vaddr":6442494576,"@id":"NtUserLockWindowStation"}
 {"/rva":16144,"/size":32,"/vaddr":6442467088,"@id":"ZwDxgkSubmitPresentToHwQueue"}
 {"/rva":16496,"/size":32,"/vaddr":6442467440,"@id":"ZwFlipObjectConsumerBeginProcessPresent"}
 {"/rva":20656,"/size":32,"/vaddr":6442471600,"@id":"ZwGdiDdDDIGetMultisampleMethodList"}
 {"/rva":27184,"/size":32,"/vaddr":6442478128,"@id":"ZwGdiGetETM"}
 {"/rva":29712,"/size":32,"/vaddr":6442480656,"@id":"ZwGdiSelectBrush"}
 {"/rva":5008,"/size":32,"/vaddr":6442455952,"@id":"ZwUserGetDC"}
-{"/rva":50928,"/size":32,"/vaddr":6442501872,"@id":"ZwUserSwitchToThisWindow"}
-{"/rva":51824,"/size":32,"/vaddr":6442502768,"@id":"ZwUserValidateHandleSecure"}
+{"/rva":50864,"/size":32,"/vaddr":6442501808,"@id":"ZwUserSwitchToThisWindow"}
+{"/rva":51760,"/size":32,"/vaddr":6442502704,"@id":"ZwUserValidateHandleSecure"}

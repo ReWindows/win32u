@@ -3,13 +3,13 @@
 {"/rva":26192,"/size":0,"/vaddr":6442477136,"@id":"NtGdiExtFloodFill"}
 {"/rva":27600,"/size":0,"/vaddr":6442478544,"@id":"NtGdiGetLinkedUFIs"}
 {"/rva":31472,"/size":0,"/vaddr":6442482416,"@id":"NtMITPostMouseInputMessage"}
-{"/rva":40816,"/size":0,"/vaddr":6442491760,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/rva":40784,"/size":0,"/vaddr":6442491728,"@id":"NtUserGetProcessDpiAwarenessContext"}
 {"/rva":17040,"/size":32,"/vaddr":6442467984,"@id":"ZwGdiAbortDoc"}
 {"/rva":9392,"/size":32,"/vaddr":6442460336,"@id":"ZwGdiExcludeClipRect"}
 {"/rva":26896,"/size":32,"/vaddr":6442477840,"@id":"ZwGdiGetCharacterPlacementW"}
 {"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"ZwGdiSetBrushOrg"}
 {"/rva":9520,"/size":32,"/vaddr":6442460464,"@id":"ZwUserDestroyWindow"}
-{"/rva":49328,"/size":32,"/vaddr":6442500272,"@id":"ZwUserSetShellChangeNotifyHWND"}
-{"/rva":50544,"/size":32,"/vaddr":6442501488,"@id":"ZwUserShowStartGlass"}
-{"/rva":51664,"/size":32,"/vaddr":6442502608,"@id":"ZwUserUpdateWindowInputSinkHints"}
+{"/rva":49264,"/size":32,"/vaddr":6442500208,"@id":"ZwUserSetShellChangeNotifyHWND"}
+{"/rva":50480,"/size":32,"/vaddr":6442501424,"@id":"ZwUserShowStartGlass"}
+{"/rva":51600,"/size":32,"/vaddr":6442502544,"@id":"ZwUserUpdateWindowInputSinkHints"}
 {"/rva":53592,"/size":0,"/vaddr":6442504536,"@id":"__imp_RaiseFailFastException"}

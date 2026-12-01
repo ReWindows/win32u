@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":32,"@id":"NtUserAutoRotateScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8848,"/size":32,"@id":"NtUserGetIconSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":32,"@id":"NtUserGetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetMessagePos"}

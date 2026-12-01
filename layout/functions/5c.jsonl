@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":32,"@id":"NtGdiSetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserBeginPaint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"NtUserClearForeground"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":32,"@id":"NtUserInjectGesture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserInjectGesture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":32,"@id":"NtUserMoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":32,"@id":"NtUserRegisterLPK"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"NtUserRemoteThinwireStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":32,"@id":"NtUserRegisterLPK"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46704,"/size":32,"@id":"NtUserRemoteThinwireStats"}

@@ -4,12 +4,12 @@
 {"/rva":27088,"/size":0,"/vaddr":6442478032,"@id":"NtGdiGetDeviceCapsAll"}
 {"/rva":29072,"/size":0,"/vaddr":6442480016,"@id":"NtGdiPlgBlt"}
 {"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"NtUserCreateSystemThreads"}
-{"/rva":44144,"/size":0,"/vaddr":6442495088,"@id":"NtUserMessageBeep"}
+{"/rva":44080,"/size":0,"/vaddr":6442495024,"@id":"NtUserMessageBeep"}
 {"/rva":17808,"/size":32,"/vaddr":6442468752,"@id":"ZwGdiColorCorrectPalette"}
 {"/rva":26640,"/size":32,"/vaddr":6442477584,"@id":"ZwGdiGetBitmapDpiScaleValue"}
 {"/rva":35056,"/size":32,"/vaddr":6442486000,"@id":"ZwUserCalculatePopupWindowPosition"}
 {"/rva":36176,"/size":32,"/vaddr":6442487120,"@id":"ZwUserCtxDisplayIOCtl"}
 {"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserGetDManipHookInitFunction"}
-{"/rva":44848,"/size":32,"/vaddr":6442495792,"@id":"ZwUserPromotePointer"}
-{"/rva":45360,"/size":32,"/vaddr":6442496304,"@id":"ZwUserRegisterCloakedNotification"}
+{"/rva":44784,"/size":32,"/vaddr":6442495728,"@id":"ZwUserPromotePointer"}
+{"/rva":45296,"/size":32,"/vaddr":6442496240,"@id":"ZwUserRegisterCloakedNotification"}
 {"/rva":5104,"/size":32,"/vaddr":6442456048,"@id":"ZwUserTranslateMessage"}

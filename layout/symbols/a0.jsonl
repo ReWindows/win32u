@@ -2,9 +2,9 @@
 {"/rva":11024,"/size":0,"/vaddr":6442461968,"@id":"NtGdiGetFontData"}
 {"/rva":37904,"/size":0,"/vaddr":6442488848,"@id":"NtUserEnableWindow"}
 {"/rva":11056,"/size":0,"/vaddr":6442462000,"@id":"NtUserGetOpenClipboardWindow"}
-{"/rva":52176,"/size":0,"/vaddr":6442503120,"@id":"NtUserSetClassLongPtr"}
+{"/rva":52112,"/size":0,"/vaddr":6442503056,"@id":"NtUserSetClassLongPtr"}
 {"/rva":24208,"/size":32,"/vaddr":6442475152,"@id":"ZwGdiDdDDIUnOrderedPresentSwapChain"}
 {"/rva":6640,"/size":32,"/vaddr":6442457584,"@id":"ZwGdiGetRegionData"}
 {"/rva":30032,"/size":32,"/vaddr":6442480976,"@id":"ZwGdiSetMagicColors"}
 {"/rva":7664,"/size":32,"/vaddr":6442458608,"@id":"ZwUserGetSystemMenu"}
-{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserPromotePrimaryPointerToDrag"}
+{"/rva":44816,"/size":32,"/vaddr":6442495760,"@id":"ZwUserPromotePrimaryPointerToDrag"}

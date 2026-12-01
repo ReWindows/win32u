@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtGdiCombineRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":32,"@id":"NtGdiDdDDIDestroyOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":32,"@id":"NtGdiEngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44880,"/size":32,"@id":"NtUserPromotePrimaryPointerToDrag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44816,"/size":32,"@id":"NtUserPromotePrimaryPointerToDrag"}

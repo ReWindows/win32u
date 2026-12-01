@@ -11,4 +11,4 @@
 {"/rva":34896,"/size":32,"/vaddr":6442485840,"@id":"ZwUserBlockInput"}
 {"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserDisableThreadIme"}
 {"/rva":38064,"/size":32,"/vaddr":6442489008,"@id":"ZwUserEnsureDpiDepSysMetCacheForPlateau"}
-{"/rva":41872,"/size":32,"/vaddr":6442492816,"@id":"ZwUserGetWindowMinimizeRect"}
+{"/rva":41840,"/size":32,"/vaddr":6442492784,"@id":"ZwUserGetWindowMinimizeRect"}

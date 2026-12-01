@@ -3,11 +3,11 @@
 {"/rva":22544,"/size":0,"/vaddr":6442473488,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/rva":8304,"/size":0,"/vaddr":6442459248,"@id":"NtUserCreateWindowEx"}
 {"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"NtUserGetOwnerTransformedMonitorRect"}
-{"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"NtUserInjectTouchInput"}
-{"/rva":43856,"/size":0,"/vaddr":6442494800,"@id":"NtUserMNDragLeave"}
-{"/rva":44336,"/size":0,"/vaddr":6442495280,"@id":"NtUserNlsKbdSendIMENotification"}
-{"/rva":51152,"/size":0,"/vaddr":6442502096,"@id":"NtUserTransformRect"}
+{"/rva":42832,"/size":0,"/vaddr":6442493776,"@id":"NtUserInjectTouchInput"}
+{"/rva":43792,"/size":0,"/vaddr":6442494736,"@id":"NtUserMNDragLeave"}
+{"/rva":44272,"/size":0,"/vaddr":6442495216,"@id":"NtUserNlsKbdSendIMENotification"}
+{"/rva":51088,"/size":0,"/vaddr":6442502032,"@id":"NtUserTransformRect"}
 {"/rva":32880,"/size":32,"/vaddr":6442483824,"@id":"ZwQueryCompositionInputQueueAndTransform"}
 {"/rva":12784,"/size":32,"/vaddr":6442463728,"@id":"ZwUserCountClipboardFormats"}
 {"/rva":38448,"/size":32,"/vaddr":6442489392,"@id":"ZwUserGetAutoRotationState"}
-{"/rva":51024,"/size":32,"/vaddr":6442501968,"@id":"ZwUserThreadMessageQueueAttached"}
+{"/rva":50960,"/size":32,"/vaddr":6442501904,"@id":"ZwUserThreadMessageQueueAttached"}

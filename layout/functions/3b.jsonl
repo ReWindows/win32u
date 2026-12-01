@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6224,"/size":32,"@id":"NtGdiRectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":32,"@id":"NtQueryCompositionSurfaceFrameRate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":32,"@id":"NtUserEnableShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46672,"/size":32,"@id":"NtUserRemoteShadowStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":32,"@id":"NtUserRemoteShadowStart"}

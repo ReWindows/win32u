@@ -2,11 +2,11 @@
 {"/rva":12688,"/size":0,"/vaddr":6442463632,"@id":"NtGdiFillPath"}
 {"/rva":13264,"/size":0,"/vaddr":6442464208,"@id":"NtUserActivateKeyboardLayout"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"NtUserAutoPromoteMouseInPointer"}
-{"/rva":45712,"/size":0,"/vaddr":6442496656,"@id":"NtUserRegisterManipulationThread"}
-{"/rva":45744,"/size":0,"/vaddr":6442496688,"@id":"NtUserRegisterPointerDeviceNotifications"}
+{"/rva":45648,"/size":0,"/vaddr":6442496592,"@id":"NtUserRegisterManipulationThread"}
+{"/rva":45680,"/size":0,"/vaddr":6442496624,"@id":"NtUserRegisterPointerDeviceNotifications"}
 {"/rva":15216,"/size":32,"/vaddr":6442466160,"@id":"ZwDxgkCheckSinglePlaneForMultiPlaneOverlaySupport"}
 {"/rva":33712,"/size":32,"/vaddr":6442484656,"@id":"ZwRIMRegisterForInputEx"}
 {"/rva":37552,"/size":32,"/vaddr":6442488496,"@id":"ZwUserEnableModernAppWindowKeyboardIntercept"}
-{"/rva":41616,"/size":32,"/vaddr":6442492560,"@id":"ZwUserGetWOWClass"}
-{"/rva":48464,"/size":32,"/vaddr":6442499408,"@id":"ZwUserSetInteractiveControlFocus"}
+{"/rva":41584,"/size":32,"/vaddr":6442492528,"@id":"ZwUserGetWOWClass"}
+{"/rva":48400,"/size":32,"/vaddr":6442499344,"@id":"ZwUserSetInteractiveControlFocus"}
 {"/rva":5392,"/size":32,"/vaddr":6442456336,"@id":"ZwUserValidateTimerCallback"}

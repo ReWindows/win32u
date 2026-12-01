@@ -6,6 +6,6 @@
 {"/rva":33776,"/size":32,"/vaddr":6442484720,"@id":"ZwRIMSetDeadzoneRotation"}
 {"/rva":39216,"/size":32,"/vaddr":6442490160,"@id":"ZwUserGetDwmCursorShape"}
 {"/rva":11056,"/size":32,"/vaddr":6442462000,"@id":"ZwUserGetOpenClipboardWindow"}
-{"/rva":40688,"/size":32,"/vaddr":6442491632,"@id":"ZwUserGetPointerProprietaryId"}
-{"/rva":43408,"/size":32,"/vaddr":6442494352,"@id":"ZwUserKillSystemTimer"}
-{"/rva":51536,"/size":32,"/vaddr":6442502480,"@id":"ZwUserUpdateLayeredWindow"}
+{"/rva":40656,"/size":32,"/vaddr":6442491600,"@id":"ZwUserGetPointerProprietaryId"}
+{"/rva":43344,"/size":32,"/vaddr":6442494288,"@id":"ZwUserKillSystemTimer"}
+{"/rva":51472,"/size":32,"/vaddr":6442502416,"@id":"ZwUserUpdateLayeredWindow"}

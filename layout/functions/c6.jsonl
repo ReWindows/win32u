@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":32,"@id":"NtGdiCreateDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":32,"@id":"NtGdiGetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":32,"@id":"NtUserGetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserGetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}

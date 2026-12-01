@@ -2,11 +2,11 @@
 {"/rva":23408,"/size":0,"/vaddr":6442474352,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
 {"/rva":32688,"/size":0,"/vaddr":6442483632,"@id":"NtModerncoreUnregisterNavigationWindowHandle"}
 {"/rva":32976,"/size":0,"/vaddr":6442483920,"@id":"NtQueryCompositionInputSinkViewId"}
-{"/rva":40624,"/size":0,"/vaddr":6442491568,"@id":"NtUserGetPointerInfoList"}
-{"/rva":42512,"/size":0,"/vaddr":6442493456,"@id":"NtUserInitThreadCoreMessagingIocp2"}
+{"/rva":40592,"/size":0,"/vaddr":6442491536,"@id":"NtUserGetPointerInfoList"}
+{"/rva":42448,"/size":0,"/vaddr":6442493392,"@id":"NtUserInitThreadCoreMessagingIocp2"}
 {"/rva":13680,"/size":32,"/vaddr":6442464624,"@id":"ZwDCompositionCommitChannel"}
 {"/rva":6672,"/size":32,"/vaddr":6442457616,"@id":"ZwGdiLineTo"}
 {"/rva":30224,"/size":32,"/vaddr":6442481168,"@id":"ZwGdiSetSystemPaletteUse"}
 {"/rva":39312,"/size":32,"/vaddr":6442490256,"@id":"ZwUserGetGestureExtArgs"}
-{"/rva":48176,"/size":32,"/vaddr":6442499120,"@id":"ZwUserSetForegroundRedirectionForActivationObject"}
-{"/rva":51376,"/size":32,"/vaddr":6442502320,"@id":"ZwUserUnregisterUserApiHook"}
+{"/rva":48112,"/size":32,"/vaddr":6442499056,"@id":"ZwUserSetForegroundRedirectionForActivationObject"}
+{"/rva":51312,"/size":32,"/vaddr":6442502256,"@id":"ZwUserUnregisterUserApiHook"}

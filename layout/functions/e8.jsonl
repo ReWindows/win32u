@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":32,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":32,"@id":"NtUserEnableWindowResizeOptimization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":32,"@id":"NtUserGetDwmCursorShape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42672,"/size":32,"@id":"NtUserInitializeTouchInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43344,"/size":32,"@id":"NtUserIsWindowDisplayChangeSuppressed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47536,"/size":32,"@id":"NtUserSetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":32,"@id":"NtUserSetDisplayMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42608,"/size":32,"@id":"NtUserInitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":32,"@id":"NtUserIsWindowDisplayChangeSuppressed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47472,"/size":32,"@id":"NtUserSetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47984,"/size":32,"@id":"NtUserSetDisplayMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12592,"/size":32,"@id":"NtUserThunkedMenuInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51856,"/size":32,"@id":"NtUserValidateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":32,"@id":"NtUserValidateRgn"}

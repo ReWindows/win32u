@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":32,"@id":"NtUserDisableProcessWindowsGhosting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":32,"@id":"NtUserGetGestureConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":32,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42256,"/size":32,"@id":"NtUserHiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45616,"/size":32,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":32,"@id":"NtUserHiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":32,"@id":"NtUserRegisterHotKey"}

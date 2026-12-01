@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtGdiUnmapMemFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserDelegateCapturePointers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtUserGetClipboardOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":32,"@id":"NtUserMinMaximize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":32,"@id":"NtUserMinMaximize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":32,"@id":"NtUserSetCapture"}

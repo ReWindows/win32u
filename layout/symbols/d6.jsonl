@@ -8,11 +8,11 @@
 {"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"NtUserGetActiveProcessesDpis"}
 {"/rva":38416,"/size":0,"/vaddr":6442489360,"@id":"NtUserGetAppImeLevel"}
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"NtUserGetWindowPlacement"}
-{"/rva":49360,"/size":0,"/vaddr":6442500304,"@id":"NtUserSetShellSpecialWindow"}
+{"/rva":49296,"/size":0,"/vaddr":6442500240,"@id":"NtUserSetShellSpecialWindow"}
 {"/rva":20144,"/size":32,"/vaddr":6442471088,"@id":"ZwGdiDdDDIEnumAdapters2"}
 {"/rva":30384,"/size":32,"/vaddr":6442481328,"@id":"ZwGdiStrokeAndFillPath"}
 {"/rva":32112,"/size":32,"/vaddr":6442483056,"@id":"ZwMinQPeekForInput"}
 {"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserChangeWindowMessageFilterEx"}
 {"/rva":39408,"/size":32,"/vaddr":6442490352,"@id":"ZwUserGetHDevName"}
-{"/rva":42352,"/size":32,"/vaddr":6442493296,"@id":"ZwUserHwndSetRedirectionInfo"}
-{"/rva":46448,"/size":32,"/vaddr":6442497392,"@id":"ZwUserRemotePassthruDisable"}
+{"/rva":42288,"/size":32,"/vaddr":6442493232,"@id":"ZwUserHwndSetRedirectionInfo"}
+{"/rva":46384,"/size":32,"/vaddr":6442497328,"@id":"ZwUserRemotePassthruDisable"}

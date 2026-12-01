@@ -5,4 +5,4 @@
 {"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"NtUserGetDManipHookInitFunction"}
 {"/rva":7760,"/size":0,"/vaddr":6442458704,"@id":"NtUserGetWindowDC"}
 {"/rva":14544,"/size":32,"/vaddr":6442465488,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
-{"/rva":40400,"/size":32,"/vaddr":6442491344,"@id":"ZwUserGetPointerDeviceInputSpace"}
+{"/rva":40368,"/size":32,"/vaddr":6442491312,"@id":"ZwUserGetPointerDeviceInputSpace"}

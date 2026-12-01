@@ -1,7 +1,7 @@
 {"/rva":14768,"/size":0,"/vaddr":6442465712,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
 {"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"NtGdiEngPaint"}
 {"/rva":9008,"/size":0,"/vaddr":6442459952,"@id":"NtUserNotifyProcessCreate"}
-{"/rva":47216,"/size":0,"/vaddr":6442498160,"@id":"NtUserSetActivationFilter"}
+{"/rva":47152,"/size":0,"/vaddr":6442498096,"@id":"NtUserSetActivationFilter"}
 {"/rva":14768,"/size":32,"/vaddr":6442465712,"@id":"ZwDCompositionSetChannelCommitCompletionEvent"}
 {"/rva":18512,"/size":32,"/vaddr":6442469456,"@id":"ZwGdiDdDDIAcquireKeyedMutex"}
 {"/rva":22960,"/size":32,"/vaddr":6442473904,"@id":"ZwGdiDdDDIReleaseKeyedMutex"}

@@ -1,9 +1,9 @@
 {"/rva":19600,"/size":0,"/vaddr":6442470544,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":20048,"/size":0,"/vaddr":6442470992,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
 {"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"NtUserEnableIAMAccess"}
-{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"NtUserGetPointerDeviceOrientation"}
-{"/rva":41040,"/size":0,"/vaddr":6442491984,"@id":"NtUserGetRawInputData"}
-{"/rva":42608,"/size":0,"/vaddr":6442493552,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"NtUserGetPointerDeviceOrientation"}
+{"/rva":41008,"/size":0,"/vaddr":6442491952,"@id":"NtUserGetRawInputData"}
+{"/rva":42544,"/size":0,"/vaddr":6442493488,"@id":"NtUserInitializeGenericHidInjection"}
 {"/rva":5840,"/size":0,"/vaddr":6442456784,"@id":"NtUserShowCaret"}
 {"/rva":39728,"/size":32,"/vaddr":6442490672,"@id":"ZwUserGetInteractiveControlInfo"}
-{"/rva":44144,"/size":32,"/vaddr":6442495088,"@id":"ZwUserMessageBeep"}
+{"/rva":44080,"/size":32,"/vaddr":6442495024,"@id":"ZwUserMessageBeep"}

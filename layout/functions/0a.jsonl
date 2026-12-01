@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"NtQueryCompositionSurfaceBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":32,"@id":"NtUserChangeClipboardChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":32,"@id":"NtUserGetDCompositionHwndBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45296,"/size":32,"@id":"NtUserRedrawTitle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserRedrawTitle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13136,"/size":32,"@id":"NtUserSetClipboardViewer"}

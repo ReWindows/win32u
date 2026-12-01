@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtDxgkUpdateTrackedWorkload"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":32,"@id":"NtFlipObjectConsumerBeginProcessPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17808,"/size":32,"@id":"NtGdiColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41808,"/size":32,"@id":"NtUserGetWindowDisplayAffinity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44432,"/size":32,"@id":"NtUserOpenInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46352,"/size":32,"@id":"NtUserRemoteConsoleShadowStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51120,"/size":32,"@id":"NtUserTransformPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":32,"@id":"NtUserGetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"NtUserOpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46288,"/size":32,"@id":"NtUserRemoteConsoleShadowStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51056,"/size":32,"@id":"NtUserTransformPoint"}

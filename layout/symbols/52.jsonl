@@ -2,7 +2,7 @@
 {"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/rva":7440,"/size":0,"/vaddr":6442458384,"@id":"NtGdiPatBlt"}
 {"/rva":33840,"/size":0,"/vaddr":6442484784,"@id":"NtRIMSetTestModeStatus"}
-{"/rva":46128,"/size":0,"/vaddr":6442497072,"@id":"NtUserRegisterUserApiHook"}
+{"/rva":46064,"/size":0,"/vaddr":6442497008,"@id":"NtUserRegisterUserApiHook"}
 {"/rva":14288,"/size":32,"/vaddr":6442465232,"@id":"ZwDCompositionGetFrameId"}
 {"/rva":13200,"/size":32,"/vaddr":6442464144,"@id":"ZwGdiCreateColorSpace"}
 {"/rva":23184,"/size":32,"/vaddr":6442474128,"@id":"ZwGdiDdDDISetAllocationPriority"}

@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11216,"/size":32,"@id":"NtUserDestroyMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":32,"@id":"NtUserGetProcessWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":32,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48432,"/size":32,"@id":"NtUserSetInteractiveCtrlRotationAngle"}

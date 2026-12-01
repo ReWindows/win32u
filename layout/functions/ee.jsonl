@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26768,"/size":32,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":32,"@id":"NtGdiGetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":32,"@id":"NtModerncoreGetNavigationWindowVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":32,"@id":"NtUserGetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"NtUserGetKeyboardType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":32,"@id":"NtUserValidateRect"}

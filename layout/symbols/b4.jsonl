@@ -2,7 +2,7 @@
 {"/rva":28272,"/size":0,"/vaddr":6442479216,"@id":"NtGdiGetUFI"}
 {"/rva":32784,"/size":0,"/vaddr":6442483728,"@id":"NtOpenCompositionSurfaceRealizationInfo"}
 {"/rva":38128,"/size":0,"/vaddr":6442489072,"@id":"NtUserEnumClipboardFormats"}
-{"/rva":45424,"/size":0,"/vaddr":6442496368,"@id":"NtUserRegisterDManipHook"}
+{"/rva":45360,"/size":0,"/vaddr":6442496304,"@id":"NtUserRegisterDManipHook"}
 {"/rva":9968,"/size":32,"/vaddr":6442460912,"@id":"ZwGdiCreatePatternBrushInternal"}
 {"/rva":18288,"/size":32,"/vaddr":6442469232,"@id":"ZwGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":21648,"/size":32,"/vaddr":6442472592,"@id":"ZwGdiDdDDIOpenAdapterFromHdc"}
@@ -12,5 +12,5 @@
 {"/rva":10864,"/size":32,"/vaddr":6442461808,"@id":"ZwUserEnableMenuItem"}
 {"/rva":38512,"/size":32,"/vaddr":6442489456,"@id":"ZwUserGetCaretPos"}
 {"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"ZwUserGetWindowDC"}
-{"/rva":43696,"/size":32,"/vaddr":6442494640,"@id":"ZwUserLockWindowStation"}
-{"/rva":49872,"/size":32,"/vaddr":6442500816,"@id":"ZwUserSetWatermarkStrings"}
+{"/rva":43632,"/size":32,"/vaddr":6442494576,"@id":"ZwUserLockWindowStation"}
+{"/rva":49808,"/size":32,"/vaddr":6442500752,"@id":"ZwUserSetWatermarkStrings"}

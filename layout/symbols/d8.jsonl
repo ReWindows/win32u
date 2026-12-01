@@ -1,5 +1,5 @@
 {"/rva":25104,"/size":0,"/vaddr":6442476048,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":25744,"/size":0,"/vaddr":6442476688,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":47376,"/size":0,"/vaddr":6442498320,"@id":"NtUserSetAutoRotation"}
+{"/rva":47312,"/size":0,"/vaddr":6442498256,"@id":"NtUserSetAutoRotation"}
 {"/rva":25104,"/size":32,"/vaddr":6442476048,"@id":"ZwGdiEngAlphaBlend"}
 {"/rva":5744,"/size":32,"/vaddr":6442456688,"@id":"ZwUserGetProcessWindowStation"}

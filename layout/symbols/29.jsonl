@@ -7,9 +7,8 @@
 {"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"NtUserAlterWindowStyle"}
 {"/rva":37456,"/size":0,"/vaddr":6442488400,"@id":"NtUserDwmWindowNotificationsEnabled"}
 {"/rva":38832,"/size":0,"/vaddr":6442489776,"@id":"NtUserGetCursorInfo"}
-{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"NtUserGetLatestInputMessageData"}
-{"/rva":42064,"/size":0,"/vaddr":6442493008,"@id":"NtUserGrantJobUIRestrictionException"}
-{"/rva":42352,"/size":0,"/vaddr":6442493296,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/rva":39920,"/size":0,"/vaddr":6442490864,"@id":"NtUserGetLatestInputMessageData"}
+{"/rva":42288,"/size":0,"/vaddr":6442493232,"@id":"NtUserHwndSetRedirectionInfo"}
 {"/rva":22320,"/size":32,"/vaddr":6442473264,"@id":"ZwGdiDdDDIPresent"}
 {"/rva":24528,"/size":32,"/vaddr":6442475472,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwGdiSTROBJ_bEnum"}

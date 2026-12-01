@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16176,"/size":32,"@id":"NtDxgkUnpinResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserEnableWindowShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":32,"@id":"NtUserPlayEventSound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44560,"/size":32,"@id":"NtUserPlayEventSound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserSelectPalette"}

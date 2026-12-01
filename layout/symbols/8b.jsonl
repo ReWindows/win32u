@@ -1,7 +1,7 @@
 {"/rva":25936,"/size":0,"/vaddr":6442476880,"@id":"NtGdiEngStrokePath"}
 {"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":37168,"/size":0,"/vaddr":6442488112,"@id":"NtUserDrawCaptionTemp"}
-{"/rva":40880,"/size":0,"/vaddr":6442491824,"@id":"NtUserGetProp2"}
+{"/rva":40848,"/size":0,"/vaddr":6442491792,"@id":"NtUserGetProp2"}
 {"/rva":15728,"/size":32,"/vaddr":6442466672,"@id":"ZwDxgkGetNativeFenceLogDetail"}
 {"/rva":16720,"/size":32,"/vaddr":6442467664,"@id":"ZwFlipObjectOpen"}
 {"/rva":8496,"/size":32,"/vaddr":6442459440,"@id":"ZwGdiAlphaBlend"}

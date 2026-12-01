@@ -1,8 +1,8 @@
 {"/rva":14000,"/size":0,"/vaddr":6442464944,"@id":"NtDCompositionDestroyChannel"}
 {"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"NtGdiGetRandomRgn"}
-{"/rva":43728,"/size":0,"/vaddr":6442494672,"@id":"NtUserLockWorkStation"}
-{"/rva":46512,"/size":0,"/vaddr":6442497456,"@id":"NtUserRemoteReconnect"}
-{"/rva":47760,"/size":0,"/vaddr":6442498704,"@id":"NtUserSetCursorIconDataEx"}
+{"/rva":43664,"/size":0,"/vaddr":6442494608,"@id":"NtUserLockWorkStation"}
+{"/rva":46448,"/size":0,"/vaddr":6442497392,"@id":"NtUserRemoteReconnect"}
+{"/rva":47696,"/size":0,"/vaddr":6442498640,"@id":"NtUserSetCursorIconDataEx"}
 {"/rva":9360,"/size":0,"/vaddr":6442460304,"@id":"NtUserThunkedMenuItemInfo"}
 {"/rva":13744,"/size":32,"/vaddr":6442464688,"@id":"ZwDCompositionConfirmFrame"}
 {"/rva":10192,"/size":32,"/vaddr":6442461136,"@id":"ZwGdiCreateSolidBrush"}

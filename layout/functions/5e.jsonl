@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35088,"/size":32,"@id":"NtUserCanCurrentThreadChangeForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39600,"/size":32,"@id":"NtUserGetInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48112,"/size":32,"@id":"NtUserSetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetMirrorRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":32,"@id":"NtUserSetDpiForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48752,"/size":32,"@id":"NtUserSetMirrorRendering"}
