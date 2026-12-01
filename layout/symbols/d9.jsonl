@@ -5,5 +5,5 @@
 {"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwRIMObserveNextInput"}
 {"/rva":34608,"/size":32,"/vaddr":6442485552,"@id":"ZwUserApplyWindowAction"}
 {"/rva":34736,"/size":32,"/vaddr":6442485680,"@id":"ZwUserAutoRotateScreen"}
-{"/rva":36368,"/size":32,"/vaddr":6442487312,"@id":"ZwUserDestroyCaret"}
-{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserRealizePalette"}
+{"/rva":36400,"/size":32,"/vaddr":6442487344,"@id":"ZwUserDestroyCaret"}
+{"/rva":44912,"/size":32,"/vaddr":6442495856,"@id":"ZwUserRealizePalette"}

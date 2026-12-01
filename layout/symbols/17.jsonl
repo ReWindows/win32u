@@ -2,9 +2,9 @@
 {"/rva":32688,"/size":0,"/vaddr":6442483632,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
 {"/rva":33008,"/size":0,"/vaddr":6442483952,"@id":"NtQueryCompositionSurfaceHDRMetaData"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallHwnd"}
-{"/rva":38576,"/size":0,"/vaddr":6442489520,"@id":"NtUserGetComboBoxInfo"}
+{"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"NtUserGetComboBoxInfo"}
 {"/rva":20112,"/size":32,"/vaddr":6442471056,"@id":"ZwGdiDdDDIEscape"}
 {"/rva":34416,"/size":32,"/vaddr":6442485360,"@id":"ZwUpdateInputSinkTransforms"}
 {"/rva":10416,"/size":32,"/vaddr":6442461360,"@id":"ZwUserSetClassLong"}
-{"/rva":47792,"/size":32,"/vaddr":6442498736,"@id":"ZwUserSetFallbackForeground"}
-{"/rva":50256,"/size":32,"/vaddr":6442501200,"@id":"ZwUserShutdownBlockReasonQuery"}
+{"/rva":47824,"/size":32,"/vaddr":6442498768,"@id":"ZwUserSetFallbackForeground"}
+{"/rva":50288,"/size":32,"/vaddr":6442501232,"@id":"ZwUserShutdownBlockReasonQuery"}

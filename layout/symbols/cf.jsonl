@@ -1,8 +1,8 @@
 {"/rva":15536,"/size":0,"/vaddr":6442466480,"@id":"NtDxgkDuplicateHandle"}
 {"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
 {"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiForceUFIMapping"}
-{"/rva":44656,"/size":0,"/vaddr":6442495600,"@id":"NtUserQueryDisplayConfig"}
-{"/rva":50384,"/size":0,"/vaddr":6442501328,"@id":"NtUserSoundSentry"}
+{"/rva":44688,"/size":0,"/vaddr":6442495632,"@id":"NtUserQueryDisplayConfig"}
+{"/rva":50416,"/size":0,"/vaddr":6442501360,"@id":"NtUserSoundSentry"}
 {"/rva":6928,"/size":32,"/vaddr":6442457872,"@id":"ZwUserEnumDisplayMonitors"}
 {"/rva":51152,"/size":32,"/vaddr":6442502096,"@id":"ZwUserUpdateInstance"}
 {"/rva":53688,"/size":0,"/vaddr":6442504632,"@id":"__castguard_check_failure_os_handled_fptr"}

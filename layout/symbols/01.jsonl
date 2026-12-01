@@ -3,6 +3,6 @@
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":33040,"/size":0,"/vaddr":6442483984,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/rva":11664,"/size":0,"/vaddr":6442462608,"@id":"NtUserAttachThreadInput"}
-{"/rva":36720,"/size":0,"/vaddr":6442487664,"@id":"NtUserDoInitMessagePumpHook"}
+{"/rva":36752,"/size":0,"/vaddr":6442487696,"@id":"NtUserDoInitMessagePumpHook"}
 {"/rva":5872,"/size":0,"/vaddr":6442456816,"@id":"NtUserVkKeyScanEx"}
 {"/rva":12944,"/size":32,"/vaddr":6442463888,"@id":"ZwUserPaintDesktop"}

@@ -8,7 +8,7 @@
 {"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"NtGdiGetCertificateByHandle"}
 {"/rva":27408,"/size":0,"/vaddr":6442478352,"@id":"NtGdiGetGlyphIndicesW"}
 {"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"NtModerncoreGetNavigationWindowVisual"}
-{"/rva":39760,"/size":0,"/vaddr":6442490704,"@id":"NtUserGetKeyboardType"}
+{"/rva":39824,"/size":0,"/vaddr":6442490768,"@id":"NtUserGetKeyboardType"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserRegisterUserHungAppHandlers"}
 {"/rva":10704,"/size":0,"/vaddr":6442461648,"@id":"NtUserValidateRect"}
 {"/rva":19856,"/size":32,"/vaddr":6442470800,"@id":"ZwGdiDdDDIDestroyPagingQueue"}

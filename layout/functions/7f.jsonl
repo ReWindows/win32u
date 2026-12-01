@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"NtModerncoreBeginLayoutUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserCallNextHookEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35568,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":32,"@id":"NtUserRemoteNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46544,"/size":32,"@id":"NtUserRemoveQueueCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46128,"/size":32,"@id":"NtUserRemoteNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46576,"/size":32,"@id":"NtUserRemoveQueueCompletion"}

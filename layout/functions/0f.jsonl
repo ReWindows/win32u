@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23984,"/size":32,"@id":"NtGdiDdDDISubmitCommand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6576,"/size":32,"@id":"NtGdiGetDCDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":32,"@id":"NtUserCloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}

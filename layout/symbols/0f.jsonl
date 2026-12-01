@@ -2,10 +2,10 @@
 {"/rva":23984,"/size":0,"/vaddr":6442474928,"@id":"NtGdiDdDDISubmitCommand"}
 {"/rva":6576,"/size":0,"/vaddr":6442457520,"@id":"NtGdiGetDCDword"}
 {"/rva":10064,"/size":0,"/vaddr":6442461008,"@id":"NtUserCloseWindowStation"}
-{"/rva":36400,"/size":0,"/vaddr":6442487344,"@id":"NtUserDestroyDCompositionHwndTarget"}
+{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"NtUserDestroyDCompositionHwndTarget"}
 {"/rva":15856,"/size":32,"/vaddr":6442466800,"@id":"ZwDxgkOpenNativeFenceFromNtHandle"}
 {"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwDxgkSetProperties"}
 {"/rva":23888,"/size":32,"/vaddr":6442474832,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":24720,"/size":32,"/vaddr":6442475664,"@id":"ZwGdiDestroyPhysicalMonitor"}
-{"/rva":36272,"/size":32,"/vaddr":6442487216,"@id":"ZwUserDelegateInput"}
-{"/rva":46256,"/size":32,"/vaddr":6442497200,"@id":"ZwUserRemoteRedrawScreen"}
+{"/rva":36304,"/size":32,"/vaddr":6442487248,"@id":"ZwUserDelegateInput"}
+{"/rva":46288,"/size":32,"/vaddr":6442497232,"@id":"ZwUserRemoteRedrawScreen"}

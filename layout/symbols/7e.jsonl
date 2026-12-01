@@ -1,11 +1,11 @@
 {"/rva":4912,"/size":0,"/vaddr":6442455856,"@id":"NtGdiBitBlt"}
 {"/rva":22928,"/size":0,"/vaddr":6442473872,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
-{"/rva":40144,"/size":0,"/vaddr":6442491088,"@id":"NtUserGetPointerDevice"}
+{"/rva":40208,"/size":0,"/vaddr":6442491152,"@id":"NtUserGetPointerDevice"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserWaitForMsgAndEvent"}
 {"/rva":30416,"/size":32,"/vaddr":6442481360,"@id":"ZwGdiTransparentBlt"}
 {"/rva":33360,"/size":32,"/vaddr":6442484304,"@id":"ZwRIMGetDevicePropertiesLockfree"}
 {"/rva":33680,"/size":32,"/vaddr":6442484624,"@id":"ZwRIMRemoveInputObserver"}
 {"/rva":34896,"/size":32,"/vaddr":6442485840,"@id":"ZwUserBroadcastThemeChangeEvent"}
 {"/rva":11824,"/size":32,"/vaddr":6442462768,"@id":"ZwUserCreateAcceleratorTable"}
-{"/rva":45360,"/size":32,"/vaddr":6442496304,"@id":"ZwUserRegisterLogonProcess"}
+{"/rva":45392,"/size":32,"/vaddr":6442496336,"@id":"ZwUserRegisterLogonProcess"}
 {"/rva":12560,"/size":32,"/vaddr":6442463504,"@id":"ZwUserThunkedMenuInfo"}

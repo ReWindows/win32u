@@ -2,8 +2,8 @@
 {"/rva":19472,"/size":0,"/vaddr":6442470416,"@id":"NtGdiDdDDICreateSynchronizationObject"}
 {"/rva":7824,"/size":0,"/vaddr":6442458768,"@id":"NtGdiGetAndSetDCDword"}
 {"/rva":6704,"/size":0,"/vaddr":6442457648,"@id":"NtGdiGetAppClipBox"}
-{"/rva":49136,"/size":0,"/vaddr":6442500080,"@id":"NtUserSetSystemCursor"}
-{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"NtUserSetWindowShowState"}
+{"/rva":49168,"/size":0,"/vaddr":6442500112,"@id":"NtUserSetSystemCursor"}
+{"/rva":49808,"/size":0,"/vaddr":6442500752,"@id":"NtUserSetWindowShowState"}
 {"/rva":50672,"/size":0,"/vaddr":6442501616,"@id":"NtUserThreadMessageQueueAttached"}
 {"/rva":21488,"/size":32,"/vaddr":6442472432,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwGdiRectInRegion"}

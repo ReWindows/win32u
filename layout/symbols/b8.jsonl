@@ -1,10 +1,10 @@
 {"/rva":28880,"/size":0,"/vaddr":6442479824,"@id":"NtGdiPATHOBJ_vEnumStart"}
 {"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"NtRIMOnTimerNotification"}
 {"/rva":12272,"/size":0,"/vaddr":6442463216,"@id":"NtUserGetGUIThreadInfo"}
-{"/rva":45040,"/size":0,"/vaddr":6442495984,"@id":"NtUserRegisterBSDRWindow"}
+{"/rva":45072,"/size":0,"/vaddr":6442496016,"@id":"NtUserRegisterBSDRWindow"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
 {"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserBuildHimcList"}
-{"/rva":42608,"/size":32,"/vaddr":6442493552,"@id":"ZwUserInjectMouseInput"}
+{"/rva":42640,"/size":32,"/vaddr":6442493584,"@id":"ZwUserInjectMouseInput"}
 {"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwUserMoveWindow"}
-{"/rva":46704,"/size":32,"/vaddr":6442497648,"@id":"ZwUserResolveDesktopForWOW"}
-{"/rva":48528,"/size":32,"/vaddr":6442499472,"@id":"ZwUserSetMonitorWorkArea"}
+{"/rva":46736,"/size":32,"/vaddr":6442497680,"@id":"ZwUserResolveDesktopForWOW"}
+{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetMonitorWorkArea"}

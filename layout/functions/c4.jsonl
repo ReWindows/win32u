@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":32,"@id":"NtUserApplyWindowAction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":32,"@id":"NtUserChangeWindowMessageFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":32,"@id":"NtUserDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44720,"/size":32,"@id":"NtUserQueryInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":32,"@id":"NtUserQueryInputContext"}

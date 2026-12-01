@@ -2,8 +2,8 @@
 {"/rva":34864,"/size":0,"/vaddr":6442485808,"@id":"NtUserBroadcastImeShowStatusChange"}
 {"/rva":35280,"/size":0,"/vaddr":6442486224,"@id":"NtUserCheckProcessSession"}
 {"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"NtUserDestroyCursor"}
-{"/rva":37200,"/size":0,"/vaddr":6442488144,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
-{"/rva":40848,"/size":0,"/vaddr":6442491792,"@id":"NtUserGetRawInputDeviceInfo"}
+{"/rva":37232,"/size":0,"/vaddr":6442488176,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":40912,"/size":0,"/vaddr":6442491856,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/rva":5200,"/size":0,"/vaddr":6442456144,"@id":"NtUserTranslateAccelerator"}
 {"/rva":13584,"/size":32,"/vaddr":6442464528,"@id":"ZwDCompositionAddCrossDeviceVisualChild"}
 {"/rva":14224,"/size":32,"/vaddr":6442465168,"@id":"ZwDCompositionGetDeletedResources"}

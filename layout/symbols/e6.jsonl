@@ -4,5 +4,5 @@
 {"/rva":11600,"/size":0,"/vaddr":6442462544,"@id":"NtUserRealInternalGetMessage"}
 {"/rva":15728,"/size":32,"/vaddr":6442466672,"@id":"ZwDxgkGetProperties"}
 {"/rva":33744,"/size":32,"/vaddr":6442484688,"@id":"ZwRIMSetExtendedDeviceProperty"}
-{"/rva":40816,"/size":32,"/vaddr":6442491760,"@id":"ZwUserGetRawInputData"}
-{"/rva":44368,"/size":32,"/vaddr":6442495312,"@id":"ZwUserPlayEventSound"}
+{"/rva":40880,"/size":32,"/vaddr":6442491824,"@id":"ZwUserGetRawInputData"}
+{"/rva":44400,"/size":32,"/vaddr":6442495344,"@id":"ZwUserPlayEventSound"}

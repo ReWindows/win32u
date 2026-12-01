@@ -2,7 +2,7 @@
 {"/rva":19376,"/size":0,"/vaddr":6442470320,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"NtGdiQueryFonts"}
 {"/rva":9584,"/size":0,"/vaddr":6442460528,"@id":"NtUserSetCursorIconData"}
-{"/rva":48208,"/size":0,"/vaddr":6442499152,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":48240,"/size":0,"/vaddr":6442499184,"@id":"NtUserSetInternalWindowPos"}
 {"/rva":16112,"/size":32,"/vaddr":6442467056,"@id":"ZwDxgkUnpinResources"}
 {"/rva":16848,"/size":32,"/vaddr":6442467792,"@id":"ZwFlipObjectReadNextMessageToProducer"}
 {"/rva":16944,"/size":32,"/vaddr":6442467888,"@id":"ZwFlipObjectSetContent"}
@@ -12,6 +12,6 @@
 {"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"ZwGdiInvertRgn"}
 {"/rva":34480,"/size":32,"/vaddr":6442485424,"@id":"ZwUserAcquireInteractiveControlBackgroundAccess"}
 {"/rva":10736,"/size":32,"/vaddr":6442461680,"@id":"ZwUserCloseClipboard"}
-{"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"ZwUserDwmKernelStartup"}
-{"/rva":45840,"/size":32,"/vaddr":6442496784,"@id":"ZwUserRegisterWindowArrangementCallout"}
-{"/rva":47664,"/size":32,"/vaddr":6442498608,"@id":"ZwUserSetDisplayConfig"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserDwmKernelStartup"}
+{"/rva":45872,"/size":32,"/vaddr":6442496816,"@id":"ZwUserRegisterWindowArrangementCallout"}
+{"/rva":47696,"/size":32,"/vaddr":6442498640,"@id":"ZwUserSetDisplayConfig"}

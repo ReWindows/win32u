@@ -3,7 +3,7 @@
 {"/rva":11152,"/size":0,"/vaddr":6442462096,"@id":"NtGdiGetTransform"}
 {"/rva":10032,"/size":0,"/vaddr":6442460976,"@id":"NtGdiSetBitmapBits"}
 {"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtUserGetKeyboardState"}
-{"/rva":46960,"/size":0,"/vaddr":6442497904,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
+{"/rva":46992,"/size":0,"/vaddr":6442497936,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
 {"/rva":51184,"/size":0,"/vaddr":6442502128,"@id":"NtUserUpdateLayeredWindow"}
 {"/rva":15120,"/size":32,"/vaddr":6442466064,"@id":"ZwDxgkCancelPresents"}
 {"/rva":18672,"/size":32,"/vaddr":6442469616,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}

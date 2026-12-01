@@ -3,6 +3,5 @@
 {"@id":"NtGdiXLATEOBJ_iXlate","symbol_ids":["NtGdiXLATEOBJ_iXlate","ZwGdiXLATEOBJ_iXlate"]}
 {"@id":"NtUserCheckMenuItem","symbol_ids":["NtUserCheckMenuItem","ZwUserCheckMenuItem"]}
 {"@id":"NtUserCsDdeUninitialize","symbol_ids":["NtUserCsDdeUninitialize","ZwUserCsDdeUninitialize"]}
-{"@id":"NtUserGetSuppressedWindowActions","symbol_ids":["NtUserGetSuppressedWindowActions","ZwUserGetSuppressedWindowActions"]}
 {"@id":"NtUserInteractiveControlQueryUsage","symbol_ids":["NtUserInteractiveControlQueryUsage","ZwUserInteractiveControlQueryUsage"]}
 {"@id":"NtUserPostMessage","symbol_ids":["NtUserPostMessage","ZwUserPostMessage"]}

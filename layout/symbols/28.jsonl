@@ -2,10 +2,10 @@
 {"/rva":22288,"/size":0,"/vaddr":6442473232,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":11184,"/size":0,"/vaddr":6442462128,"@id":"NtUserDestroyMenu"}
 {"/rva":5712,"/size":0,"/vaddr":6442456656,"@id":"NtUserGetProcessWindowStation"}
-{"/rva":48176,"/size":0,"/vaddr":6442499120,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
+{"/rva":48208,"/size":0,"/vaddr":6442499152,"@id":"NtUserSetInteractiveCtrlRotationAngle"}
 {"/rva":14960,"/size":32,"/vaddr":6442465904,"@id":"ZwDCompositionUpdatePointerCapture"}
 {"/rva":9872,"/size":32,"/vaddr":6442460816,"@id":"ZwGdiSetPixel"}
 {"/rva":30640,"/size":32,"/vaddr":6442481584,"@id":"ZwGdiWidenPath"}
 {"/rva":33488,"/size":32,"/vaddr":6442484432,"@id":"ZwRIMOnAsyncPnpWorkNotification"}
-{"/rva":40016,"/size":32,"/vaddr":6442490960,"@id":"ZwUserGetMouseMovePointsEx"}
+{"/rva":40080,"/size":32,"/vaddr":6442491024,"@id":"ZwUserGetMouseMovePointsEx"}
 {"/rva":11760,"/size":32,"/vaddr":6442462704,"@id":"ZwUserSetKeyboardState"}
