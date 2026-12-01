@@ -1,6 +1,7 @@
 {"/rva":21664,"/size":0,"/vaddr":6442472608,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":28128,"/size":0,"/vaddr":6442479072,"@id":"NtGdiGetStats"}
 {"/rva":32480,"/size":0,"/vaddr":6442483424,"@id":"NtModerncoreIdleTimerThread"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserForceMaxTouchpadSensitivityForCurrentProcess"}
 {"/rva":49120,"/size":0,"/vaddr":6442500064,"@id":"NtUserSetSharedWindowData"}
 {"/rva":49856,"/size":0,"/vaddr":6442500800,"@id":"NtUserSetWindowDisplayAffinity"}
 {"/rva":27552,"/size":32,"/vaddr":6442478496,"@id":"ZwGdiGetKerningPairs"}
