@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7616,"/size":32,"@id":"NtUserSBGetParms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49344,"/size":32,"@id":"NtUserSetTSFEventState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":32,"@id":"NtUserShowStartGlass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50208,"/size":32,"@id":"NtUserShowStartGlass"}

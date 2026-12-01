@@ -10,6 +10,6 @@
 {"/rva":10368,"/size":32,"/vaddr":6442461312,"@id":"ZwGdiSetBrushOrg"}
 {"/rva":10048,"/size":32,"/vaddr":6442460992,"@id":"ZwUserDestroyWindow"}
 {"/rva":49120,"/size":32,"/vaddr":6442500064,"@id":"ZwUserSetShellChangeNotifyHWND"}
-{"/rva":50112,"/size":32,"/vaddr":6442501056,"@id":"ZwUserShowStartGlass"}
-{"/rva":51200,"/size":32,"/vaddr":6442502144,"@id":"ZwUserUpdateWindowInputSinkHints"}
+{"/rva":50208,"/size":32,"/vaddr":6442501152,"@id":"ZwUserShowStartGlass"}
+{"/rva":51296,"/size":32,"/vaddr":6442502240,"@id":"ZwUserUpdateWindowInputSinkHints"}
 {"/rva":53584,"/size":0,"/vaddr":6442504528,"@id":"__imp_RaiseFailFastException"}

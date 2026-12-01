@@ -6,4 +6,4 @@
 {"/rva":14400,"/size":32,"/vaddr":6442465344,"@id":"ZwDCompositionCreateConnection"}
 {"/rva":16736,"/size":32,"/vaddr":6442467680,"@id":"ZwDxgkVailPromoteCompositionSurface"}
 {"/rva":41120,"/size":32,"/vaddr":6442492064,"@id":"ZwUserGetRawInputDeviceInfo"}
-{"/rva":51168,"/size":32,"/vaddr":6442502112,"@id":"ZwUserUpdateWindow"}
+{"/rva":51264,"/size":32,"/vaddr":6442502208,"@id":"ZwUserUpdateWindow"}

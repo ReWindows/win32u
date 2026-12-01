@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42304,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":32,"@id":"NtUserInjectMouseInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48000,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50848,"/size":32,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50944,"/size":32,"@id":"NtUserUnregisterHotKey"}

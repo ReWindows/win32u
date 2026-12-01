@@ -7,4 +7,4 @@
 {"/rva":28448,"/size":32,"/vaddr":6442479392,"@id":"ZwGdiGetServerMetaFileBits"}
 {"/rva":46496,"/size":32,"/vaddr":6442497440,"@id":"ZwUserRemoteShadowSetup"}
 {"/rva":49472,"/size":32,"/vaddr":6442500416,"@id":"ZwUserSetThreadLayoutHandles"}
-{"/rva":50528,"/size":32,"/vaddr":6442501472,"@id":"ZwUserTestForInteractiveUser"}
+{"/rva":50624,"/size":32,"/vaddr":6442501568,"@id":"ZwUserTestForInteractiveUser"}

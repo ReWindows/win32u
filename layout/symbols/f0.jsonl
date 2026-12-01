@@ -7,6 +7,7 @@
 {"/rva":44640,"/size":0,"/vaddr":6442495584,"@id":"NtUserPostKeyboardInputMessage"}
 {"/rva":44768,"/size":0,"/vaddr":6442495712,"@id":"NtUserProcessInkFeedbackCommand"}
 {"/rva":49408,"/size":0,"/vaddr":6442500352,"@id":"NtUserSetTaskmanWindow"}
+{"/rva":49952,"/size":0,"/vaddr":6442500896,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/rva":13696,"/size":0,"/vaddr":6442464640,"@id":"NtUserShowWindowAsync"}
 {"/rva":18592,"/size":32,"/vaddr":6442469536,"@id":"ZwGdiCreateRoundRectRgn"}
 {"/rva":26496,"/size":32,"/vaddr":6442477440,"@id":"ZwGdiEnumFonts"}

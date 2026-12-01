@@ -6,7 +6,7 @@
 {"/rva":42816,"/size":0,"/vaddr":6442493760,"@id":"NtUserInjectGenericHidInput"}
 {"/rva":11104,"/size":0,"/vaddr":6442462048,"@id":"NtUserInvalidateRgn"}
 {"/rva":47648,"/size":0,"/vaddr":6442498592,"@id":"NtUserSetDesktopVisualInputSink"}
-{"/rva":51616,"/size":0,"/vaddr":6442502560,"@id":"NtUserZapActiveAndFocus"}
+{"/rva":51712,"/size":0,"/vaddr":6442502656,"@id":"NtUserZapActiveAndFocus"}
 {"/rva":18176,"/size":32,"/vaddr":6442469120,"@id":"ZwGdiClearBitmapAttributes"}
 {"/rva":32672,"/size":32,"/vaddr":6442483616,"@id":"ZwModerncoreDestroyGDIHwndTarget"}
 {"/rva":34592,"/size":32,"/vaddr":6442485536,"@id":"ZwTokenManagerCreateFlipObjectReturnTokenHandle"}

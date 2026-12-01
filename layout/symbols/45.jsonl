@@ -4,8 +4,8 @@
 {"/rva":25792,"/size":0,"/vaddr":6442476736,"@id":"NtGdiEngCreateDeviceSurface"}
 {"/rva":6944,"/size":0,"/vaddr":6442457888,"@id":"NtGdiSelectFont"}
 {"/rva":49152,"/size":0,"/vaddr":6442500096,"@id":"NtUserSetShellWindowEx"}
-{"/rva":51488,"/size":0,"/vaddr":6442502432,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/rva":51584,"/size":0,"/vaddr":6442502528,"@id":"NtUserWaitForRedirectionStartComplete"}
 {"/rva":16896,"/size":32,"/vaddr":6442467840,"@id":"ZwFlipObjectConsumerAdjustUsageReference"}
 {"/rva":19520,"/size":32,"/vaddr":6442470464,"@id":"ZwGdiDdDDICreateBundleObject"}
 {"/rva":27200,"/size":32,"/vaddr":6442478144,"@id":"ZwGdiGetCertificateSize"}
-{"/rva":50176,"/size":32,"/vaddr":6442501120,"@id":"ZwUserShutdownBlockReasonCreate"}
+{"/rva":50272,"/size":32,"/vaddr":6442501216,"@id":"ZwUserShutdownBlockReasonCreate"}

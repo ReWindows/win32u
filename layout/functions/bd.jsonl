@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33664,"/size":32,"@id":"NtRIMGetDevicePreparsedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12800,"/size":32,"@id":"NtUserDestroyAcceleratorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13088,"/size":32,"@id":"NtUserSetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51008,"/size":32,"@id":"NtUserUpdateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51104,"/size":32,"@id":"NtUserUpdateInputContext"}

@@ -8,5 +8,5 @@
 {"/rva":9056,"/size":32,"/vaddr":6442460000,"@id":"ZwGdiOffsetRgn"}
 {"/rva":32832,"/size":32,"/vaddr":6442483776,"@id":"ZwModerncoreIdleTimerThread"}
 {"/rva":46464,"/size":32,"/vaddr":6442497408,"@id":"ZwUserRemoteShadowCleanup"}
-{"/rva":51744,"/size":48,"/vaddr":6442502688,"@id":"ZwUserSetWindowLongPtr"}
+{"/rva":51840,"/size":48,"/vaddr":6442502784,"@id":"ZwUserSetWindowLongPtr"}
 {"/rva":7904,"/size":32,"/vaddr":6442458848,"@id":"ZwUserShowWindow"}

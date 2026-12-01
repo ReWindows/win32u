@@ -8,4 +8,4 @@
 {"/rva":6464,"/size":32,"/vaddr":6442457408,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
 {"/rva":41728,"/size":32,"/vaddr":6442492672,"@id":"ZwUserGetWindowBand"}
 {"/rva":49888,"/size":32,"/vaddr":6442500832,"@id":"ZwUserSetWindowState"}
-{"/rva":51520,"/size":32,"/vaddr":6442502464,"@id":"ZwUserWakeRITForShutdown"}
+{"/rva":51616,"/size":32,"/vaddr":6442502560,"@id":"ZwUserWakeRITForShutdown"}

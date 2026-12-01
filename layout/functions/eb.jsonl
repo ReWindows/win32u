@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30848,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":32,"@id":"NtUserGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":32,"@id":"NtUserGetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":32,"@id":"NtUserShellMigrateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50912,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"NtUserShellMigrateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51008,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":32,"@id":"NtUserValidateTimerCallback"}

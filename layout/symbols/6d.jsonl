@@ -3,7 +3,7 @@
 {"/rva":12992,"/size":0,"/vaddr":6442463936,"@id":"NtUserSetWinEventHook"}
 {"/rva":49696,"/size":0,"/vaddr":6442500640,"@id":"NtUserSetWindowCompositionTransition"}
 {"/rva":49888,"/size":0,"/vaddr":6442500832,"@id":"NtUserSetWindowState"}
-{"/rva":51200,"/size":0,"/vaddr":6442502144,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/rva":51296,"/size":0,"/vaddr":6442502240,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/rva":16288,"/size":32,"/vaddr":6442467232,"@id":"ZwDxgkGetTrackedWorkloadStatistics"}
 {"/rva":7520,"/size":32,"/vaddr":6442458464,"@id":"ZwGdiCreateCompatibleBitmap"}
 {"/rva":23136,"/size":32,"/vaddr":6442474080,"@id":"ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":32,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39168,"/size":32,"@id":"NtUserGetDeviceChangeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49920,"/size":32,"@id":"NtUserSetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50496,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11680,"/size":32,"@id":"NtUserTrackMouseEvent"}

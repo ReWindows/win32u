@@ -6,3 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35264,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37344,"/size":32,"@id":"NtUserDrawAnimatedRects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":32,"@id":"NtUserGetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49984,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}

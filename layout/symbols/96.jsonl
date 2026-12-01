@@ -4,6 +4,7 @@
 {"/rva":21472,"/size":0,"/vaddr":6442472416,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
 {"/rva":11296,"/size":0,"/vaddr":6442462240,"@id":"NtUserCloseClipboard"}
 {"/rva":38592,"/size":0,"/vaddr":6442489536,"@id":"NtUserGetAutoRotationState"}
+{"/rva":50016,"/size":0,"/vaddr":6442500960,"@id":"NtUserShellHandwritingUndelegateInput"}
 {"/rva":21856,"/size":32,"/vaddr":6442472800,"@id":"ZwGdiDdDDINetDispGetNextChunkInfo"}
 {"/rva":29280,"/size":32,"/vaddr":6442480224,"@id":"ZwGdiPATHOBJ_vEnumStart"}
 {"/rva":38752,"/size":32,"/vaddr":6442489696,"@id":"ZwUserGetClipboardAccessToken"}

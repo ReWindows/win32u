@@ -9,3 +9,4 @@
 {"/rva":13472,"/size":32,"/vaddr":6442464416,"@id":"ZwUserEnumDisplaySettings"}
 {"/rva":8000,"/size":32,"/vaddr":6442458944,"@id":"ZwUserMapVirtualKeyEx"}
 {"/rva":46848,"/size":32,"/vaddr":6442497792,"@id":"ZwUserResetDblClk"}
+{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserShellHandwritingHandleDelegatedInput"}

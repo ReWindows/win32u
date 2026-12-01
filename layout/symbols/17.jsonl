@@ -7,4 +7,4 @@
 {"/rva":34816,"/size":32,"/vaddr":6442485760,"@id":"ZwUpdateInputSinkTransforms"}
 {"/rva":10976,"/size":32,"/vaddr":6442461920,"@id":"ZwUserSetClassLong"}
 {"/rva":47936,"/size":32,"/vaddr":6442498880,"@id":"ZwUserSetFallbackForeground"}
-{"/rva":50208,"/size":32,"/vaddr":6442501152,"@id":"ZwUserShutdownBlockReasonQuery"}
+{"/rva":50304,"/size":32,"/vaddr":6442501248,"@id":"ZwUserShutdownBlockReasonQuery"}
