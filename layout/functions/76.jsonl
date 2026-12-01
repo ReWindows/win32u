@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":32,"@id":"NtGdiAddRemoteFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":32,"@id":"NtGdiAddRemoteFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9392,"/size":32,"@id":"NtGdiCreatePaletteInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":32,"@id":"NtGdiGetDeviceWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43632,"/size":32,"@id":"NtUserSetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"NtUserSetWindowArrangement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26384,"/size":32,"@id":"NtGdiGetDeviceWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43664,"/size":32,"@id":"NtUserSetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":32,"@id":"NtUserSetWindowArrangement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":32,"@id":"NtUserWindowFromPoint"}

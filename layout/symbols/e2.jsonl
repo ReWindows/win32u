@@ -1,3 +1,3 @@
 {"/rva":12528,"/size":0,"/vaddr":6442463472,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"NtSetPointerDeviceInputSpace"}
-{"/rva":22672,"/size":32,"/vaddr":6442473616,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}
+{"/rva":33264,"/size":0,"/vaddr":6442484208,"@id":"NtSetPointerDeviceInputSpace"}
+{"/rva":22704,"/size":32,"/vaddr":6442473648,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}

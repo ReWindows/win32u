@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15824,"/size":32,"@id":"NtFlipObjectConsumerQueryBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":32,"@id":"NtGdiDDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19600,"/size":32,"@id":"NtGdiDdDDIGetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":32,"@id":"NtGdiEngTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":32,"@id":"NtGdiPATHOBJ_vGetBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":32,"@id":"NtHWCursorUpdatePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15856,"/size":32,"@id":"NtFlipObjectConsumerQueryBufferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiDDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":32,"@id":"NtGdiDdDDIGetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":32,"@id":"NtGdiEngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":32,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":32,"@id":"NtHWCursorUpdatePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":32,"@id":"NtUserShowScrollBar"}

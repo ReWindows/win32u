@@ -1,9 +1,9 @@
-{"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"NtGdiGetDhpdev"}
-{"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/rva":31408,"/size":0,"/vaddr":6442482352,"@id":"NtModerncoreBeginLayoutUpdate"}
+{"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"NtGdiGetDhpdev"}
+{"/rva":30096,"/size":0,"/vaddr":6442481040,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":31440,"/size":0,"/vaddr":6442482384,"@id":"NtModerncoreBeginLayoutUpdate"}
 {"/rva":5104,"/size":0,"/vaddr":6442456048,"@id":"NtUserCallNextHookEx"}
-{"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/rva":38416,"/size":0,"/vaddr":6442489360,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
 {"/rva":13584,"/size":32,"/vaddr":6442464528,"@id":"ZwDCompositionCreateSharedResourceHandle"}
 {"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwGdiGetAndSetDCDword"}
-{"/rva":31216,"/size":32,"/vaddr":6442482160,"@id":"ZwMapVisualRelativePoints"}
+{"/rva":31248,"/size":32,"/vaddr":6442482192,"@id":"ZwMapVisualRelativePoints"}

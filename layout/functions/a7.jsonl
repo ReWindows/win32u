@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":32,"@id":"NtDCompositionReleaseAllResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":32,"@id":"NtGdiFlush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":32,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":32,"@id":"NtModerncoreRegisterNavigationWindowHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34448,"/size":32,"@id":"NtUserClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43760,"/size":32,"@id":"NtUserSetInputServiceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":32,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31856,"/size":32,"@id":"NtModerncoreRegisterNavigationWindowHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtUserClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43792,"/size":32,"@id":"NtUserSetInputServiceState"}

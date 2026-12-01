@@ -1,5 +1,5 @@
-{"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"NtGdiDdDDICreateAllocation"}
 {"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"NtGdiDeleteClientObj"}
-{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":25552,"/size":0,"/vaddr":6442476496,"@id":"NtGdiFONTOBJ_pifi"}
 {"/rva":9808,"/size":0,"/vaddr":6442460752,"@id":"NtUserGetClassInfoEx"}
-{"/rva":46192,"/size":0,"/vaddr":6442497136,"@id":"NtVisualCaptureBits"}
+{"/rva":46224,"/size":0,"/vaddr":6442497168,"@id":"NtVisualCaptureBits"}

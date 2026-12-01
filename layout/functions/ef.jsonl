@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":32,"@id":"NtDCompositionDestroyChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":32,"@id":"NtGdiGetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":32,"@id":"NtUserLockWorkStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserLockWorkStation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtUserThunkedMenuItemInfo"}

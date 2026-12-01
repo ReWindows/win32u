@@ -654,6 +654,8 @@ extern "C" {
 // Export: ZwDCompositionRemoveCrossDeviceVisualChild (ABI unverified)
 // Export: NtDCompositionRetireFrame (ABI unverified)
 // Export: ZwDCompositionRetireFrame (ABI unverified)
+// Export: NtDCompositionSendDwmLpcMessage (ABI unverified)
+// Export: ZwDCompositionSendDwmLpcMessage (ABI unverified)
 // Export: NtDCompositionSetChannelCommitCompletionEvent (ABI unverified)
 // Export: ZwDCompositionSetChannelCommitCompletionEvent (ABI unverified)
 // Export: NtDCompositionSetChannelConnectionId (ABI unverified)
