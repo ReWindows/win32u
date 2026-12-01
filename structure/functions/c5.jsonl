@@ -1,5 +1,1 @@
-{"@id":"NtUserFillWindow","symbol_ids":["NtUserFillWindow","ZwUserFillWindow"]}
-{"@id":"NtUserGetWindowCompositionAttribute","symbol_ids":["NtUserGetWindowCompositionAttribute","ZwUserGetWindowCompositionAttribute"]}
-{"@id":"NtUserGetWindowRgnEx","symbol_ids":["NtUserGetWindowRgnEx","ZwUserGetWindowRgnEx"]}
 {"@id":"NtUserLockCursor","symbol_ids":["NtUserLockCursor","ZwUserLockCursor"]}
-{"@id":"NtUserSetClassWord","symbol_ids":["NtUserSetClassWord","ZwUserSetClassWord"]}

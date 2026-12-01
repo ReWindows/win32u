@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13936,"/size":32,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30800,"/size":32,"@id":"NtTokenManagerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":32,"@id":"NtUserGetMenuIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":32,"@id":"NtUserReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39856,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5808,"/size":32,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":32,"@id":"NtTokenManagerThread"}

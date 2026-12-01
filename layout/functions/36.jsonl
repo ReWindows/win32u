@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14640,"/size":32,"@id":"NtDCompositionWaitForChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":32,"@id":"NtUserCountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"NtUserInitializeClientPfnArrays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":32,"@id":"NtUserQueryInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9584,"/size":32,"@id":"NtUserRegisterClassExWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38864,"/size":32,"@id":"NtUserSetCalibrationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6448,"/size":32,"@id":"NtDCompositionWaitForChannel"}

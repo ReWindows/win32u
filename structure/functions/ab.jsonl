@@ -1,4 +1,1 @@
 {"@id":"NtGdiDdDDIGetMemoryBudgetTarget","symbol_ids":["NtGdiDdDDIGetMemoryBudgetTarget","ZwGdiDdDDIGetMemoryBudgetTarget"]}
-{"@id":"NtGdiEngCreateDeviceBitmap","symbol_ids":["NtGdiEngCreateDeviceBitmap","ZwGdiEngCreateDeviceBitmap"]}
-{"@id":"NtUserGetDesktopID","symbol_ids":["NtUserGetDesktopID","ZwUserGetDesktopID"]}
-{"@id":"NtUserSetWindowCompositionAttribute","symbol_ids":["NtUserSetWindowCompositionAttribute","ZwUserSetWindowCompositionAttribute"]}

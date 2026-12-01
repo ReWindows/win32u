@@ -1,7 +1,3 @@
 {"@id":"NtDCompositionTelemetryTouchInteractionEnd","symbol_ids":["NtDCompositionTelemetryTouchInteractionEnd","ZwDCompositionTelemetryTouchInteractionEnd"]}
 {"@id":"NtGdiDdDDISetAllocationPriority","symbol_ids":["NtGdiDdDDISetAllocationPriority","ZwGdiDdDDISetAllocationPriority"]}
-{"@id":"NtGdiEngStrokeAndFillPath","symbol_ids":["NtGdiEngStrokeAndFillPath","ZwGdiEngStrokeAndFillPath"]}
-{"@id":"NtGdiPtVisible","symbol_ids":["NtGdiPtVisible","ZwGdiPtVisible"]}
-{"@id":"NtGdiSetLayout","symbol_ids":["NtGdiSetLayout","ZwGdiSetLayout"]}
-{"@id":"NtGdiSetPixelFormat","symbol_ids":["NtGdiSetPixelFormat","ZwGdiSetPixelFormat"]}
 {"@id":"NtSetCompositionSurfaceBufferUsage","symbol_ids":["NtSetCompositionSurfaceBufferUsage","ZwSetCompositionSurfaceBufferUsage"]}

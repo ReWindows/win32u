@@ -1,4 +1,2 @@
-{"@id":"NtGdiCreatePen","symbol_ids":["NtGdiCreatePen","ZwGdiCreatePen"]}
 {"@id":"NtGdiDdDDINetDispGetNextChunkInfo","symbol_ids":["NtGdiDdDDINetDispGetNextChunkInfo","ZwGdiDdDDINetDispGetNextChunkInfo"]}
 {"@id":"NtGdiDdDDIOpenAdapterFromDeviceName","symbol_ids":["NtGdiDdDDIOpenAdapterFromDeviceName","ZwGdiDdDDIOpenAdapterFromDeviceName"]}
-{"@id":"NtGdiRectVisible","symbol_ids":["NtGdiRectVisible","ZwGdiRectVisible"]}

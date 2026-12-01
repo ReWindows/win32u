@@ -1,3 +1,0 @@
-{"@id":"NtGdiResetDC","symbol_ids":["NtGdiResetDC","ZwGdiResetDC"]}
-{"@id":"NtUserSetObjectInformation","symbol_ids":["NtUserSetObjectInformation","ZwUserSetObjectInformation"]}
-{"@id":"NtUserTranslateMessage","symbol_ids":["NtUserTranslateMessage","ZwUserTranslateMessage"]}

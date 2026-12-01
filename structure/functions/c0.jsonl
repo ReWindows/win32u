@@ -1,4 +1,1 @@
 {"@id":"NtDCompositionSetChannelCommitCompletionEvent","symbol_ids":["NtDCompositionSetChannelCommitCompletionEvent","ZwDCompositionSetChannelCommitCompletionEvent"]}
-{"@id":"NtGdiEngPaint","symbol_ids":["NtGdiEngPaint","ZwGdiEngPaint"]}
-{"@id":"NtUserNotifyProcessCreate","symbol_ids":["NtUserNotifyProcessCreate","ZwUserNotifyProcessCreate"]}
-{"@id":"NtUserSetActivationFilter","symbol_ids":["NtUserSetActivationFilter","ZwUserSetActivationFilter"]}

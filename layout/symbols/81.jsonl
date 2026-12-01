@@ -1,10 +1,6 @@
-{"/rva":13264,"/size":0,"/vaddr":6442464208,"@id":"NtDCompositionCommitSynchronizationObject"}
-{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/rva":24752,"/size":0,"/vaddr":6442475696,"@id":"NtGdiGetCertificateSize"}
-{"/rva":13584,"/size":32,"/vaddr":6442464528,"@id":"ZwDCompositionDestroyConnection"}
-{"/rva":15344,"/size":32,"/vaddr":6442466288,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":28176,"/size":32,"/vaddr":6442479120,"@id":"ZwGdiSetRectRgn"}
-{"/rva":5136,"/size":32,"/vaddr":6442456080,"@id":"ZwUserSelectPalette"}
-{"/rva":39728,"/size":32,"/vaddr":6442490672,"@id":"ZwUserSetObjectInformation"}
-{"/rva":40720,"/size":32,"/vaddr":6442491664,"@id":"ZwUserSwitchDesktop"}
+{"/rva":5168,"/size":0,"/vaddr":6442456112,"@id":"NtDCompositionCommitSynchronizationObject"}
+{"/rva":6992,"/size":0,"/vaddr":6442457936,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/rva":8976,"/size":0,"/vaddr":6442459920,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/rva":13168,"/size":0,"/vaddr":6442464112,"@id":"NtGdiGetCertificateSize"}
+{"/rva":5488,"/size":32,"/vaddr":6442456432,"@id":"ZwDCompositionDestroyConnection"}
+{"/rva":13584,"/size":32,"/vaddr":6442464528,"@id":"ZwGdiSetRectRgn"}

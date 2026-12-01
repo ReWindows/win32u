@@ -1,5 +1,1 @@
 {"@id":"NtGdiDdDDIOpenAdapterFromHdc","symbol_ids":["NtGdiDdDDIOpenAdapterFromHdc","ZwGdiDdDDIOpenAdapterFromHdc"]}
-{"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen","ZwGdiExtCreatePen"]}
-{"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile","ZwGdiFONTOBJ_pvTrueTypeFontFile"]}
-{"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC","ZwGdiMakeInfoDC"]}
-{"@id":"NtUserEmptyClipboard","symbol_ids":["NtUserEmptyClipboard","ZwUserEmptyClipboard"]}

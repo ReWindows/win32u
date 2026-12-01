@@ -1,9 +1,2 @@
-{"/rva":15824,"/size":0,"/vaddr":6442466768,"@id":"NtGdiConvertMetafileRect"}
-{"/rva":17136,"/size":0,"/vaddr":6442468080,"@id":"NtGdiDdDDICreateDCFromMemory"}
-{"/rva":27600,"/size":0,"/vaddr":6442478544,"@id":"NtGdiScaleViewportExtEx"}
-{"/rva":28560,"/size":0,"/vaddr":6442479504,"@id":"NtGdiUnloadPrinterDriver"}
-{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
-{"/rva":41456,"/size":0,"/vaddr":6442492400,"@id":"NtUserWaitForInputIdle"}
-{"/rva":9040,"/size":32,"/vaddr":6442459984,"@id":"ZwGdiCreateDIBSection"}
-{"/rva":15952,"/size":32,"/vaddr":6442466896,"@id":"ZwGdiCreateEllipticRgn"}
-{"/rva":22800,"/size":32,"/vaddr":6442473744,"@id":"ZwGdiDrawEscape"}
+{"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":15984,"/size":0,"/vaddr":6442466928,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}

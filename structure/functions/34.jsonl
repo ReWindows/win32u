@@ -1,6 +1,2 @@
 {"@id":"NtGdiDdDDICreateKeyedMutex2","symbol_ids":["NtGdiDdDDICreateKeyedMutex2","ZwGdiDdDDICreateKeyedMutex2"]}
 {"@id":"NtGdiDdDDIDestroySynchronizationObject","symbol_ids":["NtGdiDdDDIDestroySynchronizationObject","ZwGdiDdDDIDestroySynchronizationObject"]}
-{"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform","ZwGdiGetTransform"]}
-{"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits","ZwGdiSetBitmapBits"]}
-{"@id":"NtUserGetKeyboardState","symbol_ids":["NtUserGetKeyboardState","ZwUserGetKeyboardState"]}
-{"@id":"NtUserUpdateLayeredWindow","symbol_ids":["NtUserUpdateLayeredWindow","ZwUserUpdateLayeredWindow"]}

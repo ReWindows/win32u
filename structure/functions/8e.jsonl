@@ -1,4 +1,2 @@
 {"@id":"NtGdiDdDDISetVidPnSourceOwner","symbol_ids":["NtGdiDdDDISetVidPnSourceOwner","ZwGdiDdDDISetVidPnSourceOwner"]}
 {"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObjectFromCpu","ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"]}
-{"@id":"NtUserEnableMenuItem","symbol_ids":["NtUserEnableMenuItem","ZwUserEnableMenuItem"]}
-{"@id":"NtUserGetScrollBarInfo","symbol_ids":["NtUserGetScrollBarInfo","ZwUserGetScrollBarInfo"]}

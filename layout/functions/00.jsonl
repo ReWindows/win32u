@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27120,"/size":32,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}

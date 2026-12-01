@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16112,"/size":32,"@id":"NtGdiCreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16912,"/size":32,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20656,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtUserGetInteractiveControlInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7376,"/size":32,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"NtMITSetForegroundRoutingInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":16,"@id":"_guard_check_icall_nop"}

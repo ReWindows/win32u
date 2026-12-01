@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15440,"/size":32,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17488,"/size":32,"@id":"NtGdiDdDDICreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":32,"@id":"NtGdiGetAndSetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":32,"@id":"NtGdiGetAppClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserSetSystemCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":32,"@id":"NtUserSetWindowShowState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":32,"@id":"NtCompositorNotifyForegroundChanged"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7952,"/size":32,"@id":"NtGdiDdDDICreateSynchronizationObject"}

@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":32,"@id":"NtGdiDDCCIGetTimingReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":32,"@id":"NtGdiDdDDIGetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":32,"@id":"NtGdiEngTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26960,"/size":32,"@id":"NtGdiPATHOBJ_vGetBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":32,"@id":"NtHWCursorUpdatePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6160,"/size":32,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":32,"@id":"NtGdiDdDDIGetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":32,"@id":"NtHWCursorUpdatePointer"}

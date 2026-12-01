@@ -1,4 +1,0 @@
-{"@id":"NtGdiEngFillPath","symbol_ids":["NtGdiEngFillPath","ZwGdiEngFillPath"]}
-{"@id":"NtGdiGetObjectBitmapHandle","symbol_ids":["NtGdiGetObjectBitmapHandle","ZwGdiGetObjectBitmapHandle"]}
-{"@id":"NtUserKillTimer","symbol_ids":["NtUserKillTimer","ZwUserKillTimer"]}
-{"@id":"NtUserSetCoreWindow","symbol_ids":["NtUserSetCoreWindow","ZwUserSetCoreWindow"]}

@@ -1,11 +1,6 @@
-{"/rva":11856,"/size":0,"/vaddr":6442462800,"@id":"NtGdiGetBitmapDimension"}
-{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiUpdateColors"}
-{"/rva":35312,"/size":0,"/vaddr":6442486256,"@id":"NtUserGetWindowBand"}
-{"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"NtUserSetManipulationInputTarget"}
-{"/rva":41328,"/size":0,"/vaddr":6442492272,"@id":"NtUserUserHandleGrantAccess"}
-{"/rva":13936,"/size":32,"/vaddr":6442464880,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
-{"/rva":17776,"/size":32,"/vaddr":6442468720,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}
-{"/rva":18448,"/size":32,"/vaddr":6442469392,"@id":"ZwGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/rva":21360,"/size":32,"/vaddr":6442472304,"@id":"ZwGdiDdDDISetHwProtectionTeardownRecovery"}
-{"/rva":21936,"/size":32,"/vaddr":6442472880,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu2"}
-{"/rva":36304,"/size":32,"/vaddr":6442487248,"@id":"ZwUserInjectTouchInput"}
+{"/rva":17904,"/size":0,"/vaddr":6442468848,"@id":"NtUserSetManipulationInputTarget"}
+{"/rva":5808,"/size":32,"/vaddr":6442456752,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
+{"/rva":8240,"/size":32,"/vaddr":6442459184,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}
+{"/rva":8912,"/size":32,"/vaddr":6442459856,"@id":"ZwGdiDdDDIGetDWMVerticalBlankEvent"}
+{"/rva":11824,"/size":32,"/vaddr":6442462768,"@id":"ZwGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/rva":12400,"/size":32,"/vaddr":6442463344,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu2"}

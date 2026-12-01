@@ -1,4 +1,1 @@
 {"@id":"NtGdiGetCOPPCompatibleOPMInformation","symbol_ids":["NtGdiGetCOPPCompatibleOPMInformation","ZwGdiGetCOPPCompatibleOPMInformation"]}
-{"@id":"NtGdiHT_Get8BPPMaskPalette","symbol_ids":["NtGdiHT_Get8BPPMaskPalette","ZwGdiHT_Get8BPPMaskPalette"]}
-{"@id":"NtGdiInvertRgn","symbol_ids":["NtGdiInvertRgn","ZwGdiInvertRgn"]}
-{"@id":"NtUserPostThreadMessage","symbol_ids":["NtUserPostThreadMessage","ZwUserPostThreadMessage"]}

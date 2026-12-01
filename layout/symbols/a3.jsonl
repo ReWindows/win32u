@@ -1,11 +1,5 @@
-{"/rva":16400,"/size":0,"/vaddr":6442467344,"@id":"NtGdiDdCreateFullscreenSprite"}
-{"/rva":16560,"/size":0,"/vaddr":6442467504,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
-{"/rva":18448,"/size":0,"/vaddr":6442469392,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"NtUserSetActiveWindow"}
-{"/rva":39184,"/size":0,"/vaddr":6442490128,"@id":"NtUserSetDisplayConfig"}
-{"/rva":18992,"/size":32,"/vaddr":6442469936,"@id":"ZwGdiDdDDIGetSharedPrimaryHandle"}
-{"/rva":21392,"/size":32,"/vaddr":6442472336,"@id":"ZwGdiDdDDISetMemoryBudgetTarget"}
-{"/rva":7824,"/size":32,"/vaddr":6442458768,"@id":"ZwGdiGetDCPoint"}
-{"/rva":32976,"/size":32,"/vaddr":6442483920,"@id":"ZwUserEndMenu"}
-{"/rva":35664,"/size":32,"/vaddr":6442486608,"@id":"ZwUserHiliteMenuItem"}
-{"/rva":38064,"/size":32,"/vaddr":6442489008,"@id":"ZwUserRegisterRawInputDevices"}
+{"/rva":7024,"/size":0,"/vaddr":6442457968,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
+{"/rva":8912,"/size":0,"/vaddr":6442459856,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtUserSetDisplayConfig"}
+{"/rva":9456,"/size":32,"/vaddr":6442460400,"@id":"ZwGdiDdDDIGetSharedPrimaryHandle"}
+{"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiDdDDISetMemoryBudgetTarget"}

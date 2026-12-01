@@ -1,4 +1,1 @@
 {"@id":"NtDCompositionCreateConnection","symbol_ids":["NtDCompositionCreateConnection","ZwDCompositionCreateConnection"]}
-{"@id":"NtGdiSetBitmapDimension","symbol_ids":["NtGdiSetBitmapDimension","ZwGdiSetBitmapDimension"]}
-{"@id":"NtUserDestroyWindow","symbol_ids":["NtUserDestroyWindow","ZwUserDestroyWindow"]}
-{"@id":"NtUserSetInteractiveControlFocus","symbol_ids":["NtUserSetInteractiveControlFocus","ZwUserSetInteractiveControlFocus"]}

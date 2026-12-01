@@ -1,7 +1,3 @@
-{"/rva":14352,"/size":0,"/vaddr":6442465296,"@id":"NtDCompositionSynchronize"}
-{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtGdiDdDDICreateKeyedMutex"}
-{"/rva":8304,"/size":0,"/vaddr":6442459248,"@id":"NtUserGetThreadDesktop"}
-{"/rva":11664,"/size":0,"/vaddr":6442462608,"@id":"NtUserProcessConnect"}
-{"/rva":29936,"/size":32,"/vaddr":6442480880,"@id":"ZwRIMFreeInputBuffer"}
-{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserOpenInputDesktop"}
-{"/rva":9264,"/size":32,"/vaddr":6442460208,"@id":"ZwUserSetCursorIconData"}
+{"/rva":6160,"/size":0,"/vaddr":6442457104,"@id":"NtDCompositionSynchronize"}
+{"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":15280,"/size":32,"/vaddr":6442466224,"@id":"ZwRIMFreeInputBuffer"}

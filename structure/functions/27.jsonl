@@ -1,3 +1,2 @@
 {"@id":"NtDCompositionTelemetrySetApplicationId","symbol_ids":["NtDCompositionTelemetrySetApplicationId","ZwDCompositionTelemetrySetApplicationId"]}
-{"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW","ZwGdiAddFontResourceW"]}
 {"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextInProcessSchedulingPriority","ZwGdiDdDDISetContextInProcessSchedulingPriority"]}

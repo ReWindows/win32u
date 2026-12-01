@@ -1,5 +1,3 @@
 {"@id":"NtGdiDdDDIGetMultisampleMethodList","symbol_ids":["NtGdiDdDDIGetMultisampleMethodList","ZwGdiDdDDIGetMultisampleMethodList"]}
 {"@id":"NtGdiDdDDIReclaimAllocations","symbol_ids":["NtGdiDdDDIReclaimAllocations","ZwGdiDdDDIReclaimAllocations"]}
-{"@id":"NtGdiPatBlt","symbol_ids":["NtGdiPatBlt","ZwGdiPatBlt"]}
 {"@id":"NtRIMSetTestModeStatus","symbol_ids":["NtRIMSetTestModeStatus","ZwRIMSetTestModeStatus"]}
-{"@id":"NtUserRegisterUserApiHook","symbol_ids":["NtUserRegisterUserApiHook","ZwUserRegisterUserApiHook"]}

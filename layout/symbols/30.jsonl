@@ -1,7 +1,3 @@
-{"/rva":18416,"/size":0,"/vaddr":6442469360,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":16848,"/size":32,"/vaddr":6442467792,"@id":"ZwGdiDdDDICheckOcclusion"}
-{"/rva":31600,"/size":32,"/vaddr":6442482544,"@id":"ZwUserClipCursor"}
-{"/rva":35088,"/size":32,"/vaddr":6442486032,"@id":"ZwUserGetRegisteredRawInputDevices"}
-{"/rva":35504,"/size":32,"/vaddr":6442486448,"@id":"ZwUserGetWindowRgnEx"}
-{"/rva":39696,"/size":32,"/vaddr":6442490640,"@id":"ZwUserSetMirrorRendering"}
-{"/rva":40304,"/size":32,"/vaddr":6442491248,"@id":"ZwUserSetWindowFeedbackSetting"}
+{"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":7312,"/size":32,"/vaddr":6442458256,"@id":"ZwGdiDdDDICheckOcclusion"}
+{"/rva":16336,"/size":32,"/vaddr":6442467280,"@id":"ZwUserClipCursor"}

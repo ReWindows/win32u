@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23568,"/size":32,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtMITCoreMsgKSend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserEndDeferWindowPosEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6992,"/size":32,"@id":"NtUserShowWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9936,"/size":32,"@id":"NtUserUnregisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13776,"/size":32,"@id":"NtMITCoreMsgKSend"}

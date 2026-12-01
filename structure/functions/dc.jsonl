@@ -1,4 +1,2 @@
-{"@id":"NtGdiCreateEllipticRgn","symbol_ids":["NtGdiCreateEllipticRgn","ZwGdiCreateEllipticRgn"]}
 {"@id":"NtGdiDdDDIInvalidateActiveVidPn","symbol_ids":["NtGdiDdDDIInvalidateActiveVidPn","ZwGdiDdDDIInvalidateActiveVidPn"]}
-{"@id":"NtGdiTransformPoints","symbol_ids":["NtGdiTransformPoints","ZwGdiTransformPoints"]}
 {"@id":"NtUserGetDpiForMonitor","symbol_ids":["NtUserGetDpiForMonitor","ZwUserGetDpiForMonitor"]}

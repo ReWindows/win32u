@@ -1,9 +1,3 @@
-{"/rva":29808,"/size":0,"/vaddr":6442480752,"@id":"NtRIMAddInputObserver"}
-{"/rva":35536,"/size":0,"/vaddr":6442486480,"@id":"NtUserGhostWindowFromHungWindow"}
-{"/rva":10736,"/size":0,"/vaddr":6442461680,"@id":"NtUserSetThreadState"}
-{"/rva":20016,"/size":32,"/vaddr":6442470960,"@id":"ZwGdiDdDDIOutputDuplGetMetaData"}
-{"/rva":22160,"/size":32,"/vaddr":6442473104,"@id":"ZwGdiDdDDIUnlock"}
-{"/rva":23056,"/size":32,"/vaddr":6442474000,"@id":"ZwGdiEngAssociateSurface"}
-{"/rva":23792,"/size":32,"/vaddr":6442474736,"@id":"ZwGdiEngStretchBltROP"}
-{"/rva":5776,"/size":32,"/vaddr":6442456720,"@id":"ZwGdiStretchBlt"}
-{"/rva":12080,"/size":32,"/vaddr":6442463024,"@id":"ZwUserCheckMenuItem"}
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtRIMAddInputObserver"}
+{"/rva":10480,"/size":32,"/vaddr":6442461424,"@id":"ZwGdiDdDDIOutputDuplGetMetaData"}
+{"/rva":12624,"/size":32,"/vaddr":6442463568,"@id":"ZwGdiDdDDIUnlock"}

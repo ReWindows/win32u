@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDWMSetCursorOrientation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16720,"/size":32,"@id":"NtGdiDdDDICheckMonitorPowerState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":32,"@id":"NtGdiGetKerningPairs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27632,"/size":32,"@id":"NtGdiScaleWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":32,"@id":"NtUserDragObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":32,"@id":"NtUserEnableScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6544,"/size":32,"@id":"NtDWMSetCursorOrientation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":32,"@id":"NtGdiDdDDICheckMonitorPowerState"}

@@ -1,7 +1,2 @@
-{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/rva":22384,"/size":0,"/vaddr":6442473328,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
-{"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"NtUserChangeWindowMessageFilterEx"}
-{"/rva":32048,"/size":0,"/vaddr":6442482992,"@id":"NtUserDestroyInputContext"}
-{"/rva":11472,"/size":32,"/vaddr":6442462416,"@id":"ZwGdiCombineTransform"}
-{"/rva":35408,"/size":32,"/vaddr":6442486352,"@id":"ZwUserGetWindowDisplayAffinity"}
-{"/rva":38384,"/size":32,"/vaddr":6442489328,"@id":"ZwUserRemoteConnect"}
+{"/rva":9488,"/size":0,"/vaddr":6442460432,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}

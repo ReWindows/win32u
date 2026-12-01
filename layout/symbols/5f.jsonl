@@ -1,9 +1,2 @@
-{"/rva":27728,"/size":0,"/vaddr":6442478672,"@id":"NtGdiSelectPen"}
-{"/rva":32432,"/size":0,"/vaddr":6442483376,"@id":"NtUserDrawCaption"}
-{"/rva":38192,"/size":0,"/vaddr":6442489136,"@id":"NtUserRegisterTasklist"}
-{"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle2"}
-{"/rva":21648,"/size":32,"/vaddr":6442472592,"@id":"ZwGdiDdDDISetVidPnSourceHwProtection"}
-{"/rva":23728,"/size":32,"/vaddr":6442474672,"@id":"ZwGdiEngPlgBlt"}
-{"/rva":25232,"/size":32,"/vaddr":6442476176,"@id":"ZwGdiGetEmbedFonts"}
-{"/rva":9808,"/size":32,"/vaddr":6442460752,"@id":"ZwUserEnableScrollBar"}
-{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserSetProcessInteractionFlags"}
+{"/rva":10352,"/size":32,"/vaddr":6442461296,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":12112,"/size":32,"/vaddr":6442463056,"@id":"ZwGdiDdDDISetVidPnSourceHwProtection"}

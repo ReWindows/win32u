@@ -1,8 +1,1 @@
-{"/rva":17584,"/size":0,"/vaddr":6442468528,"@id":"NtGdiDdDDIDestroyAllocation2"}
-{"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"NtUserSendInput"}
-{"/rva":6800,"/size":0,"/vaddr":6442457744,"@id":"NtUserSetFocus"}
-{"/rva":40048,"/size":0,"/vaddr":6442490992,"@id":"NtUserSetTargetForResourceBrokering"}
-{"/rva":24464,"/size":32,"/vaddr":6442475408,"@id":"ZwGdiForceUFIMapping"}
-{"/rva":27312,"/size":32,"/vaddr":6442478256,"@id":"ZwGdiResizePalette"}
-{"/rva":36848,"/size":32,"/vaddr":6442487792,"@id":"ZwUserLockWorkStation"}
-{"/rva":37040,"/size":32,"/vaddr":6442487984,"@id":"ZwUserMagGetContextInformation"}
+{"/rva":8048,"/size":0,"/vaddr":6442458992,"@id":"NtGdiDdDDIDestroyAllocation2"}

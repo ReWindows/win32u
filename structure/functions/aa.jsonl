@@ -1,3 +1,2 @@
 {"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay2","ZwGdiDdDDIPresentMultiPlaneOverlay2"]}
-{"@id":"NtUserIsChildWindowDpiMessageEnabled","symbol_ids":["NtUserIsChildWindowDpiMessageEnabled","ZwUserIsChildWindowDpiMessageEnabled"]}
-{"@id":"NtUserSwitchDesktop","symbol_ids":["NtUserSwitchDesktop","ZwUserSwitchDesktop"]}
+{"@id":"NtMITMinuserSetInputTransformOffset","symbol_ids":["NtMITMinuserSetInputTransformOffset","ZwMITMinuserSetInputTransformOffset"]}

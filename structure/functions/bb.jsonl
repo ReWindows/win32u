@@ -1,3 +1,2 @@
 {"@id":"NtGdiDdDDIDestroyDCFromMemory","symbol_ids":["NtGdiDdDDIDestroyDCFromMemory","ZwGdiDdDDIDestroyDCFromMemory"]}
 {"@id":"NtGdiDdDDIFlushHeapTransitions","symbol_ids":["NtGdiDdDDIFlushHeapTransitions","ZwGdiDdDDIFlushHeapTransitions"]}
-{"@id":"NtUserShowCursor","symbol_ids":["NtUserShowCursor","ZwUserShowCursor"]}

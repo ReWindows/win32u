@@ -1,4 +1,2 @@
 {"@id":"NtDCompositionSynchronize","symbol_ids":["NtDCompositionSynchronize","ZwDCompositionSynchronize"]}
 {"@id":"NtGdiDdDDICreateKeyedMutex","symbol_ids":["NtGdiDdDDICreateKeyedMutex","ZwGdiDdDDICreateKeyedMutex"]}
-{"@id":"NtUserGetThreadDesktop","symbol_ids":["NtUserGetThreadDesktop","ZwUserGetThreadDesktop"]}
-{"@id":"NtUserProcessConnect","symbol_ids":["NtUserProcessConnect","ZwUserProcessConnect"]}

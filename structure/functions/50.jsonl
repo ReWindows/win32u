@@ -1,4 +1,3 @@
 {"@id":"NtDCompositionCommitChannel","symbol_ids":["NtDCompositionCommitChannel","ZwDCompositionCommitChannel"]}
+{"@id":"NtModerncoreSetNavigationServiceSid","symbol_ids":["NtModerncoreSetNavigationServiceSid","ZwModerncoreSetNavigationServiceSid"]}
 {"@id":"NtQueryCompositionInputQueueAndTransform","symbol_ids":["NtQueryCompositionInputQueueAndTransform","ZwQueryCompositionInputQueueAndTransform"]}
-{"@id":"NtUserInternalGetWindowText","symbol_ids":["NtUserInternalGetWindowText","ZwUserInternalGetWindowText"]}
-{"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","ZwUserPerMonitorDPIPhysicalToLogicalPoint"]}

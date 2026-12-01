@@ -1,5 +1,3 @@
 {"@id":"NtDCompositionGetConnectionBatch","symbol_ids":["NtDCompositionGetConnectionBatch","ZwDCompositionGetConnectionBatch"]}
 {"@id":"NtGdiDdDDIMakeResident","symbol_ids":["NtGdiDdDDIMakeResident","ZwGdiDdDDIMakeResident"]}
-{"@id":"NtGdiDwmCreatedBitmapRemotingOutput","symbol_ids":["NtGdiDwmCreatedBitmapRemotingOutput","ZwGdiDwmCreatedBitmapRemotingOutput"]}
 {"@id":"NtGdiGetDeviceCapsAll","symbol_ids":["NtGdiGetDeviceCapsAll","ZwGdiGetDeviceCapsAll"]}
-{"@id":"NtGdiPlgBlt","symbol_ids":["NtGdiPlgBlt","ZwGdiPlgBlt"]}

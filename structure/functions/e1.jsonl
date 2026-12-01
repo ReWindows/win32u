@@ -1,6 +1,1 @@
-{"@id":"NtGdiBRUSHOBJ_pvAllocRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvAllocRbrush","ZwGdiBRUSHOBJ_pvAllocRbrush"]}
-{"@id":"NtGdiDDCCIGetCapabilitiesString","symbol_ids":["NtGdiDDCCIGetCapabilitiesString","ZwGdiDDCCIGetCapabilitiesString"]}
 {"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat","symbol_ids":["NtGdiDdDDISetDisplayPrivateDriverFormat","ZwGdiDdDDISetDisplayPrivateDriverFormat"]}
-{"@id":"NtUserSetWindowStationUser","symbol_ids":["NtUserSetWindowStationUser","ZwUserSetWindowStationUser"]}
-{"@id":"NtUserSystemParametersInfoForDpi","symbol_ids":["NtUserSystemParametersInfoForDpi","ZwUserSystemParametersInfoForDpi"]}
-{"@id":"NtUserTrackMouseEvent","symbol_ids":["NtUserTrackMouseEvent","ZwUserTrackMouseEvent"]}

@@ -1,7 +1,3 @@
 {"@id":"NtGdiDdDDIUnpinDirectFlipResources","symbol_ids":["NtGdiDdDDIUnpinDirectFlipResources","ZwGdiDdDDIUnpinDirectFlipResources"]}
-{"@id":"NtGdiGetMonitorID","symbol_ids":["NtGdiGetMonitorID","ZwGdiGetMonitorID"]}
 {"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent","symbol_ids":["NtTokenManagerGetAnalogExclusiveTokenEvent","ZwTokenManagerGetAnalogExclusiveTokenEvent"]}
-{"@id":"NtUserAcquireIAMKey","symbol_ids":["NtUserAcquireIAMKey","ZwUserAcquireIAMKey"]}
-{"@id":"NtUserCallHwndOpt","symbol_ids":["NtUserCallHwndOpt","ZwUserCallHwndOpt"]}
 {"@id":"NtUserGetPointerDeviceRects","symbol_ids":["NtUserGetPointerDeviceRects","ZwUserGetPointerDeviceRects"]}
-{"@id":"NtUserUpdatePerUserSystemParameters","symbol_ids":["NtUserUpdatePerUserSystemParameters","ZwUserUpdatePerUserSystemParameters"]}

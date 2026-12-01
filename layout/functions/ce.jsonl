@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8848,"/size":32,"@id":"NtGdiGetTextExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":32,"@id":"NtMITActivateInputProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"NtUserEndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5040,"/size":32,"@id":"NtUserSetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":32,"@id":"NtMITActivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":32,"@id":"NtMITPeekForInput"}

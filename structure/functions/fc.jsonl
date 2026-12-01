@@ -1,4 +1,2 @@
 {"@id":"NtDCompositionTelemetryTouchInteractionBegin","symbol_ids":["NtDCompositionTelemetryTouchInteractionBegin","ZwDCompositionTelemetryTouchInteractionBegin"]}
 {"@id":"NtGdiDdDDIFlipOverlay","symbol_ids":["NtGdiDdDDIFlipOverlay","ZwGdiDdDDIFlipOverlay"]}
-{"@id":"NtUserGetRawInputBuffer","symbol_ids":["NtUserGetRawInputBuffer","ZwUserGetRawInputBuffer"]}
-{"@id":"NtUserMagGetContextInformation","symbol_ids":["NtUserMagGetContextInformation","ZwUserMagGetContextInformation"]}

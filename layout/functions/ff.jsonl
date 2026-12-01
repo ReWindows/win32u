@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":32,"@id":"NtUserSendInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6800,"/size":32,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":32,"@id":"NtUserSetTargetForResourceBrokering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation2"}

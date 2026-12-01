@@ -1,5 +1,0 @@
-{"@id":"NtGdiGetGlyphOutline","symbol_ids":["NtGdiGetGlyphOutline","ZwGdiGetGlyphOutline"]}
-{"@id":"NtUserDwmGetRemoteSessionOcclusionEvent","symbol_ids":["NtUserDwmGetRemoteSessionOcclusionEvent","ZwUserDwmGetRemoteSessionOcclusionEvent"]}
-{"@id":"NtUserGetGestureInfo","symbol_ids":["NtUserGetGestureInfo","ZwUserGetGestureInfo"]}
-{"@id":"NtUserModifyWindowTouchCapability","symbol_ids":["NtUserModifyWindowTouchCapability","ZwUserModifyWindowTouchCapability"]}
-{"@id":"NtUserRemoteRedrawScreen","symbol_ids":["NtUserRemoteRedrawScreen","ZwUserRemoteRedrawScreen"]}

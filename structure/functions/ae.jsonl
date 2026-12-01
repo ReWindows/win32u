@@ -1,6 +1,2 @@
-{"@id":"NtGdiAbortPath","symbol_ids":["NtGdiAbortPath","ZwGdiAbortPath"]}
 {"@id":"NtGdiDdDDIOpenResourceFromNtHandle","symbol_ids":["NtGdiDdDDIOpenResourceFromNtHandle","ZwGdiDdDDIOpenResourceFromNtHandle"]}
 {"@id":"NtGdiDdDDIUpdateAllocationProperty","symbol_ids":["NtGdiDdDDIUpdateAllocationProperty","ZwGdiDdDDIUpdateAllocationProperty"]}
-{"@id":"NtGdiExtTextOutW","symbol_ids":["NtGdiExtTextOutW","ZwGdiExtTextOutW"]}
-{"@id":"NtUserGetMenuItemRect","symbol_ids":["NtUserGetMenuItemRect","ZwUserGetMenuItemRect"]}
-{"@id":"NtUserShutdownBlockReasonCreate","symbol_ids":["NtUserShutdownBlockReasonCreate","ZwUserShutdownBlockReasonCreate"]}

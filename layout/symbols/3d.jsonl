@@ -1,14 +1,3 @@
-{"/rva":14032,"/size":0,"/vaddr":6442464976,"@id":"NtDCompositionRegisterThumbnailVisual"}
-{"/rva":14448,"/size":0,"/vaddr":6442465392,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}
-{"/rva":17072,"/size":0,"/vaddr":6442468016,"@id":"NtGdiDdDDICreateContext"}
-{"/rva":27440,"/size":0,"/vaddr":6442478384,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
-{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"NtGdiXFORMOBJ_bApplyXform"}
-{"/rva":8944,"/size":0,"/vaddr":6442459888,"@id":"NtUserCalcMenuBar"}
-{"/rva":33008,"/size":0,"/vaddr":6442483952,"@id":"NtUserEvent"}
-{"/rva":36976,"/size":0,"/vaddr":6442487920,"@id":"NtUserMNDragOver"}
-{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"NtUserRealWaitMessageEx"}
-{"/rva":16368,"/size":32,"/vaddr":6442467312,"@id":"ZwGdiDDCCISetVCPFeature"}
-{"/rva":10576,"/size":32,"/vaddr":6442461520,"@id":"ZwGdiFillRgn"}
-{"/rva":9712,"/size":32,"/vaddr":6442460656,"@id":"ZwGdiSetBitmapBits"}
-{"/rva":12208,"/size":32,"/vaddr":6442463152,"@id":"ZwUserSetSystemMenu"}
-{"/rva":5360,"/size":32,"/vaddr":6442456304,"@id":"ZwUserSetWindowPos"}
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"NtDCompositionRegisterThumbnailVisual"}
+{"/rva":6256,"/size":0,"/vaddr":6442457200,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}
+{"/rva":7536,"/size":0,"/vaddr":6442458480,"@id":"NtGdiDdDDICreateContext"}

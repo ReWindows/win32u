@@ -1,4 +1,1 @@
-{"/rva":39696,"/size":0,"/vaddr":6442490640,"@id":"NtUserSetMirrorRendering"}
-{"/rva":26224,"/size":32,"/vaddr":6442477168,"@id":"ZwGdiGetTextExtentExW"}
-{"/rva":30448,"/size":32,"/vaddr":6442481392,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
-{"/rva":36912,"/size":32,"/vaddr":6442487856,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":15792,"/size":32,"/vaddr":6442466736,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
