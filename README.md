@@ -3,7 +3,7 @@
 What `win32u` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-4 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+2 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -45,5 +45,3 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | --- | --- | ---: |
 | `1468636147-CE777C7E22FC4E43A47A1D6EF5E1AF03-1` | Windows 10.0.14393.0 | 3 |
 | `1470126080-D746BAF2F0C04D5E9781C9CC9B12A2ED-1` | Windows 10.0.14393.51 | 3 |
-| `1696037934-3B6375ACCE92478E991A0D030BE11A37-1` | Windows 10.0.14393.6351 | 3 |
-| `1704332043-E27B9FBCFDD04A409B84DE35DE46154A-1` | Windows 10.0.14393.6614 | 3 |
