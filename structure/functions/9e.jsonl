@@ -1,0 +1,7 @@
+{"@id":"NtDxgkGetProcessList","symbol_ids":["NtDxgkGetProcessList","ZwDxgkGetProcessList"]}
+{"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature","ZwGdiDDCCISetVCPFeature"]}
+{"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData","ZwGdiDdDDIGetRuntimeData"]}
+{"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority","ZwGdiDdDDISetContextSchedulingPriority"]}
+{"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath","ZwGdiStrokePath"]}
+{"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId","symbol_ids":["NtUserGetDisplayAutoRotationPreferencesByProcessId","ZwUserGetDisplayAutoRotationPreferencesByProcessId"]}
+{"@id":"NtUserGetOemBitmapSize","symbol_ids":["NtUserGetOemBitmapSize","ZwUserGetOemBitmapSize"]}

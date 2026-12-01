@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":32,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24496,"/size":32,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":32,"@id":"NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":32,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":32,"@id":"NtMITCoreMsgKGetConnectionHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":32,"@id":"NtUserDdeInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":32,"@id":"NtUserQueryInputContext"}

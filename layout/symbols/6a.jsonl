@@ -1,0 +1,12 @@
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"NtGdiCombineRgn"}
+{"/rva":18864,"/size":0,"/vaddr":6442469808,"@id":"NtGdiDdDDIDestroyOverlay"}
+{"/rva":24272,"/size":0,"/vaddr":6442475216,"@id":"NtGdiEngComputeGlyphSet"}
+{"/rva":15632,"/size":32,"/vaddr":6442466576,"@id":"ZwFlipObjectConsumerQueryBufferInfo"}
+{"/rva":25904,"/size":32,"/vaddr":6442476848,"@id":"ZwGdiGetCertificateSizeByHandle"}
+{"/rva":28816,"/size":32,"/vaddr":6442479760,"@id":"ZwGdiSelectClipPath"}
+{"/rva":30000,"/size":32,"/vaddr":6442480944,"@id":"ZwHWCursorUpdatePointer"}
+{"/rva":34192,"/size":32,"/vaddr":6442485136,"@id":"ZwUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserMsgWaitForMultipleObjectsEx"}
+{"/rva":42064,"/size":32,"/vaddr":6442493008,"@id":"ZwUserSetSysColors"}
+{"/rva":8912,"/size":32,"/vaddr":6442459856,"@id":"ZwUserSetWindowFNID"}
+{"/rva":43664,"/size":32,"/vaddr":6442494608,"@id":"ZwUserWaitForRedirectionStartComplete"}

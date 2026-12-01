@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtFlipObjectRemoveContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28400,"/size":32,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":32,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4656,"/size":32,"@id":"NtUserTranslateMessage"}

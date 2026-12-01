@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19152,"/size":32,"@id":"NtGdiDdDDIEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":32,"@id":"NtGdiGetOPMRandomNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":32,"@id":"NtSetCompositionSurfaceDirectFlipState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":32,"@id":"NtUserCallHwndLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":32,"@id":"NtUserHandleDelegatedInput"}

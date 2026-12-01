@@ -1,0 +1,10 @@
+{"/rva":14128,"/size":0,"/vaddr":6442465072,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/rva":15216,"/size":0,"/vaddr":6442466160,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/rva":21200,"/size":0,"/vaddr":6442472144,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/rva":21808,"/size":0,"/vaddr":6442472752,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/rva":9712,"/size":0,"/vaddr":6442460656,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwUserGetAncestor"}
+{"/rva":8336,"/size":32,"/vaddr":6442459280,"@id":"ZwUserGetThreadDesktop"}
+{"/rva":5744,"/size":32,"/vaddr":6442456688,"@id":"ZwUserIsClipboardFormatAvailable"}
+{"/rva":6576,"/size":32,"/vaddr":6442457520,"@id":"ZwUserSetCapture"}

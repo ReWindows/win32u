@@ -1,0 +1,7 @@
+{"/rva":22576,"/size":0,"/vaddr":6442473520,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"NtGdiExtCreateRegion"}
+{"/rva":28496,"/size":0,"/vaddr":6442479440,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":39216,"/size":0,"/vaddr":6442490160,"@id":"NtUserNotifyIMEStatus"}
+{"/rva":27472,"/size":32,"/vaddr":6442478416,"@id":"ZwGdiHLSurfGetInformation"}
+{"/rva":31376,"/size":32,"/vaddr":6442482320,"@id":"ZwRIMGetSourceProcessId"}
+{"/rva":5584,"/size":32,"/vaddr":6442456528,"@id":"ZwUserCallTwoParam"}

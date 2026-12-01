@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21424,"/size":32,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23248,"/size":32,"@id":"NtGdiDdDDIUnOrderedPresentSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":32,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":32,"@id":"NtUserEnableWindowResizeOptimization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserInitializeTouchInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":32,"@id":"NtUserSetCursorContents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":32,"@id":"NtUserSetDisplayMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12272,"/size":32,"@id":"NtUserThunkedMenuInfo"}

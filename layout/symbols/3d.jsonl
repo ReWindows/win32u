@@ -1,0 +1,15 @@
+{"/rva":14160,"/size":0,"/vaddr":6442465104,"@id":"NtDCompositionRegisterThumbnailVisual"}
+{"/rva":14640,"/size":0,"/vaddr":6442465584,"@id":"NtDCompositionTelemetryAnimationScenarioUnreference"}
+{"/rva":18096,"/size":0,"/vaddr":6442469040,"@id":"NtGdiDdDDICreateContext"}
+{"/rva":28560,"/size":0,"/vaddr":6442479504,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"NtGdiXFORMOBJ_bApplyXform"}
+{"/rva":8976,"/size":0,"/vaddr":6442459920,"@id":"NtUserCalcMenuBar"}
+{"/rva":34704,"/size":0,"/vaddr":6442485648,"@id":"NtUserEvent"}
+{"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"NtUserMNDragOver"}
+{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/rva":39760,"/size":0,"/vaddr":6442490704,"@id":"NtUserRealWaitMessageEx"}
+{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"ZwGdiDDCCISetVCPFeature"}
+{"/rva":10608,"/size":32,"/vaddr":6442461552,"@id":"ZwGdiFillRgn"}
+{"/rva":9744,"/size":32,"/vaddr":6442460688,"@id":"ZwGdiSetBitmapBits"}
+{"/rva":12240,"/size":32,"/vaddr":6442463184,"@id":"ZwUserSetSystemMenu"}
+{"/rva":5392,"/size":32,"/vaddr":6442456336,"@id":"ZwUserSetWindowPos"}

@@ -1,0 +1,10 @@
+{"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"NtGdiArcInternal"}
+{"/rva":20816,"/size":0,"/vaddr":6442471760,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/rva":22992,"/size":0,"/vaddr":6442473936,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":9520,"/size":0,"/vaddr":6442460464,"@id":"NtGdiSetBrushOrg"}
+{"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"NtRIMGetDeviceProperties"}
+{"/rva":7984,"/size":0,"/vaddr":6442458928,"@id":"NtUserSetParent"}
+{"/rva":17616,"/size":32,"/vaddr":6442468560,"@id":"ZwGdiDdDDIAdjustFullscreenGamma"}
+{"/rva":21776,"/size":32,"/vaddr":6442472720,"@id":"ZwGdiDdDDIQueryResourceInfoFromNtHandle"}
+{"/rva":36848,"/size":32,"/vaddr":6442487792,"@id":"ZwUserGetRawPointerDeviceData"}
+{"/rva":7152,"/size":32,"/vaddr":6442458096,"@id":"ZwUserSetWindowLong"}

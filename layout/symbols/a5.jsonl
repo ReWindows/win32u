@@ -1,0 +1,9 @@
+{"/rva":22704,"/size":0,"/vaddr":6442473648,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/rva":31408,"/size":0,"/vaddr":6442482352,"@id":"NtRIMObserveNextInput"}
+{"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
+{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/rva":16944,"/size":32,"/vaddr":6442467888,"@id":"ZwGdiCreateColorTransform"}
+{"/rva":23184,"/size":32,"/vaddr":6442474128,"@id":"ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":31024,"/size":32,"/vaddr":6442481968,"@id":"ZwQueryCompositionSurfaceStatistics"}
+{"/rva":33616,"/size":32,"/vaddr":6442484560,"@id":"ZwUserDestroyDCompositionHwndTarget"}
+{"/rva":10992,"/size":32,"/vaddr":6442461936,"@id":"ZwUserSetActiveWindow"}

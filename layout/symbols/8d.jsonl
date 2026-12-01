@@ -1,0 +1,9 @@
+{"/rva":14608,"/size":0,"/vaddr":6442465552,"@id":"NtDCompositionTelemetryAnimationScenarioReference"}
+{"/rva":9040,"/size":0,"/vaddr":6442459984,"@id":"NtGdiExcludeClipRect"}
+{"/rva":34448,"/size":0,"/vaddr":6442485392,"@id":"NtUserEnableNonClientDpiScaling"}
+{"/rva":35696,"/size":0,"/vaddr":6442486640,"@id":"NtUserGetImeHotKey"}
+{"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"NtUserRemoteRedrawRectangle"}
+{"/rva":10128,"/size":0,"/vaddr":6442461072,"@id":"NtUserSetClassLong"}
+{"/rva":41488,"/size":0,"/vaddr":6442492432,"@id":"NtUserSetImeInfoEx"}
+{"/rva":26576,"/size":32,"/vaddr":6442477520,"@id":"ZwGdiGetGammaRampCapability"}
+{"/rva":7056,"/size":32,"/vaddr":6442458000,"@id":"ZwUserGetKeyboardLayoutList"}

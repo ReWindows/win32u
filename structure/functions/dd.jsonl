@@ -1,0 +1,3 @@
+{"@id":"NtDCompositionSetDebugCounter","symbol_ids":["NtDCompositionSetDebugCounter","ZwDCompositionSetDebugCounter"]}
+{"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport3","ZwGdiDdDDICheckMultiPlaneOverlaySupport3"]}
+{"@id":"NtUserCallHwndParamLock","symbol_ids":["NtUserCallHwndParamLock","ZwUserCallHwndParamLock"]}

@@ -1,0 +1,10 @@
+{"/rva":13360,"/size":0,"/vaddr":6442464304,"@id":"NtDCompositionCommitSynchronizationObject"}
+{"/rva":17552,"/size":0,"/vaddr":6442468496,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/rva":19536,"/size":0,"/vaddr":6442470480,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/rva":25872,"/size":0,"/vaddr":6442476816,"@id":"NtGdiGetCertificateSize"}
+{"/rva":13680,"/size":32,"/vaddr":6442464624,"@id":"ZwDCompositionDestroyConnection"}
+{"/rva":16368,"/size":32,"/vaddr":6442467312,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":29296,"/size":32,"/vaddr":6442480240,"@id":"ZwGdiSetRectRgn"}
+{"/rva":5168,"/size":32,"/vaddr":6442456112,"@id":"ZwUserSelectPalette"}
+{"/rva":41840,"/size":32,"/vaddr":6442492784,"@id":"ZwUserSetObjectInformation"}
+{"/rva":42864,"/size":32,"/vaddr":6442493808,"@id":"ZwUserSwitchDesktop"}

@@ -1,0 +1,4 @@
+{"@id":"NtGdiDdDDIAcquireKeyedMutex2","symbol_ids":["NtGdiDdDDIAcquireKeyedMutex2","ZwGdiDdDDIAcquireKeyedMutex2"]}
+{"@id":"NtGdiGetCharWidthInfo","symbol_ids":["NtGdiGetCharWidthInfo","ZwGdiGetCharWidthInfo"]}
+{"@id":"NtUserGetAltTabInfo","symbol_ids":["NtUserGetAltTabInfo","ZwUserGetAltTabInfo"]}
+{"@id":"NtUserMsgWaitForMultipleObjectsEx","symbol_ids":["NtUserMsgWaitForMultipleObjectsEx","ZwUserMsgWaitForMultipleObjectsEx"]}

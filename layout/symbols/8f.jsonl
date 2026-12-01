@@ -1,0 +1,12 @@
+{"/rva":15248,"/size":0,"/vaddr":6442466192,"@id":"NtDxgkUpdateTrackedWorkload"}
+{"/rva":15536,"/size":0,"/vaddr":6442466480,"@id":"NtFlipObjectConsumerBeginProcessPresent"}
+{"/rva":16784,"/size":0,"/vaddr":6442467728,"@id":"NtGdiColorCorrectPalette"}
+{"/rva":37264,"/size":0,"/vaddr":6442488208,"@id":"NtUserGetWindowDisplayAffinity"}
+{"/rva":39248,"/size":0,"/vaddr":6442490192,"@id":"NtUserOpenInputDesktop"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"NtUserTransformPoint"}
+{"/rva":18672,"/size":32,"/vaddr":6442469616,"@id":"ZwGdiDdDDIDestroyDCFromMemory"}
+{"/rva":24944,"/size":32,"/vaddr":6442475888,"@id":"ZwGdiEngStrokeAndFillPath"}
+{"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwGdiSetUMPDSandboxState"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserGetWindowFeedbackSetting"}
+{"/rva":39504,"/size":32,"/vaddr":6442490448,"@id":"ZwUserPromoteMouseInPointer"}
+{"/rva":40944,"/size":32,"/vaddr":6442491888,"@id":"ZwUserSetCalibrationData"}

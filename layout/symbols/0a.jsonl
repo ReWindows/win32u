@@ -1,0 +1,10 @@
+{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
+{"/rva":29136,"/size":0,"/vaddr":6442480080,"@id":"NtGdiSetMagicColors"}
+{"/rva":30928,"/size":0,"/vaddr":6442481872,"@id":"NtQueryCompositionSurfaceBinding"}
+{"/rva":12816,"/size":0,"/vaddr":6442463760,"@id":"NtUserChangeClipboardChain"}
+{"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"NtUserSetClipboardViewer"}
+{"/rva":14832,"/size":32,"/vaddr":6442465776,"@id":"ZwDCompositionWaitForChannel"}
+{"/rva":25808,"/size":32,"/vaddr":6442476752,"@id":"ZwGdiGetCertificate"}
+{"/rva":8400,"/size":32,"/vaddr":6442459344,"@id":"ZwGdiGetDIBitsInternal"}
+{"/rva":30384,"/size":32,"/vaddr":6442481328,"@id":"ZwMITSetInputDelegationMode"}
+{"/rva":11568,"/size":32,"/vaddr":6442462512,"@id":"ZwUserGetCursorFrameInfo"}

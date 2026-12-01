@@ -1,0 +1,12 @@
+{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/rva":24112,"/size":0,"/vaddr":6442475056,"@id":"NtGdiEndPage"}
+{"/rva":28880,"/size":0,"/vaddr":6442479824,"@id":"NtGdiSetBitmapAttributes"}
+{"/rva":11920,"/size":0,"/vaddr":6442462864,"@id":"NtUserConvertMemHandle"}
+{"/rva":35632,"/size":0,"/vaddr":6442486576,"@id":"NtUserGetHDevName"}
+{"/rva":4848,"/size":0,"/vaddr":6442455792,"@id":"NtUserRedrawWindow"}
+{"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtUserSetProcessWindowStation"}
+{"/rva":19024,"/size":32,"/vaddr":6442469968,"@id":"ZwGdiDdDDIDispMgrSourceOperation"}
+{"/rva":23120,"/size":32,"/vaddr":6442474064,"@id":"ZwGdiDdDDISubmitCommandToHwQueue"}
+{"/rva":29904,"/size":32,"/vaddr":6442480848,"@id":"ZwGdiXLATEOBJ_cGetPalette"}
+{"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserRegisterDManipHook"}

@@ -1,0 +1,14 @@
+{"/rva":13392,"/size":0,"/vaddr":6442464336,"@id":"NtDCompositionConfirmFrame"}
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtDxgkResetTrackedWorkload"}
+{"/rva":15408,"/size":0,"/vaddr":6442466352,"@id":"NtFlipObjectAddContent"}
+{"/rva":31568,"/size":0,"/vaddr":6442482512,"@id":"NtRIMRemoveInputObserver"}
+{"/rva":32368,"/size":0,"/vaddr":6442483312,"@id":"NtUserAssociateInputContext"}
+{"/rva":33808,"/size":0,"/vaddr":6442484752,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/rva":4624,"/size":0,"/vaddr":6442455568,"@id":"NtUserWaitMessage"}
+{"/rva":14704,"/size":32,"/vaddr":6442465648,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
+{"/rva":23632,"/size":32,"/vaddr":6442474576,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/rva":12784,"/size":32,"/vaddr":6442463728,"@id":"ZwGdiSetFontEnumeration"}
+{"/rva":37712,"/size":32,"/vaddr":6442488656,"@id":"ZwUserImpersonateDdeClientWindow"}
+{"/rva":40208,"/size":32,"/vaddr":6442491152,"@id":"ZwUserRegisterTouchHitTestingWindow"}
+{"/rva":43088,"/size":32,"/vaddr":6442494032,"@id":"ZwUserUnloadKeyboardLayout"}
+{"/rva":43696,"/size":32,"/vaddr":6442494640,"@id":"ZwUserWindowFromDC"}

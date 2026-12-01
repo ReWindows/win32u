@@ -1,0 +1,13 @@
+{"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"NtFlipObjectPresentCancel"}
+{"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/rva":27184,"/size":0,"/vaddr":6442478128,"@id":"NtGdiGetServerMetaFileBits"}
+{"/rva":10032,"/size":0,"/vaddr":6442460976,"@id":"NtGdiRectInRegion"}
+{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"NtGdiStartPage"}
+{"/rva":5808,"/size":0,"/vaddr":6442456752,"@id":"NtGdiStretchBlt"}
+{"/rva":10576,"/size":0,"/vaddr":6442461520,"@id":"NtUserAlterWindowStyle"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"NtUserGetCursorInfo"}
+{"/rva":37680,"/size":0,"/vaddr":6442488624,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/rva":21328,"/size":32,"/vaddr":6442472272,"@id":"ZwGdiDdDDIPresent"}
+{"/rva":23600,"/size":32,"/vaddr":6442474544,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":28496,"/size":32,"/vaddr":6442479440,"@id":"ZwGdiSTROBJ_bEnum"}
+{"/rva":32816,"/size":32,"/vaddr":6442483760,"@id":"ZwUserChangeDisplaySettings"}

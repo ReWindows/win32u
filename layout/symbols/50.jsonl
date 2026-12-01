@@ -1,0 +1,7 @@
+{"/rva":13328,"/size":0,"/vaddr":6442464272,"@id":"NtDCompositionCommitChannel"}
+{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"NtUserInternalGetWindowText"}
+{"/rva":39344,"/size":0,"/vaddr":6442490288,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":8272,"/size":32,"/vaddr":6442459216,"@id":"ZwGdiStretchDIBitsInternal"}
+{"/rva":33264,"/size":32,"/vaddr":6442484208,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":6192,"/size":32,"/vaddr":6442457136,"@id":"ZwUserShowScrollBar"}

@@ -1,0 +1,4 @@
+{"@id":"NtGdiGetTextExtent","symbol_ids":["NtGdiGetTextExtent","ZwGdiGetTextExtent"]}
+{"@id":"NtMITActivateInputProcessing","symbol_ids":["NtMITActivateInputProcessing","ZwMITActivateInputProcessing"]}
+{"@id":"NtUserEndMenu","symbol_ids":["NtUserEndMenu","ZwUserEndMenu"]}
+{"@id":"NtUserSetCursor","symbol_ids":["NtUserSetCursor","ZwUserSetCursor"]}

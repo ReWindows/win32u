@@ -1,0 +1,10 @@
+{"@id":"NtDCompositionRegisterThumbnailVisual","symbol_ids":["NtDCompositionRegisterThumbnailVisual","ZwDCompositionRegisterThumbnailVisual"]}
+{"@id":"NtDCompositionTelemetryAnimationScenarioUnreference","symbol_ids":["NtDCompositionTelemetryAnimationScenarioUnreference","ZwDCompositionTelemetryAnimationScenarioUnreference"]}
+{"@id":"NtGdiDdDDICreateContext","symbol_ids":["NtGdiDdDDICreateContext","ZwGdiDdDDICreateContext"]}
+{"@id":"NtGdiSTROBJ_bGetAdvanceWidths","symbol_ids":["NtGdiSTROBJ_bGetAdvanceWidths","ZwGdiSTROBJ_bGetAdvanceWidths"]}
+{"@id":"NtGdiXFORMOBJ_bApplyXform","symbol_ids":["NtGdiXFORMOBJ_bApplyXform","ZwGdiXFORMOBJ_bApplyXform"]}
+{"@id":"NtUserCalcMenuBar","symbol_ids":["NtUserCalcMenuBar","ZwUserCalcMenuBar"]}
+{"@id":"NtUserEvent","symbol_ids":["NtUserEvent","ZwUserEvent"]}
+{"@id":"NtUserMNDragOver","symbol_ids":["NtUserMNDragOver","ZwUserMNDragOver"]}
+{"@id":"NtUserPhysicalToLogicalDpiPointForWindow","symbol_ids":["NtUserPhysicalToLogicalDpiPointForWindow","ZwUserPhysicalToLogicalDpiPointForWindow"]}
+{"@id":"NtUserRealWaitMessageEx","symbol_ids":["NtUserRealWaitMessageEx","ZwUserRealWaitMessageEx"]}

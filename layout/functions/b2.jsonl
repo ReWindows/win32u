@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":32,"@id":"NtDCompositionDestroyConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":32,"@id":"NtGdiDdDDIExtractBundleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":32,"@id":"NtGdiDdDDIPresentRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":32,"@id":"NtGdiEqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34832,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":32,"@id":"NtUserGetDoubleClickTime"}

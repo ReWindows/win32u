@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":32,"@id":"NtDCompositionCreateSharedVisualHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":32,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":32,"@id":"NtUserGetTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":32,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":32,"@id":"NtUserSetClipboardData"}

@@ -1,0 +1,10 @@
+{"/rva":4496,"/size":0,"/vaddr":6442455440,"@id":"NtGdiBitBlt"}
+{"/rva":22000,"/size":0,"/vaddr":6442472944,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserGetPointerDevice"}
+{"/rva":43632,"/size":0,"/vaddr":6442494576,"@id":"NtUserWaitForMsgAndEvent"}
+{"/rva":29616,"/size":32,"/vaddr":6442480560,"@id":"ZwGdiTransparentBlt"}
+{"/rva":31312,"/size":32,"/vaddr":6442482256,"@id":"ZwRIMGetDevicePropertiesLockfree"}
+{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwRIMRemoveInputObserver"}
+{"/rva":32528,"/size":32,"/vaddr":6442483472,"@id":"ZwUserBroadcastThemeChangeEvent"}
+{"/rva":11536,"/size":32,"/vaddr":6442462480,"@id":"ZwUserCreateAcceleratorTable"}
+{"/rva":12272,"/size":32,"/vaddr":6442463216,"@id":"ZwUserThunkedMenuInfo"}

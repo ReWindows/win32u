@@ -1,0 +1,2 @@
+{"@id":"NtGdiGetTextMetricsW","confidence":"certain","coverage":"auto","exported":true,"id":"NtGdiGetTextMetricsW","is_code":true,"kind":"c-func","library":false,"mangled":"NtGdiGetTextMetricsW","ordinal":514,"provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"NtGdiMakeFontDir","confidence":"certain","coverage":"auto","exported":true,"id":"NtGdiMakeFontDir","is_code":true,"kind":"c-func","library":false,"mangled":"NtGdiMakeFontDir","ordinal":531,"provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

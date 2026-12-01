@@ -1,0 +1,4 @@
+{"@id":"NtGdiCLIPOBJ_cEnumStart","symbol_ids":["NtGdiCLIPOBJ_cEnumStart","ZwGdiCLIPOBJ_cEnumStart"]}
+{"@id":"NtGdiUpdateTransform","symbol_ids":["NtGdiUpdateTransform","ZwGdiUpdateTransform"]}
+{"@id":"NtMITDisableMouseIntercept","symbol_ids":["NtMITDisableMouseIntercept","ZwMITDisableMouseIntercept"]}
+{"@id":"NtUserDeferWindowDpiChanges","symbol_ids":["NtUserDeferWindowDpiChanges","ZwUserDeferWindowDpiChanges"]}

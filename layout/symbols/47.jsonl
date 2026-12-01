@@ -1,0 +1,8 @@
+{"/rva":21968,"/size":0,"/vaddr":6442472912,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":23216,"/size":0,"/vaddr":6442474160,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/rva":39440,"/size":0,"/vaddr":6442490384,"@id":"NtUserPrintWindow"}
+{"/rva":12048,"/size":0,"/vaddr":6442462992,"@id":"NtUserSetWindowsHookAW"}
+{"/rva":42768,"/size":0,"/vaddr":6442493712,"@id":"NtUserSlicerControl"}
+{"/rva":18032,"/size":32,"/vaddr":6442468976,"@id":"ZwGdiDdDDICreateAllocation"}
+{"/rva":41616,"/size":32,"/vaddr":6442492560,"@id":"ZwUserSetInternalWindowPos"}
+{"/rva":42992,"/size":32,"/vaddr":6442493936,"@id":"ZwUserTransformPoint"}

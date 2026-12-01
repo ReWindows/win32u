@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":32,"@id":"NtUserGetAltTabInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}

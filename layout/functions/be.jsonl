@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7856,"/size":32,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27280,"/size":32,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31440,"/size":32,"@id":"NtRIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":32,"@id":"NtUserCallNoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":32,"@id":"NtUserDeleteWindowGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":32,"@id":"NtUserScrollWindowEx"}

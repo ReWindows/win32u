@@ -1,0 +1,10 @@
+{"/rva":15056,"/size":0,"/vaddr":6442466000,"@id":"NtDxgkGetProcessList"}
+{"/rva":17392,"/size":0,"/vaddr":6442468336,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/rva":22256,"/size":0,"/vaddr":6442473200,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/rva":29552,"/size":0,"/vaddr":6442480496,"@id":"NtGdiStrokePath"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":36176,"/size":0,"/vaddr":6442487120,"@id":"NtUserGetOemBitmapSize"}
+{"/rva":25424,"/size":32,"/vaddr":6442476368,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":34640,"/size":32,"/vaddr":6442485584,"@id":"ZwUserEnableWindowResizeOptimization"}
+{"/rva":6832,"/size":32,"/vaddr":6442457776,"@id":"ZwUserSetFocus"}

@@ -1,0 +1,7 @@
+{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":18832,"/size":0,"/vaddr":6442469776,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"NtUserDelegateInput"}
+{"/rva":39504,"/size":0,"/vaddr":6442490448,"@id":"NtUserPromoteMouseInPointer"}
+{"/rva":15920,"/size":32,"/vaddr":6442466864,"@id":"ZwFlipObjectRemoveContent"}
+{"/rva":18448,"/size":32,"/vaddr":6442469392,"@id":"ZwGdiDdDDICreateProtectedSession"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserPrintWindow"}

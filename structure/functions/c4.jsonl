@@ -1,0 +1,9 @@
+{"@id":"NtGdiDdDDICheckSharedResourceAccess","symbol_ids":["NtGdiDdDDICheckSharedResourceAccess","ZwGdiDdDDICheckSharedResourceAccess"]}
+{"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData","symbol_ids":["NtGdiDdDDIOutputDuplGetPointerShapeData","ZwGdiDdDDIOutputDuplGetPointerShapeData"]}
+{"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip","ZwGdiEngDeleteClip"]}
+{"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface","ZwGdiEngDeleteSurface"]}
+{"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn","ZwGdiSetRectRgn"]}
+{"@id":"NtMITCoreMsgKGetConnectionHandle","symbol_ids":["NtMITCoreMsgKGetConnectionHandle","ZwMITCoreMsgKGetConnectionHandle"]}
+{"@id":"NtUserDdeInitialize","symbol_ids":["NtUserDdeInitialize","ZwUserDdeInitialize"]}
+{"@id":"NtUserDisableProcessWindowFiltering","symbol_ids":["NtUserDisableProcessWindowFiltering","ZwUserDisableProcessWindowFiltering"]}
+{"@id":"NtUserQueryInputContext","symbol_ids":["NtUserQueryInputContext","ZwUserQueryInputContext"]}

@@ -1,0 +1,13 @@
+{"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}
+{"/rva":23248,"/size":0,"/vaddr":6442474192,"@id":"NtGdiDdDDIUnOrderedPresentSwapChain"}
+{"/rva":23696,"/size":0,"/vaddr":6442474640,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"NtUserEnableWindowResizeOptimization"}
+{"/rva":38000,"/size":0,"/vaddr":6442488944,"@id":"NtUserInitializeTouchInjection"}
+{"/rva":41104,"/size":0,"/vaddr":6442492048,"@id":"NtUserSetCursorContents"}
+{"/rva":41296,"/size":0,"/vaddr":6442492240,"@id":"NtUserSetDisplayMapping"}
+{"/rva":12272,"/size":0,"/vaddr":6442463216,"@id":"NtUserThunkedMenuInfo"}
+{"/rva":14864,"/size":32,"/vaddr":6442465808,"@id":"ZwDesktopCaptureBits"}
+{"/rva":19792,"/size":32,"/vaddr":6442470736,"@id":"ZwGdiDdDDIGetProcessDeviceRemovalSupport"}
+{"/rva":25744,"/size":32,"/vaddr":6442476688,"@id":"ZwGdiGetBoundsRect"}
+{"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"ZwUserCallHwndLockSafe"}
+{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserReleaseDwmHitTestWaiters"}

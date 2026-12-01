@@ -1,0 +1,16 @@
+{"/rva":17328,"/size":0,"/vaddr":6442468272,"@id":"NtGdiDDCCIGetVCPFeature"}
+{"/rva":24528,"/size":0,"/vaddr":6442475472,"@id":"NtGdiEngDeletePalette"}
+{"/rva":25904,"/size":0,"/vaddr":6442476848,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/rva":26128,"/size":0,"/vaddr":6442477072,"@id":"NtGdiGetDeviceCaps"}
+{"/rva":7568,"/size":0,"/vaddr":6442458512,"@id":"NtGdiGetWidthTable"}
+{"/rva":4592,"/size":0,"/vaddr":6442455536,"@id":"NtGdiSelectBitmap"}
+{"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":34864,"/size":0,"/vaddr":6442485808,"@id":"NtUserGetActiveProcessesDpis"}
+{"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"NtUserGetAppImeLevel"}
+{"/rva":10640,"/size":0,"/vaddr":6442461584,"@id":"NtUserGetWindowPlacement"}
+{"/rva":19120,"/size":32,"/vaddr":6442470064,"@id":"ZwGdiDdDDIEnumAdapters2"}
+{"/rva":29520,"/size":32,"/vaddr":6442480464,"@id":"ZwGdiStrokeAndFillPath"}
+{"/rva":32848,"/size":32,"/vaddr":6442483792,"@id":"ZwUserChangeWindowMessageFilterEx"}
+{"/rva":35632,"/size":32,"/vaddr":6442486576,"@id":"ZwUserGetHDevName"}
+{"/rva":37680,"/size":32,"/vaddr":6442488624,"@id":"ZwUserHwndSetRedirectionInfo"}
+{"/rva":37776,"/size":32,"/vaddr":6442488720,"@id":"ZwUserInitTask"}

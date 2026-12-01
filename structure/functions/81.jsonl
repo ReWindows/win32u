@@ -1,0 +1,4 @@
+{"@id":"NtDCompositionCommitSynchronizationObject","symbol_ids":["NtDCompositionCommitSynchronizationObject","ZwDCompositionCommitSynchronizationObject"]}
+{"@id":"NtGdiDdDDIAcquireSwapChain","symbol_ids":["NtGdiDdDDIAcquireSwapChain","ZwGdiDdDDIAcquireSwapChain"]}
+{"@id":"NtGdiDdDDIGetDisplayModeList","symbol_ids":["NtGdiDdDDIGetDisplayModeList","ZwGdiDdDDIGetDisplayModeList"]}
+{"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize","ZwGdiGetCertificateSize"]}

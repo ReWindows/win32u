@@ -1,0 +1,6 @@
+{"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":27568,"/size":0,"/vaddr":6442478512,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":7440,"/size":0,"/vaddr":6442458384,"@id":"NtGdiInvertRgn"}
+{"/rva":7248,"/size":0,"/vaddr":6442458192,"@id":"NtUserPostThreadMessage"}
+{"/rva":27408,"/size":32,"/vaddr":6442478352,"@id":"ZwGdiGetUFIPathname"}
+{"/rva":37104,"/size":32,"/vaddr":6442488048,"@id":"ZwUserGetUpdatedClipboardFormats"}

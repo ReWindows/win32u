@@ -1,0 +1,8 @@
+{"/rva":14544,"/size":0,"/vaddr":6442465488,"@id":"NtDCompositionSynchronize"}
+{"/rva":15120,"/size":0,"/vaddr":6442466064,"@id":"NtDxgkRegisterVailProcess"}
+{"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtUserGetThreadDesktop"}
+{"/rva":11696,"/size":0,"/vaddr":6442462640,"@id":"NtUserProcessConnect"}
+{"/rva":31184,"/size":32,"/vaddr":6442482128,"@id":"ZwRIMFreeInputBuffer"}
+{"/rva":39248,"/size":32,"/vaddr":6442490192,"@id":"ZwUserOpenInputDesktop"}
+{"/rva":9296,"/size":32,"/vaddr":6442460240,"@id":"ZwUserSetCursorIconData"}

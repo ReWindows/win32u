@@ -1,0 +1,7 @@
+{"@id":"NtGdiDdDDISetQueuedLimit","symbol_ids":["NtGdiDdDDISetQueuedLimit","ZwGdiDdDDISetQueuedLimit"]}
+{"@id":"NtGdiGetRegionData","symbol_ids":["NtGdiGetRegionData","ZwGdiGetRegionData"]}
+{"@id":"NtGdiHLSurfGetInformation","symbol_ids":["NtGdiHLSurfGetInformation","ZwGdiHLSurfGetInformation"]}
+{"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect","ZwGdiIntersectClipRect"]}
+{"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs","ZwGdiSetLinkedUFIs"]}
+{"@id":"NtMITCoreMsgKOpenConnectionTo","symbol_ids":["NtMITCoreMsgKOpenConnectionTo","ZwMITCoreMsgKOpenConnectionTo"]}
+{"@id":"NtUserPromotePointer","symbol_ids":["NtUserPromotePointer","ZwUserPromotePointer"]}
