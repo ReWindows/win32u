@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23616,"/size":32,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":32,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":32,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28384,"/size":32,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":32,"@id":"NtGdiHLSurfGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5696,"/size":32,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30016,"/size":32,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":32,"@id":"NtMITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"NtUserGetSharedWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44768,"/size":32,"@id":"NtUserPromotePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29984,"/size":32,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31168,"/size":32,"@id":"NtMITCoreMsgKOpenConnectionTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41184,"/size":32,"@id":"NtUserGetSharedWindowData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44704,"/size":32,"@id":"NtUserPromotePointer"}

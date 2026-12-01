@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17312,"/size":32,"@id":"NtGdiAnyLinkedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21792,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32384,"/size":32,"@id":"NtModerncoreEnableResizeLayoutSynchronization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17280,"/size":32,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21760,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32352,"/size":32,"@id":"NtModerncoreEnableResizeLayoutSynchronization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5472,"/size":32,"@id":"NtUserEndPaint"}

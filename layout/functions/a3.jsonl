@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18464,"/size":32,"@id":"NtGdiDdCreateFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18624,"/size":32,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":32,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":32,"@id":"NtUserRegisterForCustomDockTargets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18432,"/size":32,"@id":"NtGdiDdCreateFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18592,"/size":32,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20480,"/size":32,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":32,"@id":"NtUserRegisterForCustomDockTargets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11296,"/size":32,"@id":"NtUserSetActiveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47872,"/size":32,"@id":"NtUserSetDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47840,"/size":32,"@id":"NtUserSetDisplayConfig"}

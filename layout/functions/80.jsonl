@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":32,"@id":"NtDCompositionSendDwmLpcMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21376,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":32,"@id":"NtGdiWidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42752,"/size":32,"@id":"NtUserInjectMouseInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48032,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51168,"/size":32,"@id":"NtUserUnregisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14688,"/size":32,"@id":"NtDCompositionSendDwmLpcMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24128,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30688,"/size":32,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42144,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":32,"@id":"NtUserInjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48000,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":32,"@id":"NtUserUnregisterHotKey"}

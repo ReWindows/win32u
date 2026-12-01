@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16768,"/size":32,"@id":"NtFlipObjectPresentCancel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19392,"/size":32,"@id":"NtGdiDdDDICreateOutputDupl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28096,"/size":32,"@id":"NtGdiGetServerMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16736,"/size":32,"@id":"NtFlipObjectPresentCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":32,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28064,"/size":32,"@id":"NtGdiGetServerMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":32,"@id":"NtGdiRectInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30368,"/size":32,"@id":"NtGdiStartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30336,"/size":32,"@id":"NtGdiStartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6144,"/size":32,"@id":"NtGdiStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10880,"/size":32,"@id":"NtUserAlterWindowStyle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37504,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38880,"/size":32,"@id":"NtUserGetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42272,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":32,"@id":"NtUserGetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}

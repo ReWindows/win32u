@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":32,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36608,"/size":32,"@id":"NtUserDestroyPalmRejectionDelayZone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41312,"/size":32,"@id":"NtUserGetSystemContentRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43488,"/size":32,"@id":"NtUserLoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36544,"/size":32,"@id":"NtUserDestroyPalmRejectionDelayZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"NtUserGetSystemContentRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":32,"@id":"NtUserLoadKeyboardLayoutEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":32,"@id":"NtUserSetTimer"}
