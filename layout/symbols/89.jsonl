@@ -1,9 +1,9 @@
 {"/rva":15728,"/size":0,"/vaddr":6442466672,"@id":"NtDxgkDisplayPortOperation"}
-{"/rva":22608,"/size":0,"/vaddr":6442473552,"@id":"NtGdiDdDDIPollDisplayChildren"}
-{"/rva":23664,"/size":0,"/vaddr":6442474608,"@id":"NtGdiDdDDISetFSEBlock"}
-{"/rva":44400,"/size":0,"/vaddr":6442495344,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
-{"/rva":48272,"/size":0,"/vaddr":6442499216,"@id":"NtUserSetCoreWindowPartner"}
-{"/rva":13936,"/size":32,"/vaddr":6442464880,"@id":"ZwDCompositionCreateConnection"}
-{"/rva":16624,"/size":32,"/vaddr":6442467568,"@id":"ZwDxgkVailPromoteCompositionSurface"}
-{"/rva":41648,"/size":32,"/vaddr":6442492592,"@id":"ZwUserGetRawInputDeviceInfo"}
-{"/rva":52240,"/size":32,"/vaddr":6442503184,"@id":"ZwUserUpdateWindow"}
+{"/rva":22480,"/size":0,"/vaddr":6442473424,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/rva":23536,"/size":0,"/vaddr":6442474480,"@id":"NtGdiDdDDISetFSEBlock"}
+{"/rva":43824,"/size":0,"/vaddr":6442494768,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":47728,"/size":0,"/vaddr":6442498672,"@id":"NtUserSetCoreWindowPartner"}
+{"/rva":13904,"/size":32,"/vaddr":6442464848,"@id":"ZwDCompositionCreateConnection"}
+{"/rva":16496,"/size":32,"/vaddr":6442467440,"@id":"ZwDxgkVailPromoteCompositionSurface"}
+{"/rva":41136,"/size":32,"/vaddr":6442492080,"@id":"ZwUserGetRawInputDeviceInfo"}
+{"/rva":51632,"/size":32,"/vaddr":6442502576,"@id":"ZwUserUpdateWindow"}

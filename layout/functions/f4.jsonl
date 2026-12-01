@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":32,"@id":"NtGdiGetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":32,"@id":"NtGdiMakeFontDir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":32,"@id":"NtMITPrepareReceiveInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":32,"@id":"NtUserRegisterCloakedNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":32,"@id":"NtUserRegisterSiblingFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":32,"@id":"NtGdiGetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":32,"@id":"NtGdiMakeFontDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":32,"@id":"NtMITPrepareReceiveInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45392,"/size":32,"@id":"NtUserRegisterCloakedNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":32,"@id":"NtUserRegisterSiblingFrostWindow"}

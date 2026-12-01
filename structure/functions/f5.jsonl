@@ -1,4 +1,3 @@
-{"@id":"NtDxgkGetContextQos","symbol_ids":["NtDxgkGetContextQos","ZwDxgkGetContextQos"]}
 {"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc","ZwGdiAbortDoc"]}
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC","ZwGdiCreateCompatibleDC"]}
 {"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}

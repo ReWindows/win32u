@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29104,"/size":32,"@id":"NtGdiMonoBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":32,"@id":"NtMITSynthesizeMouseInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":32,"@id":"NtUnBindCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44080,"/size":32,"@id":"NtUserLayoutCompleted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12560,"/size":32,"@id":"NtUserLockWindowUpdate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":32,"@id":"NtUserSetProcessInteractionFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":32,"@id":"NtGdiMonoBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMITSynthesizeMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":32,"@id":"NtUnBindCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":32,"@id":"NtUserLayoutCompleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12528,"/size":32,"@id":"NtUserLockWindowUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetProcessInteractionFlags"}

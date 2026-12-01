@@ -3,4 +3,3 @@
 {"@id":"NtMITProcessDelegateCapturedPointers","symbol_ids":["NtMITProcessDelegateCapturedPointers","ZwMITProcessDelegateCapturedPointers"]}
 {"@id":"NtUserDragDetect","symbol_ids":["NtUserDragDetect","ZwUserDragDetect"]}
 {"@id":"NtUserGetDC","symbol_ids":["NtUserGetDC","ZwUserGetDC"]}
-{"@id":"NtUserGetDesktopVisualTransform","symbol_ids":["NtUserGetDesktopVisualTransform","ZwUserGetDesktopVisualTransform"]}

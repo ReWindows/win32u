@@ -1,4 +1,3 @@
-{"@id":"ABI_Get_OemBitmapSetArray","symbol_ids":["ABI_Get_OemBitmapSetArray"]}
 {"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes","ZwGdiClearBitmapAttributes"]}
 {"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform","ZwGdiCreateColorTransform"]}
 {"@id":"NtGdiDdDDICloseAdapter","symbol_ids":["NtGdiDdDDICloseAdapter","ZwGdiDdDDICloseAdapter"]}

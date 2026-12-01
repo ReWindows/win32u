@@ -3,5 +3,4 @@
 {"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill","ZwGdiExtFloodFill"]}
 {"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs","ZwGdiGetLinkedUFIs"]}
 {"@id":"NtMITPostMouseInputMessage","symbol_ids":["NtMITPostMouseInputMessage","ZwMITPostMouseInputMessage"]}
-{"@id":"NtUserEnableSynchronizedLayout","symbol_ids":["NtUserEnableSynchronizedLayout","ZwUserEnableSynchronizedLayout"]}
 {"@id":"NtUserGetProcessDpiAwarenessContext","symbol_ids":["NtUserGetProcessDpiAwarenessContext","ZwUserGetProcessDpiAwarenessContext"]}

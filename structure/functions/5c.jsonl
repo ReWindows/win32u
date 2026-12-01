@@ -4,7 +4,6 @@
 {"@id":"NtUserBeginPaint","symbol_ids":["NtUserBeginPaint","ZwUserBeginPaint"]}
 {"@id":"NtUserClearForeground","symbol_ids":["NtUserClearForeground","ZwUserClearForeground"]}
 {"@id":"NtUserInjectGesture","symbol_ids":["NtUserInjectGesture","ZwUserInjectGesture"]}
-{"@id":"NtUserIsUtilitySession","symbol_ids":["NtUserIsUtilitySession","ZwUserIsUtilitySession"]}
 {"@id":"NtUserMoveWindow","symbol_ids":["NtUserMoveWindow","ZwUserMoveWindow"]}
 {"@id":"NtUserRegisterLPK","symbol_ids":["NtUserRegisterLPK","ZwUserRegisterLPK"]}
 {"@id":"NtUserRemoteThinwireStats","symbol_ids":["NtUserRemoteThinwireStats","ZwUserRemoteThinwireStats"]}

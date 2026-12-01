@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":32,"@id":"NtDxgkUnpinResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21776,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38512,"/size":32,"@id":"NtUserEnableWindowShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserPlayEventSound"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":32,"@id":"NtUserSelectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":32,"@id":"NtUserSetGUISystemInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16368,"/size":32,"@id":"NtDxgkUnpinResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21648,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserEnableWindowShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"NtUserPlayEventSound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserSelectPalette"}

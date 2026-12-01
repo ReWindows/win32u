@@ -1,4 +1,3 @@
-{"@id":"NtDxgkDisableProcessDebugBlobCollection","symbol_ids":["NtDxgkDisableProcessDebugBlobCollection","ZwDxgkDisableProcessDebugBlobCollection"]}
 {"@id":"NtGdiDdDDIDestroyContext","symbol_ids":["NtGdiDdDDIDestroyContext","ZwGdiDdDDIDestroyContext"]}
 {"@id":"NtGdiDdDDISubmitCommandToHwQueue","symbol_ids":["NtGdiDdDDISubmitCommandToHwQueue","ZwGdiDdDDISubmitCommandToHwQueue"]}
 {"@id":"NtUserCreateWindowStationEx","symbol_ids":["NtUserCreateWindowStationEx","ZwUserCreateWindowStationEx"]}

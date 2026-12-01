@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionReleaseRemoteTexture","symbol_ids":["NtDCompositionReleaseRemoteTexture","ZwDCompositionReleaseRemoteTexture"]}
 {"@id":"NtGdiDDCCIGetVCPFeature","symbol_ids":["NtGdiDDCCIGetVCPFeature","ZwGdiDDCCIGetVCPFeature"]}
 {"@id":"NtGdiEngDeletePalette","symbol_ids":["NtGdiEngDeletePalette","ZwGdiEngDeletePalette"]}
 {"@id":"NtGdiGetCertificateSizeByHandle","symbol_ids":["NtGdiGetCertificateSizeByHandle","ZwGdiGetCertificateSizeByHandle"]}

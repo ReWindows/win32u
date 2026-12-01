@@ -2,7 +2,6 @@
 {"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits","ZwGdiCheckBitmapBits"]}
 {"@id":"NtGdiDdDDIGetPresentHistory","symbol_ids":["NtGdiDdDDIGetPresentHistory","ZwGdiDdDDIGetPresentHistory"]}
 {"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport","symbol_ids":["NtGdiDdDDISetProcessDeviceRemovalSupport","ZwGdiDdDDISetProcessDeviceRemovalSupport"]}
-{"@id":"NtSetCompositionSurfaceStatistics","symbol_ids":["NtSetCompositionSurfaceStatistics","ZwSetCompositionSurfaceStatistics"]}
 {"@id":"NtUserGetWindowContextHelpId","symbol_ids":["NtUserGetWindowContextHelpId","ZwUserGetWindowContextHelpId"]}
 {"@id":"NtUserRemoveProp","symbol_ids":["NtUserRemoveProp","ZwUserRemoveProp"]}
 {"@id":"NtUserSetProcessDpiAwarenessContext","symbol_ids":["NtUserSetProcessDpiAwarenessContext","ZwUserSetProcessDpiAwarenessContext"]}

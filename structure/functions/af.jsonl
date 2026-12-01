@@ -2,5 +2,4 @@
 {"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn","ZwGdiCreateRectRgn"]}
 {"@id":"NtModerncoreDestroyGDIHwndTarget","symbol_ids":["NtModerncoreDestroyGDIHwndTarget","ZwModerncoreDestroyGDIHwndTarget"]}
 {"@id":"NtUserEnableModernAppWindowKeyboardIntercept","symbol_ids":["NtUserEnableModernAppWindowKeyboardIntercept","ZwUserEnableModernAppWindowKeyboardIntercept"]}
-{"@id":"NtUserEnsureDpiMetricsForDpi","symbol_ids":["NtUserEnsureDpiMetricsForDpi","ZwUserEnsureDpiMetricsForDpi"]}
 {"@id":"NtUserGetModernAppWindow","symbol_ids":["NtUserGetModernAppWindow","ZwUserGetModernAppWindow"]}

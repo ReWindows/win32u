@@ -10,5 +10,4 @@
 {"@id":"NtRIMGetPhysicalDeviceRect","symbol_ids":["NtRIMGetPhysicalDeviceRect","ZwRIMGetPhysicalDeviceRect"]}
 {"@id":"NtSetShellCursorState","symbol_ids":["NtSetShellCursorState","ZwSetShellCursorState"]}
 {"@id":"NtUserGetInteractiveCtrlSupportedWaveforms","symbol_ids":["NtUserGetInteractiveCtrlSupportedWaveforms","ZwUserGetInteractiveCtrlSupportedWaveforms"]}
-{"@id":"NtUserInitializeUserModeMenus","symbol_ids":["NtUserInitializeUserModeMenus","ZwUserInitializeUserModeMenus"]}
 {"@id":"NtUserIsMouseInPointerEnabled","symbol_ids":["NtUserIsMouseInPointerEnabled","ZwUserIsMouseInPointerEnabled"]}

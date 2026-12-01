@@ -1,4 +1,4 @@
-{"/rva":16144,"/size":32,"/vaddr":6442467088,"@id":"ZwDxgkNotifyWorkSubmission"}
-{"/rva":37008,"/size":32,"/vaddr":6442487952,"@id":"ZwUserDisableProcessWindowFiltering"}
-{"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserGetListBoxInfo"}
-{"/rva":4912,"/size":32,"/vaddr":6442455856,"@id":"ZwUserInvalidateRect"}
+{"/rva":16048,"/size":32,"/vaddr":6442466992,"@id":"ZwDxgkNotifyWorkSubmission"}
+{"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserDisableProcessWindowFiltering"}
+{"/rva":40080,"/size":32,"/vaddr":6442491024,"@id":"ZwUserGetListBoxInfo"}
+{"/rva":4848,"/size":32,"/vaddr":6442455792,"@id":"ZwUserInvalidateRect"}
