@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":32,"@id":"NtDCompositionSetBlurredWallpaperSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14752,"/size":32,"@id":"NtDCompositionSetBlurredWallpaperSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":32,"@id":"NtGdiCreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28576,"/size":32,"@id":"NtGdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":32,"@id":"NtGdiInitSpool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13056,"/size":32,"@id":"NtGdiSetFontEnumeration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30496,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":32,"@id":"NtUserGetKeyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7648,"/size":32,"@id":"NtUserGetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50208,"/size":32,"@id":"NtUserShellMigrateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":32,"@id":"NtUserShellMigrateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51232,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":32,"@id":"NtUserValidateTimerCallback"}

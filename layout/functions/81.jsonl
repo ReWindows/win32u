@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13728,"/size":32,"@id":"NtDCompositionCommitSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24800,"/size":32,"@id":"NtGdiDisableUMPDSandboxing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26784,"/size":32,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18592,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24832,"/size":32,"@id":"NtGdiDisableUMPDSandboxing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":32,"@id":"NtGdiGetCertificateSize"}

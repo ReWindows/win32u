@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14272,"/size":32,"@id":"NtDCompositionGetDeletedResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":32,"@id":"NtUserIsMouseInputEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49024,"/size":32,"@id":"NtUserSetProcessWin32Capabilities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":32,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22752,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":32,"@id":"NtUserIsMouseInputEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":32,"@id":"NtUserSetProcessWin32Capabilities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":32,"@id":"NtUserUpdateWindowTrackingInfo"}

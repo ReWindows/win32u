@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13760,"/size":32,"@id":"NtDCompositionConfirmFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16352,"/size":32,"@id":"NtFlipObjectAddContent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33728,"/size":32,"@id":"NtRIMRemoveInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34720,"/size":32,"@id":"NtUserAssociateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":32,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16384,"/size":32,"@id":"NtFlipObjectAddContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33760,"/size":32,"@id":"NtRIMRemoveInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":32,"@id":"NtUserAssociateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":32,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":32,"@id":"NtUserWaitMessage"}

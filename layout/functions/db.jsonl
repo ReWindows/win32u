@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16448,"/size":32,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29952,"/size":32,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16480,"/size":32,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29984,"/size":32,"@id":"NtGdiSetIcmMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9056,"/size":32,"@id":"NtUserGetTitleBarInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42976,"/size":32,"@id":"NtUserIsInterceptWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43008,"/size":32,"@id":"NtUserIsInterceptWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12128,"/size":32,"@id":"NtUserRemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":32,"@id":"NtUserResetDblClk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":32,"@id":"NtUserResetDblClk"}
