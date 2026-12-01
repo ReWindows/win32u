@@ -4,12 +4,12 @@
 {"/rva":30736,"/size":0,"/vaddr":6442481680,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":9328,"/size":0,"/vaddr":6442460272,"@id":"NtUserCalcMenuBar"}
 {"/rva":38160,"/size":0,"/vaddr":6442489104,"@id":"NtUserEvent"}
-{"/rva":43824,"/size":0,"/vaddr":6442494768,"@id":"NtUserMNDragOver"}
-{"/rva":44496,"/size":0,"/vaddr":6442495440,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
-{"/rva":45072,"/size":0,"/vaddr":6442496016,"@id":"NtUserRealWaitMessageEx"}
+{"/rva":43888,"/size":0,"/vaddr":6442494832,"@id":"NtUserMNDragOver"}
+{"/rva":44560,"/size":0,"/vaddr":6442495504,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/rva":45136,"/size":0,"/vaddr":6442496080,"@id":"NtUserRealWaitMessageEx"}
 {"/rva":18416,"/size":32,"/vaddr":6442469360,"@id":"ZwGdiDDCCISetVCPFeature"}
 {"/rva":10928,"/size":32,"/vaddr":6442461872,"@id":"ZwGdiFillRgn"}
 {"/rva":10064,"/size":32,"/vaddr":6442461008,"@id":"ZwGdiSetBitmapBits"}
-{"/rva":46800,"/size":32,"/vaddr":6442497744,"@id":"ZwUserRemoveQueueCompletion"}
+{"/rva":46864,"/size":32,"/vaddr":6442497808,"@id":"ZwUserRemoveQueueCompletion"}
 {"/rva":12560,"/size":32,"/vaddr":6442463504,"@id":"ZwUserSetSystemMenu"}
 {"/rva":5808,"/size":32,"/vaddr":6442456752,"@id":"ZwUserSetWindowPos"}

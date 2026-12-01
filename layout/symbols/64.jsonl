@@ -12,6 +12,6 @@
 {"/rva":6768,"/size":32,"/vaddr":6442457712,"@id":"ZwUserGetAsyncKeyState"}
 {"/rva":12112,"/size":32,"/vaddr":6442463056,"@id":"ZwUserGetClipboardData"}
 {"/rva":39504,"/size":32,"/vaddr":6442490448,"@id":"ZwUserGetImeHotKey"}
-{"/rva":43984,"/size":32,"/vaddr":6442494928,"@id":"ZwUserMapPointsByVisualIdentifier"}
-{"/rva":50096,"/size":32,"/vaddr":6442501040,"@id":"ZwUserSetWindowShowState"}
-{"/rva":50192,"/size":32,"/vaddr":6442501136,"@id":"ZwUserShellForegroundBoostProcess"}
+{"/rva":44048,"/size":32,"/vaddr":6442494992,"@id":"ZwUserMapPointsByVisualIdentifier"}
+{"/rva":50160,"/size":32,"/vaddr":6442501104,"@id":"ZwUserSetWindowShowState"}
+{"/rva":50256,"/size":32,"/vaddr":6442501200,"@id":"ZwUserShellForegroundBoostProcess"}

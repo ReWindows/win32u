@@ -3,12 +3,12 @@
 {"/rva":31536,"/size":0,"/vaddr":6442482480,"@id":"NtMITPostWindowEventMessage"}
 {"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"NtUserClearWindowState"}
 {"/rva":37488,"/size":0,"/vaddr":6442488432,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/rva":40912,"/size":0,"/vaddr":6442491856,"@id":"NtUserGetQueueStatus"}
+{"/rva":40944,"/size":0,"/vaddr":6442491888,"@id":"NtUserGetQueueStatus"}
 {"/rva":21264,"/size":32,"/vaddr":6442472208,"@id":"ZwGdiDdDDILock"}
 {"/rva":27984,"/size":32,"/vaddr":6442478928,"@id":"ZwGdiGetProcessSessionFonts"}
 {"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwModerncoreCreateDCompositionHwndTarget"}
 {"/rva":38640,"/size":32,"/vaddr":6442489584,"@id":"ZwUserGetClipboardMetadata"}
 {"/rva":39248,"/size":32,"/vaddr":6442490192,"@id":"ZwUserGetExtendedPointerDeviceProperty"}
-{"/rva":40432,"/size":32,"/vaddr":6442491376,"@id":"ZwUserGetPointerDeviceProperties"}
-{"/rva":41296,"/size":32,"/vaddr":6442492240,"@id":"ZwUserGetSysMenuOffset"}
-{"/rva":47632,"/size":32,"/vaddr":6442498576,"@id":"ZwUserSetCoreWindowPartner"}
+{"/rva":40464,"/size":32,"/vaddr":6442491408,"@id":"ZwUserGetPointerDeviceProperties"}
+{"/rva":41328,"/size":32,"/vaddr":6442492272,"@id":"ZwUserGetSysMenuOffset"}
+{"/rva":47696,"/size":32,"/vaddr":6442498640,"@id":"ZwUserSetCoreWindowPartner"}

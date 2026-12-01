@@ -6,10 +6,11 @@
 {"/rva":34960,"/size":0,"/vaddr":6442485904,"@id":"NtUserBroadcastThemeChangeEvent"}
 {"/rva":37104,"/size":0,"/vaddr":6442488048,"@id":"NtUserDrawAnimatedRects"}
 {"/rva":7984,"/size":0,"/vaddr":6442458928,"@id":"NtUserGetObjectInformation"}
-{"/rva":50256,"/size":0,"/vaddr":6442501200,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
+{"/rva":50320,"/size":0,"/vaddr":6442501264,"@id":"NtUserShellHandwritingHandleDelegatedInput"}
 {"/rva":17904,"/size":32,"/vaddr":6442468848,"@id":"ZwGdiCreateBitmapFromDxSurface"}
 {"/rva":34416,"/size":32,"/vaddr":6442485360,"@id":"ZwTokenManagerThread"}
-{"/rva":41456,"/size":32,"/vaddr":6442492400,"@id":"ZwUserGetTouchValidationStatus"}
-{"/rva":43312,"/size":32,"/vaddr":6442494256,"@id":"ZwUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserGetKeyboardInputThreadId"}
+{"/rva":41488,"/size":32,"/vaddr":6442492432,"@id":"ZwUserGetTouchValidationStatus"}
+{"/rva":43376,"/size":32,"/vaddr":6442494320,"@id":"ZwUserIsWindowGDIScaledDpiMessageEnabled"}
 {"/rva":10640,"/size":32,"/vaddr":6442461584,"@id":"ZwUserSetWindowRgn"}
 {"/rva":53624,"/size":0,"/vaddr":6442504568,"@id":"__imp_RtlLookupFunctionEntry"}

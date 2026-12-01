@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtMITPostWindowEventMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserClearWindowState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":32,"@id":"NtUserGetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserGetQueueStatus"}

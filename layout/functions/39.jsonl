@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20752,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":32,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtSetCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41744,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":32,"@id":"NtUserRemoveProp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48944,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49008,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}

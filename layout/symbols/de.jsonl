@@ -4,7 +4,7 @@
 {"/rva":5488,"/size":0,"/vaddr":6442456432,"@id":"NtUserEndPaint"}
 {"/rva":37616,"/size":32,"/vaddr":6442488560,"@id":"ZwUserEnableMouseInPointerForThread"}
 {"/rva":9072,"/size":32,"/vaddr":6442460016,"@id":"ZwUserGetTitleBarInfo"}
-{"/rva":44304,"/size":32,"/vaddr":6442495248,"@id":"ZwUserNotifyIMEStatus"}
+{"/rva":44368,"/size":32,"/vaddr":6442495312,"@id":"ZwUserNotifyIMEStatus"}
 {"/rva":5200,"/size":32,"/vaddr":6442456144,"@id":"ZwUserQueryWindow"}
 {"/rva":10832,"/size":32,"/vaddr":6442461776,"@id":"ZwUserSetClipboardData"}
 {"/rva":5840,"/size":32,"/vaddr":6442456784,"@id":"ZwUserShowCaret"}

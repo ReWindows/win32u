@@ -4,9 +4,9 @@
 {"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"NtGdiEngTransparentBlt"}
 {"/rva":29008,"/size":0,"/vaddr":6442479952,"@id":"NtGdiPATHOBJ_vGetBounds"}
 {"/rva":30928,"/size":0,"/vaddr":6442481872,"@id":"NtHWCursorUpdatePointer"}
-{"/rva":42384,"/size":0,"/vaddr":6442493328,"@id":"NtUserInitAnsiOem"}
+{"/rva":42448,"/size":0,"/vaddr":6442493392,"@id":"NtUserInitAnsiOem"}
 {"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"NtUserShowScrollBar"}
-{"/rva":51920,"/size":0,"/vaddr":6442502864,"@id":"NtUserWakeRITForShutdown"}
+{"/rva":51984,"/size":0,"/vaddr":6442502928,"@id":"NtUserWakeRITForShutdown"}
 {"/rva":16528,"/size":32,"/vaddr":6442467472,"@id":"ZwFlipObjectConsumerEndProcessPresent"}
 {"/rva":22096,"/size":32,"/vaddr":6442473040,"@id":"ZwGdiDdDDIOpenSynchronizationObject"}
 {"/rva":13008,"/size":32,"/vaddr":6442463952,"@id":"ZwGdiExtEscape"}

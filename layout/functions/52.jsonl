@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22896,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":32,"@id":"NtGdiPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33840,"/size":32,"@id":"NtRIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"NtUserRegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46128,"/size":32,"@id":"NtUserRegisterUserApiHook"}

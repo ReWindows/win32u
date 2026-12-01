@@ -1,9 +1,9 @@
 {"/rva":29776,"/size":0,"/vaddr":6442480720,"@id":"NtGdiSelectPen"}
 {"/rva":35952,"/size":0,"/vaddr":6442486896,"@id":"NtUserCreatePalmRejectionDelayZone"}
 {"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"NtUserDrawCaption"}
-{"/rva":40528,"/size":0,"/vaddr":6442491472,"@id":"NtUserGetPointerFrameTimes"}
-{"/rva":44656,"/size":0,"/vaddr":6442495600,"@id":"NtUserPrepareForLogoff"}
-{"/rva":45936,"/size":0,"/vaddr":6442496880,"@id":"NtUserRegisterTasklist"}
+{"/rva":40560,"/size":0,"/vaddr":6442491504,"@id":"NtUserGetPointerFrameTimes"}
+{"/rva":44720,"/size":0,"/vaddr":6442495664,"@id":"NtUserPrepareForLogoff"}
+{"/rva":46000,"/size":0,"/vaddr":6442496944,"@id":"NtUserRegisterTasklist"}
 {"/rva":14160,"/size":32,"/vaddr":6442465104,"@id":"ZwDCompositionGetBatchId"}
 {"/rva":22032,"/size":32,"/vaddr":6442472976,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":23728,"/size":32,"/vaddr":6442474672,"@id":"ZwGdiDdDDISetVidPnSourceHwProtection"}
@@ -12,4 +12,4 @@
 {"/rva":32368,"/size":32,"/vaddr":6442483312,"@id":"ZwModerncoreEnableResizeLayoutSynchronization"}
 {"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwQueryCompositionSurfaceFrameRate"}
 {"/rva":10160,"/size":32,"/vaddr":6442461104,"@id":"ZwUserEnableScrollBar"}
-{"/rva":48976,"/size":32,"/vaddr":6442499920,"@id":"ZwUserSetProcessInteractionFlags"}
+{"/rva":49040,"/size":32,"/vaddr":6442499984,"@id":"ZwUserSetProcessInteractionFlags"}

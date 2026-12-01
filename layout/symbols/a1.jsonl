@@ -1,5 +1,5 @@
 {"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtRIMAddInputObserver"}
-{"/rva":42000,"/size":0,"/vaddr":6442492944,"@id":"NtUserGhostWindowFromHungWindow"}
+{"/rva":42032,"/size":0,"/vaddr":6442492976,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":11088,"/size":0,"/vaddr":6442462032,"@id":"NtUserSetThreadState"}
 {"/rva":22160,"/size":32,"/vaddr":6442473104,"@id":"ZwGdiDdDDIOutputDuplGetMetaData"}
 {"/rva":24240,"/size":32,"/vaddr":6442475184,"@id":"ZwGdiDdDDIUnlock"}
@@ -8,4 +8,4 @@
 {"/rva":6160,"/size":32,"/vaddr":6442457104,"@id":"ZwGdiStretchBlt"}
 {"/rva":34160,"/size":32,"/vaddr":6442485104,"@id":"ZwSetShellCursorState"}
 {"/rva":12432,"/size":32,"/vaddr":6442463376,"@id":"ZwUserCheckMenuItem"}
-{"/rva":51152,"/size":32,"/vaddr":6442502096,"@id":"ZwUserUnhookWindowsHook"}
+{"/rva":51216,"/size":32,"/vaddr":6442502160,"@id":"ZwUserUnhookWindowsHook"}

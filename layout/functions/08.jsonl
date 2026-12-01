@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":32,"@id":"NtGdiExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27600,"/size":32,"@id":"NtGdiGetLinkedUFIs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":32,"@id":"NtMITPostMouseInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":32,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":32,"@id":"NtUserGetProcessDpiAwarenessContext"}

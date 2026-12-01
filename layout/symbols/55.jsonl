@@ -1,8 +1,8 @@
 {"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtGdiAlphaBlend"}
 {"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"NtGdiDdDDIShareObjects"}
 {"/rva":24976,"/size":0,"/vaddr":6442475920,"@id":"NtGdiEnableEudc"}
-{"/rva":41136,"/size":0,"/vaddr":6442492080,"@id":"NtUserGetRegisteredRawInputDevices"}
-{"/rva":42352,"/size":0,"/vaddr":6442493296,"@id":"NtUserInheritWindowMonitor"}
+{"/rva":41168,"/size":0,"/vaddr":6442492112,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/rva":42416,"/size":0,"/vaddr":6442493360,"@id":"NtUserInheritWindowMonitor"}
 {"/rva":20272,"/size":32,"/vaddr":6442471216,"@id":"ZwGdiDdDDIFlipOverlay"}
 {"/rva":10512,"/size":32,"/vaddr":6442461456,"@id":"ZwGdiGetNearestPaletteIndex"}
 {"/rva":30416,"/size":32,"/vaddr":6442481360,"@id":"ZwGdiStrokePath"}
@@ -11,4 +11,4 @@
 {"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserBroadcastImeShowStatusChange"}
 {"/rva":38224,"/size":32,"/vaddr":6442489168,"@id":"ZwUserFlashWindowEx"}
 {"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserGetGuiResources"}
-{"/rva":41936,"/size":32,"/vaddr":6442492880,"@id":"ZwUserGetWindowThreadProcessId"}
+{"/rva":41968,"/size":32,"/vaddr":6442492912,"@id":"ZwUserGetWindowThreadProcessId"}

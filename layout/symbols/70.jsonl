@@ -1,12 +1,12 @@
 {"/rva":22320,"/size":0,"/vaddr":6442473264,"@id":"NtGdiDdDDIPresent"}
 {"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"NtNotifyPresentToCompositionSurface"}
-{"/rva":45712,"/size":0,"/vaddr":6442496656,"@id":"NtUserRegisterPointerInputTarget"}
+{"/rva":45776,"/size":0,"/vaddr":6442496720,"@id":"NtUserRegisterPointerInputTarget"}
 {"/rva":8944,"/size":32,"/vaddr":6442459888,"@id":"ZwGdiComputeXformCoefficients"}
 {"/rva":26000,"/size":32,"/vaddr":6442476944,"@id":"ZwGdiEngTransparentBlt"}
 {"/rva":27472,"/size":32,"/vaddr":6442478416,"@id":"ZwGdiGetGlyphIndicesW"}
 {"/rva":27504,"/size":32,"/vaddr":6442478448,"@id":"ZwGdiGetGlyphIndicesWInternal"}
 {"/rva":28496,"/size":32,"/vaddr":6442479440,"@id":"ZwGdiIcmBrushInfo"}
-{"/rva":41264,"/size":32,"/vaddr":6442492208,"@id":"ZwUserGetSharedWindowData"}
-{"/rva":43440,"/size":32,"/vaddr":6442494384,"@id":"ZwUserLinkDpiCursor"}
-{"/rva":47504,"/size":32,"/vaddr":6442498448,"@id":"ZwUserSetCaretPos"}
+{"/rva":41296,"/size":32,"/vaddr":6442492240,"@id":"ZwUserGetSharedWindowData"}
+{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserLinkDpiCursor"}
+{"/rva":47568,"/size":32,"/vaddr":6442498512,"@id":"ZwUserSetCaretPos"}
 {"/rva":9360,"/size":32,"/vaddr":6442460304,"@id":"ZwUserThunkedMenuItemInfo"}

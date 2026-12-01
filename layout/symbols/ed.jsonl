@@ -5,9 +5,9 @@
 {"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"NtRIMDeviceIoControl"}
 {"/rva":12048,"/size":0,"/vaddr":6442462992,"@id":"NtUserEnumDisplayDevices"}
 {"/rva":11408,"/size":0,"/vaddr":6442462352,"@id":"NtUserGetControlColor"}
-{"/rva":45520,"/size":0,"/vaddr":6442496464,"@id":"NtUserRegisterGhostWindow"}
-{"/rva":46128,"/size":0,"/vaddr":6442497072,"@id":"NtUserReleaseCapture"}
-{"/rva":52144,"/size":0,"/vaddr":6442503088,"@id":"NtUserSetWindowLongPtr"}
+{"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"NtUserRegisterGhostWindow"}
+{"/rva":46192,"/size":0,"/vaddr":6442497136,"@id":"NtUserReleaseCapture"}
+{"/rva":52208,"/size":0,"/vaddr":6442503152,"@id":"NtUserSetWindowLongPtr"}
 {"/rva":13488,"/size":32,"/vaddr":6442464432,"@id":"ZwCreateCompositionInputSink"}
 {"/rva":15152,"/size":32,"/vaddr":6442466096,"@id":"ZwDuplicateCompositionInputSink"}
 {"/rva":23920,"/size":32,"/vaddr":6442474864,"@id":"ZwGdiDdDDISignalSynchronizationObject"}
