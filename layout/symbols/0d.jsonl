@@ -9,7 +9,7 @@
 {"/rva":8816,"/size":32,"/vaddr":6442459760,"@id":"ZwGdiDeleteClientObj"}
 {"/rva":5360,"/size":32,"/vaddr":6442456304,"@id":"ZwUserCallMsgFilter"}
 {"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"ZwUserCreateDesktopEx"}
-{"/rva":41712,"/size":32,"/vaddr":6442492656,"@id":"ZwUserGetWindowCompositionInfo"}
-{"/rva":42096,"/size":32,"/vaddr":6442493040,"@id":"ZwUserHardErrorControl"}
-{"/rva":46000,"/size":32,"/vaddr":6442496944,"@id":"ZwUserRegisterTouchPadCapable"}
-{"/rva":49776,"/size":32,"/vaddr":6442500720,"@id":"ZwUserSetWaitForQueueAttach"}
+{"/rva":41744,"/size":32,"/vaddr":6442492688,"@id":"ZwUserGetWindowCompositionInfo"}
+{"/rva":42160,"/size":32,"/vaddr":6442493104,"@id":"ZwUserHardErrorControl"}
+{"/rva":46064,"/size":32,"/vaddr":6442497008,"@id":"ZwUserRegisterTouchPadCapable"}
+{"/rva":49840,"/size":32,"/vaddr":6442500784,"@id":"ZwUserSetWaitForQueueAttach"}

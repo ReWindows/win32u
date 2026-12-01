@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":32,"@id":"NtGdiSetTextJustification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10128,"/size":32,"@id":"NtUserGetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":32,"@id":"NtUserGetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":32,"@id":"NtUserGetWinStationInfo"}

@@ -2,12 +2,12 @@
 {"/rva":15792,"/size":0,"/vaddr":6442466736,"@id":"NtDxgkGetProperties"}
 {"/rva":11984,"/size":0,"/vaddr":6442462928,"@id":"NtGdiQueryFontAssocInfo"}
 {"/rva":36912,"/size":0,"/vaddr":6442487856,"@id":"NtUserDoUninitMessagePumpHook"}
-{"/rva":42256,"/size":0,"/vaddr":6442493200,"@id":"NtUserHwndQueryRedirectionInfo"}
-{"/rva":46544,"/size":0,"/vaddr":6442497488,"@id":"NtUserRemoteShadowCleanup"}
-{"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"NtUserSetWindowMessageCapability"}
+{"/rva":42320,"/size":0,"/vaddr":6442493264,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/rva":46608,"/size":0,"/vaddr":6442497552,"@id":"NtUserRemoteShadowCleanup"}
+{"/rva":50096,"/size":0,"/vaddr":6442501040,"@id":"NtUserSetWindowMessageCapability"}
 {"/rva":18576,"/size":32,"/vaddr":6442469520,"@id":"ZwGdiDdDDIAcquireSwapChain"}
 {"/rva":22512,"/size":32,"/vaddr":6442473456,"@id":"ZwGdiDdDDIQueryAllocationResidency"}
 {"/rva":37488,"/size":32,"/vaddr":6442488432,"@id":"ZwUserEnableChildWindowDpiMessage"}
-{"/rva":45648,"/size":32,"/vaddr":6442496592,"@id":"ZwUserRegisterManipulationThread"}
+{"/rva":45712,"/size":32,"/vaddr":6442496656,"@id":"ZwUserRegisterManipulationThread"}
 {"/rva":11344,"/size":32,"/vaddr":6442462288,"@id":"ZwUserSetInformationThread"}
-{"/rva":51536,"/size":32,"/vaddr":6442502480,"@id":"ZwUserUpdatePerUserSystemParameters"}
+{"/rva":51600,"/size":32,"/vaddr":6442502544,"@id":"ZwUserUpdatePerUserSystemParameters"}

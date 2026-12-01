@@ -1,6 +1,6 @@
 {"/rva":5584,"/size":0,"/vaddr":6442456528,"@id":"NtUserBuildHwndList"}
 {"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"NtUserEnableMouseInPointerForWindow"}
-{"/rva":48624,"/size":0,"/vaddr":6442499568,"@id":"NtUserSetMenu"}
+{"/rva":48688,"/size":0,"/vaddr":6442499632,"@id":"NtUserSetMenu"}
 {"/rva":22256,"/size":32,"/vaddr":6442473200,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
 {"/rva":30352,"/size":32,"/vaddr":6442481296,"@id":"ZwGdiStartPage"}
 {"/rva":36656,"/size":32,"/vaddr":6442487600,"@id":"ZwUserDisableProcessWindowsGhosting"}

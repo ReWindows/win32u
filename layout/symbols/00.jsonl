@@ -1,11 +1,11 @@
 {"/rva":29168,"/size":0,"/vaddr":6442480112,"@id":"NtGdiPtInRegion"}
-{"/rva":39856,"/size":0,"/vaddr":6442490800,"@id":"NtUserGetKeyboardLayoutName"}
-{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"NtUserInitializeInputDeviceInjection"}
-{"/rva":45424,"/size":0,"/vaddr":6442496368,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/rva":51728,"/size":0,"/vaddr":6442502672,"@id":"NtUserUserPowerCalloutWorker"}
+{"/rva":39888,"/size":0,"/vaddr":6442490832,"@id":"NtUserGetKeyboardLayoutName"}
+{"/rva":42640,"/size":0,"/vaddr":6442493584,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/rva":45488,"/size":0,"/vaddr":6442496432,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/rva":51792,"/size":0,"/vaddr":6442502736,"@id":"NtUserUserPowerCalloutWorker"}
 {"/rva":19568,"/size":32,"/vaddr":6442470512,"@id":"ZwGdiDdDDIDDisplayEnum"}
 {"/rva":29584,"/size":32,"/vaddr":6442480528,"@id":"ZwGdiScaleRgn"}
 {"/rva":30096,"/size":32,"/vaddr":6442481040,"@id":"ZwGdiSetPUMPDOBJ"}
 {"/rva":38480,"/size":32,"/vaddr":6442489424,"@id":"ZwUserGetCIMSSM"}
-{"/rva":46992,"/size":32,"/vaddr":6442497936,"@id":"ZwUserRestoreWindowDpiChanges"}
-{"/rva":49168,"/size":32,"/vaddr":6442500112,"@id":"ZwUserSetProgmanWindow"}
+{"/rva":47056,"/size":32,"/vaddr":6442498000,"@id":"ZwUserRestoreWindowDpiChanges"}
+{"/rva":49232,"/size":32,"/vaddr":6442500176,"@id":"ZwUserSetProgmanWindow"}

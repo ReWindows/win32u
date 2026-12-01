@@ -1,8 +1,8 @@
 {"/rva":13552,"/size":0,"/vaddr":6442464496,"@id":"NtCreateImplicitCompositionInputSink"}
 {"/rva":13232,"/size":0,"/vaddr":6442464176,"@id":"NtGdiDeleteColorSpace"}
-{"/rva":40944,"/size":0,"/vaddr":6442491888,"@id":"NtUserGetQueueStatusReadonly"}
-{"/rva":46960,"/size":0,"/vaddr":6442497904,"@id":"NtUserResolveDesktopForWOW"}
-{"/rva":47888,"/size":0,"/vaddr":6442498832,"@id":"NtUserSetDialogSystemMenu"}
+{"/rva":40976,"/size":0,"/vaddr":6442491920,"@id":"NtUserGetQueueStatusReadonly"}
+{"/rva":47024,"/size":0,"/vaddr":6442497968,"@id":"NtUserResolveDesktopForWOW"}
+{"/rva":47952,"/size":0,"/vaddr":6442498896,"@id":"NtUserSetDialogSystemMenu"}
 {"/rva":15632,"/size":32,"/vaddr":6442466576,"@id":"ZwDxgkEnumAdapters3"}
 {"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwDxgkRegisterVailProcess"}
 {"/rva":21008,"/size":32,"/vaddr":6442471952,"@id":"ZwGdiDdDDIGetSetSwapChainMetadata"}
@@ -10,6 +10,6 @@
 {"/rva":32560,"/size":32,"/vaddr":6442483504,"@id":"ZwModerncoreProcessConnect"}
 {"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwRIMGetPhysicalDeviceRect"}
 {"/rva":35664,"/size":32,"/vaddr":6442486608,"@id":"ZwUserConfirmResizeCommit"}
-{"/rva":39952,"/size":32,"/vaddr":6442490896,"@id":"ZwUserGetLayeredWindowAttributes"}
-{"/rva":42672,"/size":32,"/vaddr":6442493616,"@id":"ZwUserInjectGenericHidInput"}
-{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserQueryDisplayConfig"}
+{"/rva":39984,"/size":32,"/vaddr":6442490928,"@id":"ZwUserGetLayeredWindowAttributes"}
+{"/rva":42736,"/size":32,"/vaddr":6442493680,"@id":"ZwUserInjectGenericHidInput"}
+{"/rva":44944,"/size":32,"/vaddr":6442495888,"@id":"ZwUserQueryDisplayConfig"}

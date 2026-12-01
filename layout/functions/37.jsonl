@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22160,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserGetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":32,"@id":"NtUserGetRawInputDeviceList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":32,"@id":"NtUserGetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46224,"/size":32,"@id":"NtUserRemoteConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47440,"/size":32,"@id":"NtUserSetCancelRotationDelayHintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":32,"@id":"NtUserGetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":32,"@id":"NtUserGetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46288,"/size":32,"@id":"NtUserRemoteConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":32,"@id":"NtUserSetCancelRotationDelayHintWindow"}

@@ -8,6 +8,6 @@
 {"/rva":16656,"/size":32,"/vaddr":6442467600,"@id":"ZwFlipObjectDisconnectEndpoint"}
 {"/rva":20848,"/size":32,"/vaddr":6442471792,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityBand"}
 {"/rva":21840,"/size":32,"/vaddr":6442472784,"@id":"ZwGdiDdDDIOpenNtHandleFromName"}
-{"/rva":42032,"/size":32,"/vaddr":6442492976,"@id":"ZwUserHandleDelegatedInput"}
-{"/rva":45040,"/size":32,"/vaddr":6442495984,"@id":"ZwUserRealChildWindowFromPoint"}
+{"/rva":42096,"/size":32,"/vaddr":6442493040,"@id":"ZwUserHandleDelegatedInput"}
+{"/rva":45104,"/size":32,"/vaddr":6442496048,"@id":"ZwUserRealChildWindowFromPoint"}
 {"/rva":10736,"/size":32,"/vaddr":6442461680,"@id":"ZwUserValidateRect"}

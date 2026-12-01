@@ -1,6 +1,6 @@
 {"/rva":6288,"/size":0,"/vaddr":6442457232,"@id":"NtGdiGetDCObject"}
 {"/rva":39568,"/size":0,"/vaddr":6442490512,"@id":"NtUserGetInputContainerId"}
-{"/rva":44976,"/size":0,"/vaddr":6442495920,"@id":"NtUserQuerySendMessage"}
+{"/rva":45040,"/size":0,"/vaddr":6442495984,"@id":"NtUserQuerySendMessage"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserSetFallbackForeground"}
 {"/rva":11376,"/size":0,"/vaddr":6442462320,"@id":"NtUserSetWindowPlacement"}
 {"/rva":13392,"/size":32,"/vaddr":6442464336,"@id":"ZwCompositorNotifyExitWindows"}

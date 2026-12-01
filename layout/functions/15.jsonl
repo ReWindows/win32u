@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":32,"@id":"NtGdiGetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35568,"/size":32,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38288,"/size":32,"@id":"NtUserForceWindowToDpiForTest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41584,"/size":32,"@id":"NtUserGetWOWClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":32,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":32,"@id":"NtUserGetWOWClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"NtUserMagSetContextInformation"}

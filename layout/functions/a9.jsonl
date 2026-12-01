@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtRIMAreSiblingDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":32,"@id":"NtRIMQueryDevicePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":32,"@id":"NtUserDestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":32,"@id":"NtUserSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":32,"@id":"NtUserSetForegroundWindow"}

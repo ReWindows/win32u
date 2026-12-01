@@ -6,8 +6,8 @@
 {"/rva":35120,"/size":0,"/vaddr":6442486064,"@id":"NtUserCancelQueueEventCompletionPacket"}
 {"/rva":9648,"/size":0,"/vaddr":6442460592,"@id":"NtUserCloseDesktop"}
 {"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserDeferWindowPosAndBand"}
-{"/rva":41488,"/size":0,"/vaddr":6442492432,"@id":"NtUserGetUniformSpaceMapping"}
-{"/rva":45776,"/size":0,"/vaddr":6442496720,"@id":"NtUserRegisterServicesProcess"}
+{"/rva":41520,"/size":0,"/vaddr":6442492464,"@id":"NtUserGetUniformSpaceMapping"}
+{"/rva":45840,"/size":0,"/vaddr":6442496784,"@id":"NtUserRegisterServicesProcess"}
 {"/rva":21520,"/size":32,"/vaddr":6442472464,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/rva":25360,"/size":32,"/vaddr":6442476304,"@id":"ZwGdiEngCreateDeviceBitmap"}
 {"/rva":29296,"/size":32,"/vaddr":6442480240,"@id":"ZwGdiRemoveMergeFont"}

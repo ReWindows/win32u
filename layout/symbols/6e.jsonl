@@ -2,9 +2,9 @@
 {"/rva":23024,"/size":0,"/vaddr":6442473968,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
 {"/rva":31440,"/size":0,"/vaddr":6442482384,"@id":"NtMITMinuserWindowDestroyed"}
 {"/rva":7632,"/size":0,"/vaddr":6442458576,"@id":"NtUserDrawIconEx"}
-{"/rva":44240,"/size":0,"/vaddr":6442495184,"@id":"NtUserNavigateFocus"}
-{"/rva":48688,"/size":0,"/vaddr":6442499632,"@id":"NtUserSetMenuFlagRtoL"}
-{"/rva":50640,"/size":0,"/vaddr":6442501584,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/rva":44304,"/size":0,"/vaddr":6442495248,"@id":"NtUserNavigateFocus"}
+{"/rva":48752,"/size":0,"/vaddr":6442499696,"@id":"NtUserSetMenuFlagRtoL"}
+{"/rva":50704,"/size":0,"/vaddr":6442501648,"@id":"NtUserSignalRedirectionStartComplete"}
 {"/rva":16112,"/size":32,"/vaddr":6442467056,"@id":"ZwDxgkSubmitPresentBltToHwQueue"}
 {"/rva":26608,"/size":32,"/vaddr":6442477552,"@id":"ZwGdiFullscreenControl"}
 {"/rva":28016,"/size":32,"/vaddr":6442478960,"@id":"ZwGdiGetPublicFontTableChangeCookie"}
@@ -13,4 +13,4 @@
 {"/rva":37712,"/size":32,"/vaddr":6442488656,"@id":"ZwUserEnableNonClientDpiScaling"}
 {"/rva":38736,"/size":32,"/vaddr":6442489680,"@id":"ZwUserGetCurrentDpiInfoForWindow"}
 {"/rva":10960,"/size":32,"/vaddr":6442461904,"@id":"ZwUserGetWindowPlacement"}
-{"/rva":44432,"/size":32,"/vaddr":6442495376,"@id":"ZwUserPaintMonitor"}
+{"/rva":44496,"/size":32,"/vaddr":6442495440,"@id":"ZwUserPaintMonitor"}

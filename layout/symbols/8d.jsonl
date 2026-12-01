@@ -1,8 +1,8 @@
 {"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtGdiExcludeClipRect"}
 {"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"NtUserEnableNonClientDpiScaling"}
 {"/rva":39504,"/size":0,"/vaddr":6442490448,"@id":"NtUserGetImeHotKey"}
-{"/rva":46480,"/size":0,"/vaddr":6442497424,"@id":"NtUserRemoteRedrawRectangle"}
-{"/rva":47024,"/size":0,"/vaddr":6442497968,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
+{"/rva":46544,"/size":0,"/vaddr":6442497488,"@id":"NtUserRemoteRedrawRectangle"}
+{"/rva":47088,"/size":0,"/vaddr":6442498032,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
 {"/rva":10448,"/size":0,"/vaddr":6442461392,"@id":"NtUserSetClassLong"}
-{"/rva":48304,"/size":0,"/vaddr":6442499248,"@id":"NtUserSetImeInfoEx"}
+{"/rva":48368,"/size":0,"/vaddr":6442499312,"@id":"NtUserSetImeInfoEx"}
 {"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwUserGetKeyboardLayoutList"}

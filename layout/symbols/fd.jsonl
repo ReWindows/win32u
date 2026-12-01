@@ -6,4 +6,4 @@
 {"/rva":8080,"/size":32,"/vaddr":6442459024,"@id":"ZwGdiPolyPatBlt"}
 {"/rva":34128,"/size":32,"/vaddr":6442485072,"@id":"ZwSetPointerDeviceInputSpace"}
 {"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":40752,"/size":32,"/vaddr":6442491696,"@id":"ZwUserGetProcessDefaultLayout"}
+{"/rva":40784,"/size":32,"/vaddr":6442491728,"@id":"ZwUserGetProcessDefaultLayout"}

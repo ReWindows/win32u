@@ -1,12 +1,12 @@
 {"/rva":12208,"/size":0,"/vaddr":6442463152,"@id":"NtGdiGetBitmapDimension"}
 {"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"NtGdiUpdateColors"}
-{"/rva":41648,"/size":0,"/vaddr":6442492592,"@id":"NtUserGetWindowBand"}
-{"/rva":48560,"/size":0,"/vaddr":6442499504,"@id":"NtUserSetManipulationInputTarget"}
-{"/rva":49712,"/size":0,"/vaddr":6442500656,"@id":"NtUserSetUserObjectCapability"}
-{"/rva":51696,"/size":0,"/vaddr":6442502640,"@id":"NtUserUserHandleGrantAccess"}
+{"/rva":41680,"/size":0,"/vaddr":6442492624,"@id":"NtUserGetWindowBand"}
+{"/rva":48624,"/size":0,"/vaddr":6442499568,"@id":"NtUserSetManipulationInputTarget"}
+{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"NtUserSetUserObjectCapability"}
+{"/rva":51760,"/size":0,"/vaddr":6442502704,"@id":"NtUserUserHandleGrantAccess"}
 {"/rva":14416,"/size":32,"/vaddr":6442465360,"@id":"ZwDCompositionGetFrameSurfaceUpdates"}
 {"/rva":19824,"/size":32,"/vaddr":6442470768,"@id":"ZwGdiDdDDIDestroyKeyedMutex"}
 {"/rva":20496,"/size":32,"/vaddr":6442471440,"@id":"ZwGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":23408,"/size":32,"/vaddr":6442474352,"@id":"ZwGdiDdDDISetHwProtectionTeardownRecovery"}
 {"/rva":24016,"/size":32,"/vaddr":6442474960,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu2"}
-{"/rva":42832,"/size":32,"/vaddr":6442493776,"@id":"ZwUserInjectTouchInput"}
+{"/rva":42896,"/size":32,"/vaddr":6442493840,"@id":"ZwUserInjectTouchInput"}

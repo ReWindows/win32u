@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"NtUserCreateMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":32,"@id":"NtUserQueryWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}

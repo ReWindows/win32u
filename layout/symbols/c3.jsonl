@@ -2,7 +2,7 @@
 {"/rva":27824,"/size":0,"/vaddr":6442478768,"@id":"NtGdiGetPath"}
 {"/rva":20400,"/size":32,"/vaddr":6442471344,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":13104,"/size":32,"/vaddr":6442464048,"@id":"ZwUserChangeClipboardChain"}
-{"/rva":46608,"/size":32,"/vaddr":6442497552,"@id":"ZwUserRemoteShadowStart"}
-{"/rva":47984,"/size":32,"/vaddr":6442498928,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":51632,"/size":32,"/vaddr":6442502576,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":46672,"/size":32,"/vaddr":6442497616,"@id":"ZwUserRemoteShadowStart"}
+{"/rva":48048,"/size":32,"/vaddr":6442498992,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":51696,"/size":32,"/vaddr":6442502640,"@id":"ZwUserUpdateWindowTrackingInfo"}
 {"/rva":53672,"/size":0,"/vaddr":6442504616,"@id":"__guard_xfg_check_icall_fptr"}

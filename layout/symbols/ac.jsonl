@@ -6,6 +6,6 @@
 {"/rva":26160,"/size":32,"/vaddr":6442477104,"@id":"ZwGdiEudcLoadUnloadLink"}
 {"/rva":28688,"/size":32,"/vaddr":6442479632,"@id":"ZwGdiMakeObjectUnXferable"}
 {"/rva":6224,"/size":32,"/vaddr":6442457168,"@id":"ZwGdiRectVisible"}
-{"/rva":43568,"/size":32,"/vaddr":6442494512,"@id":"ZwUserLockCursor"}
-{"/rva":46448,"/size":32,"/vaddr":6442497392,"@id":"ZwUserRemoteReconnect"}
-{"/rva":51408,"/size":32,"/vaddr":6442502352,"@id":"ZwUserUpdateInputContext"}
+{"/rva":43632,"/size":32,"/vaddr":6442494576,"@id":"ZwUserLockCursor"}
+{"/rva":46512,"/size":32,"/vaddr":6442497456,"@id":"ZwUserRemoteReconnect"}
+{"/rva":51472,"/size":32,"/vaddr":6442502416,"@id":"ZwUserUpdateInputContext"}

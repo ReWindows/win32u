@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiQueryFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9616,"/size":32,"@id":"NtUserSetCursorIconData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":32,"@id":"NtUserSetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48528,"/size":32,"@id":"NtUserSetInternalWindowPos"}

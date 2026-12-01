@@ -6,4 +6,4 @@
 {"/rva":9648,"/size":32,"/vaddr":6442460592,"@id":"ZwUserCloseDesktop"}
 {"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserGetIMEShowStatus"}
 {"/rva":12752,"/size":32,"/vaddr":6442463696,"@id":"ZwUserModifyUserStartupInfoFlags"}
-{"/rva":49232,"/size":32,"/vaddr":6442500176,"@id":"ZwUserSetSharedWindowData"}
+{"/rva":49296,"/size":32,"/vaddr":6442500240,"@id":"ZwUserSetSharedWindowData"}

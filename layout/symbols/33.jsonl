@@ -5,8 +5,8 @@
 {"/rva":36208,"/size":0,"/vaddr":6442487152,"@id":"NtUserDWP_GetEnabledPopupOffset"}
 {"/rva":38544,"/size":0,"/vaddr":6442489488,"@id":"NtUserGetClassIcoCur"}
 {"/rva":8976,"/size":0,"/vaddr":6442459920,"@id":"NtUserSetWindowsHookEx"}
-{"/rva":51568,"/size":0,"/vaddr":6442502512,"@id":"NtUserUpdateWindow"}
+{"/rva":51632,"/size":0,"/vaddr":6442502576,"@id":"NtUserUpdateWindow"}
 {"/rva":25168,"/size":32,"/vaddr":6442476112,"@id":"ZwGdiEngBitBlt"}
 {"/rva":32176,"/size":32,"/vaddr":6442483120,"@id":"ZwMinQUpdateWakeMask"}
 {"/rva":33616,"/size":32,"/vaddr":6442484560,"@id":"ZwRIMOnTimerNotification"}
-{"/rva":45488,"/size":32,"/vaddr":6442496432,"@id":"ZwUserRegisterForTooltipDismissNotification"}
+{"/rva":45552,"/size":32,"/vaddr":6442496496,"@id":"ZwUserRegisterForTooltipDismissNotification"}
