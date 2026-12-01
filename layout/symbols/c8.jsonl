@@ -1,3 +1,3 @@
 {"/rva":8512,"/size":0,"/vaddr":6442459456,"@id":"NtGdiOffsetRgn"}
 {"/rva":6784,"/size":0,"/vaddr":6442457728,"@id":"NtUserGetCPD"}
-{"/rva":39552,"/size":32,"/vaddr":6442490496,"@id":"ZwUserGetImeInfoEx"}
+{"/rva":39584,"/size":32,"/vaddr":6442490528,"@id":"ZwUserGetImeInfoEx"}

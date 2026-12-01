@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21152,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":32,"@id":"NtInputSpaceRegionFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":32,"@id":"NtUserEnableMouseInPointerForThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37632,"/size":32,"@id":"NtUserEnableMouseInPointerForThread"}

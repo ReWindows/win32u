@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10240,"/size":32,"@id":"NtGdiCreateClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":32,"@id":"NtGdiEngStretchBltROP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31136,"/size":32,"@id":"NtMITConfigureVirtualTouchpad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39808,"/size":32,"@id":"NtUserGetKeyNameText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39840,"/size":32,"@id":"NtUserGetKeyNameText"}

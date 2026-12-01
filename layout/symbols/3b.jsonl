@@ -3,9 +3,9 @@
 {"/rva":21600,"/size":0,"/vaddr":6442472544,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/rva":6208,"/size":0,"/vaddr":6442457152,"@id":"NtGdiRectVisible"}
 {"/rva":33024,"/size":0,"/vaddr":6442483968,"@id":"NtQueryCompositionSurfaceFrameRate"}
-{"/rva":37792,"/size":0,"/vaddr":6442488736,"@id":"NtUserEnableShellWindowManagementBehavior"}
-{"/rva":46464,"/size":0,"/vaddr":6442497408,"@id":"NtUserRemoteShadowStart"}
+{"/rva":37824,"/size":0,"/vaddr":6442488768,"@id":"NtUserEnableShellWindowManagementBehavior"}
+{"/rva":46528,"/size":0,"/vaddr":6442497472,"@id":"NtUserRemoteShadowStart"}
 {"/rva":5920,"/size":32,"/vaddr":6442456864,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
-{"/rva":41600,"/size":32,"/vaddr":6442492544,"@id":"ZwUserGetWindowBand"}
-{"/rva":49952,"/size":32,"/vaddr":6442500896,"@id":"ZwUserSetWindowState"}
-{"/rva":51744,"/size":32,"/vaddr":6442502688,"@id":"ZwUserWakeRITForShutdown"}
+{"/rva":41632,"/size":32,"/vaddr":6442492576,"@id":"ZwUserGetWindowBand"}
+{"/rva":50016,"/size":32,"/vaddr":6442500960,"@id":"ZwUserSetWindowState"}
+{"/rva":51808,"/size":32,"/vaddr":6442502752,"@id":"ZwUserWakeRITForShutdown"}

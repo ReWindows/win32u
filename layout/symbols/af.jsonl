@@ -1,11 +1,11 @@
 {"/rva":14560,"/size":0,"/vaddr":6442465504,"@id":"NtDCompositionProcessChannelBatchBuffer"}
 {"/rva":8704,"/size":0,"/vaddr":6442459648,"@id":"NtGdiCreateRectRgn"}
 {"/rva":32320,"/size":0,"/vaddr":6442483264,"@id":"NtModerncoreDestroyGDIHwndTarget"}
-{"/rva":37536,"/size":0,"/vaddr":6442488480,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
-{"/rva":40128,"/size":0,"/vaddr":6442491072,"@id":"NtUserGetModernAppWindow"}
+{"/rva":37568,"/size":0,"/vaddr":6442488512,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/rva":40160,"/size":0,"/vaddr":6442491104,"@id":"NtUserGetModernAppWindow"}
 {"/rva":19968,"/size":32,"/vaddr":6442470912,"@id":"ZwGdiDdDDIDestroySynchronizationObject"}
 {"/rva":25952,"/size":32,"/vaddr":6442476896,"@id":"ZwGdiEngTextOut"}
 {"/rva":7520,"/size":32,"/vaddr":6442458464,"@id":"ZwGdiHfontCreate"}
 {"/rva":34752,"/size":32,"/vaddr":6442485696,"@id":"ZwUserAutoPromoteMouseInPointer"}
-{"/rva":40288,"/size":32,"/vaddr":6442491232,"@id":"ZwUserGetPointerDevice"}
-{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserShellHandwritingDelegateInput"}
+{"/rva":40320,"/size":32,"/vaddr":6442491264,"@id":"ZwUserGetPointerDevice"}
+{"/rva":50112,"/size":32,"/vaddr":6442501056,"@id":"ZwUserShellHandwritingDelegateInput"}

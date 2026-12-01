@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27008,"/size":32,"@id":"NtGdiGetDCDpiScaleValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9440,"/size":32,"@id":"NtGdiGetDCforBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28192,"/size":32,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39552,"/size":32,"@id":"NtUserGetImeInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42080,"/size":32,"@id":"NtUserHideCursorNoCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":32,"@id":"NtUserLinkDpiCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":32,"@id":"NtUserGetImeInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42112,"/size":32,"@id":"NtUserHideCursorNoCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":32,"@id":"NtUserLinkDpiCursor"}

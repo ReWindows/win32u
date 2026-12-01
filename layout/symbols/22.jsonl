@@ -1,8 +1,8 @@
 {"/rva":11264,"/size":0,"/vaddr":6442462208,"@id":"NtUserConsoleControl"}
 {"/rva":4736,"/size":0,"/vaddr":6442455680,"@id":"NtUserGetThreadState"}
-{"/rva":45056,"/size":0,"/vaddr":6442496000,"@id":"NtUserRedrawFrame"}
+{"/rva":45120,"/size":0,"/vaddr":6442496064,"@id":"NtUserRedrawFrame"}
 {"/rva":7936,"/size":0,"/vaddr":6442458880,"@id":"NtUserScrollDC"}
 {"/rva":20608,"/size":32,"/vaddr":6442471552,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/rva":6400,"/size":32,"/vaddr":6442457344,"@id":"ZwGdiSelectFont"}
-{"/rva":42336,"/size":32,"/vaddr":6442493280,"@id":"ZwUserInitAnsiOem"}
-{"/rva":45888,"/size":32,"/vaddr":6442496832,"@id":"ZwUserRegisterTouchpadCapableWindow"}
+{"/rva":42368,"/size":32,"/vaddr":6442493312,"@id":"ZwUserInitAnsiOem"}
+{"/rva":45952,"/size":32,"/vaddr":6442496896,"@id":"ZwUserRegisterTouchpadCapableWindow"}

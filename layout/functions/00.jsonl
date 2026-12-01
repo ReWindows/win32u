@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":32,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":32,"@id":"NtUserUserPowerCalloutWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39904,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42560,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45344,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":32,"@id":"NtUserUserPowerCalloutWorker"}

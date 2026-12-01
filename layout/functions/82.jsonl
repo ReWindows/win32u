@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24736,"/size":32,"@id":"NtGdiDestroyOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26464,"/size":32,"@id":"NtGdiFlattenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6432,"/size":32,"@id":"NtGdiRestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":32,"@id":"NtUserDrawMenuBarTemp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41184,"/size":32,"@id":"NtUserGetSendMessageReceiver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":32,"@id":"NtUserDrawMenuBarTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41216,"/size":32,"@id":"NtUserGetSendMessageReceiver"}

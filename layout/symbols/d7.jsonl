@@ -3,7 +3,7 @@
 {"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"NtGdiResizePalette"}
 {"/rva":31680,"/size":0,"/vaddr":6442482624,"@id":"NtMITSetInputDelegationMode"}
 {"/rva":33344,"/size":0,"/vaddr":6442484288,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/rva":38880,"/size":0,"/vaddr":6442489824,"@id":"NtUserGetCursorPos"}
+{"/rva":38912,"/size":0,"/vaddr":6442489856,"@id":"NtUserGetCursorPos"}
 {"/rva":22272,"/size":32,"/vaddr":6442473216,"@id":"ZwGdiDdDDIPollDisplayChildren"}
 {"/rva":34080,"/size":32,"/vaddr":6442485024,"@id":"ZwSetCursorInputSpace"}
-{"/rva":39840,"/size":32,"/vaddr":6442490784,"@id":"ZwUserGetKeyboardLayout"}
+{"/rva":39872,"/size":32,"/vaddr":6442490816,"@id":"ZwUserGetKeyboardLayout"}

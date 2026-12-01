@@ -1,11 +1,11 @@
 {"/rva":22944,"/size":0,"/vaddr":6442473888,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":24160,"/size":0,"/vaddr":6442475104,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/rva":43520,"/size":0,"/vaddr":6442494464,"@id":"NtUserLockSetForegroundWindow"}
-{"/rva":44608,"/size":0,"/vaddr":6442495552,"@id":"NtUserPrintWindow"}
+{"/rva":43584,"/size":0,"/vaddr":6442494528,"@id":"NtUserLockSetForegroundWindow"}
+{"/rva":44672,"/size":0,"/vaddr":6442495616,"@id":"NtUserPrintWindow"}
 {"/rva":12352,"/size":0,"/vaddr":6442463296,"@id":"NtUserSetWindowsHookAW"}
-{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"NtUserSlicerControl"}
+{"/rva":50560,"/size":0,"/vaddr":6442501504,"@id":"NtUserSlicerControl"}
 {"/rva":19040,"/size":32,"/vaddr":6442469984,"@id":"ZwGdiDdDDICreateAllocation"}
 {"/rva":32032,"/size":32,"/vaddr":6442482976,"@id":"ZwMinGetInputTransform"}
-{"/rva":47104,"/size":32,"/vaddr":6442498048,"@id":"ZwUserSetAdditionalPowerThrottlingProcess"}
-{"/rva":48352,"/size":32,"/vaddr":6442499296,"@id":"ZwUserSetInternalWindowPos"}
-{"/rva":50880,"/size":32,"/vaddr":6442501824,"@id":"ZwUserTransformPoint"}
+{"/rva":47168,"/size":32,"/vaddr":6442498112,"@id":"ZwUserSetAdditionalPowerThrottlingProcess"}
+{"/rva":48384,"/size":32,"/vaddr":6442499328,"@id":"ZwUserSetInternalWindowPos"}
+{"/rva":50944,"/size":32,"/vaddr":6442501888,"@id":"ZwUserTransformPoint"}

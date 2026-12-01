@@ -1,6 +1,6 @@
 {"/rva":33120,"/size":0,"/vaddr":6442484064,"@id":"NtQueryCompositionSurfaceStatistics"}
-{"/rva":36832,"/size":0,"/vaddr":6442487776,"@id":"NtUserDoSoundConnect"}
-{"/rva":44352,"/size":0,"/vaddr":6442495296,"@id":"NtUserPaintMonitor"}
+{"/rva":36864,"/size":0,"/vaddr":6442487808,"@id":"NtUserDoSoundConnect"}
+{"/rva":44416,"/size":0,"/vaddr":6442495360,"@id":"NtUserPaintMonitor"}
 {"/rva":16224,"/size":32,"/vaddr":6442467168,"@id":"ZwDxgkVailConnect"}
 {"/rva":16768,"/size":32,"/vaddr":6442467712,"@id":"ZwFlipObjectQueryBufferAvailableEvent"}
 {"/rva":21664,"/size":32,"/vaddr":6442472608,"@id":"ZwGdiDdDDIOpenAdapterFromLuid"}
@@ -8,6 +8,6 @@
 {"/rva":28544,"/size":32,"/vaddr":6442479488,"@id":"ZwGdiInit2"}
 {"/rva":33856,"/size":32,"/vaddr":6442484800,"@id":"ZwRIMUnregisterForInput"}
 {"/rva":9472,"/size":32,"/vaddr":6442460416,"@id":"ZwUserDestroyCursor"}
-{"/rva":40896,"/size":32,"/vaddr":6442491840,"@id":"ZwUserGetQueueStatusReadonly"}
-{"/rva":47552,"/size":32,"/vaddr":6442498496,"@id":"ZwUserSetCursorIconDataEx"}
-{"/rva":48544,"/size":32,"/vaddr":6442499488,"@id":"ZwUserSetMenuFlagRtoL"}
+{"/rva":40928,"/size":32,"/vaddr":6442491872,"@id":"ZwUserGetQueueStatusReadonly"}
+{"/rva":47616,"/size":32,"/vaddr":6442498560,"@id":"ZwUserSetCursorIconDataEx"}
+{"/rva":48576,"/size":32,"/vaddr":6442499520,"@id":"ZwUserSetMenuFlagRtoL"}

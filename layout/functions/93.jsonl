@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10912,"/size":32,"@id":"NtGdiFillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10656,"/size":32,"@id":"NtUserBitBltSysBmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":32,"@id":"NtUserCreateActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7744,"/size":32,"@id":"NtUserGetWindowDC"}

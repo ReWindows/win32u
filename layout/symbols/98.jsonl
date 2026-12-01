@@ -2,12 +2,12 @@
 {"/rva":24768,"/size":0,"/vaddr":6442475712,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":27296,"/size":0,"/vaddr":6442478240,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":9152,"/size":0,"/vaddr":6442460096,"@id":"NtUserGetDCEx"}
-{"/rva":38144,"/size":0,"/vaddr":6442489088,"@id":"NtUserSetSensorPresence"}
-{"/rva":49888,"/size":0,"/vaddr":6442500832,"@id":"NtUserSetWindowRgnEx"}
+{"/rva":38176,"/size":0,"/vaddr":6442489120,"@id":"NtUserSetSensorPresence"}
+{"/rva":49952,"/size":0,"/vaddr":6442500896,"@id":"NtUserSetWindowRgnEx"}
 {"/rva":17600,"/size":32,"/vaddr":6442468544,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}
 {"/rva":8896,"/size":32,"/vaddr":6442459840,"@id":"ZwGdiExtCreateRegion"}
 {"/rva":31200,"/size":32,"/vaddr":6442482144,"@id":"ZwMITDeactivateInputProcessing"}
-{"/rva":43008,"/size":32,"/vaddr":6442493952,"@id":"ZwUserIsMouseInputEnabled"}
-{"/rva":43776,"/size":32,"/vaddr":6442494720,"@id":"ZwUserMagControl"}
+{"/rva":43072,"/size":32,"/vaddr":6442494016,"@id":"ZwUserIsMouseInputEnabled"}
+{"/rva":43840,"/size":32,"/vaddr":6442494784,"@id":"ZwUserMagControl"}
 {"/rva":10784,"/size":32,"/vaddr":6442461728,"@id":"ZwUserOpenClipboard"}
-{"/rva":48800,"/size":32,"/vaddr":6442499744,"@id":"ZwUserSetProcessDefaultLayout"}
+{"/rva":48832,"/size":32,"/vaddr":6442499776,"@id":"ZwUserSetProcessDefaultLayout"}

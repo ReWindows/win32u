@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19296,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":32,"@id":"NtUserGetThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":32,"@id":"NtUserProcessConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45088,"/size":32,"@id":"NtUserRedrawFrameAndHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":32,"@id":"NtUserRedrawFrameAndHook"}

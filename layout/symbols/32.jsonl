@@ -4,7 +4,7 @@
 {"/rva":25536,"/size":32,"/vaddr":6442476480,"@id":"ZwGdiEngDeleteSurface"}
 {"/rva":32640,"/size":32,"/vaddr":6442483584,"@id":"ZwModerncoreSetNavigationServiceSid"}
 {"/rva":35776,"/size":32,"/vaddr":6442486720,"@id":"ZwUserCreateBaseWindow"}
-{"/rva":41472,"/size":32,"/vaddr":6442492416,"@id":"ZwUserGetUnpredictedMessagePos"}
-{"/rva":43744,"/size":32,"/vaddr":6442494688,"@id":"ZwUserMNDragOver"}
-{"/rva":49408,"/size":32,"/vaddr":6442500352,"@id":"ZwUserSetTaskmanWindow"}
+{"/rva":41504,"/size":32,"/vaddr":6442492448,"@id":"ZwUserGetUnpredictedMessagePos"}
+{"/rva":43808,"/size":32,"/vaddr":6442494752,"@id":"ZwUserMNDragOver"}
+{"/rva":49472,"/size":32,"/vaddr":6442500416,"@id":"ZwUserSetTaskmanWindow"}
 {"/rva":13152,"/size":32,"/vaddr":6442464096,"@id":"ZwUserShowWindowAsync"}

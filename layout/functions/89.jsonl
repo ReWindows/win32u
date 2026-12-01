@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15552,"/size":32,"@id":"NtDxgkDisplayPortOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22272,"/size":32,"@id":"NtGdiDdDDIPollDisplayChildren"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23328,"/size":32,"@id":"NtGdiDdDDISetFSEBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43648,"/size":32,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47488,"/size":32,"@id":"NtUserSetCoreWindowPartner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43712,"/size":32,"@id":"NtUserLogicalToPhysicalDpiPointForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":32,"@id":"NtUserSetCoreWindowPartner"}

@@ -8,3 +8,4 @@
 {"@id":"NtUserGetActiveProcessesDpis","symbol_ids":["NtUserGetActiveProcessesDpis","ZwUserGetActiveProcessesDpis"]}
 {"@id":"NtUserGetAppImeLevel","symbol_ids":["NtUserGetAppImeLevel","ZwUserGetAppImeLevel"]}
 {"@id":"NtUserGetWindowPlacement","symbol_ids":["NtUserGetWindowPlacement","ZwUserGetWindowPlacement"]}
+{"@id":"NtUserSetShellSpecialWindow","symbol_ids":["NtUserSetShellSpecialWindow","ZwUserSetShellSpecialWindow"]}

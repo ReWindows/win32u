@@ -9,4 +9,4 @@
 {"/rva":10400,"/size":32,"/vaddr":6442461344,"@id":"ZwGdiGetPixel"}
 {"/rva":31648,"/size":32,"/vaddr":6442482592,"@id":"ZwMITSetInputCallbacks"}
 {"/rva":10560,"/size":32,"/vaddr":6442461504,"@id":"ZwUserInvalidateRgn"}
-{"/rva":48448,"/size":32,"/vaddr":6442499392,"@id":"ZwUserSetManipulationInputTarget"}
+{"/rva":48480,"/size":32,"/vaddr":6442499424,"@id":"ZwUserSetManipulationInputTarget"}
