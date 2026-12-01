@@ -1,0 +1,2 @@
+{"@id":"NtUserIsTouchWindow","symbol_ids":["NtUserIsTouchWindow","ZwUserIsTouchWindow"]}
+{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","ZwUserSetKeyboardState"]}

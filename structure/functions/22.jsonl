@@ -1,0 +1,5 @@
+{"@id":"NtUserConsoleControl","symbol_ids":["NtUserConsoleControl","ZwUserConsoleControl"]}
+{"@id":"NtUserGetMonitorBrightness","symbol_ids":["NtUserGetMonitorBrightness","ZwUserGetMonitorBrightness"]}
+{"@id":"NtUserGetThreadState","symbol_ids":["NtUserGetThreadState","ZwUserGetThreadState"]}
+{"@id":"NtUserScrollDC","symbol_ids":["NtUserScrollDC","ZwUserScrollDC"]}
+{"@id":"NtUserSetWindowGroup","symbol_ids":["NtUserSetWindowGroup","ZwUserSetWindowGroup"]}

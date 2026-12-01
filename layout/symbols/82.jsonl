@@ -1,0 +1,10 @@
+{"/rva":11376,"/size":0,"/vaddr":6442462320,"@id":"NtGdiCreateHalftonePalette"}
+{"/rva":22544,"/size":0,"/vaddr":6442473488,"@id":"NtGdiDdDDISetYieldPercentage"}
+{"/rva":23536,"/size":0,"/vaddr":6442474480,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"NtGdiFlattenPath"}
+{"/rva":6064,"/size":0,"/vaddr":6442457008,"@id":"NtGdiRestoreDC"}
+{"/rva":33648,"/size":0,"/vaddr":6442484592,"@id":"NtUserDrawMenuBarTemp"}
+{"/rva":18320,"/size":32,"/vaddr":6442469264,"@id":"ZwGdiDdDDIDestroyAllocation"}
+{"/rva":10672,"/size":32,"/vaddr":6442461616,"@id":"ZwGdiGetFontData"}
+{"/rva":12720,"/size":32,"/vaddr":6442463664,"@id":"ZwGdiSetBitmapDimension"}
+{"/rva":40240,"/size":32,"/vaddr":6442491184,"@id":"ZwUserSetAppImeLevel"}

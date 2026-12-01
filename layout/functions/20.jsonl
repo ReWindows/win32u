@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33168,"/size":32,"@id":"NtUserDestroyInputContext"}

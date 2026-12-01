@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":32,"@id":"NtGdiDdDDICreateAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"NtGdiDeleteClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25104,"/size":32,"@id":"NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":32,"@id":"NtUserGetClassInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":32,"@id":"NtVisualCaptureBits"}

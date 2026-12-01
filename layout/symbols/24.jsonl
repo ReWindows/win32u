@@ -1,0 +1,10 @@
+{"/rva":20400,"/size":0,"/vaddr":6442471344,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/rva":23760,"/size":0,"/vaddr":6442474704,"@id":"NtGdiEndDoc"}
+{"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiEngAssociateSurface"}
+{"/rva":27888,"/size":0,"/vaddr":6442478832,"@id":"NtGdiPolyDraw"}
+{"/rva":28080,"/size":0,"/vaddr":6442479024,"@id":"NtGdiRemoveMergeFont"}
+{"/rva":32080,"/size":0,"/vaddr":6442483024,"@id":"NtUserAutoRotateScreen"}
+{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtUserGetIconSize"}
+{"/rva":35280,"/size":0,"/vaddr":6442486224,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":18160,"/size":32,"/vaddr":6442469104,"@id":"ZwGdiDdDDICreatePagingQueue"}
+{"/rva":18512,"/size":32,"/vaddr":6442469456,"@id":"ZwGdiDdDDIDestroyHwQueue"}

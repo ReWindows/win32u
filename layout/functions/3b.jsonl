@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6960,"/size":32,"@id":"NtGdiCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20304,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5840,"/size":32,"@id":"NtGdiRectVisible"}

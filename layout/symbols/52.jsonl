@@ -1,0 +1,12 @@
+{"/rva":19376,"/size":0,"/vaddr":6442470320,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/rva":21616,"/size":0,"/vaddr":6442472560,"@id":"NtGdiDdDDIReclaimAllocations"}
+{"/rva":7056,"/size":0,"/vaddr":6442458000,"@id":"NtGdiPatBlt"}
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"NtRIMSetTestModeStatus"}
+{"/rva":39728,"/size":0,"/vaddr":6442490672,"@id":"NtUserRegisterUserApiHook"}
+{"/rva":12880,"/size":32,"/vaddr":6442463824,"@id":"ZwGdiCreateColorSpace"}
+{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDdDDISetAllocationPriority"}
+{"/rva":23504,"/size":32,"/vaddr":6442474448,"@id":"ZwGdiDescribePixelFormat"}
+{"/rva":24400,"/size":32,"/vaddr":6442475344,"@id":"ZwGdiEngGradientFill"}
+{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiGetCurrentDpiInfo"}
+{"/rva":26256,"/size":32,"/vaddr":6442477200,"@id":"ZwGdiGetFontUnicodeRanges"}
+{"/rva":9232,"/size":32,"/vaddr":6442460176,"@id":"ZwUserOpenWindowStation"}

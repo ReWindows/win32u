@@ -1,0 +1,12 @@
+{"/rva":22480,"/size":0,"/vaddr":6442473424,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/rva":27664,"/size":0,"/vaddr":6442478608,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtRIMReadInput"}
+{"/rva":35888,"/size":0,"/vaddr":6442486832,"@id":"NtUserGetPointerDevices"}
+{"/rva":42768,"/size":0,"/vaddr":6442493712,"@id":"NtUserUpdateInstance"}
+{"/rva":14576,"/size":32,"/vaddr":6442465520,"@id":"ZwDCompositionTelemetrySetApplicationId"}
+{"/rva":15184,"/size":32,"/vaddr":6442466128,"@id":"ZwFlipObjectAddContent"}
+{"/rva":19056,"/size":32,"/vaddr":6442470000,"@id":"ZwGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":20880,"/size":32,"/vaddr":6442471824,"@id":"ZwGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/rva":24368,"/size":32,"/vaddr":6442475312,"@id":"ZwGdiEngFillPath"}
+{"/rva":42512,"/size":32,"/vaddr":6442493456,"@id":"ZwUserUndelegateInput"}
+{"/rva":43184,"/size":32,"/vaddr":6442494128,"@id":"ZwUserWindowFromPhysicalPoint"}

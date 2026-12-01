@@ -1,0 +1,10 @@
+{"/rva":26256,"/size":0,"/vaddr":6442477200,"@id":"NtGdiGetFontUnicodeRanges"}
+{"/rva":6672,"/size":0,"/vaddr":6442457616,"@id":"NtGdiGetTextCharsetInfo"}
+{"/rva":27344,"/size":0,"/vaddr":6442478288,"@id":"NtGdiInit"}
+{"/rva":29072,"/size":0,"/vaddr":6442480016,"@id":"NtGdiSetSystemPaletteUse"}
+{"/rva":32112,"/size":0,"/vaddr":6442483056,"@id":"NtUserBeginLayoutUpdate"}
+{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"ZwGdiDdDDICacheHybridQueryValue"}
+{"/rva":28656,"/size":32,"/vaddr":6442479600,"@id":"ZwGdiSetColorAdjustment"}
+{"/rva":8912,"/size":32,"/vaddr":6442459856,"@id":"ZwGdiSetLayout"}
+{"/rva":5424,"/size":32,"/vaddr":6442456368,"@id":"ZwUserEndDeferWindowPosEx"}
+{"/rva":38128,"/size":32,"/vaddr":6442489072,"@id":"ZwUserLoadKeyboardLayoutEx"}

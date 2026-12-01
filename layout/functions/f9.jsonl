@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26800,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11088,"/size":32,"@id":"NtGdiSetMetaRgn"}

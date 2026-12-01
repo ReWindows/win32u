@@ -1,0 +1,11 @@
+{"/rva":17968,"/size":0,"/vaddr":6442468912,"@id":"NtGdiDdDDICreateHwContext"}
+{"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/rva":10128,"/size":0,"/vaddr":6442461072,"@id":"NtUserGetMenuBarInfo"}
+{"/rva":21264,"/size":32,"/vaddr":6442472208,"@id":"ZwGdiDdDDIQueryClockCalibration"}
+{"/rva":24016,"/size":32,"/vaddr":6442474960,"@id":"ZwGdiEngCopyBits"}
+{"/rva":25936,"/size":32,"/vaddr":6442476880,"@id":"ZwGdiGetDeviceWidth"}
+{"/rva":29744,"/size":32,"/vaddr":6442480688,"@id":"ZwIsOneCoreTransformMode"}
+{"/rva":4400,"/size":32,"/vaddr":6442455344,"@id":"ZwUserGetMessage"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserQueryInformationThread"}
+{"/rva":41072,"/size":32,"/vaddr":6442492016,"@id":"ZwUserSetLayeredWindowAttributes"}
+{"/rva":4752,"/size":32,"/vaddr":6442455696,"@id":"ZwUserTranslateAccelerator"}

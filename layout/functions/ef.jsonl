@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":32,"@id":"NtDCompositionDestroyChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":32,"@id":"NtGdiGetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":32,"@id":"NtUserLockWorkStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8976,"/size":32,"@id":"NtUserThunkedMenuItemInfo"}

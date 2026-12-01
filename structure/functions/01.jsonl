@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionGetChannels","symbol_ids":["NtDCompositionGetChannels","ZwDCompositionGetChannels"]}
+{"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStopMiracastDisplayDevice","ZwGdiDdDDINetDispStopMiracastDisplayDevice"]}
+{"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform","ZwGdiModifyWorldTransform"]}
+{"@id":"NtQueryCompositionSurfaceRenderingRealization","symbol_ids":["NtQueryCompositionSurfaceRenderingRealization","ZwQueryCompositionSurfaceRenderingRealization"]}
+{"@id":"NtUserAttachThreadInput","symbol_ids":["NtUserAttachThreadInput","ZwUserAttachThreadInput"]}
+{"@id":"NtUserVkKeyScanEx","symbol_ids":["NtUserVkKeyScanEx","ZwUserVkKeyScanEx"]}

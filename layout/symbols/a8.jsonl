@@ -1,0 +1,8 @@
+{"/rva":42384,"/size":0,"/vaddr":6442493328,"@id":"NtUserTestForInteractiveUser"}
+{"/rva":20656,"/size":32,"/vaddr":6442471600,"@id":"ZwGdiDdDDIOpenSwapChain"}
+{"/rva":23088,"/size":32,"/vaddr":6442474032,"@id":"ZwGdiDdDDIUpdateAllocationProperty"}
+{"/rva":8720,"/size":32,"/vaddr":6442459664,"@id":"ZwGdiRectangle"}
+{"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwUserBitBltSysBmp"}
+{"/rva":33744,"/size":32,"/vaddr":6442484688,"@id":"ZwUserDwmKernelShutdown"}
+{"/rva":11056,"/size":32,"/vaddr":6442462000,"@id":"ZwUserGetControlColor"}
+{"/rva":41584,"/size":32,"/vaddr":6442492528,"@id":"ZwUserSetSystemTimer"}

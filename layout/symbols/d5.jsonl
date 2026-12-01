@@ -1,0 +1,12 @@
+{"/rva":14224,"/size":0,"/vaddr":6442465168,"@id":"NtDCompositionRetireFrame"}
+{"/rva":15216,"/size":0,"/vaddr":6442466160,"@id":"NtFlipObjectAddPoolBuffer"}
+{"/rva":21840,"/size":0,"/vaddr":6442472784,"@id":"NtGdiDdDDIRender"}
+{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/rva":40112,"/size":0,"/vaddr":6442491056,"@id":"NtUserSendEventMessage"}
+{"/rva":42512,"/size":0,"/vaddr":6442493456,"@id":"NtUserUndelegateInput"}
+{"/rva":18448,"/size":32,"/vaddr":6442469392,"@id":"ZwGdiDdDDIDestroyDevice"}
+{"/rva":29168,"/size":32,"/vaddr":6442480112,"@id":"ZwGdiStartDoc"}
+{"/rva":31600,"/size":32,"/vaddr":6442482544,"@id":"ZwTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":34352,"/size":32,"/vaddr":6442485296,"@id":"ZwUserGetActiveProcessesDpis"}
+{"/rva":34992,"/size":32,"/vaddr":6442485936,"@id":"ZwUserGetGestureConfig"}
+{"/rva":41616,"/size":32,"/vaddr":6442492560,"@id":"ZwUserSetTargetForResourceBrokering"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16912,"/size":32,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":32,"@id":"NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":32,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":32,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28912,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":32,"@id":"NtUserSBGetParms"}

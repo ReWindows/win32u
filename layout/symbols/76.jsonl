@@ -1,0 +1,14 @@
+{"/rva":15920,"/size":0,"/vaddr":6442466864,"@id":"NtGdiAddRemoteFontToDC"}
+{"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"NtGdiCreatePaletteInternal"}
+{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtGdiDdDDIAcquireKeyedMutex"}
+{"/rva":25936,"/size":0,"/vaddr":6442476880,"@id":"NtGdiGetDeviceWidth"}
+{"/rva":40848,"/size":0,"/vaddr":6442491792,"@id":"NtUserSetGestureConfig"}
+{"/rva":41712,"/size":0,"/vaddr":6442492656,"@id":"NtUserSetWindowArrangement"}
+{"/rva":4848,"/size":0,"/vaddr":6442455792,"@id":"NtUserWindowFromPoint"}
+{"/rva":17872,"/size":32,"/vaddr":6442468816,"@id":"ZwGdiDdDDICreateContextVirtual"}
+{"/rva":20048,"/size":32,"/vaddr":6442470992,"@id":"ZwGdiDdDDIMarkDeviceAsError"}
+{"/rva":10768,"/size":32,"/vaddr":6442461712,"@id":"ZwGdiOpenDCW"}
+{"/rva":30192,"/size":32,"/vaddr":6442481136,"@id":"ZwMITSynthesizeMouseInput"}
+{"/rva":10256,"/size":32,"/vaddr":6442461200,"@id":"ZwUserGetClipboardOwner"}
+{"/rva":9776,"/size":32,"/vaddr":6442460720,"@id":"ZwUserGetDoubleClickTime"}
+{"/rva":41744,"/size":32,"/vaddr":6442492688,"@id":"ZwUserSetWindowBand"}

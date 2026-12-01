@@ -1,0 +1,7 @@
+{"/rva":16240,"/size":0,"/vaddr":6442467184,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":37744,"/size":0,"/vaddr":6442488688,"@id":"NtUserInternalGetWindowIcon"}
+{"/rva":39024,"/size":0,"/vaddr":6442489968,"@id":"NtUserQueryBSDRWindow"}
+{"/rva":39600,"/size":0,"/vaddr":6442490544,"@id":"NtUserRegisterShellPTPListener"}
+{"/rva":32560,"/size":32,"/vaddr":6442483504,"@id":"ZwUserChildWindowFromPointEx"}
+{"/rva":38800,"/size":32,"/vaddr":6442489744,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":12144,"/size":32,"/vaddr":6442463088,"@id":"ZwUserUnhookWinEvent"}

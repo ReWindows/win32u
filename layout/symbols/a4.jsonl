@@ -1,0 +1,11 @@
+{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"NtGdiGetCharacterPlacementW"}
+{"/rva":10768,"/size":0,"/vaddr":6442461712,"@id":"NtGdiOpenDCW"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"NtGdiStrokeAndFillPath"}
+{"/rva":11504,"/size":0,"/vaddr":6442462448,"@id":"NtUserCreateAcceleratorTable"}
+{"/rva":10448,"/size":0,"/vaddr":6442461392,"@id":"NtUserOpenClipboard"}
+{"/rva":18800,"/size":32,"/vaddr":6442469744,"@id":"ZwGdiDdDDIDispMgrTargetOperation"}
+{"/rva":21136,"/size":32,"/vaddr":6442472080,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay3"}
+{"/rva":21296,"/size":32,"/vaddr":6442472240,"@id":"ZwGdiDdDDIQueryFSEBlock"}
+{"/rva":26672,"/size":32,"/vaddr":6442477616,"@id":"ZwGdiGetPath"}
+{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwUserCreateWindowGroup"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":32,"@id":"NtUserConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":32,"@id":"NtUserGetMonitorBrightness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":32,"@id":"NtUserGetThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":32,"@id":"NtUserScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":32,"@id":"NtUserSetWindowGroup"}

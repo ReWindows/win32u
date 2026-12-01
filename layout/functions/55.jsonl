@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8112,"/size":32,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22576,"/size":32,"@id":"NtGdiDdDDIShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23728,"/size":32,"@id":"NtGdiEnableEudc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":32,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37200,"/size":32,"@id":"NtUserInheritWindowMonitor"}

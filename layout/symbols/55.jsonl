@@ -1,0 +1,11 @@
+{"/rva":14480,"/size":0,"/vaddr":6442465424,"@id":"NtDCompositionTelemetryAnimationScenarioBegin"}
+{"/rva":8112,"/size":0,"/vaddr":6442459056,"@id":"NtGdiAlphaBlend"}
+{"/rva":22576,"/size":0,"/vaddr":6442473520,"@id":"NtGdiDdDDIShareObjects"}
+{"/rva":23728,"/size":0,"/vaddr":6442474672,"@id":"NtGdiEnableEudc"}
+{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/rva":37200,"/size":0,"/vaddr":6442488144,"@id":"NtUserInheritWindowMonitor"}
+{"/rva":18992,"/size":32,"/vaddr":6442469936,"@id":"ZwGdiDdDDIFlipOverlay"}
+{"/rva":10160,"/size":32,"/vaddr":6442461104,"@id":"ZwGdiGetNearestPaletteIndex"}
+{"/rva":29264,"/size":32,"/vaddr":6442480208,"@id":"ZwGdiStrokePath"}
+{"/rva":34256,"/size":32,"/vaddr":6442485200,"@id":"ZwUserFlashWindowEx"}
+{"/rva":35088,"/size":32,"/vaddr":6442486032,"@id":"ZwUserGetGuiResources"}

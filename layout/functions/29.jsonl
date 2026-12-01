@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18096,"/size":32,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26896,"/size":32,"@id":"NtGdiGetServerMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":32,"@id":"NtGdiRectInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":32,"@id":"NtGdiStartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5776,"/size":32,"@id":"NtGdiStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":32,"@id":"NtUserAlterWindowStyle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":32,"@id":"NtUserGetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}

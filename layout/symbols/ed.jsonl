@@ -1,0 +1,15 @@
+{"/rva":19536,"/size":0,"/vaddr":6442470480,"@id":"NtGdiDdDDIGetProcessDeviceRemovalSupport"}
+{"/rva":22224,"/size":0,"/vaddr":6442473168,"@id":"NtGdiDdDDISetMonitorColorSpaceTransform"}
+{"/rva":27152,"/size":0,"/vaddr":6442478096,"@id":"NtGdiGradientFill"}
+{"/rva":30288,"/size":0,"/vaddr":6442481232,"@id":"NtMITUpdateInputGlobals"}
+{"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"NtRIMDeviceIoControl"}
+{"/rva":11696,"/size":0,"/vaddr":6442462640,"@id":"NtUserEnumDisplayDevices"}
+{"/rva":11056,"/size":0,"/vaddr":6442462000,"@id":"NtUserGetControlColor"}
+{"/rva":43312,"/size":0,"/vaddr":6442494256,"@id":"NtUserSetWindowLongPtr"}
+{"/rva":13104,"/size":32,"/vaddr":6442464048,"@id":"ZwCreateCompositionInputSink"}
+{"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"ZwDuplicateCompositionInputSink"}
+{"/rva":22672,"/size":32,"/vaddr":6442473616,"@id":"ZwGdiDdDDISignalSynchronizationObject"}
+{"/rva":30000,"/size":32,"/vaddr":6442480944,"@id":"ZwMITDispatchCompletion"}
+{"/rva":32752,"/size":32,"/vaddr":6442483696,"@id":"ZwUserCreateDCompositionHwndTarget"}
+{"/rva":33520,"/size":32,"/vaddr":6442484464,"@id":"ZwUserDragObject"}
+{"/rva":4656,"/size":32,"/vaddr":6442455600,"@id":"ZwUserGetProp"}

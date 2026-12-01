@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":32,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":32,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7920,"/size":32,"@id":"NtUserCreateWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":32,"@id":"NtUserGetOwnerTransformedMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":32,"@id":"NtUserInjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":32,"@id":"NtUserMNDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":32,"@id":"NtUserTransformRect"}

@@ -1,0 +1,7 @@
+{"/rva":10192,"/size":0,"/vaddr":6442461136,"@id":"NtGdiGetCharWidthW"}
+{"/rva":30096,"/size":0,"/vaddr":6442481040,"@id":"NtMITSetInputCallbacks"}
+{"/rva":35728,"/size":0,"/vaddr":6442486672,"@id":"NtUserGetPointerCursorId"}
+{"/rva":15216,"/size":32,"/vaddr":6442466160,"@id":"ZwFlipObjectAddPoolBuffer"}
+{"/rva":18832,"/size":32,"/vaddr":6442469776,"@id":"ZwGdiDdDDIEnumAdapters"}
+{"/rva":11280,"/size":32,"/vaddr":6442462224,"@id":"ZwUserRealInternalGetMessage"}
+{"/rva":43360,"/size":2,"/vaddr":6442494304,"@id":"_guard_dispatch_icall_nop"}

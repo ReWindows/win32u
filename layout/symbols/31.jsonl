@@ -1,0 +1,15 @@
+{"/rva":16400,"/size":0,"/vaddr":6442467344,"@id":"NtGdiChangeGhostFont"}
+{"/rva":22768,"/size":0,"/vaddr":6442473712,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/rva":10064,"/size":0,"/vaddr":6442461008,"@id":"NtGdiGetPixel"}
+{"/rva":33296,"/size":0,"/vaddr":6442484240,"@id":"NtUserDisableThreadIme"}
+{"/rva":39792,"/size":0,"/vaddr":6442490736,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/rva":22032,"/size":32,"/vaddr":6442472976,"@id":"ZwGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/rva":23024,"/size":32,"/vaddr":6442473968,"@id":"ZwGdiDdDDIUnlock2"}
+{"/rva":24528,"/size":32,"/vaddr":6442475472,"@id":"ZwGdiEngPaint"}
+{"/rva":5680,"/size":32,"/vaddr":6442456624,"@id":"ZwGdiExtSelectClipRgn"}
+{"/rva":4784,"/size":32,"/vaddr":6442455728,"@id":"ZwGdiFlush"}
+{"/rva":31792,"/size":32,"/vaddr":6442482736,"@id":"ZwTokenManagerOpenSectionAndEvents"}
+{"/rva":34960,"/size":32,"/vaddr":6442485904,"@id":"ZwUserGetDpiForMonitor"}
+{"/rva":7984,"/size":32,"/vaddr":6442458928,"@id":"ZwUserGetKeyboardState"}
+{"/rva":37552,"/size":32,"/vaddr":6442488496,"@id":"ZwUserInjectGesture"}
+{"/rva":39120,"/size":32,"/vaddr":6442490064,"@id":"ZwUserQueryInputContext"}

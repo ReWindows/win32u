@@ -1,0 +1,5 @@
+{"/rva":23632,"/size":0,"/vaddr":6442474576,"@id":"NtGdiDrawEscape"}
+{"/rva":27760,"/size":0,"/vaddr":6442478704,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":29904,"/size":32,"/vaddr":6442480848,"@id":"ZwMITCoreMsgKSend"}
+{"/rva":38288,"/size":32,"/vaddr":6442489232,"@id":"ZwUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":4848,"/size":32,"/vaddr":6442455792,"@id":"ZwUserWindowFromPoint"}

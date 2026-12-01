@@ -1,0 +1,5 @@
+{"/rva":20112,"/size":32,"/vaddr":6442471056,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":12400,"/size":32,"/vaddr":6442463344,"@id":"ZwUserDdeInitialize"}
+{"/rva":37360,"/size":32,"/vaddr":6442488304,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":37648,"/size":32,"/vaddr":6442488592,"@id":"ZwUserInjectPointerInput"}
+{"/rva":37776,"/size":32,"/vaddr":6442488720,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}

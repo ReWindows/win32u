@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":11472,"/size":32,"@id":"NtGdiCombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18640,"/size":32,"@id":"NtGdiDdDDIDestroyPagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22384,"/size":32,"@id":"NtGdiDdDDISetStablePowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23184,"/size":32,"@id":"NtGdiDdDDIWaitForIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23440,"/size":32,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":32,"@id":"NtGdiEngPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":32,"@id":"NtGdiGetCertificateByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"NtGdiGetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":32,"@id":"NtUserValidateRect"}

@@ -1,0 +1,6 @@
+{"/rva":18416,"/size":0,"/vaddr":6442469360,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":42032,"/size":0,"/vaddr":6442492976,"@id":"NtUserShowCursor"}
+{"/rva":14480,"/size":32,"/vaddr":6442465424,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
+{"/rva":6832,"/size":32,"/vaddr":6442457776,"@id":"ZwGdiExtGetObjectW"}
+{"/rva":11824,"/size":32,"/vaddr":6442462768,"@id":"ZwGdiSetBoundsRect"}

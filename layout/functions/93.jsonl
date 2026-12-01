@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20592,"/size":32,"@id":"NtGdiDdDDIOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":32,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10320,"/size":32,"@id":"NtUserBitBltSysBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7376,"/size":32,"@id":"NtUserGetWindowDC"}

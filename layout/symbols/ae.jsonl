@@ -1,0 +1,11 @@
+{"/rva":15792,"/size":0,"/vaddr":6442466736,"@id":"NtGdiAbortPath"}
+{"/rva":20624,"/size":0,"/vaddr":6442471568,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/rva":23088,"/size":0,"/vaddr":6442474032,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
+{"/rva":6000,"/size":0,"/vaddr":6442456944,"@id":"NtGdiExtTextOutW"}
+{"/rva":35568,"/size":0,"/vaddr":6442486512,"@id":"NtUserGetMenuItemRect"}
+{"/rva":42096,"/size":0,"/vaddr":6442493040,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/rva":15600,"/size":32,"/vaddr":6442466544,"@id":"ZwFlipObjectQueryNextMessageToProducer"}
+{"/rva":20624,"/size":32,"/vaddr":6442471568,"@id":"ZwGdiDdDDIOpenResourceFromNtHandle"}
+{"/rva":24816,"/size":32,"/vaddr":6442475760,"@id":"ZwGdiEnsureDpiDepDefaultGuiFontForPlateau"}
+{"/rva":32496,"/size":32,"/vaddr":6442483440,"@id":"ZwUserCheckProcessSession"}
+{"/rva":41424,"/size":32,"/vaddr":6442492368,"@id":"ZwUserSetProcessRestrictionExemption"}

@@ -1,0 +1,8 @@
+{"/rva":15440,"/size":0,"/vaddr":6442466384,"@id":"NtFlipObjectCreate"}
+{"/rva":10672,"/size":0,"/vaddr":6442461616,"@id":"NtGdiGetFontData"}
+{"/rva":10704,"/size":0,"/vaddr":6442461648,"@id":"NtUserGetOpenClipboardWindow"}
+{"/rva":43280,"/size":0,"/vaddr":6442494224,"@id":"NtUserSetClassLongPtr"}
+{"/rva":22960,"/size":32,"/vaddr":6442473904,"@id":"ZwGdiDdDDIUnOrderedPresentSwapChain"}
+{"/rva":6256,"/size":32,"/vaddr":6442457200,"@id":"ZwGdiGetRegionData"}
+{"/rva":28848,"/size":32,"/vaddr":6442479792,"@id":"ZwGdiSetMagicColors"}
+{"/rva":7280,"/size":32,"/vaddr":6442458224,"@id":"ZwUserGetSystemMenu"}

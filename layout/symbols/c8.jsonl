@@ -1,0 +1,5 @@
+{"/rva":8144,"/size":0,"/vaddr":6442459088,"@id":"NtGdiOffsetRgn"}
+{"/rva":6416,"/size":0,"/vaddr":6442457360,"@id":"NtUserGetCPD"}
+{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserGetImeInfoEx"}
+{"/rva":35920,"/size":32,"/vaddr":6442486864,"@id":"ZwUserGetPointerFrameArrivalTimes"}
+{"/rva":37392,"/size":32,"/vaddr":6442488336,"@id":"ZwUserInitializePointerDeviceInjection"}

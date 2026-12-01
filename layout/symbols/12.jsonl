@@ -1,0 +1,13 @@
+{"/rva":22320,"/size":0,"/vaddr":6442473264,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/rva":32496,"/size":0,"/vaddr":6442483440,"@id":"NtUserCheckProcessSession"}
+{"/rva":9104,"/size":0,"/vaddr":6442460048,"@id":"NtUserDestroyCursor"}
+{"/rva":33712,"/size":0,"/vaddr":6442484656,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserGetRawInputDeviceInfo"}
+{"/rva":4752,"/size":0,"/vaddr":6442455696,"@id":"NtUserTranslateAccelerator"}
+{"/rva":13200,"/size":32,"/vaddr":6442464144,"@id":"ZwDCompositionAddCrossDeviceVisualChild"}
+{"/rva":13904,"/size":32,"/vaddr":6442464848,"@id":"ZwDCompositionGetDeletedResources"}
+{"/rva":17840,"/size":32,"/vaddr":6442468784,"@id":"ZwGdiDdDDICreateContext"}
+{"/rva":19632,"/size":32,"/vaddr":6442470576,"@id":"ZwGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/rva":26384,"/size":32,"/vaddr":6442477328,"@id":"ZwGdiGetGlyphOutline"}
+{"/rva":34128,"/size":32,"/vaddr":6442485072,"@id":"ZwUserEnableWindowGroupPolicy"}
+{"/rva":10128,"/size":32,"/vaddr":6442461072,"@id":"ZwUserGetMenuBarInfo"}

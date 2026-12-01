@@ -1,0 +1,4 @@
+{"/rva":13520,"/size":32,"/vaddr":6442464464,"@id":"ZwDCompositionCreateSharedVisualHandle"}
+{"/rva":33264,"/size":32,"/vaddr":6442484208,"@id":"ZwUserDisableProcessWindowFiltering"}
+{"/rva":35504,"/size":32,"/vaddr":6442486448,"@id":"ZwUserGetListBoxInfo"}
+{"/rva":4336,"/size":32,"/vaddr":6442455280,"@id":"ZwUserInvalidateRect"}

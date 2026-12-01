@@ -1,0 +1,7 @@
+{"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace","ZwGdiCreateColorSpace"]}
+{"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityBand","ZwGdiDdDDIGetProcessSchedulingPriorityBand"]}
+{"@id":"NtGdiGetFontResourceInfoInternalW","symbol_ids":["NtGdiGetFontResourceInfoInternalW","ZwGdiGetFontResourceInfoInternalW"]}
+{"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex","ZwGdiGetNearestPaletteIndex"]}
+{"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel","ZwGdiSetPixel"]}
+{"@id":"NtUserDwmKernelShutdown","symbol_ids":["NtUserDwmKernelShutdown","ZwUserDwmKernelShutdown"]}
+{"@id":"NtUserGetListBoxInfo","symbol_ids":["NtUserGetListBoxInfo","ZwUserGetListBoxInfo"]}

@@ -1,0 +1,6 @@
+{"@id":"NtGdiGetDCPoint","symbol_ids":["NtGdiGetDCPoint","ZwGdiGetDCPoint"]}
+{"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW","ZwGdiGetStringBitmapW"]}
+{"@id":"NtRIMOnPnpNotification","symbol_ids":["NtRIMOnPnpNotification","ZwRIMOnPnpNotification"]}
+{"@id":"NtUserCallNoParam","symbol_ids":["NtUserCallNoParam","ZwUserCallNoParam"]}
+{"@id":"NtUserDeleteWindowGroup","symbol_ids":["NtUserDeleteWindowGroup","ZwUserDeleteWindowGroup"]}
+{"@id":"NtUserScrollWindowEx","symbol_ids":["NtUserScrollWindowEx","ZwUserScrollWindowEx"]}

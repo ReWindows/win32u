@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27504,"/size":32,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30416,"/size":32,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":32,"@id":"NtQueryCompositionSurfaceHDRMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12368,"/size":32,"@id":"NtUserCallHwnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":32,"@id":"NtUserGetComboBoxInfo"}

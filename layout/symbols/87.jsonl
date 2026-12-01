@@ -1,0 +1,7 @@
+{"/rva":25712,"/size":0,"/vaddr":6442476656,"@id":"NtGdiGetColorAdjustment"}
+{"/rva":13392,"/size":32,"/vaddr":6442464336,"@id":"ZwDCompositionCreateAndBindSharedSection"}
+{"/rva":14160,"/size":32,"/vaddr":6442465104,"@id":"ZwDCompositionReleaseAllResources"}
+{"/rva":18224,"/size":32,"/vaddr":6442469168,"@id":"ZwGdiDdDDICreateSwapChain"}
+{"/rva":28560,"/size":32,"/vaddr":6442479504,"@id":"ZwGdiSelectPen"}
+{"/rva":7216,"/size":32,"/vaddr":6442458160,"@id":"ZwUserPostThreadMessage"}
+{"/rva":40880,"/size":32,"/vaddr":6442491824,"@id":"ZwUserSetImeHotKey"}

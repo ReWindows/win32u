@@ -1,0 +1,15 @@
+{"/rva":9840,"/size":0,"/vaddr":6442460784,"@id":"NtGdiCreateSolidBrush"}
+{"/rva":18160,"/size":0,"/vaddr":6442469104,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/rva":28016,"/size":0,"/vaddr":6442478960,"@id":"NtGdiQueryFonts"}
+{"/rva":9264,"/size":0,"/vaddr":6442460208,"@id":"NtUserSetCursorIconData"}
+{"/rva":41040,"/size":0,"/vaddr":6442491984,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":15632,"/size":32,"/vaddr":6442466576,"@id":"ZwFlipObjectReadNextMessageToProducer"}
+{"/rva":15728,"/size":32,"/vaddr":6442466672,"@id":"ZwFlipObjectSetContent"}
+{"/rva":15824,"/size":32,"/vaddr":6442466768,"@id":"ZwGdiAddEmbFontToDC"}
+{"/rva":19408,"/size":32,"/vaddr":6442470352,"@id":"ZwGdiDdDDIGetOverlayState"}
+{"/rva":21712,"/size":32,"/vaddr":6442472656,"@id":"ZwGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwGdiInvertRgn"}
+{"/rva":31952,"/size":32,"/vaddr":6442482896,"@id":"ZwUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":10416,"/size":32,"/vaddr":6442461360,"@id":"ZwUserCloseClipboard"}
+{"/rva":33776,"/size":32,"/vaddr":6442484720,"@id":"ZwUserDwmKernelStartup"}
+{"/rva":40720,"/size":32,"/vaddr":6442491664,"@id":"ZwUserSetDisplayConfig"}

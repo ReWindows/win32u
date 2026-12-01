@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26768,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39664,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}

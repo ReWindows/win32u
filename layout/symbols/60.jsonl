@@ -1,0 +1,9 @@
+{"/rva":21552,"/size":0,"/vaddr":6442472496,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":32368,"/size":0,"/vaddr":6442483312,"@id":"NtUserChangeDisplaySettings"}
+{"/rva":34064,"/size":0,"/vaddr":6442485008,"@id":"NtUserEnableTouchPad"}
+{"/rva":14640,"/size":32,"/vaddr":6442465584,"@id":"ZwDCompositionTelemetryTouchInteractionEnd"}
+{"/rva":19280,"/size":32,"/vaddr":6442470224,"@id":"ZwGdiDdDDIGetDisplayModeList"}
+{"/rva":6480,"/size":32,"/vaddr":6442457424,"@id":"ZwGdiDoPalette"}
+{"/rva":30608,"/size":32,"/vaddr":6442481552,"@id":"ZwQueryCompositionInputSinkLuid"}
+{"/rva":34096,"/size":32,"/vaddr":6442485040,"@id":"ZwUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":8400,"/size":32,"/vaddr":6442459344,"@id":"ZwUserGetUpdateRgn"}

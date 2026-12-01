@@ -1,0 +1,7 @@
+{"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"NtGdiUpdateTransform"}
+{"/rva":29968,"/size":0,"/vaddr":6442480912,"@id":"NtMITDisableMouseIntercept"}
+{"/rva":14224,"/size":32,"/vaddr":6442465168,"@id":"ZwDCompositionRetireFrame"}
+{"/rva":26896,"/size":32,"/vaddr":6442477840,"@id":"ZwGdiGetServerMetaFileBits"}
+{"/rva":41680,"/size":32,"/vaddr":6442492624,"@id":"ZwUserSetThreadLayoutHandles"}
+{"/rva":42384,"/size":32,"/vaddr":6442493328,"@id":"ZwUserTestForInteractiveUser"}

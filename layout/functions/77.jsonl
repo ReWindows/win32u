@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":32,"@id":"NtGdiEllipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":32,"@id":"NtMITGetCursorUpdateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtUserDefSetText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"NtUserGetWindowProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40336,"/size":32,"@id":"NtUserSetBrokeredForeground"}

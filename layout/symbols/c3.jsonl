@@ -1,0 +1,7 @@
+{"/rva":22448,"/size":0,"/vaddr":6442473392,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":26672,"/size":0,"/vaddr":6442477616,"@id":"NtGdiGetPath"}
+{"/rva":14256,"/size":32,"/vaddr":6442465200,"@id":"ZwDCompositionSetChannelCallbackId"}
+{"/rva":19120,"/size":32,"/vaddr":6442470064,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":12784,"/size":32,"/vaddr":6442463728,"@id":"ZwUserChangeClipboardChain"}
+{"/rva":40752,"/size":32,"/vaddr":6442491696,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":42896,"/size":32,"/vaddr":6442493840,"@id":"ZwUserUpdateWindowTrackingInfo"}

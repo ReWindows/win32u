@@ -1,0 +1,12 @@
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtEnableOneCoreTransformMode"}
+{"/rva":18000,"/size":0,"/vaddr":6442468944,"@id":"NtGdiDdDDICreateHwQueue"}
+{"/rva":19632,"/size":0,"/vaddr":6442470576,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/rva":8720,"/size":0,"/vaddr":6442459664,"@id":"NtGdiRectangle"}
+{"/rva":32144,"/size":0,"/vaddr":6442483088,"@id":"NtUserBlockInput"}
+{"/rva":11312,"/size":0,"/vaddr":6442462256,"@id":"NtUserCreateLocalMemHandle"}
+{"/rva":41872,"/size":0,"/vaddr":6442492816,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/rva":31504,"/size":32,"/vaddr":6442482448,"@id":"ZwSetCompositionSurfaceDirectFlipState"}
+{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwUnBindCompositionSurface"}
+{"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwUserDelegateCapturePointers"}
+{"/rva":34064,"/size":32,"/vaddr":6442485008,"@id":"ZwUserEnableTouchPad"}
+{"/rva":34704,"/size":32,"/vaddr":6442485648,"@id":"ZwUserGetCursorDims"}

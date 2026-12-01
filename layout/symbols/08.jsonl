@@ -1,0 +1,11 @@
+{"/rva":18864,"/size":0,"/vaddr":6442469808,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/rva":23120,"/size":0,"/vaddr":6442474064,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":24944,"/size":0,"/vaddr":6442475888,"@id":"NtGdiExtFloodFill"}
+{"/rva":26448,"/size":0,"/vaddr":6442477392,"@id":"NtGdiGetLinkedUFIs"}
+{"/rva":36112,"/size":0,"/vaddr":6442487056,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/rva":15760,"/size":32,"/vaddr":6442466704,"@id":"ZwGdiAbortDoc"}
+{"/rva":9008,"/size":32,"/vaddr":6442459952,"@id":"ZwGdiExcludeClipRect"}
+{"/rva":25680,"/size":32,"/vaddr":6442476624,"@id":"ZwGdiGetCharacterPlacementW"}
+{"/rva":9488,"/size":32,"/vaddr":6442460432,"@id":"ZwGdiSetBrushOrg"}
+{"/rva":9136,"/size":32,"/vaddr":6442460080,"@id":"ZwUserDestroyWindow"}
+{"/rva":42864,"/size":32,"/vaddr":6442493808,"@id":"ZwUserUpdateWindowInputSinkHints"}

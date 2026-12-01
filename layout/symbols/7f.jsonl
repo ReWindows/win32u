@@ -1,0 +1,8 @@
+{"/rva":14800,"/size":0,"/vaddr":6442465744,"@id":"NtDWMCommitInputSystemOutputConfig"}
+{"/rva":25968,"/size":0,"/vaddr":6442476912,"@id":"NtGdiGetDhpdev"}
+{"/rva":29616,"/size":0,"/vaddr":6442480560,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":5168,"/size":0,"/vaddr":6442456112,"@id":"NtUserCallNextHookEx"}
+{"/rva":32688,"/size":0,"/vaddr":6442483632,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":7472,"/size":32,"/vaddr":6442458416,"@id":"ZwGdiGetAndSetDCDword"}
+{"/rva":30352,"/size":32,"/vaddr":6442481296,"@id":"ZwMapVisualRelativePoints"}

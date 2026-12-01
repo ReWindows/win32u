@@ -1,0 +1,8 @@
+{"@id":"NtFlipObjectDisconnectEndpoint","symbol_ids":["NtFlipObjectDisconnectEndpoint","ZwFlipObjectDisconnectEndpoint"]}
+{"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill","ZwGdiEngGradientFill"]}
+{"@id":"NtMITCoreMsgKSend","symbol_ids":["NtMITCoreMsgKSend","ZwMITCoreMsgKSend"]}
+{"@id":"NtUserEndDeferWindowPosEx","symbol_ids":["NtUserEndDeferWindowPosEx","ZwUserEndDeferWindowPosEx"]}
+{"@id":"NtUserSetProcessUIAccessZorder","symbol_ids":["NtUserSetProcessUIAccessZorder","ZwUserSetProcessUIAccessZorder"]}
+{"@id":"NtUserShowWindow","symbol_ids":["NtUserShowWindow","ZwUserShowWindow"]}
+{"@id":"NtUserUnregisterClass","symbol_ids":["NtUserUnregisterClass","ZwUserUnregisterClass"]}
+{"@id":"NtUserWindowFromPhysicalPoint","symbol_ids":["NtUserWindowFromPhysicalPoint","ZwUserWindowFromPhysicalPoint"]}

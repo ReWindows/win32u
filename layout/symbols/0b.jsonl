@@ -1,0 +1,7 @@
+{"/rva":9200,"/size":0,"/vaddr":6442460144,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/rva":33200,"/size":0,"/vaddr":6442484144,"@id":"NtUserDestroyPalmRejectionDelayZone"}
+{"/rva":38128,"/size":0,"/vaddr":6442489072,"@id":"NtUserLoadKeyboardLayoutEx"}
+{"/rva":4976,"/size":0,"/vaddr":6442455920,"@id":"NtUserSetTimer"}
+{"/rva":21456,"/size":32,"/vaddr":6442472400,"@id":"ZwGdiDdDDIQueryResourceInfo"}
+{"/rva":26960,"/size":32,"/vaddr":6442477904,"@id":"ZwGdiGetStats"}
+{"/rva":33424,"/size":32,"/vaddr":6442484368,"@id":"ZwUserDoSoundConnect"}

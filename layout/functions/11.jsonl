@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":5904,"/size":32,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":32,"@id":"NtUserSetFallbackForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11024,"/size":32,"@id":"NtUserSetWindowPlacement"}

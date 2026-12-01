@@ -1,0 +1,11 @@
+{"/rva":30768,"/size":0,"/vaddr":6442481712,"@id":"NtQueryCompositionSurfaceStatistics"}
+{"/rva":33424,"/size":0,"/vaddr":6442484368,"@id":"NtUserDoSoundConnect"}
+{"/rva":38768,"/size":0,"/vaddr":6442489712,"@id":"NtUserPaintMonitor"}
+{"/rva":15056,"/size":32,"/vaddr":6442466000,"@id":"ZwDxgkVailConnect"}
+{"/rva":15536,"/size":32,"/vaddr":6442466480,"@id":"ZwFlipObjectQueryBufferAvailableEvent"}
+{"/rva":20368,"/size":32,"/vaddr":6442471312,"@id":"ZwGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiEngComputeGlyphSet"}
+{"/rva":31376,"/size":32,"/vaddr":6442482320,"@id":"ZwRIMUnregisterForInput"}
+{"/rva":9104,"/size":32,"/vaddr":6442460048,"@id":"ZwUserDestroyCursor"}
+{"/rva":36176,"/size":32,"/vaddr":6442487120,"@id":"ZwUserGetQueueStatusReadonly"}
+{"/rva":41200,"/size":32,"/vaddr":6442492144,"@id":"ZwUserSetMenuFlagRtoL"}

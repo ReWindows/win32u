@@ -1,0 +1,7 @@
+{"@id":"NtDCompositionTelemetryAnimationScenarioReference","symbol_ids":["NtDCompositionTelemetryAnimationScenarioReference","ZwDCompositionTelemetryAnimationScenarioReference"]}
+{"@id":"NtGdiExcludeClipRect","symbol_ids":["NtGdiExcludeClipRect","ZwGdiExcludeClipRect"]}
+{"@id":"NtUserEnableNonClientDpiScaling","symbol_ids":["NtUserEnableNonClientDpiScaling","ZwUserEnableNonClientDpiScaling"]}
+{"@id":"NtUserGetImeHotKey","symbol_ids":["NtUserGetImeHotKey","ZwUserGetImeHotKey"]}
+{"@id":"NtUserRemoteRedrawRectangle","symbol_ids":["NtUserRemoteRedrawRectangle","ZwUserRemoteRedrawRectangle"]}
+{"@id":"NtUserSetClassLong","symbol_ids":["NtUserSetClassLong","ZwUserSetClassLong"]}
+{"@id":"NtUserSetImeInfoEx","symbol_ids":["NtUserSetImeInfoEx","ZwUserSetImeInfoEx"]}

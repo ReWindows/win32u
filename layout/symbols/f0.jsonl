@@ -1,0 +1,9 @@
+{"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":20176,"/size":0,"/vaddr":6442471120,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":24880,"/size":0,"/vaddr":6442475824,"@id":"NtGdiEnumObjects"}
+{"/rva":37872,"/size":0,"/vaddr":6442488816,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/rva":12848,"/size":0,"/vaddr":6442463792,"@id":"NtUserShowWindowAsync"}
+{"/rva":16880,"/size":32,"/vaddr":6442467824,"@id":"ZwGdiCreateRoundRectRgn"}
+{"/rva":24848,"/size":32,"/vaddr":6442475792,"@id":"ZwGdiEnumFonts"}
+{"/rva":33552,"/size":32,"/vaddr":6442484496,"@id":"ZwUserDrawAnimatedRects"}
