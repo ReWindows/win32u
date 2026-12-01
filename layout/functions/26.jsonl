@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18768,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtMITSynthesizeKeyboardInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":32,"@id":"NtUserRemoteDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":32,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10768,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMITSynthesizeKeyboardInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44784,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":32,"@id":"NtUserRemoteDisconnect"}

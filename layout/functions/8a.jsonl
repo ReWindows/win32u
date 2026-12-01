@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtMITEnableMouseIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":32,"@id":"NtUserGetCaretBlinkTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferences"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":32,"@id":"NtUserGetExtendedPointerDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":32,"@id":"NtMITEnableMouseIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11984,"/size":32,"@id":"NtUserGetCaretBlinkTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":32,"@id":"NtUserGetExtendedPointerDeviceProperty"}

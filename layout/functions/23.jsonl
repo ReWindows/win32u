@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41872,"/size":32,"@id":"NtUserGetTopLevelWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":32,"@id":"NtUserPhysicalToLogicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":32,"@id":"NtUserSetClipboardData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17616,"/size":32,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41904,"/size":32,"@id":"NtUserGetTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":32,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":32,"@id":"NtUserSetClipboardData"}

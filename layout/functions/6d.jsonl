@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21520,"/size":32,"@id":"NtGdiDdDDILock2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":32,"@id":"NtUserSetJobUILimits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":32,"@id":"NtGdiDdDDILock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetJobUILimits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":32,"@id":"NtUserSetThreadLayoutHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":32,"@id":"NtUserSetWinEventHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12496,"/size":32,"@id":"NtUserSetWinEventHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":32,"@id":"NtUserSetWindowCompositionTransition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50704,"/size":32,"@id":"NtUserSetWindowState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52176,"/size":32,"@id":"NtUserUpdateWindowInputSinkHints"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":32,"@id":"NtDCompositionGetFrameIdFromBatchId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22032,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29616,"/size":32,"@id":"NtGdiRoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":32,"@id":"NtUserDrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8016,"/size":32,"@id":"NtUserGetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14352,"/size":32,"@id":"NtDCompositionGetFrameIdFromBatchId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8816,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29648,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35248,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":32,"@id":"NtUserGetObjectInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50832,"/size":32,"@id":"NtUserShellHandwritingHandleDelegatedInput"}

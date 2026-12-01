@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14896,"/size":32,"@id":"NtDCompositionSuspendAnimations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":32,"@id":"NtFlipObjectOpen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6160,"/size":32,"@id":"NtUserSetScrollInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":32,"@id":"NtDCompositionSuspendAnimations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16976,"/size":32,"@id":"NtFlipObjectOpen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":32,"@id":"NtUserSetScrollInfo"}

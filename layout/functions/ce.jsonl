@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9264,"/size":32,"@id":"NtGdiGetTextExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":32,"@id":"NtMITActivateInputProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":32,"@id":"NtMITSetKeyboardOverriderState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":32,"@id":"NtUserDownlevelTouchpad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserEndMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5552,"/size":32,"@id":"NtUserSetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":32,"@id":"NtGdiGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":32,"@id":"NtMITActivateInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32048,"/size":32,"@id":"NtMITSetKeyboardOverriderState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":32,"@id":"NtUserDownlevelTouchpad"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":32,"@id":"NtUserEndMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":32,"@id":"NtUserSetCursor"}

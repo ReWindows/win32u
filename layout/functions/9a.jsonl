@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19696,"/size":32,"@id":"NtGdiDdDDICreateProtectedSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":32,"@id":"NtGdiDdDDIDestroyHwContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":32,"@id":"NtUserCalculatePopupWindowPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"NtUserGetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":32,"@id":"NtGdiDdDDICreateProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIDestroyHwContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24240,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":32,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":32,"@id":"NtUserGetIconInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51856,"/size":32,"@id":"NtUserUnregisterSessionPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52624,"/size":32,"@id":"NtValidateCompositionSurfaceHandle"}

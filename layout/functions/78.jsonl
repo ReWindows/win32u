@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":32,"@id":"NtGdiCreateMetafileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25808,"/size":32,"@id":"NtGdiEngEraseSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":32,"@id":"NtUserAllowSetForegroundWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":32,"@id":"NtUserCtxDisplayIOCtl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":32,"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":32,"@id":"NtGdiCreateMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":32,"@id":"NtGdiEngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":32,"@id":"NtUserAllowSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserCtxDisplayIOCtl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48752,"/size":32,"@id":"NtUserSetFullscreenMagnifierOffsetsDWMUpdated"}

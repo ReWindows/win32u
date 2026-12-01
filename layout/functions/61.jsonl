@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22192,"/size":32,"@id":"NtGdiDdDDIOpenSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":32,"@id":"NtUserBuildNameList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5392,"/size":32,"@id":"NtUserCallMsgFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":32,"@id":"NtUserExcludeUpdateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":32,"@id":"NtUserGetAtomName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":32,"@id":"NtUserHideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47792,"/size":32,"@id":"NtUserSetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":32,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9936,"/size":32,"@id":"NtUserBuildNameList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserCallMsgFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7216,"/size":32,"@id":"NtUserExcludeUpdateRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":32,"@id":"NtUserGetAtomName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":32,"@id":"NtUserHideCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47824,"/size":32,"@id":"NtUserSetAppImeLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51600,"/size":32,"@id":"NtUserTrackPopupMenuEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4715,"/size":37,"@id":"RtlUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4747,"/size":37,"@id":"RtlUnhandledExceptionFilter"}
