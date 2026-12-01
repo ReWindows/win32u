@@ -1,9 +1,9 @@
-{"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"NtGdiCreateBitmapFromDxSurface2"}
-{"/rva":28592,"/size":0,"/vaddr":6442479536,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/rva":40496,"/size":0,"/vaddr":6442491440,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/rva":40560,"/size":0,"/vaddr":6442491504,"@id":"NtUserReportInertia"}
-{"/rva":19920,"/size":32,"/vaddr":6442470864,"@id":"ZwGdiDdDDIGetRuntimeData"}
-{"/rva":27728,"/size":32,"/vaddr":6442478672,"@id":"ZwGdiMakeInfoDC"}
-{"/rva":32336,"/size":32,"/vaddr":6442483280,"@id":"ZwUserAddClipboardFormatListener"}
+{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":40528,"/size":0,"/vaddr":6442491472,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/rva":40592,"/size":0,"/vaddr":6442491536,"@id":"NtUserReportInertia"}
+{"/rva":19952,"/size":32,"/vaddr":6442470896,"@id":"ZwGdiDdDDIGetRuntimeData"}
+{"/rva":27760,"/size":32,"/vaddr":6442478704,"@id":"ZwGdiMakeInfoDC"}
+{"/rva":32368,"/size":32,"/vaddr":6442483312,"@id":"ZwUserAddClipboardFormatListener"}
 {"/rva":5296,"/size":32,"/vaddr":6442456240,"@id":"ZwUserCallHwndLock"}
-{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserPhysicalToLogicalDpiPointForWindow"}
+{"/rva":39408,"/size":32,"/vaddr":6442490352,"@id":"ZwUserPhysicalToLogicalDpiPointForWindow"}

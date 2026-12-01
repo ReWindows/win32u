@@ -1,7 +1,7 @@
 {"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"NtGdiGetCharWidthW"}
-{"/rva":30352,"/size":0,"/vaddr":6442481296,"@id":"NtMITSetInputCallbacks"}
-{"/rva":36240,"/size":0,"/vaddr":6442487184,"@id":"NtUserGetPointerCursorId"}
-{"/rva":15440,"/size":32,"/vaddr":6442466384,"@id":"ZwFlipObjectAddPoolBuffer"}
-{"/rva":19088,"/size":32,"/vaddr":6442470032,"@id":"ZwGdiDdDDIEnumAdapters"}
+{"/rva":30384,"/size":0,"/vaddr":6442481328,"@id":"NtMITSetInputCallbacks"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserGetPointerCursorId"}
+{"/rva":15472,"/size":32,"/vaddr":6442466416,"@id":"ZwFlipObjectAddPoolBuffer"}
+{"/rva":19120,"/size":32,"/vaddr":6442470064,"@id":"ZwGdiDdDDIEnumAdapters"}
 {"/rva":11312,"/size":32,"/vaddr":6442462256,"@id":"ZwUserRealInternalGetMessage"}
-{"/rva":43904,"/size":2,"/vaddr":6442494848,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":43936,"/size":2,"/vaddr":6442494880,"@id":"_guard_dispatch_icall_nop"}

@@ -1,6 +1,6 @@
 {"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserBuildHwndList"}
-{"/rva":41712,"/size":0,"/vaddr":6442492656,"@id":"NtUserSetMenu"}
-{"/rva":21232,"/size":32,"/vaddr":6442472176,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":29488,"/size":32,"/vaddr":6442480432,"@id":"ZwGdiStartPage"}
+{"/rva":41744,"/size":0,"/vaddr":6442492688,"@id":"NtUserSetMenu"}
+{"/rva":21264,"/size":32,"/vaddr":6442472208,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":29520,"/size":32,"/vaddr":6442480464,"@id":"ZwGdiStartPage"}
 {"/rva":4304,"/size":32,"/vaddr":6442455248,"@id":"ZwUserCallOneParam"}
 {"/rva":4624,"/size":32,"/vaddr":6442455568,"@id":"ZwUserWaitMessage"}

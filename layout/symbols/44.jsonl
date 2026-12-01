@@ -1,10 +1,10 @@
 {"/rva":12912,"/size":0,"/vaddr":6442463856,"@id":"NtGdiCreateColorSpace"}
-{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
-{"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/rva":19856,"/size":0,"/vaddr":6442470800,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":26544,"/size":0,"/vaddr":6442477488,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/rva":10192,"/size":0,"/vaddr":6442461136,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/rva":9584,"/size":0,"/vaddr":6442460528,"@id":"NtGdiSetPixel"}
-{"/rva":34224,"/size":0,"/vaddr":6442485168,"@id":"NtUserDwmKernelShutdown"}
-{"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"NtUserGetListBoxInfo"}
-{"/rva":26736,"/size":32,"/vaddr":6442477680,"@id":"ZwGdiGetLinkedUFIs"}
+{"/rva":34256,"/size":0,"/vaddr":6442485200,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"NtUserGetListBoxInfo"}
+{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":7632,"/size":32,"/vaddr":6442458576,"@id":"ZwUserGetObjectInformation"}
-{"/rva":42768,"/size":32,"/vaddr":6442493712,"@id":"ZwUserSlicerControl"}
+{"/rva":42800,"/size":32,"/vaddr":6442493744,"@id":"ZwUserSlicerControl"}

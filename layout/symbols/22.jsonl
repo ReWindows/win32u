@@ -1,7 +1,7 @@
 {"/rva":10960,"/size":0,"/vaddr":6442461904,"@id":"NtUserConsoleControl"}
 {"/rva":4240,"/size":0,"/vaddr":6442455184,"@id":"NtUserGetThreadState"}
 {"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"NtUserScrollDC"}
-{"/rva":42448,"/size":0,"/vaddr":6442493392,"@id":"NtUserSetWindowGroup"}
-{"/rva":19600,"/size":32,"/vaddr":6442470544,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":42480,"/size":0,"/vaddr":6442493424,"@id":"NtUserSetWindowGroup"}
+{"/rva":19632,"/size":32,"/vaddr":6442470576,"@id":"ZwGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/rva":6064,"/size":32,"/vaddr":6442457008,"@id":"ZwGdiSelectFont"}
-{"/rva":31536,"/size":32,"/vaddr":6442482480,"@id":"ZwRIMRegisterForInput"}
+{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwRIMRegisterForInput"}

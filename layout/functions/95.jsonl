@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14544,"/size":32,"@id":"NtDCompositionSynchronize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":32,"@id":"NtDxgkRegisterVailProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18288,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":32,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15152,"/size":32,"@id":"NtDxgkRegisterVailProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":32,"@id":"NtUserGetThreadDesktop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":32,"@id":"NtUserProcessConnect"}

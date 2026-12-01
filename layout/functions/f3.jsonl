@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26832,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":32,"@id":"NtUserCreateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":32,"@id":"NtUserInitializePointerDeviceInjectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33328,"/size":32,"@id":"NtUserCreateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserInitializePointerDeviceInjectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserInjectDeviceInput"}

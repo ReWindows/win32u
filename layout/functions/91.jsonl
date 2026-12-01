@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15312,"/size":32,"@id":"NtDxgkVailDisconnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":32,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtMapVisualRelativePoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":32,"@id":"NtUserIsTopLevelWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15344,"/size":32,"@id":"NtDxgkVailDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29296,"/size":32,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30640,"/size":32,"@id":"NtMapVisualRelativePoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38512,"/size":32,"@id":"NtUserIsTopLevelWindow"}

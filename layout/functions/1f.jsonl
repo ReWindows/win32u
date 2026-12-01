@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":32,"@id":"NtGdiCancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":32,"@id":"NtGdiOffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserGetGestureConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":32,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":32,"@id":"NtUserHiliteMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":32,"@id":"NtUserRegisterHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtGdiCancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":32,"@id":"NtGdiOffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":32,"@id":"NtUserGetGestureConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":32,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37616,"/size":32,"@id":"NtUserHiliteMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"NtUserRegisterHotKey"}

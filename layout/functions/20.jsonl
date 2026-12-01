@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":32,"@id":"NtUserDestroyInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32880,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":32,"@id":"NtUserDestroyInputContext"}

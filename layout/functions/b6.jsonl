@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":32,"@id":"NtGdiCreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18416,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":32,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":32,"@id":"NtGdiQueryFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":32,"@id":"NtUserSetCursorIconData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":32,"@id":"NtUserSetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":32,"@id":"NtUserSetInternalWindowPos"}

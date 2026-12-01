@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41232,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41264,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}

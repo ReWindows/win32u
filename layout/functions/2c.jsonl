@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13424,"/size":32,"@id":"NtDCompositionConnectPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21104,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24240,"/size":32,"@id":"NtGdiEngCheckAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":32,"@id":"NtGdiStartDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41168,"/size":32,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":32,"@id":"NtGdiEngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29488,"/size":32,"@id":"NtGdiStartDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35216,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":32,"@id":"NtUserSetDesktopColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12176,"/size":32,"@id":"NtUserUnhookWinEvent"}

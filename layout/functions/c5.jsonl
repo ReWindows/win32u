@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":32,"@id":"NtUserFillWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37200,"/size":32,"@id":"NtUserGetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":32,"@id":"NtUserGetWindowRgnEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":32,"@id":"NtUserLockCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserSetClassWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":32,"@id":"NtUserGetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"NtUserGetWindowRgnEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38736,"/size":32,"@id":"NtUserLockCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserSetClassWord"}

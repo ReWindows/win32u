@@ -1,9 +1,9 @@
-{"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"NtGdiAbortDoc"}
+{"/rva":16048,"/size":0,"/vaddr":6442466992,"@id":"NtGdiAbortDoc"}
 {"/rva":6928,"/size":0,"/vaddr":6442457872,"@id":"NtGdiCreateCompatibleDC"}
-{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":17712,"/size":0,"/vaddr":6442468656,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
 {"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"NtGdiStretchDIBitsInternal"}
-{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"NtUserGetPointerFrameArrivalTimes"}
-{"/rva":41360,"/size":0,"/vaddr":6442492304,"@id":"NtUserSetFeatureReportResponse"}
-{"/rva":30128,"/size":32,"/vaddr":6442481072,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
-{"/rva":34704,"/size":32,"/vaddr":6442485648,"@id":"ZwUserEvent"}
-{"/rva":43472,"/size":32,"/vaddr":6442494416,"@id":"ZwUserUserHandleGrantAccess"}
+{"/rva":36464,"/size":0,"/vaddr":6442487408,"@id":"NtUserGetPointerFrameArrivalTimes"}
+{"/rva":41392,"/size":0,"/vaddr":6442492336,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":30160,"/size":32,"/vaddr":6442481104,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
+{"/rva":34736,"/size":32,"/vaddr":6442485680,"@id":"ZwUserEvent"}
+{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserUserHandleGrantAccess"}

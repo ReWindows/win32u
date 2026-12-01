@@ -1,6 +1,6 @@
-{"/rva":18192,"/size":0,"/vaddr":6442469136,"@id":"NtGdiDdDDICreateDevice"}
+{"/rva":18224,"/size":0,"/vaddr":6442469168,"@id":"NtGdiDdDDICreateDevice"}
 {"/rva":7696,"/size":0,"/vaddr":6442458640,"@id":"NtUserFindWindowEx"}
 {"/rva":11024,"/size":0,"/vaddr":6442461968,"@id":"NtUserSetInformationThread"}
-{"/rva":25552,"/size":32,"/vaddr":6442476496,"@id":"ZwGdiFontIsLinked"}
-{"/rva":27664,"/size":32,"/vaddr":6442478608,"@id":"ZwGdiInitSpool"}
-{"/rva":42320,"/size":32,"/vaddr":6442493264,"@id":"ZwUserSetWindowCompositionAttribute"}
+{"/rva":25584,"/size":32,"/vaddr":6442476528,"@id":"ZwGdiFontIsLinked"}
+{"/rva":27696,"/size":32,"/vaddr":6442478640,"@id":"ZwGdiInitSpool"}
+{"/rva":42352,"/size":32,"/vaddr":6442493296,"@id":"ZwUserSetWindowCompositionAttribute"}

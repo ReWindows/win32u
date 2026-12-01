@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19024,"/size":32,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34352,"/size":32,"@id":"NtUserEnableIAMAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36752,"/size":32,"@id":"NtUserGetRawInputData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserInitializeGenericHidInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19056,"/size":32,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":32,"@id":"NtUserEnableIAMAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"NtUserGetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserInitializeGenericHidInjection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserShowCaret"}

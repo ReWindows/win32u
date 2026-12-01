@@ -1,10 +1,10 @@
-{"/rva":16400,"/size":0,"/vaddr":6442467344,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtGdiDDCCIGetCapabilitiesString"}
-{"/rva":22320,"/size":0,"/vaddr":6442473264,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
-{"/rva":42544,"/size":0,"/vaddr":6442493488,"@id":"NtUserSetWindowStationUser"}
-{"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":22352,"/size":0,"/vaddr":6442473296,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"NtUserSetWindowStationUser"}
+{"/rva":42928,"/size":0,"/vaddr":6442493872,"@id":"NtUserSystemParametersInfoForDpi"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"NtUserTrackMouseEvent"}
 {"/rva":13360,"/size":32,"/vaddr":6442464304,"@id":"ZwDCompositionCommitSynchronizationObject"}
 {"/rva":5360,"/size":32,"/vaddr":6442456304,"@id":"ZwGdiDeleteObjectApp"}
-{"/rva":37008,"/size":32,"/vaddr":6442487952,"@id":"ZwUserGetTopLevelWindow"}
-{"/rva":39120,"/size":32,"/vaddr":6442490064,"@id":"ZwUserModifyWindowTouchCapability"}
+{"/rva":37040,"/size":32,"/vaddr":6442487984,"@id":"ZwUserGetTopLevelWindow"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserModifyWindowTouchCapability"}

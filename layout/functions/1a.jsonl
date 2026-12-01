@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":32,"@id":"NtGdiBeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22896,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22320,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11568,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":32,"@id":"NtUserYieldTask"}
