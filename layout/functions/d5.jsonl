@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"NtDCompositionRetireFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15632,"/size":32,"@id":"NtFlipObjectAddPoolBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22320,"/size":32,"@id":"NtGdiDdDDIRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42832,"/size":32,"@id":"NtUserSendEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserUndelegateInput"}

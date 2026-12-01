@@ -1,0 +1,3 @@
+{"@id":"NtDCompositionGetBatchId","symbol_ids":["NtDCompositionGetBatchId","ZwDCompositionGetBatchId"]}
+{"@id":"NtDxgkResetTrackedWorkloadStatistics","symbol_ids":["NtDxgkResetTrackedWorkloadStatistics","ZwDxgkResetTrackedWorkloadStatistics"]}
+{"@id":"NtUserSetMirrorRendering","symbol_ids":["NtUserSetMirrorRendering","ZwUserSetMirrorRendering"]}

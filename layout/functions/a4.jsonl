@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":32,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":32,"@id":"NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":32,"@id":"NtGdiOpenDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":32,"@id":"NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11440,"/size":32,"@id":"NtUserCreateAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10384,"/size":32,"@id":"NtUserOpenClipboard"}

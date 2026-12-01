@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":32,"@id":"NtDCompositionGetMaterialProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20112,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":32,"@id":"NtUserBuildHimcList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39856,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

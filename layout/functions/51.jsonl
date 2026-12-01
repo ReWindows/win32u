@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26928,"/size":32,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33456,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":32,"@id":"NtUserAcquireIAMKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtUserCallHwndOpt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":32,"@id":"NtUserGetPointerDeviceRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45776,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}

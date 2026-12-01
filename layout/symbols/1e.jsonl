@@ -1,0 +1,11 @@
+{"/rva":15888,"/size":0,"/vaddr":6442466832,"@id":"NtFlipObjectDisconnectEndpoint"}
+{"/rva":24816,"/size":0,"/vaddr":6442475760,"@id":"NtGdiEngGradientFill"}
+{"/rva":5360,"/size":0,"/vaddr":6442456304,"@id":"NtUserEndDeferWindowPosEx"}
+{"/rva":44368,"/size":0,"/vaddr":6442495312,"@id":"NtUserSetProcessUIAccessZorder"}
+{"/rva":6928,"/size":0,"/vaddr":6442457872,"@id":"NtUserShowWindow"}
+{"/rva":9872,"/size":0,"/vaddr":6442460816,"@id":"NtUserUnregisterClass"}
+{"/rva":46096,"/size":0,"/vaddr":6442497040,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/rva":16560,"/size":32,"/vaddr":6442467504,"@id":"ZwGdiArcInternal"}
+{"/rva":8144,"/size":32,"/vaddr":6442459088,"@id":"ZwGdiGetTextFaceW"}
+{"/rva":30928,"/size":32,"/vaddr":6442481872,"@id":"ZwMITSetInputObservationState"}
+{"/rva":38352,"/size":32,"/vaddr":6442489296,"@id":"ZwUserGetPointerType"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18384,"/size":32,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34032,"/size":32,"@id":"NtUserCallHwndLockSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":32,"@id":"NtUserGetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":32,"@id":"NtUserInjectKeyboardInput"}

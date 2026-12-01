@@ -1,0 +1,3 @@
+{"@id":"NtDCompositionProcessChannelBatchBuffer","symbol_ids":["NtDCompositionProcessChannelBatchBuffer","ZwDCompositionProcessChannelBatchBuffer"]}
+{"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn","ZwGdiCreateRectRgn"]}
+{"@id":"NtModerncoreDestroyGDIHwndTarget","symbol_ids":["NtModerncoreDestroyGDIHwndTarget","ZwModerncoreDestroyGDIHwndTarget"]}

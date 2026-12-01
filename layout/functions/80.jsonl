@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29968,"/size":32,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserInjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":32,"@id":"NtUserUnregisterHotKey"}

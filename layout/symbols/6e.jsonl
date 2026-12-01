@@ -1,0 +1,15 @@
+{"/rva":22224,"/size":0,"/vaddr":6442473168,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"NtMITMinuserWindowDestroyed"}
+{"/rva":7184,"/size":0,"/vaddr":6442458128,"@id":"NtUserDrawIconEx"}
+{"/rva":41232,"/size":0,"/vaddr":6442492176,"@id":"NtUserNavigateFocus"}
+{"/rva":44048,"/size":0,"/vaddr":6442494992,"@id":"NtUserSetMenuFlagRtoL"}
+{"/rva":45136,"/size":0,"/vaddr":6442496080,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/rva":15344,"/size":32,"/vaddr":6442466288,"@id":"ZwDxgkSubmitPresentBltToHwQueue"}
+{"/rva":25776,"/size":32,"/vaddr":6442476720,"@id":"ZwGdiFullscreenControl"}
+{"/rva":27248,"/size":32,"/vaddr":6442478192,"@id":"ZwGdiGetPublicFontTableChangeCookie"}
+{"/rva":27440,"/size":32,"/vaddr":6442478384,"@id":"ZwGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":35696,"/size":32,"/vaddr":6442486640,"@id":"ZwUserDrawCaptionTemp"}
+{"/rva":36080,"/size":32,"/vaddr":6442487024,"@id":"ZwUserEnableNonClientDpiScaling"}
+{"/rva":36784,"/size":32,"/vaddr":6442487728,"@id":"ZwUserGetCurrentDpiInfoForWindow"}
+{"/rva":10544,"/size":32,"/vaddr":6442461488,"@id":"ZwUserGetWindowPlacement"}
+{"/rva":41360,"/size":32,"/vaddr":6442492304,"@id":"ZwUserPaintMonitor"}

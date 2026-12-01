@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13200,"/size":32,"@id":"NtCreateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":32,"@id":"NtGdiDdDDIQueryProtectedSessionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4432,"/size":32,"@id":"NtGdiGetCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":32,"@id":"NtSetCompositionSurfaceAnalogExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":32,"@id":"NtUserDeleteMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":32,"@id":"NtUserGetInternalWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":32,"@id":"NtUserHardErrorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtUserSystemParametersInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"NtUserWindowFromDC"}

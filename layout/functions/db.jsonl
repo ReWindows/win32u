@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":32,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8624,"/size":32,"@id":"NtUserGetTitleBarInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtUserRemoveMenu"}

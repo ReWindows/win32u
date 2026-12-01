@@ -1,0 +1,7 @@
+{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"NtGdiEngTextOut"}
+{"/rva":19696,"/size":32,"/vaddr":6442470640,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":28400,"/size":32,"/vaddr":6442479344,"@id":"ZwGdiPtVisible"}
+{"/rva":28752,"/size":32,"/vaddr":6442479696,"@id":"ZwGdiSTROBJ_vEnumStart"}
+{"/rva":35568,"/size":32,"/vaddr":6442486512,"@id":"ZwUserDragDetect"}
+{"/rva":37616,"/size":32,"/vaddr":6442488560,"@id":"ZwUserGetKeyNameText"}
+{"/rva":45104,"/size":32,"/vaddr":6442496048,"@id":"ZwUserShutdownReasonDestroy"}

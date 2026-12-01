@@ -1,0 +1,9 @@
+{"@id":"NtDCompositionCreateSharedResourceHandle","symbol_ids":["NtDCompositionCreateSharedResourceHandle","ZwDCompositionCreateSharedResourceHandle"]}
+{"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings","ZwGdiDDCCISaveCurrentSettings"]}
+{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice","ZwGdiDdDDINetDispStartMiracastDisplayDevice"]}
+{"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects","ZwGdiEnumObjects"]}
+{"@id":"NtMITUninitMinuserThread","symbol_ids":["NtMITUninitMinuserThread","ZwMITUninitMinuserThread"]}
+{"@id":"NtUserIsNonClientDpiScalingEnabled","symbol_ids":["NtUserIsNonClientDpiScalingEnabled","ZwUserIsNonClientDpiScalingEnabled"]}
+{"@id":"NtUserPostKeyboardInputMessage","symbol_ids":["NtUserPostKeyboardInputMessage","ZwUserPostKeyboardInputMessage"]}
+{"@id":"NtUserProcessInkFeedbackCommand","symbol_ids":["NtUserProcessInkFeedbackCommand","ZwUserProcessInkFeedbackCommand"]}
+{"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ZwUserShowWindowAsync"]}

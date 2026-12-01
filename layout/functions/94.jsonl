@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":32,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6512,"/size":32,"@id":"NtUserEnumDisplayMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36432,"/size":32,"@id":"NtUserFrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":32,"@id":"NtUserGetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":32,"@id":"NtUserInvalidateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10224,"/size":32,"@id":"NtUserSetWindowRgn"}

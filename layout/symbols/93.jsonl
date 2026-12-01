@@ -1,0 +1,8 @@
+{"/rva":21104,"/size":0,"/vaddr":6442472048,"@id":"NtGdiDdDDIOpenResource"}
+{"/rva":10512,"/size":0,"/vaddr":6442461456,"@id":"NtGdiFillRgn"}
+{"/rva":10256,"/size":0,"/vaddr":6442461200,"@id":"NtUserBitBltSysBmp"}
+{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"NtUserCreateActivationObject"}
+{"/rva":36912,"/size":0,"/vaddr":6442487856,"@id":"NtUserGetDManipHookInitFunction"}
+{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"NtUserGetWindowDC"}
+{"/rva":14096,"/size":32,"/vaddr":6442465040,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
+{"/rva":38064,"/size":32,"/vaddr":6442489008,"@id":"ZwUserGetPointerDeviceInputSpace"}

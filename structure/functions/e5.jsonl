@@ -1,0 +1,7 @@
+{"@id":"NtFlipObjectEnablePresentStatisticsType","symbol_ids":["NtFlipObjectEnablePresentStatisticsType","ZwFlipObjectEnablePresentStatisticsType"]}
+{"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile","ZwGdiCreateServerMetaFile"]}
+{"@id":"NtGdiEngUnlockSurface","symbol_ids":["NtGdiEngUnlockSurface","ZwGdiEngUnlockSurface"]}
+{"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM","ZwGdiGetETM"]}
+{"@id":"NtGdiGetEmbedFonts","symbol_ids":["NtGdiGetEmbedFonts","ZwGdiGetEmbedFonts"]}
+{"@id":"NtGdiSetPUMPDOBJ","symbol_ids":["NtGdiSetPUMPDOBJ","ZwGdiSetPUMPDOBJ"]}
+{"@id":"NtUserSBGetParms","symbol_ids":["NtUserSBGetParms","ZwUserSBGetParms"]}

@@ -1,0 +1,7 @@
+{"/rva":15120,"/size":0,"/vaddr":6442466064,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
+{"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"NtGdiUnrealizeObject"}
+{"/rva":32464,"/size":0,"/vaddr":6442483408,"@id":"NtRIMFreeInputBuffer"}
+{"/rva":11216,"/size":0,"/vaddr":6442462160,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwRIMSetExtendedDeviceProperty"}
+{"/rva":34096,"/size":32,"/vaddr":6442485040,"@id":"ZwUserCallHwndParamLockSafe"}
+{"/rva":38608,"/size":32,"/vaddr":6442489552,"@id":"ZwUserGetRawInputData"}

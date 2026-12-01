@@ -1,0 +1,12 @@
+{"/rva":112040,"/size":0,"/vaddr":6442562984,"@id":"HotPatchSpareGlobal3"}
+{"/rva":24880,"/size":0,"/vaddr":6442475824,"@id":"NtGdiEngLockSurface"}
+{"/rva":25616,"/size":0,"/vaddr":6442476560,"@id":"NtGdiFONTOBJ_vGetInfo"}
+{"/rva":26064,"/size":0,"/vaddr":6442477008,"@id":"NtGdiGetCharABCWidthsW"}
+{"/rva":40496,"/size":0,"/vaddr":6442491440,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":19536,"/size":32,"/vaddr":6442470480,"@id":"ZwGdiDdDDIFlushHeapTransitions"}
+{"/rva":23696,"/size":32,"/vaddr":6442474640,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/rva":24208,"/size":32,"/vaddr":6442475152,"@id":"ZwGdiEndGdiRendering"}
+{"/rva":25520,"/size":32,"/vaddr":6442476464,"@id":"ZwGdiFONTOBJ_pifi"}
+{"/rva":29808,"/size":32,"/vaddr":6442480752,"@id":"ZwGdiUMPDEngFreeUserMem"}
+{"/rva":39728,"/size":32,"/vaddr":6442490672,"@id":"ZwUserInitialize"}
+{"/rva":44496,"/size":32,"/vaddr":6442495440,"@id":"ZwUserSetSystemCursor"}

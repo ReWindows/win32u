@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":32,"@id":"NtDCompositionCreateSharedResourceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17616,"/size":32,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20720,"/size":32,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25296,"/size":32,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":32,"@id":"NtMITUninitMinuserThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41488,"/size":32,"@id":"NtUserPostKeyboardInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41552,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":32,"@id":"NtUserShowWindowAsync"}

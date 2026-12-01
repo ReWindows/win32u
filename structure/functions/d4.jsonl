@@ -1,0 +1,5 @@
+{"@id":"NtGdiBeginGdiRendering","symbol_ids":["NtGdiBeginGdiRendering","ZwGdiBeginGdiRendering"]}
+{"@id":"NtRIMSetExtendedDeviceProperty","symbol_ids":["NtRIMSetExtendedDeviceProperty","ZwRIMSetExtendedDeviceProperty"]}
+{"@id":"NtUserInternalGetWindowIcon","symbol_ids":["NtUserInternalGetWindowIcon","ZwUserInternalGetWindowIcon"]}
+{"@id":"NtUserQueryBSDRWindow","symbol_ids":["NtUserQueryBSDRWindow","ZwUserQueryBSDRWindow"]}
+{"@id":"NtUserRegisterShellPTPListener","symbol_ids":["NtUserRegisterShellPTPListener","ZwUserRegisterShellPTPListener"]}

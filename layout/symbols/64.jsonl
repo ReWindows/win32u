@@ -1,0 +1,16 @@
+{"/rva":21680,"/size":0,"/vaddr":6442472624,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/rva":23920,"/size":0,"/vaddr":6442474864,"@id":"NtGdiDescribePixelFormat"}
+{"/rva":27152,"/size":0,"/vaddr":6442478096,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/rva":5872,"/size":0,"/vaddr":6442456816,"@id":"NtUserDispatchMessage"}
+{"/rva":6320,"/size":0,"/vaddr":6442457264,"@id":"NtUserGetAsyncKeyState"}
+{"/rva":16464,"/size":32,"/vaddr":6442467408,"@id":"ZwGdiAddRemoteMMInstanceToDC"}
+{"/rva":17072,"/size":32,"/vaddr":6442468016,"@id":"ZwGdiConfigureOPMProtectedOutput"}
+{"/rva":21104,"/size":32,"/vaddr":6442472048,"@id":"ZwGdiDdDDIOpenResource"}
+{"/rva":22352,"/size":32,"/vaddr":6442473296,"@id":"ZwGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":30256,"/size":32,"/vaddr":6442481200,"@id":"ZwMITAccessibilityTimerNotification"}
+{"/rva":6320,"/size":32,"/vaddr":6442457264,"@id":"ZwUserGetAsyncKeyState"}
+{"/rva":11696,"/size":32,"/vaddr":6442462640,"@id":"ZwUserGetClipboardData"}
+{"/rva":37360,"/size":32,"/vaddr":6442488304,"@id":"ZwUserGetImeHotKey"}
+{"/rva":41008,"/size":32,"/vaddr":6442491952,"@id":"ZwUserMapPointsByVisualIdentifier"}
+{"/rva":43248,"/size":32,"/vaddr":6442494192,"@id":"ZwUserSetCursorContents"}
+{"/rva":44912,"/size":32,"/vaddr":6442495856,"@id":"ZwUserSetWindowShowState"}

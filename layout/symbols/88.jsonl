@@ -1,0 +1,8 @@
+{"/rva":24432,"/size":0,"/vaddr":6442475376,"@id":"NtGdiEngCopyBits"}
+{"/rva":28944,"/size":0,"/vaddr":6442479888,"@id":"NtGdiSelectClipPath"}
+{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserGetPhysicalDeviceRect"}
+{"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserGetSystemDpiForProcess"}
+{"/rva":41328,"/size":0,"/vaddr":6442492272,"@id":"NtUserOpenThreadDesktop"}
+{"/rva":13968,"/size":32,"/vaddr":6442464912,"@id":"ZwDCompositionGetFrameLegacyTokens"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserGetTouchInputInfo"}
+{"/rva":8560,"/size":32,"/vaddr":6442459504,"@id":"ZwUserNotifyProcessCreate"}

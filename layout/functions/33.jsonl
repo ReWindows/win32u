@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":19024,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23728,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":32,"@id":"NtUserSetWindowsHookEx"}

@@ -1,0 +1,15 @@
+{"/rva":22256,"/size":0,"/vaddr":6442473200,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/rva":22576,"/size":0,"/vaddr":6442473520,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/rva":29104,"/size":0,"/vaddr":6442480048,"@id":"NtGdiSetColorSpace"}
+{"/rva":4880,"/size":0,"/vaddr":6442455824,"@id":"NtUserBeginPaint"}
+{"/rva":34416,"/size":0,"/vaddr":6442485360,"@id":"NtUserClearForeground"}
+{"/rva":40016,"/size":0,"/vaddr":6442490960,"@id":"NtUserInjectGesture"}
+{"/rva":7120,"/size":0,"/vaddr":6442458064,"@id":"NtUserMoveWindow"}
+{"/rva":18640,"/size":32,"/vaddr":6442469584,"@id":"ZwGdiDdDDICreateOverlay"}
+{"/rva":22288,"/size":32,"/vaddr":6442473232,"@id":"ZwGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":4496,"/size":32,"/vaddr":6442455440,"@id":"ZwGdiSelectBitmap"}
+{"/rva":8592,"/size":32,"/vaddr":6442459536,"@id":"ZwGdiUnrealizeObject"}
+{"/rva":34064,"/size":32,"/vaddr":6442485008,"@id":"ZwUserCallHwndOpt"}
+{"/rva":35952,"/size":32,"/vaddr":6442486896,"@id":"ZwUserEnableIAMAccess"}
+{"/rva":38416,"/size":32,"/vaddr":6442489360,"@id":"ZwUserGetPriorityClipboardFormat"}
+{"/rva":10960,"/size":32,"/vaddr":6442461904,"@id":"ZwUserSetWindowPlacement"}

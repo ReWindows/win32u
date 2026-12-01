@@ -1,0 +1,10 @@
+{"/rva":15696,"/size":0,"/vaddr":6442466640,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"NtGdiSetIcmMode"}
+{"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"NtUserGetTitleBarInfo"}
+{"/rva":11728,"/size":0,"/vaddr":6442462672,"@id":"NtUserRemoveMenu"}
+{"/rva":12912,"/size":32,"/vaddr":6442463856,"@id":"ZwBindCompositionSurface"}
+{"/rva":22256,"/size":32,"/vaddr":6442473200,"@id":"ZwGdiDdDDIReleaseSwapChain"}
+{"/rva":6160,"/size":32,"/vaddr":6442457104,"@id":"ZwGdiGetDCDword"}
+{"/rva":27568,"/size":32,"/vaddr":6442478512,"@id":"ZwGdiGradientFill"}
+{"/rva":11568,"/size":32,"/vaddr":6442462512,"@id":"ZwGdiQueryFontAssocInfo"}
+{"/rva":43344,"/size":32,"/vaddr":6442494288,"@id":"ZwUserSetDesktopVisualInputSink"}

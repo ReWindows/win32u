@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":32,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":32,"@id":"NtUserGetKeyboardLayoutName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39824,"/size":32,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42000,"/size":32,"@id":"NtUserRegisterErrorReportingDialog"}

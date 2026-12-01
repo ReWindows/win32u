@@ -1,0 +1,3 @@
+{"@id":"NtMinQUpdateWakeMask","symbol_ids":["NtMinQUpdateWakeMask","ZwMinQUpdateWakeMask"]}
+{"@id":"NtUserGetPointerDeviceCursors","symbol_ids":["NtUserGetPointerDeviceCursors","ZwUserGetPointerDeviceCursors"]}
+{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","ZwUserSetDisplayAutoRotationPreferences"]}

@@ -1,0 +1,14 @@
+{"/rva":14352,"/size":0,"/vaddr":6442465296,"@id":"NtDCompositionSetChannelConnectionId"}
+{"/rva":15472,"/size":0,"/vaddr":6442466416,"@id":"NtDxgkVailConnect"}
+{"/rva":27888,"/size":0,"/vaddr":6442478832,"@id":"NtGdiMakeObjectUnXferable"}
+{"/rva":30096,"/size":0,"/vaddr":6442481040,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"NtMinQSuspendInputProcessing"}
+{"/rva":37456,"/size":0,"/vaddr":6442488400,"@id":"NtUserGetInputLocaleInfo"}
+{"/rva":45008,"/size":0,"/vaddr":6442495952,"@id":"NtUserShowSystemCursor"}
+{"/rva":16688,"/size":32,"/vaddr":6442467632,"@id":"ZwGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":17168,"/size":32,"/vaddr":6442468112,"@id":"ZwGdiCreateBitmapFromDxSurface2"}
+{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/rva":22224,"/size":32,"/vaddr":6442473168,"@id":"ZwGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/rva":24496,"/size":32,"/vaddr":6442475440,"@id":"ZwGdiEngCreateClip"}
+{"/rva":25200,"/size":32,"/vaddr":6442476144,"@id":"ZwGdiEngUnlockSurface"}
+{"/rva":35984,"/size":32,"/vaddr":6442486928,"@id":"ZwUserEnableMouseInPointer"}

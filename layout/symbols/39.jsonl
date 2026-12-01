@@ -1,0 +1,9 @@
+{"/rva":14384,"/size":0,"/vaddr":6442465328,"@id":"NtDCompositionSetChildRootVisual"}
+{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"NtGdiCheckBitmapBits"}
+{"/rva":19984,"/size":0,"/vaddr":6442470928,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/rva":22704,"/size":0,"/vaddr":6442473648,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
+{"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtSetCompositionSurfaceStatistics"}
+{"/rva":6384,"/size":0,"/vaddr":6442457328,"@id":"NtUserRemoveProp"}
+{"/rva":44240,"/size":0,"/vaddr":6442495184,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/rva":19760,"/size":32,"/vaddr":6442470704,"@id":"ZwGdiDdDDIGetDeviceState"}
+{"/rva":41104,"/size":32,"/vaddr":6442492048,"@id":"ZwUserMinInitialize"}

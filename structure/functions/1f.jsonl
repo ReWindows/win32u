@@ -1,0 +1,6 @@
+{"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC","ZwGdiCancelDC"]}
+{"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn","ZwGdiOffsetClipRgn"]}
+{"@id":"NtUserGetGestureConfig","symbol_ids":["NtUserGetGestureConfig","ZwUserGetGestureConfig"]}
+{"@id":"NtUserGetHimetricScaleFactorFromPixelLocation","symbol_ids":["NtUserGetHimetricScaleFactorFromPixelLocation","ZwUserGetHimetricScaleFactorFromPixelLocation"]}
+{"@id":"NtUserHiliteMenuItem","symbol_ids":["NtUserHiliteMenuItem","ZwUserHiliteMenuItem"]}
+{"@id":"NtUserRegisterHotKey","symbol_ids":["NtUserRegisterHotKey","ZwUserRegisterHotKey"]}

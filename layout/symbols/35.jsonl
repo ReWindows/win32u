@@ -1,0 +1,11 @@
+{"/rva":14032,"/size":0,"/vaddr":6442464976,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
+{"/rva":33520,"/size":0,"/vaddr":6442484464,"@id":"NtTokenManagerThread"}
+{"/rva":33712,"/size":0,"/vaddr":6442484656,"@id":"NtUserAddVisualIdentifier"}
+{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"NtUserGetMenuIndex"}
+{"/rva":42416,"/size":0,"/vaddr":6442493360,"@id":"NtUserReleaseDC"}
+{"/rva":44336,"/size":0,"/vaddr":6442495280,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/rva":7792,"/size":32,"/vaddr":6442458736,"@id":"ZwGdiCreateDIBBrush"}
+{"/rva":26064,"/size":32,"/vaddr":6442477008,"@id":"ZwGdiGetCharABCWidthsW"}
+{"/rva":27760,"/size":32,"/vaddr":6442478704,"@id":"ZwGdiInit"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwUserCloseWindowStation"}
+{"/rva":42736,"/size":32,"/vaddr":6442493680,"@id":"ZwUserRequestMoveSizeOperation"}

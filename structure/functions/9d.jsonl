@@ -1,0 +1,7 @@
+{"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle","symbol_ids":["NtGdiDdDDIOpenKeyedMutexFromNtHandle","ZwGdiDdDDIOpenKeyedMutexFromNtHandle"]}
+{"@id":"NtGdiGetDIBitsInternal","symbol_ids":["NtGdiGetDIBitsInternal","ZwGdiGetDIBitsInternal"]}
+{"@id":"NtGdiRoundRect","symbol_ids":["NtGdiRoundRect","ZwGdiRoundRect"]}
+{"@id":"NtModerncoreDestroyDCompositionHwndTarget","symbol_ids":["NtModerncoreDestroyDCompositionHwndTarget","ZwModerncoreDestroyDCompositionHwndTarget"]}
+{"@id":"NtUserBroadcastThemeChangeEvent","symbol_ids":["NtUserBroadcastThemeChangeEvent","ZwUserBroadcastThemeChangeEvent"]}
+{"@id":"NtUserDrawAnimatedRects","symbol_ids":["NtUserDrawAnimatedRects","ZwUserDrawAnimatedRects"]}
+{"@id":"NtUserGetObjectInformation","symbol_ids":["NtUserGetObjectInformation","ZwUserGetObjectInformation"]}

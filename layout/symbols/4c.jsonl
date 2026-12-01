@@ -1,0 +1,7 @@
+{"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiDeleteColorTransform"}
+{"/rva":13808,"/size":32,"/vaddr":6442464752,"@id":"ZwDCompositionEnableMMCSS"}
+{"/rva":18032,"/size":32,"/vaddr":6442468976,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":20016,"/size":32,"/vaddr":6442470960,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
+{"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwGdiSetPrivateDeviceGammaRamp"}
+{"/rva":31056,"/size":32,"/vaddr":6442482000,"@id":"ZwMITSynthesizeKeyboardInput"}
+{"/rva":6864,"/size":32,"/vaddr":6442457808,"@id":"ZwUserGetClipboardSequenceNumber"}

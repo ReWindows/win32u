@@ -1,0 +1,9 @@
+{"@id":"NtGdiCreateRoundRectRgn","symbol_ids":["NtGdiCreateRoundRectRgn","ZwGdiCreateRoundRectRgn"]}
+{"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDICheckVidPnExclusiveOwnership","ZwGdiDdDDICheckVidPnExclusiveOwnership"]}
+{"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle","symbol_ids":["NtGdiDdDDIQueryResourceInfoFromNtHandle","ZwGdiDdDDIQueryResourceInfoFromNtHandle"]}
+{"@id":"NtMITSetForegroundRoutingInfo","symbol_ids":["NtMITSetForegroundRoutingInfo","ZwMITSetForegroundRoutingInfo"]}
+{"@id":"NtUserDisplayConfigSetDeviceInfo","symbol_ids":["NtUserDisplayConfigSetDeviceInfo","ZwUserDisplayConfigSetDeviceInfo"]}
+{"@id":"NtUserGetInteractiveControlInfo","symbol_ids":["NtUserGetInteractiveControlInfo","ZwUserGetInteractiveControlInfo"]}
+{"@id":"NtUserMapPointsByVisualIdentifier","symbol_ids":["NtUserMapPointsByVisualIdentifier","ZwUserMapPointsByVisualIdentifier"]}
+{"@id":"NtUserUpdateDefaultDesktopThumbnail","symbol_ids":["NtUserUpdateDefaultDesktopThumbnail","ZwUserUpdateDefaultDesktopThumbnail"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}

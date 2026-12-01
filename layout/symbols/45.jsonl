@@ -1,0 +1,11 @@
+{"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"NtFlipObjectQueryBufferAvailableEvent"}
+{"/rva":18736,"/size":0,"/vaddr":6442469680,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":24560,"/size":0,"/vaddr":6442475504,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"NtGdiSelectFont"}
+{"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"NtUserSetShellWindowEx"}
+{"/rva":46032,"/size":0,"/vaddr":6442496976,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/rva":15696,"/size":32,"/vaddr":6442466640,"@id":"ZwFlipObjectConsumerAdjustUsageReference"}
+{"/rva":18320,"/size":32,"/vaddr":6442469264,"@id":"ZwGdiDdDDICreateBundleObject"}
+{"/rva":26000,"/size":32,"/vaddr":6442476944,"@id":"ZwGdiGetCertificateSize"}
+{"/rva":45040,"/size":32,"/vaddr":6442495984,"@id":"ZwUserShutdownBlockReasonCreate"}

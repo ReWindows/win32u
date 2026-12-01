@@ -1,0 +1,6 @@
+{"@id":"NtGdiDdDDIOpenResource","symbol_ids":["NtGdiDdDDIOpenResource","ZwGdiDdDDIOpenResource"]}
+{"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn","ZwGdiFillRgn"]}
+{"@id":"NtUserBitBltSysBmp","symbol_ids":["NtUserBitBltSysBmp","ZwUserBitBltSysBmp"]}
+{"@id":"NtUserCreateActivationObject","symbol_ids":["NtUserCreateActivationObject","ZwUserCreateActivationObject"]}
+{"@id":"NtUserGetDManipHookInitFunction","symbol_ids":["NtUserGetDManipHookInitFunction","ZwUserGetDManipHookInitFunction"]}
+{"@id":"NtUserGetWindowDC","symbol_ids":["NtUserGetWindowDC","ZwUserGetWindowDC"]}

@@ -1,0 +1,9 @@
+{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/rva":26512,"/size":0,"/vaddr":6442477456,"@id":"NtGdiGetEntry"}
+{"/rva":28240,"/size":0,"/vaddr":6442479184,"@id":"NtGdiPathToRegion"}
+{"/rva":44016,"/size":0,"/vaddr":6442494960,"@id":"NtUserSetMenuContextHelpId"}
+{"/rva":17456,"/size":32,"/vaddr":6442468400,"@id":"ZwGdiCreateSessionMappedDIBSection"}
+{"/rva":26896,"/size":32,"/vaddr":6442477840,"@id":"ZwGdiGetMiterLimit"}
+{"/rva":37968,"/size":32,"/vaddr":6442488912,"@id":"ZwUserGetPointerCursorId"}
+{"/rva":5008,"/size":32,"/vaddr":6442455952,"@id":"ZwUserKillTimer"}
+{"/rva":42384,"/size":32,"/vaddr":6442493328,"@id":"ZwUserRegisterUserApiHook"}

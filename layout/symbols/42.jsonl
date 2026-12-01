@@ -1,0 +1,16 @@
+{"/rva":13296,"/size":0,"/vaddr":6442464240,"@id":"NtDCompositionBeginFrame"}
+{"/rva":27536,"/size":0,"/vaddr":6442478480,"@id":"NtGdiGetUFIPathname"}
+{"/rva":7632,"/size":0,"/vaddr":6442458576,"@id":"NtGdiPolyPatBlt"}
+{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"NtMITSynthesizeTouchInput"}
+{"/rva":9232,"/size":0,"/vaddr":6442460176,"@id":"NtUserCloseDesktop"}
+{"/rva":34960,"/size":0,"/vaddr":6442485904,"@id":"NtUserDeferWindowPosAndBand"}
+{"/rva":38992,"/size":0,"/vaddr":6442489936,"@id":"NtUserGetUniformSpaceMapping"}
+{"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"NtUserRegisterServicesProcess"}
+{"/rva":20720,"/size":32,"/vaddr":6442471664,"@id":"ZwGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":24528,"/size":32,"/vaddr":6442475472,"@id":"ZwGdiEngCreateDeviceBitmap"}
+{"/rva":28496,"/size":32,"/vaddr":6442479440,"@id":"ZwGdiRemoveMergeFont"}
+{"/rva":6032,"/size":32,"/vaddr":6442456976,"@id":"ZwGdiSaveDC"}
+{"/rva":29744,"/size":32,"/vaddr":6442480688,"@id":"ZwGdiSwapBuffers"}
+{"/rva":31600,"/size":32,"/vaddr":6442482544,"@id":"ZwModerncoreGetNavigationWindowVisual"}
+{"/rva":5104,"/size":32,"/vaddr":6442456048,"@id":"ZwUserCallNextHookEx"}
+{"/rva":35344,"/size":32,"/vaddr":6442486288,"@id":"ZwUserDiscardPointerFrameMessages"}

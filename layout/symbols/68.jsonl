@@ -1,0 +1,13 @@
+{"/rva":14800,"/size":0,"/vaddr":6442465744,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/rva":23088,"/size":0,"/vaddr":6442474032,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"NtGdiEngLineTo"}
+{"/rva":33584,"/size":0,"/vaddr":6442484528,"@id":"NtUpdateInputSinkTransforms"}
+{"/rva":38768,"/size":0,"/vaddr":6442489712,"@id":"NtUserGetRequiredCursorSizes"}
+{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserInjectGenericHidInput"}
+{"/rva":10160,"/size":0,"/vaddr":6442461104,"@id":"NtUserInvalidateRgn"}
+{"/rva":43344,"/size":0,"/vaddr":6442494288,"@id":"NtUserSetDesktopVisualInputSink"}
+{"/rva":16976,"/size":32,"/vaddr":6442467920,"@id":"ZwGdiClearBitmapAttributes"}
+{"/rva":31536,"/size":32,"/vaddr":6442482480,"@id":"ZwModerncoreDestroyGDIHwndTarget"}
+{"/rva":33360,"/size":32,"/vaddr":6442484304,"@id":"ZwTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/rva":5904,"/size":32,"/vaddr":6442456848,"@id":"ZwUserRegisterWindowMessage"}
+{"/rva":44240,"/size":32,"/vaddr":6442495184,"@id":"ZwUserSetProcessDpiAwarenessContext"}
