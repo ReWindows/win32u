@@ -1,8 +1,9 @@
-{"/rva":19344,"/size":0,"/vaddr":6442470288,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
-{"/rva":31120,"/size":0,"/vaddr":6442482064,"@id":"NtRIMGetSourceProcessId"}
-{"/rva":28304,"/size":32,"/vaddr":6442479248,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
-{"/rva":33648,"/size":32,"/vaddr":6442484592,"@id":"ZwUserDrawMenuBarTemp"}
-{"/rva":4112,"/size":32,"/vaddr":6442455056,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
-{"/rva":35696,"/size":32,"/vaddr":6442486640,"@id":"ZwUserGetPhysicalDeviceRect"}
-{"/rva":37008,"/size":32,"/vaddr":6442487952,"@id":"ZwUserHidePointerContactVisualization"}
+{"/rva":19600,"/size":0,"/vaddr":6442470544,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"NtRIMGetSourceProcessId"}
+{"/rva":40656,"/size":0,"/vaddr":6442491600,"@id":"NtUserRestoreWindowDpiChanges"}
+{"/rva":28592,"/size":32,"/vaddr":6442479536,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
+{"/rva":34128,"/size":32,"/vaddr":6442485072,"@id":"ZwUserDrawMenuBarTemp"}
+{"/rva":4144,"/size":32,"/vaddr":6442455088,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
+{"/rva":36208,"/size":32,"/vaddr":6442487152,"@id":"ZwUserGetPhysicalDeviceRect"}
+{"/rva":37552,"/size":32,"/vaddr":6442488496,"@id":"ZwUserHidePointerContactVisualization"}

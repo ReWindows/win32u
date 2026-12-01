@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14288,"/size":32,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24528,"/size":32,"@id":"NtGdiEngPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8624,"/size":32,"@id":"NtUserNotifyProcessCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40176,"/size":32,"@id":"NtUserSetActivationFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":32,"@id":"NtDCompositionSetChannelCommitCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":32,"@id":"NtGdiEngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8656,"/size":32,"@id":"NtUserNotifyProcessCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserSetActivationFilter"}

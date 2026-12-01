@@ -1,8 +1,8 @@
-{"/rva":21296,"/size":0,"/vaddr":6442472240,"@id":"NtGdiDdDDIQueryFSEBlock"}
-{"/rva":25840,"/size":32,"/vaddr":6442476784,"@id":"ZwGdiGetDeviceCaps"}
-{"/rva":26128,"/size":32,"/vaddr":6442477072,"@id":"ZwGdiGetEudcTimeStampEx"}
-{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiGetPhysicalMonitors"}
-{"/rva":30064,"/size":32,"/vaddr":6442481008,"@id":"ZwMITGetCursorUpdateHandle"}
-{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserDrawCaption"}
-{"/rva":12624,"/size":32,"/vaddr":6442463568,"@id":"ZwUserEnumDisplaySettings"}
-{"/rva":7088,"/size":32,"/vaddr":6442458032,"@id":"ZwUserMapVirtualKeyEx"}
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"NtGdiDdDDIQueryFSEBlock"}
+{"/rva":26128,"/size":32,"/vaddr":6442477072,"@id":"ZwGdiGetDeviceCaps"}
+{"/rva":26416,"/size":32,"/vaddr":6442477360,"@id":"ZwGdiGetEudcTimeStampEx"}
+{"/rva":27056,"/size":32,"/vaddr":6442478000,"@id":"ZwGdiGetPhysicalMonitors"}
+{"/rva":30320,"/size":32,"/vaddr":6442481264,"@id":"ZwMITGetCursorUpdateHandle"}
+{"/rva":34064,"/size":32,"/vaddr":6442485008,"@id":"ZwUserDrawCaption"}
+{"/rva":12656,"/size":32,"/vaddr":6442463600,"@id":"ZwUserEnumDisplaySettings"}
+{"/rva":7120,"/size":32,"/vaddr":6442458064,"@id":"ZwUserMapVirtualKeyEx"}

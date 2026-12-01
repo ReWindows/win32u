@@ -1,3 +1,4 @@
+{"@id":"NtConfigureInputSpace","symbol_ids":["NtConfigureInputSpace","ZwConfigureInputSpace"]}
 {"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform","ZwGdiCombineTransform"]}
 {"@id":"NtGdiDdDDIDestroyPagingQueue","symbol_ids":["NtGdiDdDDIDestroyPagingQueue","ZwGdiDdDDIDestroyPagingQueue"]}
 {"@id":"NtGdiDdDDISetStablePowerState","symbol_ids":["NtGdiDdDDISetStablePowerState","ZwGdiDdDDISetStablePowerState"]}

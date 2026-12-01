@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14640,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":32,"@id":"NtGdiDdDDISetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24656,"/size":32,"@id":"NtGdiEngStrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27984,"/size":32,"@id":"NtGdiPtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtGdiSetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":32,"@id":"NtGdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":32,"@id":"NtMITDispatchCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":32,"@id":"NtSetCompositionSurfaceBufferUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22192,"/size":32,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24944,"/size":32,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":32,"@id":"NtGdiPtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8944,"/size":32,"@id":"NtGdiSetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30256,"/size":32,"@id":"NtMITDispatchCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31728,"/size":32,"@id":"NtSetCompositionSurfaceBufferUsage"}

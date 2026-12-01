@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21520,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14128,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":32,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21200,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9712,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}

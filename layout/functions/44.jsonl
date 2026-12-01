@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12880,"/size":32,"@id":"NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":32,"@id":"NtGdiGetFontResourceInfoInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10160,"/size":32,"@id":"NtGdiGetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9552,"/size":32,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":32,"@id":"NtUserDwmKernelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserGetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":32,"@id":"NtGdiCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":32,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10192,"/size":32,"@id":"NtGdiGetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9584,"/size":32,"@id":"NtGdiSetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":32,"@id":"NtUserDwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserGetListBoxInfo"}

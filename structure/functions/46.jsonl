@@ -1,4 +1,5 @@
 {"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel","symbol_ids":["NtDCompositionReferenceSharedResourceOnDwmChannel","ZwDCompositionReferenceSharedResourceOnDwmChannel"]}
+{"@id":"NtDxgkSubmitPresentToHwQueue","symbol_ids":["NtDxgkSubmitPresentToHwQueue","ZwDxgkSubmitPresentToHwQueue"]}
 {"@id":"NtGdiDdDDIOutputDuplPresent","symbol_ids":["NtGdiDdDDIOutputDuplPresent","ZwGdiDdDDIOutputDuplPresent"]}
 {"@id":"NtGdiDdDDIQueryStatistics","symbol_ids":["NtGdiDdDDIQueryStatistics","ZwGdiDdDDIQueryStatistics"]}
 {"@id":"NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["NtGdiGetOutlineTextMetricsInternalW","ZwGdiGetOutlineTextMetricsInternalW"]}

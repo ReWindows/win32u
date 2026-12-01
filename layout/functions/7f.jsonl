@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":32,"@id":"NtDWMCommitInputSystemOutputConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":32,"@id":"NtGdiGetDhpdev"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29616,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":32,"@id":"NtUserCallNextHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":32,"@id":"NtGdiGetDhpdev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":32,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":32,"@id":"NtUserCallNextHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":32,"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36560,"/size":32,"@id":"NtUserGetPrecisionTouchPadConfiguration"}

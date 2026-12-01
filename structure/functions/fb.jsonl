@@ -5,4 +5,3 @@
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs","ZwGdiSetLinkedUFIs"]}
 {"@id":"NtMITCoreMsgKOpenConnectionTo","symbol_ids":["NtMITCoreMsgKOpenConnectionTo","ZwMITCoreMsgKOpenConnectionTo"]}
 {"@id":"NtUserPromotePointer","symbol_ids":["NtUserPromotePointer","ZwUserPromotePointer"]}
-{"@id":"NtUserSetMonitorBrightness","symbol_ids":["NtUserSetMonitorBrightness","ZwUserSetMonitorBrightness"]}

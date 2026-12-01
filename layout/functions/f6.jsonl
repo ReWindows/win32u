@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8560,"/size":32,"@id":"NtGdiComputeXformCoefficients"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19120,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19824,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":32,"@id":"NtDxgkCreateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":32,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20112,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}

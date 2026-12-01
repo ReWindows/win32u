@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":32,"@id":"NtGdiCreateSessionMappedDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":32,"@id":"NtGdiGetCharacterPlacementW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10768,"/size":32,"@id":"NtGdiOpenDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiStrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":32,"@id":"NtUserCreateAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":32,"@id":"NtUserOpenClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17200,"/size":32,"@id":"NtGdiCreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":32,"@id":"NtGdiGetCharacterPlacementW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10800,"/size":32,"@id":"NtGdiOpenDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":32,"@id":"NtGdiStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":32,"@id":"NtUserCreateAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":32,"@id":"NtUserOpenClipboard"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":32,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":32,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":32,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":32,"@id":"NtUserShowWindowAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":32,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":32,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":32,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12880,"/size":32,"@id":"NtUserShowWindowAsync"}

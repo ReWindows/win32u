@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16112,"/size":32,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":32,"@id":"NtGdiDdDDIDestroyOutputDupl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":32,"@id":"NtUserDelegateInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":32,"@id":"NtUserPromoteMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16368,"/size":32,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":32,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":32,"@id":"NtUserDelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserPromoteMouseInPointer"}

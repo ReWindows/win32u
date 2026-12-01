@@ -1,6 +1,6 @@
-{"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"NtUserConfirmResizeCommit"}
-{"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtUserGetMessage"}
-{"/rva":24304,"/size":32,"/vaddr":6442475248,"@id":"ZwGdiEngDeleteSurface"}
-{"/rva":38384,"/size":32,"/vaddr":6442489328,"@id":"ZwUserMNDragOver"}
-{"/rva":12848,"/size":32,"/vaddr":6442463792,"@id":"ZwUserShowWindowAsync"}
-{"/rva":42992,"/size":32,"/vaddr":6442493936,"@id":"ZwUserWOWCleanup"}
+{"/rva":33168,"/size":0,"/vaddr":6442484112,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":4432,"/size":0,"/vaddr":6442455376,"@id":"NtUserGetMessage"}
+{"/rva":24592,"/size":32,"/vaddr":6442475536,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserMNDragOver"}
+{"/rva":12880,"/size":32,"/vaddr":6442463824,"@id":"ZwUserShowWindowAsync"}
+{"/rva":43536,"/size":32,"/vaddr":6442494480,"@id":"ZwUserWOWCleanup"}

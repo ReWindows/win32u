@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7056,"/size":32,"@id":"NtGdiPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":32,"@id":"NtRIMSetTestModeStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":32,"@id":"NtUserRegisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":32,"@id":"NtGdiPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtRIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40272,"/size":32,"@id":"NtUserRegisterUserApiHook"}

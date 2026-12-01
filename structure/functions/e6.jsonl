@@ -1,3 +1,4 @@
+{"@id":"NtDxgkGetAvailableTrackedWorkloadIndex","symbol_ids":["NtDxgkGetAvailableTrackedWorkloadIndex","ZwDxgkGetAvailableTrackedWorkloadIndex"]}
 {"@id":"NtGdiUnrealizeObject","symbol_ids":["NtGdiUnrealizeObject","ZwGdiUnrealizeObject"]}
 {"@id":"NtRIMFreeInputBuffer","symbol_ids":["NtRIMFreeInputBuffer","ZwRIMFreeInputBuffer"]}
 {"@id":"NtUserRealInternalGetMessage","symbol_ids":["NtUserRealInternalGetMessage","ZwUserRealInternalGetMessage"]}

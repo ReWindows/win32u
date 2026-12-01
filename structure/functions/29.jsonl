@@ -1,3 +1,4 @@
+{"@id":"NtFlipObjectPresentCancel","symbol_ids":["NtFlipObjectPresentCancel","ZwFlipObjectPresentCancel"]}
 {"@id":"NtGdiDdDDICreateOutputDupl","symbol_ids":["NtGdiDdDDICreateOutputDupl","ZwGdiDdDDICreateOutputDupl"]}
 {"@id":"NtGdiGetServerMetaFileBits","symbol_ids":["NtGdiGetServerMetaFileBits","ZwGdiGetServerMetaFileBits"]}
 {"@id":"NtGdiRectInRegion","symbol_ids":["NtGdiRectInRegion","ZwGdiRectInRegion"]}

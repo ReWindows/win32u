@@ -1,8 +1,8 @@
-{"/rva":15088,"/size":0,"/vaddr":6442466032,"@id":"NtDxgkVailDisconnect"}
-{"/rva":28976,"/size":0,"/vaddr":6442479920,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
-{"/rva":30352,"/size":0,"/vaddr":6442481296,"@id":"NtMapVisualRelativePoints"}
-{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserIsTopLevelWindow"}
-{"/rva":16848,"/size":32,"/vaddr":6442467792,"@id":"ZwGdiCreateOPMProtectedOutputs"}
-{"/rva":23536,"/size":32,"/vaddr":6442474480,"@id":"ZwGdiDestroyOPMProtectedOutput"}
-{"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiGetBitmapDimension"}
-{"/rva":36400,"/size":32,"/vaddr":6442487344,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"NtDxgkVailDisconnect"}
+{"/rva":29264,"/size":0,"/vaddr":6442480208,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"NtMapVisualRelativePoints"}
+{"/rva":38480,"/size":0,"/vaddr":6442489424,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":17104,"/size":32,"/vaddr":6442468048,"@id":"ZwGdiCreateOPMProtectedOutputs"}
+{"/rva":23824,"/size":32,"/vaddr":6442474768,"@id":"ZwGdiDestroyOPMProtectedOutput"}
+{"/rva":11888,"/size":32,"/vaddr":6442462832,"@id":"ZwGdiGetBitmapDimension"}
+{"/rva":36944,"/size":32,"/vaddr":6442487888,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":32,"@id":"NtDxgkGetProcessList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":32,"@id":"NtGdiDDCCISetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19664,"/size":32,"@id":"NtGdiDdDDIGetRuntimeData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":32,"@id":"NtGdiStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":32,"@id":"NtUserGetOemBitmapSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15056,"/size":32,"@id":"NtDxgkGetProcessList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17392,"/size":32,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19920,"/size":32,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":32,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"NtUserGetOemBitmapSize"}

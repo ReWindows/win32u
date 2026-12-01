@@ -1,4 +1,3 @@
-{"@id":"NtDWMSetCursorOrientation","symbol_ids":["NtDWMSetCursorOrientation","ZwDWMSetCursorOrientation"]}
 {"@id":"NtGdiDdDDICheckMonitorPowerState","symbol_ids":["NtGdiDdDDICheckMonitorPowerState","ZwGdiDdDDICheckMonitorPowerState"]}
 {"@id":"NtGdiGetKerningPairs","symbol_ids":["NtGdiGetKerningPairs","ZwGdiGetKerningPairs"]}
 {"@id":"NtGdiScaleWindowExtEx","symbol_ids":["NtGdiScaleWindowExtEx","ZwGdiScaleWindowExtEx"]}

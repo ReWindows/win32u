@@ -1,4 +1,3 @@
-{"@id":"NtDWMCommitInputSystemOutputConfig","symbol_ids":["NtDWMCommitInputSystemOutputConfig","ZwDWMCommitInputSystemOutputConfig"]}
 {"@id":"NtGdiGetDhpdev","symbol_ids":["NtGdiGetDhpdev","ZwGdiGetDhpdev"]}
 {"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette","ZwGdiXLATEOBJ_cGetPalette"]}
 {"@id":"NtUserCallNextHookEx","symbol_ids":["NtUserCallNextHookEx","ZwUserCallNextHookEx"]}

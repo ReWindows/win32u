@@ -1,1 +1,2 @@
 {"@id":"NtGdiRemoveFontMemResourceEx","symbol_ids":["NtGdiRemoveFontMemResourceEx","ZwGdiRemoveFontMemResourceEx"]}
+{"@id":"NtSetPointerDeviceInputSpace","symbol_ids":["NtSetPointerDeviceInputSpace","ZwSetPointerDeviceInputSpace"]}

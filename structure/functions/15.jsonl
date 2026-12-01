@@ -2,5 +2,6 @@
 {"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI","ZwGdiGetEmbUFI"]}
 {"@id":"NtGdiGetRasterizerCaps","symbol_ids":["NtGdiGetRasterizerCaps","ZwGdiGetRasterizerCaps"]}
 {"@id":"NtUserCompositionInputSinkLuidFromPoint","symbol_ids":["NtUserCompositionInputSinkLuidFromPoint","ZwUserCompositionInputSinkLuidFromPoint"]}
+{"@id":"NtUserForceWindowToDpiForTest","symbol_ids":["NtUserForceWindowToDpiForTest","ZwUserForceWindowToDpiForTest"]}
 {"@id":"NtUserGetWOWClass","symbol_ids":["NtUserGetWOWClass","ZwUserGetWOWClass"]}
 {"@id":"NtUserMagSetContextInformation","symbol_ids":["NtUserMagSetContextInformation","ZwUserMagSetContextInformation"]}

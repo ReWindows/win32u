@@ -1,8 +1,9 @@
-{"/rva":23792,"/size":0,"/vaddr":6442474736,"@id":"NtGdiEndGdiRendering"}
-{"/rva":33904,"/size":0,"/vaddr":6442484848,"@id":"NtUserEnableMouseInPointer"}
-{"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"NtUserGetClipboardAccessToken"}
-{"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"NtUserGetGestureExtArgs"}
-{"/rva":35472,"/size":0,"/vaddr":6442486416,"@id":"NtUserGetLayeredWindowAttributes"}
-{"/rva":42288,"/size":0,"/vaddr":6442493232,"@id":"NtUserStopAndEndInertia"}
-{"/rva":12496,"/size":32,"/vaddr":6442463440,"@id":"ZwGdiAddFontMemResourceEx"}
-{"/rva":32464,"/size":32,"/vaddr":6442483408,"@id":"ZwUserCheckProcessForClipboardAccess"}
+{"/rva":14960,"/size":0,"/vaddr":6442465904,"@id":"NtDxgkDestroyTrackedWorkload"}
+{"/rva":24080,"/size":0,"/vaddr":6442475024,"@id":"NtGdiEndGdiRendering"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"NtUserEnableMouseInPointer"}
+{"/rva":35056,"/size":0,"/vaddr":6442486000,"@id":"NtUserGetClipboardAccessToken"}
+{"/rva":35536,"/size":0,"/vaddr":6442486480,"@id":"NtUserGetGestureExtArgs"}
+{"/rva":36016,"/size":0,"/vaddr":6442486960,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/rva":42832,"/size":0,"/vaddr":6442493776,"@id":"NtUserStopAndEndInertia"}
+{"/rva":12528,"/size":32,"/vaddr":6442463472,"@id":"ZwGdiAddFontMemResourceEx"}
+{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwUserCheckProcessForClipboardAccess"}

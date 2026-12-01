@@ -1,6 +1,6 @@
-{"/rva":18512,"/size":0,"/vaddr":6442469456,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/rva":23312,"/size":0,"/vaddr":6442474256,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"NtUserSetWindowsHookEx"}
-{"/rva":23920,"/size":32,"/vaddr":6442474864,"@id":"ZwGdiEngBitBlt"}
-{"/rva":31216,"/size":32,"/vaddr":6442482160,"@id":"ZwRIMOnTimerNotification"}
+{"/rva":18768,"/size":0,"/vaddr":6442469712,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/rva":23600,"/size":0,"/vaddr":6442474544,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"NtUserSetWindowsHookEx"}
+{"/rva":24208,"/size":32,"/vaddr":6442475152,"@id":"ZwGdiEngBitBlt"}
+{"/rva":31472,"/size":32,"/vaddr":6442482416,"@id":"ZwRIMOnTimerNotification"}

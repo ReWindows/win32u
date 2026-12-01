@@ -1,6 +1,8 @@
-{"/rva":16176,"/size":0,"/vaddr":6442467120,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
-{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"NtGdiResizePalette"}
-{"/rva":30128,"/size":0,"/vaddr":6442481072,"@id":"NtMITSetInputDelegationMode"}
-{"/rva":30992,"/size":0,"/vaddr":6442481936,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
-{"/rva":21008,"/size":32,"/vaddr":6442471952,"@id":"ZwGdiDdDDIPollDisplayChildren"}
+{"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":28432,"/size":0,"/vaddr":6442479376,"@id":"NtGdiResizePalette"}
+{"/rva":30384,"/size":0,"/vaddr":6442481328,"@id":"NtMITSetInputDelegationMode"}
+{"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":21296,"/size":32,"/vaddr":6442472240,"@id":"ZwGdiDdDDIPollDisplayChildren"}
+{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwSetCursorInputSpace"}
+{"/rva":35952,"/size":32,"/vaddr":6442486896,"@id":"ZwUserGetKeyboardLayout"}

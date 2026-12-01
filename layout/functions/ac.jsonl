@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":32,"@id":"NtUserGetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":32,"@id":"NtUserOpenDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5968,"/size":32,"@id":"NtUserRegisterWindowMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9680,"/size":32,"@id":"NtUserGetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9360,"/size":32,"@id":"NtUserOpenDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6000,"/size":32,"@id":"NtUserRegisterWindowMessage"}

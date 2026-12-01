@@ -1,3 +1,4 @@
+{"@id":"NtDxgkUpdateTrackedWorkload","symbol_ids":["NtDxgkUpdateTrackedWorkload","ZwDxgkUpdateTrackedWorkload"]}
 {"@id":"NtFlipObjectConsumerBeginProcessPresent","symbol_ids":["NtFlipObjectConsumerBeginProcessPresent","ZwFlipObjectConsumerBeginProcessPresent"]}
 {"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette","ZwGdiColorCorrectPalette"]}
 {"@id":"NtUserGetWindowDisplayAffinity","symbol_ids":["NtUserGetWindowDisplayAffinity","ZwUserGetWindowDisplayAffinity"]}

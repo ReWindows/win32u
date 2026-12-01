@@ -1,4 +1,5 @@
 {"@id":"NtGdiDdDDICreateContextVirtual","symbol_ids":["NtGdiDdDDICreateContextVirtual","ZwGdiDdDDICreateContextVirtual"]}
 {"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObjectFromGpu","ZwGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
+{"@id":"NtUserCallHwndLockSafe","symbol_ids":["NtUserCallHwndLockSafe","ZwUserCallHwndLockSafe"]}
 {"@id":"NtUserGetCaretPos","symbol_ids":["NtUserGetCaretPos","ZwUserGetCaretPos"]}
 {"@id":"NtUserInjectKeyboardInput","symbol_ids":["NtUserInjectKeyboardInput","ZwUserInjectKeyboardInput"]}

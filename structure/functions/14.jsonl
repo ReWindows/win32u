@@ -1,3 +1,4 @@
 {"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps","symbol_ids":["NtGdiDdDDIGetMultiPlaneOverlayCaps","ZwGdiDdDDIGetMultiPlaneOverlayCaps"]}
 {"@id":"NtGdiGetAppliedDeviceGammaRamp","symbol_ids":["NtGdiGetAppliedDeviceGammaRamp","ZwGdiGetAppliedDeviceGammaRamp"]}
 {"@id":"NtRIMGetSourceProcessId","symbol_ids":["NtRIMGetSourceProcessId","ZwRIMGetSourceProcessId"]}
+{"@id":"NtUserRestoreWindowDpiChanges","symbol_ids":["NtUserRestoreWindowDpiChanges","ZwUserRestoreWindowDpiChanges"]}

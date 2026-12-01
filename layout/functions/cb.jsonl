@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":32,"@id":"NtGdiEngLockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":32,"@id":"NtGdiFONTOBJ_vGetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":32,"@id":"NtGdiGetCharABCWidthsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":32,"@id":"NtGdiEngLockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":32,"@id":"NtGdiFONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":32,"@id":"NtGdiGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}

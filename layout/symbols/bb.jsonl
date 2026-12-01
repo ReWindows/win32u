@@ -1,6 +1,6 @@
-{"/rva":18416,"/size":0,"/vaddr":6442469360,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/rva":42032,"/size":0,"/vaddr":6442492976,"@id":"NtUserShowCursor"}
-{"/rva":14480,"/size":32,"/vaddr":6442465424,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
-{"/rva":6832,"/size":32,"/vaddr":6442457776,"@id":"ZwGdiExtGetObjectW"}
-{"/rva":11824,"/size":32,"/vaddr":6442462768,"@id":"ZwGdiSetBoundsRect"}
+{"/rva":18672,"/size":0,"/vaddr":6442469616,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":19280,"/size":0,"/vaddr":6442470224,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"NtUserShowCursor"}
+{"/rva":14576,"/size":32,"/vaddr":6442465520,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
+{"/rva":6864,"/size":32,"/vaddr":6442457808,"@id":"ZwGdiExtGetObjectW"}
+{"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiSetBoundsRect"}

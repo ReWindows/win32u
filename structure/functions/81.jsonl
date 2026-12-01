@@ -2,4 +2,3 @@
 {"@id":"NtGdiDdDDIAcquireSwapChain","symbol_ids":["NtGdiDdDDIAcquireSwapChain","ZwGdiDdDDIAcquireSwapChain"]}
 {"@id":"NtGdiDdDDIGetDisplayModeList","symbol_ids":["NtGdiDdDDIGetDisplayModeList","ZwGdiDdDDIGetDisplayModeList"]}
 {"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize","ZwGdiGetCertificateSize"]}
-{"@id":"NtUserSetDimUndimTransitionTime","symbol_ids":["NtUserSetDimUndimTransitionTime","ZwUserSetDimUndimTransitionTime"]}

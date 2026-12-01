@@ -1,3 +1,4 @@
+{"@id":"NtDxgkDestroyTrackedWorkload","symbol_ids":["NtDxgkDestroyTrackedWorkload","ZwDxgkDestroyTrackedWorkload"]}
 {"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering","ZwGdiEndGdiRendering"]}
 {"@id":"NtUserEnableMouseInPointer","symbol_ids":["NtUserEnableMouseInPointer","ZwUserEnableMouseInPointer"]}
 {"@id":"NtUserGetClipboardAccessToken","symbol_ids":["NtUserGetClipboardAccessToken","ZwUserGetClipboardAccessToken"]}

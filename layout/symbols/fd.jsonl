@@ -1,8 +1,9 @@
-{"/rva":28368,"/size":0,"/vaddr":6442479312,"@id":"NtGdiScaleRgn"}
-{"/rva":14192,"/size":32,"/vaddr":6442465136,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
-{"/rva":18960,"/size":32,"/vaddr":6442469904,"@id":"ZwGdiDdDDIExtractBundleObject"}
-{"/rva":19952,"/size":32,"/vaddr":6442470896,"@id":"ZwGdiDdDDILock2"}
-{"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwGdiGetWidthTable"}
-{"/rva":7696,"/size":32,"/vaddr":6442458640,"@id":"ZwGdiPolyPatBlt"}
-{"/rva":33104,"/size":32,"/vaddr":6442484048,"@id":"ZwUserDeleteWindowGroup"}
-{"/rva":34864,"/size":32,"/vaddr":6442485808,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":28656,"/size":0,"/vaddr":6442479600,"@id":"NtGdiScaleRgn"}
+{"/rva":14256,"/size":32,"/vaddr":6442465200,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
+{"/rva":19216,"/size":32,"/vaddr":6442470160,"@id":"ZwGdiDdDDIExtractBundleObject"}
+{"/rva":20240,"/size":32,"/vaddr":6442471184,"@id":"ZwGdiDdDDILock2"}
+{"/rva":7568,"/size":32,"/vaddr":6442458512,"@id":"ZwGdiGetWidthTable"}
+{"/rva":7728,"/size":32,"/vaddr":6442458672,"@id":"ZwGdiPolyPatBlt"}
+{"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwSetPointerDeviceInputSpace"}
+{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserDeleteWindowGroup"}
+{"/rva":35376,"/size":32,"/vaddr":6442486320,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}

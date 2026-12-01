@@ -1,3 +1,2 @@
-{"@id":"NtDWMSetInputSystemOutputConfig","symbol_ids":["NtDWMSetInputSystemOutputConfig","ZwDWMSetInputSystemOutputConfig"]}
 {"@id":"NtUserGetKeyboardLayoutList","symbol_ids":["NtUserGetKeyboardLayoutList","ZwUserGetKeyboardLayoutList"]}
 {"@id":"NtUserSetImeOwnerWindow","symbol_ids":["NtUserSetImeOwnerWindow","ZwUserSetImeOwnerWindow"]}

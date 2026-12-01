@@ -1,4 +1,5 @@
 {"@id":"NtDCompositionConfirmFrame","symbol_ids":["NtDCompositionConfirmFrame","ZwDCompositionConfirmFrame"]}
+{"@id":"NtDxgkResetTrackedWorkload","symbol_ids":["NtDxgkResetTrackedWorkload","ZwDxgkResetTrackedWorkload"]}
 {"@id":"NtFlipObjectAddContent","symbol_ids":["NtFlipObjectAddContent","ZwFlipObjectAddContent"]}
 {"@id":"NtRIMRemoveInputObserver","symbol_ids":["NtRIMRemoveInputObserver","ZwRIMRemoveInputObserver"]}
 {"@id":"NtUserAssociateInputContext","symbol_ids":["NtUserAssociateInputContext","ZwUserAssociateInputContext"]}
