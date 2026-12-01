@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24960,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29888,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32416,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38688,"/size":32,"@id":"NtUserGetClassIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36512,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38720,"/size":32,"@id":"NtUserGetClassIcoCur"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":32,"@id":"NtUserSetWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":32,"@id":"NtUserUpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51296,"/size":32,"@id":"NtUserUpdateWindow"}

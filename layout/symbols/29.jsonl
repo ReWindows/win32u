@@ -5,8 +5,8 @@
 {"/rva":30688,"/size":0,"/vaddr":6442481632,"@id":"NtGdiStartPage"}
 {"/rva":6688,"/size":0,"/vaddr":6442457632,"@id":"NtGdiStretchBlt"}
 {"/rva":11424,"/size":0,"/vaddr":6442462368,"@id":"NtUserAlterWindowStyle"}
-{"/rva":38976,"/size":0,"/vaddr":6442489920,"@id":"NtUserGetCursorInfo"}
-{"/rva":42368,"/size":0,"/vaddr":6442493312,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/rva":39008,"/size":0,"/vaddr":6442489952,"@id":"NtUserGetCursorInfo"}
+{"/rva":42400,"/size":0,"/vaddr":6442493344,"@id":"NtUserHwndSetRedirectionInfo"}
 {"/rva":22752,"/size":32,"/vaddr":6442473696,"@id":"ZwGdiDdDDIPresent"}
 {"/rva":24960,"/size":32,"/vaddr":6442475904,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":29760,"/size":32,"/vaddr":6442480704,"@id":"ZwGdiSTROBJ_bEnum"}

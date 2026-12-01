@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27808,"/size":32,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11040,"/size":32,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10432,"/size":32,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37568,"/size":32,"@id":"NtUserDwmKernelShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":32,"@id":"NtUserGetListBoxInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":32,"@id":"NtUserDwmKernelShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":32,"@id":"NtUserGetListBoxInfo"}

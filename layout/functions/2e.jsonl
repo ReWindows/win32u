@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16032,"/size":32,"@id":"NtDxgkDispMgrOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16256,"/size":32,"@id":"NtDxgkGetProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12512,"/size":32,"@id":"NtGdiQueryFontAssocInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37184,"/size":32,"@id":"NtUserDoUninitMessagePumpHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46464,"/size":32,"@id":"NtUserRemoteShadowCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":32,"@id":"NtUserDoUninitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46496,"/size":32,"@id":"NtUserRemoteShadowCleanup"}

@@ -1,8 +1,8 @@
 {"/rva":14528,"/size":0,"/vaddr":6442465472,"@id":"NtDCompositionDestroyChannel"}
 {"/rva":6496,"/size":0,"/vaddr":6442457440,"@id":"NtGdiGetRandomRgn"}
-{"/rva":43712,"/size":0,"/vaddr":6442494656,"@id":"NtUserLockWorkStation"}
-{"/rva":46368,"/size":0,"/vaddr":6442497312,"@id":"NtUserRemoteReconnect"}
-{"/rva":47552,"/size":0,"/vaddr":6442498496,"@id":"NtUserSetCursorIconDataEx"}
+{"/rva":43744,"/size":0,"/vaddr":6442494688,"@id":"NtUserLockWorkStation"}
+{"/rva":46400,"/size":0,"/vaddr":6442497344,"@id":"NtUserRemoteReconnect"}
+{"/rva":47584,"/size":0,"/vaddr":6442498528,"@id":"NtUserSetCursorIconDataEx"}
 {"/rva":9888,"/size":0,"/vaddr":6442460832,"@id":"NtUserThunkedMenuItemInfo"}
 {"/rva":14272,"/size":32,"/vaddr":6442465216,"@id":"ZwDCompositionConfirmFrame"}
 {"/rva":10720,"/size":32,"/vaddr":6442461664,"@id":"ZwGdiCreateSolidBrush"}
@@ -10,5 +10,5 @@
 {"/rva":22048,"/size":32,"/vaddr":6442472992,"@id":"ZwGdiDdDDIOpenAdapterFromDeviceName"}
 {"/rva":30336,"/size":32,"/vaddr":6442481280,"@id":"ZwGdiSetLinkedUFIs"}
 {"/rva":36352,"/size":32,"/vaddr":6442487296,"@id":"ZwUserCreateSystemThreads"}
-{"/rva":38048,"/size":32,"/vaddr":6442488992,"@id":"ZwUserEnableSoftwareCursorForScreenCapture"}
+{"/rva":38080,"/size":32,"/vaddr":6442489024,"@id":"ZwUserEnableSoftwareCursorForScreenCapture"}
 {"/rva":53672,"/size":0,"/vaddr":6442504616,"@id":"__guard_xfg_dispatch_icall_fptr"}

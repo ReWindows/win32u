@@ -2,9 +2,9 @@
 {"/rva":18016,"/size":0,"/vaddr":6442468960,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":30976,"/size":0,"/vaddr":6442481920,"@id":"NtGdiUpdateTransform"}
 {"/rva":31584,"/size":0,"/vaddr":6442482528,"@id":"NtMITDisableMouseIntercept"}
-{"/rva":36512,"/size":0,"/vaddr":6442487456,"@id":"NtUserDeferWindowDpiChanges"}
+{"/rva":36544,"/size":0,"/vaddr":6442487488,"@id":"NtUserDeferWindowDpiChanges"}
 {"/rva":15360,"/size":32,"/vaddr":6442466304,"@id":"ZwDCompositionSetChannelConnectionId"}
 {"/rva":28448,"/size":32,"/vaddr":6442479392,"@id":"ZwGdiGetServerMetaFileBits"}
-{"/rva":46496,"/size":32,"/vaddr":6442497440,"@id":"ZwUserRemoteShadowSetup"}
-{"/rva":49472,"/size":32,"/vaddr":6442500416,"@id":"ZwUserSetThreadLayoutHandles"}
-{"/rva":50624,"/size":32,"/vaddr":6442501568,"@id":"ZwUserTestForInteractiveUser"}
+{"/rva":46528,"/size":32,"/vaddr":6442497472,"@id":"ZwUserRemoteShadowSetup"}
+{"/rva":49504,"/size":32,"/vaddr":6442500448,"@id":"ZwUserSetThreadLayoutHandles"}
+{"/rva":50656,"/size":32,"/vaddr":6442501600,"@id":"ZwUserTestForInteractiveUser"}

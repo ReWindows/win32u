@@ -4,7 +4,7 @@
 {"/rva":32864,"/size":0,"/vaddr":6442483808,"@id":"NtModerncoreIsResizeLayoutSynchronizationEnabled"}
 {"/rva":33184,"/size":0,"/vaddr":6442484128,"@id":"NtQueryCompositionInputIsImplicit"}
 {"/rva":7776,"/size":0,"/vaddr":6442458720,"@id":"NtUserGetUpdateRect"}
-{"/rva":41632,"/size":0,"/vaddr":6442492576,"@id":"NtUserGetUpdatedClipboardFormats"}
+{"/rva":41664,"/size":0,"/vaddr":6442492608,"@id":"NtUserGetUpdatedClipboardFormats"}
 {"/rva":8032,"/size":0,"/vaddr":6442458976,"@id":"NtUserSetWindowLong"}
 {"/rva":16992,"/size":32,"/vaddr":6442467936,"@id":"ZwFlipObjectConsumerPostMessage"}
 {"/rva":19712,"/size":32,"/vaddr":6442470656,"@id":"ZwGdiDdDDICreateHwQueue"}

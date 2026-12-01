@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27488,"/size":32,"@id":"NtGdiGetDeviceCapsAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":32,"@id":"NtGdiPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36352,"/size":32,"@id":"NtUserCreateSystemThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":32,"@id":"NtUserMessageBeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":32,"@id":"NtUserMessageBeep"}

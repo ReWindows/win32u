@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":32,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8352,"/size":32,"@id":"NtGdiGetRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6528,"/size":32,"@id":"NtUserCopyAcceleratorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":32,"@id":"NtUserRemotePassthruEnable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46368,"/size":32,"@id":"NtUserRemotePassthruEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9792,"/size":32,"@id":"NtUserSetWindowFNID"}

@@ -2,10 +2,10 @@
 {"/rva":30304,"/size":0,"/vaddr":6442481248,"@id":"NtGdiSetIcmMode"}
 {"/rva":9600,"/size":0,"/vaddr":6442460544,"@id":"NtUserGetTitleBarInfo"}
 {"/rva":12672,"/size":0,"/vaddr":6442463616,"@id":"NtUserRemoveMenu"}
-{"/rva":46848,"/size":0,"/vaddr":6442497792,"@id":"NtUserResetDblClk"}
+{"/rva":46880,"/size":0,"/vaddr":6442497824,"@id":"NtUserResetDblClk"}
 {"/rva":13824,"/size":32,"/vaddr":6442464768,"@id":"ZwBindCompositionSurface"}
 {"/rva":23488,"/size":32,"/vaddr":6442474432,"@id":"ZwGdiDdDDIReleaseSwapChain"}
 {"/rva":7136,"/size":32,"/vaddr":6442458080,"@id":"ZwGdiGetDCDword"}
 {"/rva":28704,"/size":32,"/vaddr":6442479648,"@id":"ZwGdiGradientFill"}
 {"/rva":12512,"/size":32,"/vaddr":6442463456,"@id":"ZwGdiQueryFontAssocInfo"}
-{"/rva":47648,"/size":32,"/vaddr":6442498592,"@id":"ZwUserSetDesktopVisualInputSink"}
+{"/rva":47680,"/size":32,"/vaddr":6442498624,"@id":"ZwUserSetDesktopVisualInputSink"}

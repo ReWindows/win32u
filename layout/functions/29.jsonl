@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30688,"/size":32,"@id":"NtGdiStartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":32,"@id":"NtGdiStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":32,"@id":"NtUserAlterWindowStyle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":32,"@id":"NtUserGetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39008,"/size":32,"@id":"NtUserGetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}

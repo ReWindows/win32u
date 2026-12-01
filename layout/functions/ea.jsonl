@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22944,"/size":32,"@id":"NtGdiDdDDIQueryAllocationResidency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":32,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":32,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43808,"/size":32,"@id":"NtUserLogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48576,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43840,"/size":32,"@id":"NtUserLogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48608,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7552,"/size":32,"@id":"NtUserSetProp"}

@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":32,"@id":"NtUserBroadcastImeShowStatusChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":32,"@id":"NtUserCheckProcessSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10016,"/size":32,"@id":"NtUserDestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37568,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5760,"/size":32,"@id":"NtUserTranslateAccelerator"}

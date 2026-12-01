@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14432,"/size":32,"@id":"NtDCompositionCreateDwmChannel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28384,"/size":32,"@id":"NtGdiGetPublicFontTableChangeCookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39968,"/size":32,"@id":"NtUserGetKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":32,"@id":"NtUserMenuItemFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40000,"/size":32,"@id":"NtUserGetKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":32,"@id":"NtUserMenuItemFromPoint"}

@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27392,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":32,"@id":"NtUserBuildHimcList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42496,"/size":32,"@id":"NtUserInitRunThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":32,"@id":"NtUserInitRunThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42720,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

@@ -1,10 +1,10 @@
 {"/rva":15264,"/size":0,"/vaddr":6442466208,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
 {"/rva":27744,"/size":0,"/vaddr":6442478688,"@id":"NtGdiGetFontFileData"}
 {"/rva":12032,"/size":0,"/vaddr":6442462976,"@id":"NtGdiSetVirtualResolution"}
-{"/rva":37024,"/size":0,"/vaddr":6442487968,"@id":"NtUserDisplayConfigGetDeviceInfo"}
-{"/rva":41888,"/size":0,"/vaddr":6442492832,"@id":"NtUserGetWindowFeedbackSetting"}
-{"/rva":42528,"/size":0,"/vaddr":6442493472,"@id":"NtUserInitThreadCoreMessagingIocp"}
-{"/rva":50336,"/size":0,"/vaddr":6442501280,"@id":"NtUserShutdownReasonDestroy"}
+{"/rva":37056,"/size":0,"/vaddr":6442488000,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/rva":41920,"/size":0,"/vaddr":6442492864,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/rva":42560,"/size":0,"/vaddr":6442493504,"@id":"NtUserInitThreadCoreMessagingIocp"}
+{"/rva":50368,"/size":0,"/vaddr":6442501312,"@id":"NtUserShutdownReasonDestroy"}
 {"/rva":14528,"/size":32,"/vaddr":6442465472,"@id":"ZwDCompositionDestroyChannel"}
 {"/rva":27328,"/size":32,"/vaddr":6442478272,"@id":"ZwGdiGetColorAdjustment"}
 {"/rva":35808,"/size":32,"/vaddr":6442486752,"@id":"ZwUserClearRunWakeBit"}

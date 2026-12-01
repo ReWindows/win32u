@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":32,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27872,"/size":32,"@id":"NtGdiGetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32736,"/size":32,"@id":"NtModerncoreGetNavigationWindowVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":32,"@id":"NtUserGetKeyboardType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40064,"/size":32,"@id":"NtUserGetKeyboardType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4736,"/size":48,"@id":"NtUserRegisterUserHungAppHandlers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11264,"/size":32,"@id":"NtUserValidateRect"}

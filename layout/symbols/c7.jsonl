@@ -3,9 +3,9 @@
 {"/rva":25696,"/size":0,"/vaddr":6442476640,"@id":"NtGdiEngCreateBitmap"}
 {"/rva":28864,"/size":0,"/vaddr":6442479808,"@id":"NtGdiIcmBrushInfo"}
 {"/rva":36256,"/size":0,"/vaddr":6442487200,"@id":"NtUserCreateMenu"}
-{"/rva":39296,"/size":0,"/vaddr":6442490240,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/rva":39328,"/size":0,"/vaddr":6442490272,"@id":"NtUserGetDpiForCurrentProcess"}
 {"/rva":5728,"/size":0,"/vaddr":6442456672,"@id":"NtUserQueryWindow"}
-{"/rva":45024,"/size":0,"/vaddr":6442495968,"@id":"NtUserRealChildWindowFromPoint"}
+{"/rva":45056,"/size":0,"/vaddr":6442496000,"@id":"NtUserRealChildWindowFromPoint"}
 {"/rva":10784,"/size":32,"/vaddr":6442461728,"@id":"ZwGdiCreateClientObj"}
 {"/rva":18912,"/size":32,"/vaddr":6442469856,"@id":"ZwGdiDdDDIAbandonSwapChain"}
 {"/rva":19776,"/size":32,"/vaddr":6442470720,"@id":"ZwGdiDdDDICreateKeyedMutex2"}
@@ -13,5 +13,5 @@
 {"/rva":30528,"/size":32,"/vaddr":6442481472,"@id":"ZwGdiSetSizeDevice"}
 {"/rva":30592,"/size":32,"/vaddr":6442481536,"@id":"ZwGdiSetTextJustification"}
 {"/rva":31648,"/size":32,"/vaddr":6442482592,"@id":"ZwMITEnableMouseIntercept"}
-{"/rva":47264,"/size":32,"/vaddr":6442498208,"@id":"ZwUserSetBrokeredForeground"}
-{"/rva":49024,"/size":32,"/vaddr":6442499968,"@id":"ZwUserSetProcessUIAccessZorder"}
+{"/rva":47296,"/size":32,"/vaddr":6442498240,"@id":"ZwUserSetBrokeredForeground"}
+{"/rva":49056,"/size":32,"/vaddr":6442500000,"@id":"ZwUserSetProcessUIAccessZorder"}

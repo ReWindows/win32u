@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":32,"@id":"NtGdiEllipse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":32,"@id":"NtMITGetCursorUpdateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9088,"/size":32,"@id":"NtUserDefSetText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41952,"/size":32,"@id":"NtUserGetWindowProcessHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45664,"/size":32,"@id":"NtUserRegisterRawInputDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":32,"@id":"NtUserRegisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47104,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47264,"/size":32,"@id":"NtUserSetBrokeredForeground"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48640,"/size":32,"@id":"NtUserSetModernAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49504,"/size":32,"@id":"NtUserSetThreadQueueMergeSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41984,"/size":32,"@id":"NtUserGetWindowProcessHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45696,"/size":32,"@id":"NtUserRegisterRawInputDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45792,"/size":32,"@id":"NtUserRegisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47136,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47296,"/size":32,"@id":"NtUserSetBrokeredForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":32,"@id":"NtUserSetModernAppWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49536,"/size":32,"@id":"NtUserSetThreadQueueMergeSetting"}
