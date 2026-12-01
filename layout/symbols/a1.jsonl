@@ -8,4 +8,4 @@
 {"/rva":6688,"/size":32,"/vaddr":6442457632,"@id":"ZwGdiStretchBlt"}
 {"/rva":34496,"/size":32,"/vaddr":6442485440,"@id":"ZwSetShellCursorState"}
 {"/rva":12960,"/size":32,"/vaddr":6442463904,"@id":"ZwUserCheckMenuItem"}
-{"/rva":50720,"/size":32,"/vaddr":6442501664,"@id":"ZwUserUnhookWindowsHook"}
+{"/rva":50752,"/size":32,"/vaddr":6442501696,"@id":"ZwUserUnhookWindowsHook"}

@@ -5,6 +5,6 @@
 {"/rva":23040,"/size":0,"/vaddr":6442473984,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":4448,"/size":48,"/vaddr":6442455392,"@id":"NtRIMRegisterForInput"}
 {"/rva":39744,"/size":0,"/vaddr":6442490688,"@id":"NtUserGetInputEvent"}
-{"/rva":49984,"/size":0,"/vaddr":6442500928,"@id":"NtUserShellSetWindowPos"}
+{"/rva":50016,"/size":0,"/vaddr":6442500960,"@id":"NtUserShellSetWindowPos"}
 {"/rva":31776,"/size":32,"/vaddr":6442482720,"@id":"ZwMITMinuserWindowDestroyed"}
 {"/rva":13664,"/size":32,"/vaddr":6442464608,"@id":"ZwUserSetClipboardViewer"}

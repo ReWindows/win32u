@@ -9,4 +9,4 @@
 {"/rva":23200,"/size":32,"/vaddr":6442474144,"@id":"ZwGdiDdDDIQueryResourceInfoFromNtHandle"}
 {"/rva":41184,"/size":32,"/vaddr":6442492128,"@id":"ZwUserGetRawPointerDeviceData"}
 {"/rva":8032,"/size":32,"/vaddr":6442458976,"@id":"ZwUserSetWindowLong"}
-{"/rva":50368,"/size":32,"/vaddr":6442501312,"@id":"ZwUserSwapMouseButton"}
+{"/rva":50400,"/size":32,"/vaddr":6442501344,"@id":"ZwUserSwapMouseButton"}

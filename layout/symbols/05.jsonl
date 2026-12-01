@@ -4,8 +4,8 @@
 {"/rva":35328,"/size":0,"/vaddr":6442486272,"@id":"NtUserBuildPropList"}
 {"/rva":46496,"/size":0,"/vaddr":6442497440,"@id":"NtUserRemoteShadowSetup"}
 {"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"NtUserSetDialogPointer"}
-{"/rva":50432,"/size":0,"/vaddr":6442501376,"@id":"NtUserSwitchToThisWindow"}
-{"/rva":50784,"/size":0,"/vaddr":6442501728,"@id":"NtUserUnlockWindowStation"}
+{"/rva":50464,"/size":0,"/vaddr":6442501408,"@id":"NtUserSwitchToThisWindow"}
+{"/rva":50816,"/size":0,"/vaddr":6442501760,"@id":"NtUserUnlockWindowStation"}
 {"/rva":15040,"/size":32,"/vaddr":6442465984,"@id":"ZwDCompositionGetTargetStatistics"}
 {"/rva":13216,"/size":32,"/vaddr":6442464160,"@id":"ZwGdiFillPath"}
 {"/rva":27680,"/size":32,"/vaddr":6442478624,"@id":"ZwGdiGetEntry"}

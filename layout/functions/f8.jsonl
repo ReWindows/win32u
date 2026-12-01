@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31264,"/size":32,"@id":"NtHWCursorUpdatePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":32,"@id":"NtUserInitAnsiOem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":32,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51488,"/size":32,"@id":"NtUserWakeRITForShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":32,"@id":"NtUserWakeRITForShutdown"}

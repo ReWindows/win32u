@@ -9,4 +9,4 @@
 {"/rva":37696,"/size":32,"/vaddr":6442488640,"@id":"ZwUserEnableChildWindowDpiMessage"}
 {"/rva":45568,"/size":32,"/vaddr":6442496512,"@id":"ZwUserRegisterManipulationThread"}
 {"/rva":11872,"/size":32,"/vaddr":6442462816,"@id":"ZwUserSetInformationThread"}
-{"/rva":51104,"/size":32,"/vaddr":6442502048,"@id":"ZwUserUpdatePerUserSystemParameters"}
+{"/rva":51136,"/size":32,"/vaddr":6442502080,"@id":"ZwUserUpdatePerUserSystemParameters"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7264,"/size":32,"@id":"NtGdiGetAppClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49280,"/size":32,"@id":"NtUserSetSystemCursor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":32,"@id":"NtUserSetWindowShowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50528,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50560,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}

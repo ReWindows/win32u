@@ -5,7 +5,7 @@
 {"/rva":36480,"/size":0,"/vaddr":6442487424,"@id":"NtUserDWP_GetEnabledPopupOffset"}
 {"/rva":38688,"/size":0,"/vaddr":6442489632,"@id":"NtUserGetClassIcoCur"}
 {"/rva":9504,"/size":0,"/vaddr":6442460448,"@id":"NtUserSetWindowsHookEx"}
-{"/rva":51136,"/size":0,"/vaddr":6442502080,"@id":"NtUserUpdateWindow"}
+{"/rva":51168,"/size":0,"/vaddr":6442502112,"@id":"NtUserUpdateWindow"}
 {"/rva":25568,"/size":32,"/vaddr":6442476512,"@id":"ZwGdiEngBitBlt"}
 {"/rva":32512,"/size":32,"/vaddr":6442483456,"@id":"ZwMinQUpdateWakeMask"}
 {"/rva":33952,"/size":32,"/vaddr":6442484896,"@id":"ZwRIMOnTimerNotification"}

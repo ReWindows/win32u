@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34656,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47008,"/size":32,"@id":"NtUserSendEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":32,"@id":"NtUserUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":32,"@id":"NtUserUndelegateInput"}

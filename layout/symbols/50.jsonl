@@ -7,4 +7,5 @@
 {"/rva":46752,"/size":0,"/vaddr":6442497696,"@id":"NtUserRemoveVisualIdentifier"}
 {"/rva":9152,"/size":32,"/vaddr":6442460096,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":36192,"/size":32,"/vaddr":6442487136,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserShellRegisterHotKey"}
 {"/rva":7072,"/size":32,"/vaddr":6442458016,"@id":"ZwUserShowScrollBar"}

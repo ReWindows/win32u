@@ -6,4 +6,4 @@
 {"/rva":33696,"/size":32,"/vaddr":6442484640,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
 {"/rva":33920,"/size":32,"/vaddr":6442484864,"@id":"ZwRIMOnPnpNotification"}
 {"/rva":8480,"/size":32,"/vaddr":6442459424,"@id":"ZwUserScrollDC"}
-{"/rva":50464,"/size":32,"/vaddr":6442501408,"@id":"ZwUserSystemParametersInfoForDpi"}
+{"/rva":50496,"/size":32,"/vaddr":6442501440,"@id":"ZwUserSystemParametersInfoForDpi"}

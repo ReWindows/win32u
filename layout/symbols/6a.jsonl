@@ -9,4 +9,4 @@
 {"/rva":44256,"/size":32,"/vaddr":6442495200,"@id":"ZwUserMsgWaitForMultipleObjectsEx"}
 {"/rva":49184,"/size":32,"/vaddr":6442500128,"@id":"ZwUserSetSysColors"}
 {"/rva":9792,"/size":32,"/vaddr":6442460736,"@id":"ZwUserSetWindowFNID"}
-{"/rva":51456,"/size":32,"/vaddr":6442502400,"@id":"ZwUserWaitForRedirectionStartComplete"}
+{"/rva":51488,"/size":32,"/vaddr":6442502432,"@id":"ZwUserWaitForRedirectionStartComplete"}

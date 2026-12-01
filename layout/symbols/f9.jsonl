@@ -10,5 +10,5 @@
 {"/rva":37216,"/size":32,"/vaddr":6442488160,"@id":"ZwUserDownlevelTouchpad"}
 {"/rva":41152,"/size":32,"/vaddr":6442492096,"@id":"ZwUserGetRawInputDeviceList"}
 {"/rva":12544,"/size":32,"/vaddr":6442463488,"@id":"ZwUserProcessConnect"}
-{"/rva":51584,"/size":32,"/vaddr":6442502528,"@id":"ZwUserZapActiveAndFocus"}
-{"/rva":51792,"/size":6,"/vaddr":6442502736,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":51616,"/size":32,"/vaddr":6442502560,"@id":"ZwUserZapActiveAndFocus"}
+{"/rva":51824,"/size":6,"/vaddr":6442502768,"@id":"_guard_xfg_dispatch_icall_nop"}

@@ -3,7 +3,7 @@
 {"/rva":39104,"/size":0,"/vaddr":6442490048,"@id":"NtUserGetDesktopID"}
 {"/rva":46560,"/size":0,"/vaddr":6442497504,"@id":"NtUserRemoteShadowStop"}
 {"/rva":49664,"/size":0,"/vaddr":6442500608,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/rva":51232,"/size":0,"/vaddr":6442502176,"@id":"NtUserUpdateWindows"}
+{"/rva":51264,"/size":0,"/vaddr":6442502208,"@id":"NtUserUpdateWindows"}
 {"/rva":14624,"/size":32,"/vaddr":6442465568,"@id":"ZwDCompositionDuplicateSwapchainHandleToDwm"}
 {"/rva":17504,"/size":32,"/vaddr":6442468448,"@id":"ZwGdiAbortPath"}
 {"/rva":18080,"/size":32,"/vaddr":6442469024,"@id":"ZwGdiCancelDC"}

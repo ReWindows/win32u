@@ -3,7 +3,7 @@
 {"/rva":24736,"/size":0,"/vaddr":6442475680,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
 {"/rva":6912,"/size":0,"/vaddr":6442457856,"@id":"NtGdiExtTextOutW"}
 {"/rva":40160,"/size":0,"/vaddr":6442491104,"@id":"NtUserGetMenuItemRect"}
-{"/rva":50144,"/size":0,"/vaddr":6442501088,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/rva":50176,"/size":0,"/vaddr":6442501120,"@id":"NtUserShutdownBlockReasonCreate"}
 {"/rva":16192,"/size":32,"/vaddr":6442467136,"@id":"ZwDxgkGetAvailableTrackedWorkloadIndex"}
 {"/rva":17312,"/size":32,"/vaddr":6442468256,"@id":"ZwFlipObjectQueryNextMessageToProducer"}
 {"/rva":22368,"/size":32,"/vaddr":6442473312,"@id":"ZwGdiDdDDIOpenResourceFromNtHandle"}

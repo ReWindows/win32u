@@ -2,7 +2,7 @@
 {"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"NtGdiGetMiterLimit"}
 {"/rva":7008,"/size":0,"/vaddr":6442457952,"@id":"NtGdiSaveDC"}
 {"/rva":41920,"/size":0,"/vaddr":6442492864,"@id":"NtUserGetWindowMinimizeRect"}
-{"/rva":50720,"/size":0,"/vaddr":6442501664,"@id":"NtUserUnhookWindowsHook"}
+{"/rva":50752,"/size":0,"/vaddr":6442501696,"@id":"NtUserUnhookWindowsHook"}
 {"/rva":14848,"/size":32,"/vaddr":6442465792,"@id":"ZwDCompositionGetFrameIdFromBatchId"}
 {"/rva":16160,"/size":32,"/vaddr":6442467104,"@id":"ZwDxgkEnumProcesses"}
 {"/rva":17632,"/size":32,"/vaddr":6442468576,"@id":"ZwGdiAddRemoteFontToDC"}

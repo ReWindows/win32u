@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":32,"@id":"NtUserGetGestureExtArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40064,"/size":32,"@id":"NtUserGetLayeredWindowAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45408,"/size":32,"@id":"NtUserRegisterForTooltipDismissNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"NtUserStopAndEndInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":32,"@id":"NtUserStopAndEndInertia"}

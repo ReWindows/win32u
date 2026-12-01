@@ -5,10 +5,10 @@
 {"/rva":43232,"/size":0,"/vaddr":6442494176,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
 {"/rva":45088,"/size":0,"/vaddr":6442496032,"@id":"NtUserRealizePalette"}
 {"/rva":47232,"/size":0,"/vaddr":6442498176,"@id":"NtUserSetBridgeWindowChild"}
-{"/rva":50560,"/size":0,"/vaddr":6442501504,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
+{"/rva":50592,"/size":0,"/vaddr":6442501536,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
 {"/rva":29056,"/size":32,"/vaddr":6442480000,"@id":"ZwGdiMakeObjectXferable"}
 {"/rva":31072,"/size":32,"/vaddr":6442482016,"@id":"ZwGdiXFORMOBJ_bApplyXform"}
 {"/rva":37152,"/size":32,"/vaddr":6442488096,"@id":"ZwUserDoSoundDisconnect"}
 {"/rva":48320,"/size":32,"/vaddr":6442499264,"@id":"ZwUserSetInteractiveCtrlRotationAngle"}
-{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserShellSetWindowPos"}
-{"/rva":50336,"/size":32,"/vaddr":6442501280,"@id":"ZwUserStopAndEndInertia"}
+{"/rva":50016,"/size":32,"/vaddr":6442500960,"@id":"ZwUserShellSetWindowPos"}
+{"/rva":50368,"/size":32,"/vaddr":6442501312,"@id":"ZwUserStopAndEndInertia"}

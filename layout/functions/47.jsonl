@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43648,"/size":32,"@id":"NtUserLockSetForegroundWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44736,"/size":32,"@id":"NtUserPrintWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12896,"/size":32,"@id":"NtUserSetWindowsHookAW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50272,"/size":32,"@id":"NtUserSlicerControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":32,"@id":"NtUserSlicerControl"}

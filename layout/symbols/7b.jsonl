@@ -5,4 +5,4 @@
 {"/rva":24128,"/size":32,"/vaddr":6442475072,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":8672,"/size":32,"/vaddr":6442459616,"@id":"ZwGdiGetNearestColor"}
 {"/rva":12288,"/size":32,"/vaddr":6442463232,"@id":"ZwUserPaintMenuBar"}
-{"/rva":51424,"/size":32,"/vaddr":6442502368,"@id":"ZwUserWaitForInputIdle"}
+{"/rva":51456,"/size":32,"/vaddr":6442502400,"@id":"ZwUserWaitForInputIdle"}
