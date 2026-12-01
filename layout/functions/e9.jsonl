@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":32,"@id":"NtGdiScaleViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29840,"/size":32,"@id":"NtGdiUnloadPrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":32,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":32,"@id":"NtUserWaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":32,"@id":"NtUserWaitForInputIdle"}

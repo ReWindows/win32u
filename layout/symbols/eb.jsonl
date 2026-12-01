@@ -11,4 +11,4 @@
 {"/rva":10576,"/size":32,"/vaddr":6442461520,"@id":"ZwGdiModifyWorldTransform"}
 {"/rva":28656,"/size":32,"/vaddr":6442479600,"@id":"ZwGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":42992,"/size":32,"/vaddr":6442493936,"@id":"ZwUserSetAutoRotation"}
-{"/rva":45936,"/size":32,"/vaddr":6442496880,"@id":"ZwUserWaitAvailableMessageEx"}
+{"/rva":45968,"/size":32,"/vaddr":6442496912,"@id":"ZwUserWaitAvailableMessageEx"}

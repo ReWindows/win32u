@@ -4,7 +4,7 @@
 {"/rva":24560,"/size":0,"/vaddr":6442475504,"@id":"NtGdiEngCreateDeviceSurface"}
 {"/rva":5968,"/size":0,"/vaddr":6442456912,"@id":"NtGdiSelectFont"}
 {"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"NtUserSetShellWindowEx"}
-{"/rva":46032,"/size":0,"/vaddr":6442496976,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/rva":46064,"/size":0,"/vaddr":6442497008,"@id":"NtUserWaitForRedirectionStartComplete"}
 {"/rva":15696,"/size":32,"/vaddr":6442466640,"@id":"ZwFlipObjectConsumerAdjustUsageReference"}
 {"/rva":18320,"/size":32,"/vaddr":6442469264,"@id":"ZwGdiDdDDICreateBundleObject"}
 {"/rva":26000,"/size":32,"/vaddr":6442476944,"@id":"ZwGdiGetCertificateSize"}

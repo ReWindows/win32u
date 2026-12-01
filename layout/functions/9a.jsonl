@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6672,"/size":32,"@id":"NtUserGetIconInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":32,"@id":"NtUserUnregisterSessionPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46128,"/size":32,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46160,"/size":32,"@id":"NtValidateCompositionSurfaceHandle"}

@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8368,"/size":32,"@id":"NtGdiDeleteClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":32,"@id":"NtGdiFONTOBJ_pifi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9808,"/size":32,"@id":"NtUserGetClassInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46160,"/size":32,"@id":"NtVisualCaptureBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46192,"/size":32,"@id":"NtVisualCaptureBits"}

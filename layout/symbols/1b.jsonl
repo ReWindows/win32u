@@ -7,3 +7,4 @@
 {"/rva":26416,"/size":32,"/vaddr":6442477360,"@id":"ZwGdiGetETM"}
 {"/rva":28912,"/size":32,"/vaddr":6442479856,"@id":"ZwGdiSelectBrush"}
 {"/rva":4464,"/size":32,"/vaddr":6442455408,"@id":"ZwUserGetDC"}
+{"/rva":45904,"/size":32,"/vaddr":6442496848,"@id":"ZwUserValidateHandleSecure"}

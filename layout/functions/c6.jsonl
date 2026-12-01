@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8976,"/size":32,"@id":"NtGdiCreateDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":32,"@id":"NtGdiGetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}

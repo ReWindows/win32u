@@ -10,4 +10,4 @@
 {"/rva":9328,"/size":32,"/vaddr":6442460272,"@id":"ZwUserGetAtomName"}
 {"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserGetCursorInfo"}
 {"/rva":42288,"/size":32,"/vaddr":6442493232,"@id":"ZwUserRegisterTasklist"}
-{"/rva":46192,"/size":32,"/vaddr":6442497136,"@id":"ZwUserSetClassLongPtr"}
+{"/rva":46224,"/size":32,"/vaddr":6442497168,"@id":"ZwUserSetClassLongPtr"}
