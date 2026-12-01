@@ -1,0 +1,10 @@
+{"/rva":24192,"/size":0,"/vaddr":6442475136,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":24896,"/size":0,"/vaddr":6442475840,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":11392,"/size":0,"/vaddr":6442462336,"@id":"NtUserEnableMenuItem"}
+{"/rva":9728,"/size":0,"/vaddr":6442460672,"@id":"NtUserGetScrollBarInfo"}
+{"/rva":23264,"/size":32,"/vaddr":6442474208,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":34112,"/size":32,"/vaddr":6442485056,"@id":"ZwRIMSetDeadzoneRotation"}
+{"/rva":11584,"/size":32,"/vaddr":6442462528,"@id":"ZwUserGetOpenClipboardWindow"}
+{"/rva":40736,"/size":32,"/vaddr":6442491680,"@id":"ZwUserGetPointerProprietaryId"}
+{"/rva":43392,"/size":32,"/vaddr":6442494336,"@id":"ZwUserKillSystemTimer"}
+{"/rva":51040,"/size":32,"/vaddr":6442501984,"@id":"ZwUserUpdateLayeredWindow"}

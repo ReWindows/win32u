@@ -1,0 +1,14 @@
+{"/rva":14464,"/size":0,"/vaddr":6442465408,"@id":"NtDCompositionCreateSharedResourceHandle"}
+{"/rva":18816,"/size":0,"/vaddr":6442469760,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":21952,"/size":0,"/vaddr":6442472896,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/rva":26528,"/size":0,"/vaddr":6442477472,"@id":"NtGdiEnumObjects"}
+{"/rva":32288,"/size":0,"/vaddr":6442483232,"@id":"NtMITUninitMinuserThread"}
+{"/rva":43200,"/size":0,"/vaddr":6442494144,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/rva":44640,"/size":0,"/vaddr":6442495584,"@id":"NtUserPostKeyboardInputMessage"}
+{"/rva":44768,"/size":0,"/vaddr":6442495712,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/rva":49408,"/size":0,"/vaddr":6442500352,"@id":"NtUserSetTaskmanWindow"}
+{"/rva":13696,"/size":0,"/vaddr":6442464640,"@id":"NtUserShowWindowAsync"}
+{"/rva":18592,"/size":32,"/vaddr":6442469536,"@id":"ZwGdiCreateRoundRectRgn"}
+{"/rva":26496,"/size":32,"/vaddr":6442477440,"@id":"ZwGdiEnumFonts"}
+{"/rva":37344,"/size":32,"/vaddr":6442488288,"@id":"ZwUserDrawAnimatedRects"}
+{"/rva":49728,"/size":32,"/vaddr":6442500672,"@id":"ZwUserSetWindowContextHelpId"}

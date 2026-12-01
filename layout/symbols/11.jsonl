@@ -1,0 +1,12 @@
+{"/rva":6816,"/size":0,"/vaddr":6442457760,"@id":"NtGdiGetDCObject"}
+{"/rva":39680,"/size":0,"/vaddr":6442490624,"@id":"NtUserGetInputContainerId"}
+{"/rva":44992,"/size":0,"/vaddr":6442495936,"@id":"NtUserQuerySendMessage"}
+{"/rva":47936,"/size":0,"/vaddr":6442498880,"@id":"NtUserSetFallbackForeground"}
+{"/rva":11904,"/size":0,"/vaddr":6442462848,"@id":"NtUserSetWindowPlacement"}
+{"/rva":13952,"/size":32,"/vaddr":6442464896,"@id":"ZwCompositorNotifyExitWindows"}
+{"/rva":16064,"/size":32,"/vaddr":6442467008,"@id":"ZwDxgkDisplayPortOperation"}
+{"/rva":16768,"/size":32,"/vaddr":6442467712,"@id":"ZwEnableOneCoreTransformMode"}
+{"/rva":28288,"/size":32,"/vaddr":6442479232,"@id":"ZwGdiGetPhysicalMonitorDescription"}
+{"/rva":31808,"/size":32,"/vaddr":6442482752,"@id":"ZwMITPostMouseInputMessage"}
+{"/rva":10464,"/size":32,"/vaddr":6442461408,"@id":"ZwUserRegisterClassExWOW"}
+{"/rva":6432,"/size":32,"/vaddr":6442457376,"@id":"ZwUserVkKeyScanEx"}

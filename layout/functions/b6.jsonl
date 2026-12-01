@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10720,"/size":32,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19872,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":32,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":32,"@id":"NtUserSetCursorIconData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48352,"/size":32,"@id":"NtUserSetInternalWindowPos"}

@@ -1,0 +1,10 @@
+{"/rva":22496,"/size":0,"/vaddr":6442473440,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
+{"/rva":27904,"/size":0,"/vaddr":6442478848,"@id":"NtGdiGetGlyphIndicesWInternal"}
+{"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"NtUserCreateWindowStation"}
+{"/rva":41504,"/size":0,"/vaddr":6442492448,"@id":"NtUserGetTouchInputInfo"}
+{"/rva":5440,"/size":0,"/vaddr":6442456384,"@id":"NtUserMessageCall"}
+{"/rva":45728,"/size":0,"/vaddr":6442496672,"@id":"NtUserRegisterSessionPort"}
+{"/rva":14592,"/size":32,"/vaddr":6442465536,"@id":"ZwDCompositionDuplicateHandleToProcess"}
+{"/rva":18816,"/size":32,"/vaddr":6442469760,"@id":"ZwGdiDDCCISaveCurrentSettings"}
+{"/rva":39552,"/size":32,"/vaddr":6442490496,"@id":"ZwUserGetHimetricScaleFactorFromPixelLocation"}
+{"/rva":47488,"/size":32,"/vaddr":6442498432,"@id":"ZwUserSetCoreWindow"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16768,"/size":32,"@id":"NtEnableOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19712,"/size":32,"@id":"NtGdiDdDDICreateHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21344,"/size":32,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9632,"/size":32,"@id":"NtGdiRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35200,"/size":32,"@id":"NtUserBlockInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12192,"/size":32,"@id":"NtUserCreateLocalMemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":32,"@id":"NtUserSetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":32,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"NtUserShowOwnedPopups"}

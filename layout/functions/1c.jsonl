@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17600,"/size":32,"@id":"NtGdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6304,"/size":32,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25824,"/size":32,"@id":"NtGdiEngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":32,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12128,"/size":32,"@id":"NtUserGetClipboardFormatName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":32,"@id":"NtUserGetCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46016,"/size":32,"@id":"NtUserRegisterWindowArrangementCallout"}

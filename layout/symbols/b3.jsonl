@@ -1,0 +1,14 @@
+{"/rva":13344,"/size":0,"/vaddr":6442464288,"@id":"NtGdiAddFontMemResourceEx"}
+{"/rva":19840,"/size":0,"/vaddr":6442470784,"@id":"NtGdiDdDDICreateOverlay"}
+{"/rva":30272,"/size":0,"/vaddr":6442481216,"@id":"NtGdiSetFontXform"}
+{"/rva":32864,"/size":0,"/vaddr":6442483808,"@id":"NtModerncoreIsResizeLayoutSynchronizationEnabled"}
+{"/rva":33184,"/size":0,"/vaddr":6442484128,"@id":"NtQueryCompositionInputIsImplicit"}
+{"/rva":7776,"/size":0,"/vaddr":6442458720,"@id":"NtUserGetUpdateRect"}
+{"/rva":41632,"/size":0,"/vaddr":6442492576,"@id":"NtUserGetUpdatedClipboardFormats"}
+{"/rva":8032,"/size":0,"/vaddr":6442458976,"@id":"NtUserSetWindowLong"}
+{"/rva":16992,"/size":32,"/vaddr":6442467936,"@id":"ZwFlipObjectConsumerPostMessage"}
+{"/rva":19712,"/size":32,"/vaddr":6442470656,"@id":"ZwGdiDdDDICreateHwQueue"}
+{"/rva":21504,"/size":32,"/vaddr":6442472448,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/rva":25920,"/size":32,"/vaddr":6442476864,"@id":"ZwGdiEngDeletePath"}
+{"/rva":28768,"/size":32,"/vaddr":6442479712,"@id":"ZwGdiHLSurfSetInformation"}
+{"/rva":10752,"/size":32,"/vaddr":6442461696,"@id":"ZwUserGetClassInfoEx"}

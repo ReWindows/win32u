@@ -1,0 +1,14 @@
+{"/rva":18976,"/size":0,"/vaddr":6442469920,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":11232,"/size":0,"/vaddr":6442462176,"@id":"NtGdiGetCharWidthInfo"}
+{"/rva":32192,"/size":0,"/vaddr":6442483136,"@id":"NtMITSynthesizeKeyboardInput"}
+{"/rva":12448,"/size":0,"/vaddr":6442463392,"@id":"NtUserGetAltTabInfo"}
+{"/rva":44256,"/size":0,"/vaddr":6442495200,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
+{"/rva":46240,"/size":0,"/vaddr":6442497184,"@id":"NtUserRemoteDisconnect"}
+{"/rva":19296,"/size":32,"/vaddr":6442470240,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":24768,"/size":32,"/vaddr":6442475712,"@id":"ZwGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":38496,"/size":32,"/vaddr":6442489440,"@id":"ZwUserFunctionalizeDisplayConfig"}
+{"/rva":39296,"/size":32,"/vaddr":6442490240,"@id":"ZwUserGetDpiForCurrentProcess"}
+{"/rva":42080,"/size":32,"/vaddr":6442493024,"@id":"ZwUserGhostWindowFromHungWindow"}
+{"/rva":46784,"/size":32,"/vaddr":6442497728,"@id":"ZwUserReplyMessage"}
+{"/rva":8864,"/size":32,"/vaddr":6442459808,"@id":"ZwUserSetParent"}
+{"/rva":53656,"/size":0,"/vaddr":6442504600,"@id":"__guard_dispatch_icall_fptr"}

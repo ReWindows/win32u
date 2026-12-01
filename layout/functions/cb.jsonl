@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26112,"/size":32,"@id":"NtGdiEngLockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26848,"/size":32,"@id":"NtGdiFONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27264,"/size":32,"@id":"NtGdiGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":32,"@id":"NtUserIsWindowBroadcastingDpiToChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50912,"/size":32,"@id":"NtUserUpdateClientRect"}

@@ -1,0 +1,10 @@
+{"/rva":14208,"/size":0,"/vaddr":6442465152,"@id":"NtDCompositionCommitChannel"}
+{"/rva":17280,"/size":0,"/vaddr":6442468224,"@id":"NtFlipObjectQueryLostEvent"}
+{"/rva":32992,"/size":0,"/vaddr":6442483936,"@id":"NtModerncoreSetNavigationServiceSid"}
+{"/rva":33216,"/size":0,"/vaddr":6442484160,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/rva":8256,"/size":0,"/vaddr":6442459200,"@id":"NtUserInternalGetWindowText"}
+{"/rva":44512,"/size":0,"/vaddr":6442495456,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":46752,"/size":0,"/vaddr":6442497696,"@id":"NtUserRemoveVisualIdentifier"}
+{"/rva":9152,"/size":32,"/vaddr":6442460096,"@id":"ZwGdiStretchDIBitsInternal"}
+{"/rva":36192,"/size":32,"/vaddr":6442487136,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":7072,"/size":32,"/vaddr":6442458016,"@id":"ZwUserShowScrollBar"}

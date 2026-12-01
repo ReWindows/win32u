@@ -1,0 +1,5 @@
+{"/rva":22816,"/size":0,"/vaddr":6442473760,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"NtMITMinuserSetInputTransformOffset"}
+{"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/rva":50400,"/size":0,"/vaddr":6442501344,"@id":"NtUserSwitchDesktop"}
+{"/rva":22816,"/size":32,"/vaddr":6442473760,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay2"}

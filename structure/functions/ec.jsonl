@@ -1,0 +1,3 @@
+{"@id":"NtUserAddClipboardFormatListener","symbol_ids":["NtUserAddClipboardFormatListener","ZwUserAddClipboardFormatListener"]}
+{"@id":"NtUserChildWindowFromPointEx","symbol_ids":["NtUserChildWindowFromPointEx","ZwUserChildWindowFromPointEx"]}
+{"@id":"NtUserSetWindowPos","symbol_ids":["NtUserSetWindowPos","ZwUserSetWindowPos"]}

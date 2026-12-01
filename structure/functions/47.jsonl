@@ -1,0 +1,6 @@
+{"@id":"NtGdiDdDDIReleaseKeyedMutex","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex","ZwGdiDdDDIReleaseKeyedMutex"]}
+{"@id":"NtGdiDdDDITrimProcessCommitment","symbol_ids":["NtGdiDdDDITrimProcessCommitment","ZwGdiDdDDITrimProcessCommitment"]}
+{"@id":"NtUserLockSetForegroundWindow","symbol_ids":["NtUserLockSetForegroundWindow","ZwUserLockSetForegroundWindow"]}
+{"@id":"NtUserPrintWindow","symbol_ids":["NtUserPrintWindow","ZwUserPrintWindow"]}
+{"@id":"NtUserSetWindowsHookAW","symbol_ids":["NtUserSetWindowsHookAW","ZwUserSetWindowsHookAW"]}
+{"@id":"NtUserSlicerControl","symbol_ids":["NtUserSlicerControl","ZwUserSlicerControl"]}

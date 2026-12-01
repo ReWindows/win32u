@@ -1,0 +1,14 @@
+{"/rva":16160,"/size":0,"/vaddr":6442467104,"@id":"NtDxgkEnumProcesses"}
+{"/rva":17984,"/size":0,"/vaddr":6442468928,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/rva":25472,"/size":0,"/vaddr":6442476416,"@id":"NtGdiEndPage"}
+{"/rva":30144,"/size":0,"/vaddr":6442481088,"@id":"NtGdiSetBitmapAttributes"}
+{"/rva":12768,"/size":0,"/vaddr":6442463712,"@id":"NtUserConvertMemHandle"}
+{"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"NtUserDeferredDesktopRotation"}
+{"/rva":39520,"/size":0,"/vaddr":6442490464,"@id":"NtUserGetHDevName"}
+{"/rva":5824,"/size":0,"/vaddr":6442456768,"@id":"NtUserRedrawWindow"}
+{"/rva":10240,"/size":0,"/vaddr":6442461184,"@id":"NtUserSetProcessWindowStation"}
+{"/rva":20480,"/size":32,"/vaddr":6442471424,"@id":"ZwGdiDdDDIDispMgrSourceOperation"}
+{"/rva":24512,"/size":32,"/vaddr":6442475456,"@id":"ZwGdiDdDDISubmitCommandToHwQueue"}
+{"/rva":31136,"/size":32,"/vaddr":6442482080,"@id":"ZwGdiXLATEOBJ_cGetPalette"}
+{"/rva":43328,"/size":32,"/vaddr":6442494272,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":45280,"/size":32,"/vaddr":6442496224,"@id":"ZwUserRegisterDManipHook"}

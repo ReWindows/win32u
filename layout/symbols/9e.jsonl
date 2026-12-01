@@ -1,0 +1,15 @@
+{"/rva":16224,"/size":0,"/vaddr":6442467168,"@id":"NtDxgkGetProcessList"}
+{"/rva":18848,"/size":0,"/vaddr":6442469792,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":21376,"/size":0,"/vaddr":6442472320,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/rva":23680,"/size":0,"/vaddr":6442474624,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/rva":30752,"/size":0,"/vaddr":6442481696,"@id":"NtGdiStrokePath"}
+{"/rva":32800,"/size":0,"/vaddr":6442483744,"@id":"NtModerncoreGetWindowContentVisual"}
+{"/rva":39232,"/size":0,"/vaddr":6442490176,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":40320,"/size":0,"/vaddr":6442491264,"@id":"NtUserGetOemBitmapSize"}
+{"/rva":40736,"/size":0,"/vaddr":6442491680,"@id":"NtUserGetPointerProprietaryId"}
+{"/rva":46304,"/size":0,"/vaddr":6442497248,"@id":"NtUserRemotePassthruDisable"}
+{"/rva":26784,"/size":32,"/vaddr":6442477728,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":31008,"/size":32,"/vaddr":6442481952,"@id":"ZwGdiWaitForTextReady"}
+{"/rva":38176,"/size":32,"/vaddr":6442489120,"@id":"ZwUserEnableWindowResizeOptimization"}
+{"/rva":7712,"/size":32,"/vaddr":6442458656,"@id":"ZwUserSetFocus"}
+{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserShowOwnedPopups"}

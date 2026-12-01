@@ -1,0 +1,4 @@
+{"@id":"NtGdiCreateBitmap","symbol_ids":["NtGdiCreateBitmap","ZwGdiCreateBitmap"]}
+{"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport","ZwGdiDdDDICheckMultiPlaneOverlaySupport"]}
+{"@id":"NtGdiEngCreateClip","symbol_ids":["NtGdiEngCreateClip","ZwGdiEngCreateClip"]}
+{"@id":"NtUserEnumDisplaySettings","symbol_ids":["NtUserEnumDisplaySettings","ZwUserEnumDisplaySettings"]}

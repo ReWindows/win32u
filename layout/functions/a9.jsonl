@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":32,"@id":"NtGdiSetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33536,"/size":32,"@id":"NtRIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33984,"/size":32,"@id":"NtRIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":32,"@id":"NtUserDestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48032,"/size":32,"@id":"NtUserSetForegroundWindow"}

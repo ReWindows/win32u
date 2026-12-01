@@ -1,0 +1,7 @@
+{"@id":"NtFlipObjectQueryBufferAvailableEvent","symbol_ids":["NtFlipObjectQueryBufferAvailableEvent","ZwFlipObjectQueryBufferAvailableEvent"]}
+{"@id":"NtGdiDdDDICreateSwapChain","symbol_ids":["NtGdiDdDDICreateSwapChain","ZwGdiDdDDICreateSwapChain"]}
+{"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle2","ZwGdiDdDDIOpenSyncObjectFromNtHandle2"]}
+{"@id":"NtGdiEngCreateDeviceSurface","symbol_ids":["NtGdiEngCreateDeviceSurface","ZwGdiEngCreateDeviceSurface"]}
+{"@id":"NtGdiSelectFont","symbol_ids":["NtGdiSelectFont","ZwGdiSelectFont"]}
+{"@id":"NtUserSetShellWindowEx","symbol_ids":["NtUserSetShellWindowEx","ZwUserSetShellWindowEx"]}
+{"@id":"NtUserWaitForRedirectionStartComplete","symbol_ids":["NtUserWaitForRedirectionStartComplete","ZwUserWaitForRedirectionStartComplete"]}

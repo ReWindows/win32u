@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15040,"/size":32,"@id":"NtDCompositionGetTargetStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27840,"/size":32,"@id":"NtGdiGetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7584,"/size":32,"@id":"NtGdiGetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":32,"@id":"NtGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":32,"@id":"NtGdiSetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35168,"/size":32,"@id":"NtUserBeginLayoutUpdate"}

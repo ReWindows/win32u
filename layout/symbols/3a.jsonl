@@ -1,0 +1,12 @@
+{"/rva":17312,"/size":0,"/vaddr":6442468256,"@id":"NtFlipObjectQueryNextMessageToProducer"}
+{"/rva":12704,"/size":0,"/vaddr":6442463648,"@id":"NtGdiSetBoundsRect"}
+{"/rva":31968,"/size":0,"/vaddr":6442482912,"@id":"NtMITProcessDelegateCapturedPointers"}
+{"/rva":37248,"/size":0,"/vaddr":6442488192,"@id":"NtUserDragDetect"}
+{"/rva":5536,"/size":0,"/vaddr":6442456480,"@id":"NtUserGetDC"}
+{"/rva":39136,"/size":0,"/vaddr":6442490080,"@id":"NtUserGetDesktopVisualTransform"}
+{"/rva":8544,"/size":32,"/vaddr":6442459488,"@id":"ZwGdiCreateBitmap"}
+{"/rva":28064,"/size":32,"/vaddr":6442479008,"@id":"ZwGdiGetMonitorID"}
+{"/rva":29152,"/size":32,"/vaddr":6442480096,"@id":"ZwGdiMoveTo"}
+{"/rva":34240,"/size":32,"/vaddr":6442485184,"@id":"ZwRIMUpdateInputObserverRegistration"}
+{"/rva":7040,"/size":32,"/vaddr":6442457984,"@id":"ZwUserGetForegroundWindow"}
+{"/rva":46656,"/size":32,"/vaddr":6442497600,"@id":"ZwUserRemoveClipboardFormatListener"}

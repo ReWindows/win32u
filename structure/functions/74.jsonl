@@ -1,0 +1,7 @@
+{"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityBand","ZwGdiDdDDISetProcessSchedulingPriorityBand"]}
+{"@id":"NtGdiExtCreateRegion","symbol_ids":["NtGdiExtCreateRegion","ZwGdiExtCreateRegion"]}
+{"@id":"NtGdiSTROBJ_bEnum","symbol_ids":["NtGdiSTROBJ_bEnum","ZwGdiSTROBJ_bEnum"]}
+{"@id":"NtUserCreatePopupMenu","symbol_ids":["NtUserCreatePopupMenu","ZwUserCreatePopupMenu"]}
+{"@id":"NtUserNotifyIMEStatus","symbol_ids":["NtUserNotifyIMEStatus","ZwUserNotifyIMEStatus"]}
+{"@id":"NtUserReassociateQueueEventCompletionPacket","symbol_ids":["NtUserReassociateQueueEventCompletionPacket","ZwUserReassociateQueueEventCompletionPacket"]}
+{"@id":"NtUserSetProcessDefaultLayout","symbol_ids":["NtUserSetProcessDefaultLayout","ZwUserSetProcessDefaultLayout"]}

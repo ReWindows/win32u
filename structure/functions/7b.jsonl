@@ -1,0 +1,4 @@
+{"@id":"NtDCompositionGetFrameLegacyTokens","symbol_ids":["NtDCompositionGetFrameLegacyTokens","ZwDCompositionGetFrameLegacyTokens"]}
+{"@id":"NtDuplicateCompositionInputSink","symbol_ids":["NtDuplicateCompositionInputSink","ZwDuplicateCompositionInputSink"]}
+{"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite","ZwGdiDdDestroyFullscreenSprite"]}
+{"@id":"NtUserNotifyWinEvent","symbol_ids":["NtUserNotifyWinEvent","ZwUserNotifyWinEvent"]}

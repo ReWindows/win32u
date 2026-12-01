@@ -1,0 +1,13 @@
+{"/rva":21792,"/size":0,"/vaddr":6442472736,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":24576,"/size":0,"/vaddr":6442475520,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":31040,"/size":0,"/vaddr":6442481984,"@id":"NtGdiWidenPath"}
+{"/rva":42304,"/size":0,"/vaddr":6442493248,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/rva":42912,"/size":0,"/vaddr":6442493856,"@id":"NtUserInjectMouseInput"}
+{"/rva":48000,"/size":0,"/vaddr":6442498944,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
+{"/rva":50816,"/size":0,"/vaddr":6442501760,"@id":"NtUserUnregisterHotKey"}
+{"/rva":22144,"/size":32,"/vaddr":6442473088,"@id":"ZwGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/rva":23552,"/size":32,"/vaddr":6442474496,"@id":"ZwGdiDdDDIRender"}
+{"/rva":5344,"/size":32,"/vaddr":6442456288,"@id":"ZwUserGetKeyState"}
+{"/rva":40640,"/size":32,"/vaddr":6442491584,"@id":"ZwUserGetPointerFrameTimes"}
+{"/rva":5280,"/size":32,"/vaddr":6442456224,"@id":"ZwUserGetThreadState"}
+{"/rva":49696,"/size":32,"/vaddr":6442500640,"@id":"ZwUserSetWindowCompositionTransition"}
