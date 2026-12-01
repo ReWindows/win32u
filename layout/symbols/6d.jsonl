@@ -1,9 +1,10 @@
 {"/rva":21296,"/size":0,"/vaddr":6442472240,"@id":"NtGdiDdDDILock2"}
-{"/rva":49712,"/size":0,"/vaddr":6442500656,"@id":"NtUserSetThreadLayoutHandles"}
+{"/rva":48560,"/size":0,"/vaddr":6442499504,"@id":"NtUserSetJobUILimits"}
+{"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"NtUserSetThreadLayoutHandles"}
 {"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"NtUserSetWinEventHook"}
-{"/rva":49968,"/size":0,"/vaddr":6442500912,"@id":"NtUserSetWindowCompositionTransition"}
-{"/rva":50192,"/size":0,"/vaddr":6442501136,"@id":"NtUserSetWindowState"}
-{"/rva":51664,"/size":0,"/vaddr":6442502608,"@id":"NtUserUpdateWindowInputSinkHints"}
+{"/rva":50000,"/size":0,"/vaddr":6442500944,"@id":"NtUserSetWindowCompositionTransition"}
+{"/rva":50224,"/size":0,"/vaddr":6442501168,"@id":"NtUserSetWindowState"}
+{"/rva":51696,"/size":0,"/vaddr":6442502640,"@id":"NtUserUpdateWindowInputSinkHints"}
 {"/rva":15824,"/size":32,"/vaddr":6442466768,"@id":"ZwDxgkGetTrackedWorkloadStatistics"}
 {"/rva":6992,"/size":32,"/vaddr":6442457936,"@id":"ZwGdiCreateCompatibleBitmap"}
 {"/rva":22704,"/size":32,"/vaddr":6442473648,"@id":"ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}

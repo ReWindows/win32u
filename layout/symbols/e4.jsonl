@@ -7,4 +7,4 @@
 {"/rva":34832,"/size":32,"/vaddr":6442485776,"@id":"ZwUserBeginDeferWindowPos"}
 {"/rva":37808,"/size":32,"/vaddr":6442488752,"@id":"ZwUserEnableShellWindowManagementBehavior"}
 {"/rva":7088,"/size":32,"/vaddr":6442458032,"@id":"ZwUserSBGetParms"}
-{"/rva":51568,"/size":32,"/vaddr":6442502512,"@id":"ZwUserUpdatePerUserImmEnabling"}
+{"/rva":51600,"/size":32,"/vaddr":6442502544,"@id":"ZwUserUpdatePerUserImmEnabling"}

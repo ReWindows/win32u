@@ -6,4 +6,4 @@
 {"/rva":20176,"/size":32,"/vaddr":6442471120,"@id":"ZwGdiDdDDIEscape"}
 {"/rva":34480,"/size":32,"/vaddr":6442485424,"@id":"ZwUpdateInputSinkTransforms"}
 {"/rva":10448,"/size":32,"/vaddr":6442461392,"@id":"ZwUserSetClassLong"}
-{"/rva":50640,"/size":32,"/vaddr":6442501584,"@id":"ZwUserShutdownBlockReasonQuery"}
+{"/rva":50672,"/size":32,"/vaddr":6442501616,"@id":"ZwUserShutdownBlockReasonQuery"}

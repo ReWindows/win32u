@@ -12,4 +12,4 @@
 {"/rva":40432,"/size":32,"/vaddr":6442491376,"@id":"ZwUserGetPointerDeviceOrientation"}
 {"/rva":45520,"/size":32,"/vaddr":6442496464,"@id":"ZwUserRegisterForCustomDockTargets"}
 {"/rva":45776,"/size":32,"/vaddr":6442496720,"@id":"ZwUserRegisterPointerInputTarget"}
-{"/rva":49360,"/size":32,"/vaddr":6442500304,"@id":"ZwUserSetShellSpecialWindow"}
+{"/rva":49392,"/size":32,"/vaddr":6442500336,"@id":"ZwUserSetShellSpecialWindow"}

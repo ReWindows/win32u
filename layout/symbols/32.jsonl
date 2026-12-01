@@ -6,5 +6,5 @@
 {"/rva":35760,"/size":32,"/vaddr":6442486704,"@id":"ZwUserCreateBaseWindow"}
 {"/rva":41552,"/size":32,"/vaddr":6442492496,"@id":"ZwUserGetUnpredictedMessagePos"}
 {"/rva":43888,"/size":32,"/vaddr":6442494832,"@id":"ZwUserMNDragOver"}
-{"/rva":49648,"/size":32,"/vaddr":6442500592,"@id":"ZwUserSetTaskmanWindow"}
+{"/rva":49680,"/size":32,"/vaddr":6442500624,"@id":"ZwUserSetTaskmanWindow"}
 {"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwUserShowWindowAsync"}

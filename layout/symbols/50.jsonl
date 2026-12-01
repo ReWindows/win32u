@@ -6,8 +6,8 @@
 {"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"NtUserInternalGetWindowText"}
 {"/rva":44528,"/size":0,"/vaddr":6442495472,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/rva":46896,"/size":0,"/vaddr":6442497840,"@id":"NtUserRemoveVisualIdentifier"}
-{"/rva":50256,"/size":0,"/vaddr":6442501200,"@id":"NtUserShellForegroundBoostProcess"}
+{"/rva":50288,"/size":0,"/vaddr":6442501232,"@id":"NtUserShellForegroundBoostProcess"}
 {"/rva":8624,"/size":32,"/vaddr":6442459568,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserCreateEmptyCursorObject"}
-{"/rva":50416,"/size":32,"/vaddr":6442501360,"@id":"ZwUserShellRegisterHotKey"}
+{"/rva":50448,"/size":32,"/vaddr":6442501392,"@id":"ZwUserShellRegisterHotKey"}
 {"/rva":6544,"/size":32,"/vaddr":6442457488,"@id":"ZwUserShowScrollBar"}

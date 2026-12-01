@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserInjectGenericHidInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":32,"@id":"NtUserInvalidateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":32,"@id":"NtUserSetDesktopVisualInputSink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":32,"@id":"NtUserZapActiveAndFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52112,"/size":32,"@id":"NtUserZapActiveAndFocus"}

@@ -9,5 +9,5 @@
 {"/rva":41776,"/size":32,"/vaddr":6442492720,"@id":"ZwUserGetWindowContextHelpId"}
 {"/rva":44720,"/size":32,"/vaddr":6442495664,"@id":"ZwUserPrepareForLogoff"}
 {"/rva":5616,"/size":32,"/vaddr":6442456560,"@id":"ZwUserSelectPalette"}
-{"/rva":48944,"/size":32,"/vaddr":6442499888,"@id":"ZwUserSetObjectInformation"}
-{"/rva":50896,"/size":32,"/vaddr":6442501840,"@id":"ZwUserSwitchDesktop"}
+{"/rva":48976,"/size":32,"/vaddr":6442499920,"@id":"ZwUserSetObjectInformation"}
+{"/rva":50928,"/size":32,"/vaddr":6442501872,"@id":"ZwUserSwitchDesktop"}

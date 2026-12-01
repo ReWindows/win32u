@@ -4,7 +4,7 @@
 {"/rva":41808,"/size":0,"/vaddr":6442492752,"@id":"NtUserGetWindowDisplayAffinity"}
 {"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"NtUserOpenInputDesktop"}
 {"/rva":46352,"/size":0,"/vaddr":6442497296,"@id":"NtUserRemoteConsoleShadowStop"}
-{"/rva":51120,"/size":0,"/vaddr":6442502064,"@id":"NtUserTransformPoint"}
+{"/rva":51152,"/size":0,"/vaddr":6442502096,"@id":"NtUserTransformPoint"}
 {"/rva":19696,"/size":32,"/vaddr":6442470640,"@id":"ZwGdiDdDDIDestroyDCFromMemory"}
 {"/rva":25904,"/size":32,"/vaddr":6442476848,"@id":"ZwGdiEngStrokeAndFillPath"}
 {"/rva":30288,"/size":32,"/vaddr":6442481232,"@id":"ZwGdiSetUMPDSandboxState"}

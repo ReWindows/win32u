@@ -5,7 +5,7 @@
 {"/rva":46832,"/size":0,"/vaddr":6442497776,"@id":"NtUserRemoveInjectionDevice"}
 {"/rva":46928,"/size":0,"/vaddr":6442497872,"@id":"NtUserReplyMessage"}
 {"/rva":47120,"/size":0,"/vaddr":6442498064,"@id":"NtUserScheduleDispatchNotification"}
-{"/rva":49552,"/size":0,"/vaddr":6442500496,"@id":"NtUserSetSystemTimer"}
+{"/rva":49584,"/size":0,"/vaddr":6442500528,"@id":"NtUserSetSystemTimer"}
 {"/rva":18544,"/size":32,"/vaddr":6442469488,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":5712,"/size":32,"/vaddr":6442456656,"@id":"ZwGdiIntersectClipRect"}
 {"/rva":40048,"/size":32,"/vaddr":6442490992,"@id":"ZwUserGetMenuIndex"}

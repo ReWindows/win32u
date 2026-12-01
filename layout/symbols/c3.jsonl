@@ -4,5 +4,5 @@
 {"/rva":13104,"/size":32,"/vaddr":6442464048,"@id":"ZwUserChangeClipboardChain"}
 {"/rva":46672,"/size":32,"/vaddr":6442497616,"@id":"ZwUserRemoteShadowStart"}
 {"/rva":48048,"/size":32,"/vaddr":6442498992,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":51696,"/size":32,"/vaddr":6442502640,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":51728,"/size":32,"/vaddr":6442502672,"@id":"ZwUserUpdateWindowTrackingInfo"}
 {"/rva":53672,"/size":0,"/vaddr":6442504616,"@id":"__guard_xfg_check_icall_fptr"}

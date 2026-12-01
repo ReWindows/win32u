@@ -9,4 +9,4 @@
 {"/rva":27856,"/size":32,"/vaddr":6442478800,"@id":"ZwGdiGetPerBandInfo"}
 {"/rva":32528,"/size":32,"/vaddr":6442483472,"@id":"ZwModerncoreIsResizeLayoutSynchronizationEnabled"}
 {"/rva":32752,"/size":32,"/vaddr":6442483696,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
-{"/rva":52232,"/size":0,"/vaddr":6442503176,"@id":"gDispatchTableValues"}
+{"/rva":52264,"/size":0,"/vaddr":6442503208,"@id":"gDispatchTableValues"}

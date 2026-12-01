@@ -14,3 +14,4 @@
 {"/rva":24528,"/size":32,"/vaddr":6442475472,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwGdiSTROBJ_bEnum"}
 {"/rva":35152,"/size":32,"/vaddr":6442486096,"@id":"ZwUserChangeDisplaySettings"}
+{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetJobUILimits"}

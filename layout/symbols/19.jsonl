@@ -6,4 +6,4 @@
 {"/rva":43056,"/size":32,"/vaddr":6442494000,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
 {"/rva":46192,"/size":32,"/vaddr":6442497136,"@id":"ZwUserReleaseCapture"}
 {"/rva":47920,"/size":32,"/vaddr":6442498864,"@id":"ZwUserSetDialogPointer"}
-{"/rva":50352,"/size":32,"/vaddr":6442501296,"@id":"ZwUserShellHandwritingUndelegateInput"}
+{"/rva":50384,"/size":32,"/vaddr":6442501328,"@id":"ZwUserShellHandwritingUndelegateInput"}

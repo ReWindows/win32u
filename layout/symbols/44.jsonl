@@ -8,4 +8,4 @@
 {"/rva":27600,"/size":32,"/vaddr":6442478544,"@id":"ZwGdiGetLinkedUFIs"}
 {"/rva":7984,"/size":32,"/vaddr":6442458928,"@id":"ZwUserGetObjectInformation"}
 {"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserGetPointerIdForPromotion"}
-{"/rva":50736,"/size":32,"/vaddr":6442501680,"@id":"ZwUserSlicerControl"}
+{"/rva":50768,"/size":32,"/vaddr":6442501712,"@id":"ZwUserSlicerControl"}

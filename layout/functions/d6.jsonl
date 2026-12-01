@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserGetAppImeLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":32,"@id":"NtUserGetWindowPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49360,"/size":32,"@id":"NtUserSetShellSpecialWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":32,"@id":"NtUserSetShellSpecialWindow"}

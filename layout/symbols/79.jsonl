@@ -1,7 +1,7 @@
 {"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"NtMITInitMinuserThread"}
 {"/rva":40144,"/size":0,"/vaddr":6442491088,"@id":"NtUserGetMinuserIdForBaseWindow"}
-{"/rva":48592,"/size":0,"/vaddr":6442499536,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/rva":48624,"/size":0,"/vaddr":6442499568,"@id":"NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
 {"/rva":22480,"/size":32,"/vaddr":6442473424,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
 {"/rva":23280,"/size":32,"/vaddr":6442474224,"@id":"ZwGdiDdDDISetDisplayMode"}
 {"/rva":23824,"/size":32,"/vaddr":6442474768,"@id":"ZwGdiDdDDIShareObjects"}

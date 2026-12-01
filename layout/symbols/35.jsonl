@@ -4,7 +4,7 @@
 {"/rva":40048,"/size":0,"/vaddr":6442490992,"@id":"NtUserGetMenuIndex"}
 {"/rva":46224,"/size":0,"/vaddr":6442497168,"@id":"NtUserReleaseDC"}
 {"/rva":47568,"/size":0,"/vaddr":6442498512,"@id":"NtUserSetCaretPos"}
-{"/rva":49136,"/size":0,"/vaddr":6442500080,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/rva":49168,"/size":0,"/vaddr":6442500112,"@id":"NtUserSetProcessRestrictionExemption"}
 {"/rva":8240,"/size":32,"/vaddr":6442459184,"@id":"ZwGdiCreateDIBBrush"}
 {"/rva":26864,"/size":32,"/vaddr":6442477808,"@id":"ZwGdiGetCharABCWidthsW"}
 {"/rva":28528,"/size":32,"/vaddr":6442479472,"@id":"ZwGdiInit"}

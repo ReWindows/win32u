@@ -10,7 +10,7 @@
 {"/rva":33392,"/size":32,"/vaddr":6442484336,"@id":"ZwRIMGetDeviceProperties"}
 {"/rva":34736,"/size":32,"/vaddr":6442485680,"@id":"ZwUserAssociateInputContext"}
 {"/rva":36432,"/size":32,"/vaddr":6442487376,"@id":"ZwUserDestroyActivationObject"}
-{"/rva":49744,"/size":32,"/vaddr":6442500688,"@id":"ZwUserSetThreadQueueMergeSetting"}
+{"/rva":49776,"/size":32,"/vaddr":6442500720,"@id":"ZwUserSetThreadQueueMergeSetting"}
 {"/rva":8976,"/size":32,"/vaddr":6442459920,"@id":"ZwUserSetWindowsHookEx"}
 {"/rva":6704,"/size":32,"/vaddr":6442457648,"@id":"ZwUserSystemParametersInfo"}
-{"/rva":52256,"/size":64,"/vaddr":6442503200,"@id":"__security_check_cookie"}
+{"/rva":52288,"/size":64,"/vaddr":6442503232,"@id":"__security_check_cookie"}

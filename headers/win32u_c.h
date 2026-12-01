@@ -2802,6 +2802,8 @@ extern "C" {
 // Export: ZwUserSetInteractiveCtrlRotationAngle (ABI unverified)
 // Export: NtUserSetInternalWindowPos (ABI unverified)
 // Export: ZwUserSetInternalWindowPos (ABI unverified)
+// Export: NtUserSetJobUILimits (ABI unverified)
+// Export: ZwUserSetJobUILimits (ABI unverified)
 // Export: NtUserSetLayeredWindowAttributes (ABI unverified)
 // Export: ZwUserSetLayeredWindowAttributes (ABI unverified)
 // Export: NtUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated (ABI unverified)

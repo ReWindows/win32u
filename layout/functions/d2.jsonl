@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42896,"/size":32,"@id":"NtUserInjectTouchInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43856,"/size":32,"@id":"NtUserMNDragLeave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44336,"/size":32,"@id":"NtUserNlsKbdSendIMENotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51152,"/size":32,"@id":"NtUserTransformRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":32,"@id":"NtUserTransformRect"}

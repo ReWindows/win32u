@@ -5,9 +5,9 @@
 {"/rva":38064,"/size":0,"/vaddr":6442489008,"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau"}
 {"/rva":39600,"/size":0,"/vaddr":6442490544,"@id":"NtUserGetInputDesktop"}
 {"/rva":48112,"/size":0,"/vaddr":6442499056,"@id":"NtUserSetDpiForWindow"}
-{"/rva":48816,"/size":0,"/vaddr":6442499760,"@id":"NtUserSetMirrorRendering"}
+{"/rva":48848,"/size":0,"/vaddr":6442499792,"@id":"NtUserSetMirrorRendering"}
 {"/rva":28240,"/size":32,"/vaddr":6442479184,"@id":"ZwGdiGetTextExtentExW"}
 {"/rva":33936,"/size":32,"/vaddr":6442484880,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
 {"/rva":39600,"/size":32,"/vaddr":6442490544,"@id":"ZwUserGetInputDesktop"}
 {"/rva":43824,"/size":32,"/vaddr":6442494768,"@id":"ZwUserLogicalToPhysicalPoint"}
-{"/rva":50832,"/size":32,"/vaddr":6442501776,"@id":"ZwUserSuppressWindowDisplayChange"}
+{"/rva":50864,"/size":32,"/vaddr":6442501808,"@id":"ZwUserSuppressWindowDisplayChange"}

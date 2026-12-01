@@ -4,7 +4,7 @@
 {"/rva":10064,"/size":0,"/vaddr":6442461008,"@id":"NtGdiSetBitmapBits"}
 {"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"NtUserGetKeyboardState"}
 {"/rva":47280,"/size":0,"/vaddr":6442498224,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
-{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"NtUserUpdateLayeredWindow"}
+{"/rva":51568,"/size":0,"/vaddr":6442502512,"@id":"NtUserUpdateLayeredWindow"}
 {"/rva":15184,"/size":32,"/vaddr":6442466128,"@id":"ZwDxgkCancelPresents"}
 {"/rva":18736,"/size":32,"/vaddr":6442469680,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
 {"/rva":22640,"/size":32,"/vaddr":6442473584,"@id":"ZwGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}

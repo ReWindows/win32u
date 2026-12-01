@@ -11,4 +11,4 @@
 {"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"ZwGdiGetDhpdev"}
 {"/rva":12880,"/size":32,"/vaddr":6442463824,"@id":"ZwGdiGetSystemPaletteUse"}
 {"/rva":5296,"/size":32,"/vaddr":6442456240,"@id":"ZwUserRedrawWindow"}
-{"/rva":51440,"/size":32,"/vaddr":6442502384,"@id":"ZwUserUpdateDefaultDesktopThumbnail"}
+{"/rva":51472,"/size":32,"/vaddr":6442502416,"@id":"ZwUserUpdateDefaultDesktopThumbnail"}

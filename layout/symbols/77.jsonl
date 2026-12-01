@@ -6,8 +6,8 @@
 {"/rva":45904,"/size":0,"/vaddr":6442496848,"@id":"NtUserRegisterShellHookWindow"}
 {"/rva":47248,"/size":0,"/vaddr":6442498192,"@id":"NtUserSetActiveProcessForMonitor"}
 {"/rva":47440,"/size":0,"/vaddr":6442498384,"@id":"NtUserSetBrokeredForeground"}
-{"/rva":48848,"/size":0,"/vaddr":6442499792,"@id":"NtUserSetModernAppWindow"}
-{"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"NtUserSetThreadQueueMergeSetting"}
+{"/rva":48880,"/size":0,"/vaddr":6442499824,"@id":"NtUserSetModernAppWindow"}
+{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"NtUserSetThreadQueueMergeSetting"}
 {"/rva":17520,"/size":32,"/vaddr":6442468464,"@id":"ZwGdiBeginGdiRendering"}
 {"/rva":29104,"/size":32,"/vaddr":6442480048,"@id":"ZwGdiPolyDraw"}
 {"/rva":35952,"/size":32,"/vaddr":6442486896,"@id":"ZwUserCreatePalmRejectionDelayZone"}

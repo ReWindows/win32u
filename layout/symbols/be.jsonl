@@ -13,6 +13,6 @@
 {"/rva":30640,"/size":32,"/vaddr":6442481584,"@id":"ZwGdiUpdateTransform"}
 {"/rva":45616,"/size":32,"/vaddr":6442496560,"@id":"ZwUserRegisterHotKey"}
 {"/rva":47824,"/size":32,"/vaddr":6442498768,"@id":"ZwUserSetDesktopColorTransform"}
-{"/rva":48720,"/size":32,"/vaddr":6442499664,"@id":"ZwUserSetMenuContextHelpId"}
+{"/rva":48752,"/size":32,"/vaddr":6442499696,"@id":"ZwUserSetMenuContextHelpId"}
 {"/rva":5456,"/size":32,"/vaddr":6442456400,"@id":"ZwUserSetTimer"}
 {"/rva":8400,"/size":32,"/vaddr":6442459344,"@id":"ZwUserToUnicodeEx"}

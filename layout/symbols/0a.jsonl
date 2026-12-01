@@ -10,4 +10,4 @@
 {"/rva":8752,"/size":32,"/vaddr":6442459696,"@id":"ZwGdiGetDIBitsInternal"}
 {"/rva":31696,"/size":32,"/vaddr":6442482640,"@id":"ZwMITSetInputDelegationMode"}
 {"/rva":11888,"/size":32,"/vaddr":6442462832,"@id":"ZwUserGetCursorFrameInfo"}
-{"/rva":48656,"/size":32,"/vaddr":6442499600,"@id":"ZwUserSetMaxTouchpadSensitivity"}
+{"/rva":48688,"/size":32,"/vaddr":6442499632,"@id":"ZwUserSetMaxTouchpadSensitivity"}

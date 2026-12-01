@@ -4,7 +4,7 @@
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserAllowForegroundActivation"}
 {"/rva":35792,"/size":0,"/vaddr":6442486736,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":40784,"/size":0,"/vaddr":6442491728,"@id":"NtUserGetProcessDefaultLayout"}
-{"/rva":51888,"/size":0,"/vaddr":6442502832,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":51920,"/size":0,"/vaddr":6442502864,"@id":"NtUserWaitAvailableMessageEx"}
 {"/rva":13552,"/size":32,"/vaddr":6442464496,"@id":"ZwCreateImplicitCompositionInputSink"}
 {"/rva":26288,"/size":32,"/vaddr":6442477232,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":41008,"/size":32,"/vaddr":6442491952,"@id":"ZwUserGetRawInputBuffer"}

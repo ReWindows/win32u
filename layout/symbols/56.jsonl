@@ -7,4 +7,4 @@
 {"/rva":37392,"/size":32,"/vaddr":6442488336,"@id":"ZwUserDwmLockScreenUpdates"}
 {"/rva":38096,"/size":32,"/vaddr":6442489040,"@id":"ZwUserEnterMoveSizeLoop"}
 {"/rva":11632,"/size":32,"/vaddr":6442462576,"@id":"ZwUserRealInternalGetMessage"}
-{"/rva":52320,"/size":48,"/vaddr":6442503264,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":52352,"/size":48,"/vaddr":6442503296,"@id":"_guard_dispatch_icall_nop"}

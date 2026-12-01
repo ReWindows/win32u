@@ -10,4 +10,4 @@
 {"/rva":9488,"/size":32,"/vaddr":6442460432,"@id":"ZwUserDestroyCursor"}
 {"/rva":40976,"/size":32,"/vaddr":6442491920,"@id":"ZwUserGetQueueStatusReadonly"}
 {"/rva":47760,"/size":32,"/vaddr":6442498704,"@id":"ZwUserSetCursorIconDataEx"}
-{"/rva":48752,"/size":32,"/vaddr":6442499696,"@id":"ZwUserSetMenuFlagRtoL"}
+{"/rva":48784,"/size":32,"/vaddr":6442499728,"@id":"ZwUserSetMenuFlagRtoL"}

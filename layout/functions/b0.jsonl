@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29840,"/size":32,"@id":"NtGdiSetBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":32,"@id":"NtGdiSetSizeDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":32,"@id":"NtUserPeekMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50864,"/size":32,"@id":"NtUserSwapMouseButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48592,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50896,"/size":32,"@id":"NtUserSwapMouseButton"}
