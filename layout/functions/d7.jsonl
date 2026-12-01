@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":32,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":32,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28432,"/size":32,"@id":"NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":32,"@id":"NtMITSetInputDelegationMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":32,"@id":"NtRIMGetDevicePreparsedDataLockfree"}

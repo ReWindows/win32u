@@ -1,0 +1,9 @@
+{"/rva":19664,"/size":0,"/vaddr":6442470608,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":31376,"/size":0,"/vaddr":6442482320,"@id":"NtRIMGetSourceProcessId"}
+{"/rva":41104,"/size":0,"/vaddr":6442492048,"@id":"NtUserRestoreWindowDpiChanges"}
+{"/rva":28592,"/size":32,"/vaddr":6442479536,"@id":"ZwGdiSTROBJ_dwGetCodePage"}
+{"/rva":34320,"/size":32,"/vaddr":6442485264,"@id":"ZwUserDrawMenuBarTemp"}
+{"/rva":4144,"/size":32,"/vaddr":6442455088,"@id":"ZwUserGetOwnerTransformedMonitorRect"}
+{"/rva":36464,"/size":32,"/vaddr":6442487408,"@id":"ZwUserGetPhysicalDeviceRect"}
+{"/rva":37904,"/size":32,"/vaddr":6442488848,"@id":"ZwUserHidePointerContactVisualization"}

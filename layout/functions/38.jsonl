@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":32,"@id":"NtDCompositionCreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":32,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21648,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtRIMRegisterForInput"}

@@ -1,0 +1,12 @@
+{"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"NtGdiAddInitialFonts"}
+{"/rva":5360,"/size":0,"/vaddr":6442456304,"@id":"NtGdiDeleteObjectApp"}
+{"/rva":24464,"/size":0,"/vaddr":6442475408,"@id":"NtGdiEngCreatePalette"}
+{"/rva":25616,"/size":0,"/vaddr":6442476560,"@id":"NtGdiFrameRgn"}
+{"/rva":34608,"/size":0,"/vaddr":6442485552,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/rva":11280,"/size":0,"/vaddr":6442462224,"@id":"NtUserGetClipboardFormatName"}
+{"/rva":35408,"/size":0,"/vaddr":6442486352,"@id":"NtUserGetCursor"}
+{"/rva":14416,"/size":32,"/vaddr":6442465360,"@id":"ZwDCompositionSetDebugCounter"}
+{"/rva":10224,"/size":32,"/vaddr":6442461168,"@id":"ZwGdiGetCharWidthW"}
+{"/rva":30736,"/size":32,"/vaddr":6442481680,"@id":"ZwOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/rva":38480,"/size":32,"/vaddr":6442489424,"@id":"ZwUserInjectKeyboardInput"}
+{"/rva":38768,"/size":32,"/vaddr":6442489712,"@id":"ZwUserIsNonClientDpiScalingEnabled"}

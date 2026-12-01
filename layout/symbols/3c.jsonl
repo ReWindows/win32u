@@ -1,0 +1,6 @@
+{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"NtGdiExtEscape"}
+{"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":33360,"/size":0,"/vaddr":6442484304,"@id":"NtUserCreateDesktopEx"}
+{"/rva":8048,"/size":0,"/vaddr":6442458992,"@id":"NtUserToUnicodeEx"}
+{"/rva":22896,"/size":32,"/vaddr":6442473840,"@id":"ZwGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":42704,"/size":32,"/vaddr":6442493648,"@id":"ZwUserSetThreadInputBlocked"}

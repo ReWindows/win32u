@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23440,"/size":32,"@id":"NtGdiDdDDIUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24208,"/size":32,"@id":"NtGdiEngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":32,"@id":"NtGdiGetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31664,"/size":32,"@id":"NtRIMUnregisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":32,"@id":"NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"NtUserCheckProcessForClipboardAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtUserDoSoundDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":32,"@id":"NtUserInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11440,"/size":32,"@id":"NtUserPaintMenuBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserSetThreadInputBlocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":32,"@id":"NtUserSetWindowBand"}

@@ -1,0 +1,8 @@
+{"/rva":16080,"/size":0,"/vaddr":6442467024,"@id":"NtGdiAbortDoc"}
+{"/rva":6928,"/size":0,"/vaddr":6442457872,"@id":"NtGdiCreateCompatibleDC"}
+{"/rva":17744,"/size":0,"/vaddr":6442468688,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"NtGdiStretchDIBitsInternal"}
+{"/rva":41808,"/size":0,"/vaddr":6442492752,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":30096,"/size":32,"/vaddr":6442481040,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
+{"/rva":34896,"/size":32,"/vaddr":6442485840,"@id":"ZwUserEvent"}
+{"/rva":43984,"/size":32,"/vaddr":6442494928,"@id":"ZwUserUserHandleGrantAccess"}

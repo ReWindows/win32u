@@ -1,0 +1,10 @@
+{"/rva":19376,"/size":0,"/vaddr":6442470320,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/rva":24560,"/size":0,"/vaddr":6442475504,"@id":"NtGdiEngDeletePath"}
+{"/rva":37584,"/size":0,"/vaddr":6442488528,"@id":"NtUserGetWindowCompositionInfo"}
+{"/rva":40272,"/size":0,"/vaddr":6442491216,"@id":"NtUserRegisterEdgy"}
+{"/rva":41648,"/size":0,"/vaddr":6442492592,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/rva":27568,"/size":32,"/vaddr":6442478512,"@id":"ZwGdiHT_Get8BPPMaskPalette"}
+{"/rva":8816,"/size":32,"/vaddr":6442459760,"@id":"ZwUserGetDCEx"}
+{"/rva":38096,"/size":32,"/vaddr":6442489040,"@id":"ZwUserInheritWindowMonitor"}
+{"/rva":38800,"/size":32,"/vaddr":6442489744,"@id":"ZwUserIsResizeLayoutSynchronizationEnabled"}
+{"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserSendInteractiveControlHapticsReport"}

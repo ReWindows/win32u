@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":32,"@id":"NtDCompositionSubmitDWMBatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":32,"@id":"NtGdiDdDDISubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":32,"@id":"NtUserCloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33776,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14928,"/size":32,"@id":"NtDxgkCreateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":32,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}

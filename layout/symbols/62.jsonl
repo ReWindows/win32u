@@ -1,0 +1,5 @@
+{"/rva":18096,"/size":0,"/vaddr":6442469040,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtGdiDeleteClientObj"}
+{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":9904,"/size":0,"/vaddr":6442460848,"@id":"NtUserGetClassInfoEx"}
+{"/rva":44304,"/size":0,"/vaddr":6442495248,"@id":"NtVisualCaptureBits"}

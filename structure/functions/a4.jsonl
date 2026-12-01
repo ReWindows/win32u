@@ -1,0 +1,6 @@
+{"@id":"NtGdiCreateSessionMappedDIBSection","symbol_ids":["NtGdiCreateSessionMappedDIBSection","ZwGdiCreateSessionMappedDIBSection"]}
+{"@id":"NtGdiGetCharacterPlacementW","symbol_ids":["NtGdiGetCharacterPlacementW","ZwGdiGetCharacterPlacementW"]}
+{"@id":"NtGdiOpenDCW","symbol_ids":["NtGdiOpenDCW","ZwGdiOpenDCW"]}
+{"@id":"NtGdiStrokeAndFillPath","symbol_ids":["NtGdiStrokeAndFillPath","ZwGdiStrokeAndFillPath"]}
+{"@id":"NtUserCreateAcceleratorTable","symbol_ids":["NtUserCreateAcceleratorTable","ZwUserCreateAcceleratorTable"]}
+{"@id":"NtUserOpenClipboard","symbol_ids":["NtUserOpenClipboard","ZwUserOpenClipboard"]}

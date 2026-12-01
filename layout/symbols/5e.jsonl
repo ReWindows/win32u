@@ -1,0 +1,5 @@
+{"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"NtDCompositionGetBatchId"}
+{"/rva":42288,"/size":0,"/vaddr":6442493232,"@id":"NtUserSetMirrorRendering"}
+{"/rva":27344,"/size":32,"/vaddr":6442478288,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":31728,"/size":32,"/vaddr":6442482672,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":39216,"/size":32,"/vaddr":6442490160,"@id":"ZwUserLogicalToPhysicalPoint"}

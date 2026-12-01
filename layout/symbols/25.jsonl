@@ -1,0 +1,5 @@
+{"/rva":13808,"/size":0,"/vaddr":6442464752,"@id":"NtDCompositionEnableMMCSS"}
+{"/rva":16656,"/size":0,"/vaddr":6442467600,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":12016,"/size":0,"/vaddr":6442462960,"@id":"NtGdiCloseFigure"}
+{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtSetCursorInputSpace"}
+{"/rva":39792,"/size":32,"/vaddr":6442490736,"@id":"ZwUserPhysicalToLogicalPoint"}

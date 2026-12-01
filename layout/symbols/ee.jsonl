@@ -1,0 +1,12 @@
+{"/rva":13136,"/size":0,"/vaddr":6442464080,"@id":"NtConfigureInputSpace"}
+{"/rva":11504,"/size":0,"/vaddr":6442462448,"@id":"NtGdiCombineTransform"}
+{"/rva":18960,"/size":0,"/vaddr":6442469904,"@id":"NtGdiDdDDIDestroyPagingQueue"}
+{"/rva":22672,"/size":0,"/vaddr":6442473616,"@id":"NtGdiDdDDISetStablePowerState"}
+{"/rva":23472,"/size":0,"/vaddr":6442474416,"@id":"NtGdiDdDDIWaitForIdle"}
+{"/rva":23728,"/size":0,"/vaddr":6442474672,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"NtGdiEngPlgBlt"}
+{"/rva":25840,"/size":0,"/vaddr":6442476784,"@id":"NtGdiGetCertificateByHandle"}
+{"/rva":26608,"/size":0,"/vaddr":6442477552,"@id":"NtGdiGetGlyphIndicesW"}
+{"/rva":30352,"/size":0,"/vaddr":6442481296,"@id":"NtMITSetInputSuppressionState"}
+{"/rva":10416,"/size":0,"/vaddr":6442461360,"@id":"NtUserValidateRect"}
+{"/rva":18960,"/size":32,"/vaddr":6442469904,"@id":"ZwGdiDdDDIDestroyPagingQueue"}

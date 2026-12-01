@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionGetFrameSurfaceUpdates","symbol_ids":["NtDCompositionGetFrameSurfaceUpdates","ZwDCompositionGetFrameSurfaceUpdates"]}
+{"@id":"NtTokenManagerThread","symbol_ids":["NtTokenManagerThread","ZwTokenManagerThread"]}
+{"@id":"NtUserAddVisualIdentifier","symbol_ids":["NtUserAddVisualIdentifier","ZwUserAddVisualIdentifier"]}
+{"@id":"NtUserGetMenuIndex","symbol_ids":["NtUserGetMenuIndex","ZwUserGetMenuIndex"]}
+{"@id":"NtUserReleaseDC","symbol_ids":["NtUserReleaseDC","ZwUserReleaseDC"]}
+{"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","ZwUserSetProcessRestrictionExemption"]}

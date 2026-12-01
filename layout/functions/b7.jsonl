@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13712,"/size":32,"@id":"NtDCompositionDiscardFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24880,"/size":32,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":32,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":32,"@id":"NtUserGetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":32,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}

@@ -1,0 +1,5 @@
+{"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject","ZwGdiGetDCObject"]}
+{"@id":"NtUserGetInputContainerId","symbol_ids":["NtUserGetInputContainerId","ZwUserGetInputContainerId"]}
+{"@id":"NtUserQuerySendMessage","symbol_ids":["NtUserQuerySendMessage","ZwUserQuerySendMessage"]}
+{"@id":"NtUserSetFallbackForeground","symbol_ids":["NtUserSetFallbackForeground","ZwUserSetFallbackForeground"]}
+{"@id":"NtUserSetWindowPlacement","symbol_ids":["NtUserSetWindowPlacement","ZwUserSetWindowPlacement"]}

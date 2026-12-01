@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14608,"/size":32,"@id":"NtDCompositionTelemetryAnimationScenarioReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":32,"@id":"NtGdiExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":32,"@id":"NtUserEnableNonClientDpiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"NtUserGetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":32,"@id":"NtUserRemoteRedrawRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10128,"/size":32,"@id":"NtUserSetClassLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":32,"@id":"NtUserSetImeInfoEx"}

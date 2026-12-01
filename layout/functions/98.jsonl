@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18864,"/size":32,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":32,"@id":"NtGdiDestroyPhysicalMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":32,"@id":"NtGdiGetEudcTimeStampEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8816,"/size":32,"@id":"NtUserGetDCEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":32,"@id":"NtUserSetSensorPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":32,"@id":"NtUserSetWindowRgnEx"}

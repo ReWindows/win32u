@@ -1,0 +1,7 @@
+{"/rva":14704,"/size":0,"/vaddr":6442465648,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
+{"/rva":19312,"/size":0,"/vaddr":6442470256,"@id":"NtGdiDdDDIFlipOverlay"}
+{"/rva":37040,"/size":0,"/vaddr":6442487984,"@id":"NtUserGetRawInputBuffer"}
+{"/rva":39344,"/size":0,"/vaddr":6442490288,"@id":"NtUserMagGetContextInformation"}
+{"/rva":21136,"/size":32,"/vaddr":6442472080,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":35504,"/size":32,"/vaddr":6442486448,"@id":"ZwUserGetDesktopID"}
+{"/rva":38864,"/size":32,"/vaddr":6442489808,"@id":"ZwUserIsTouchWindow"}

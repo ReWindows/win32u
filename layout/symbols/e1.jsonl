@@ -1,0 +1,11 @@
+{"/rva":16464,"/size":0,"/vaddr":6442467408,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":17296,"/size":0,"/vaddr":6442468240,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":30384,"/size":0,"/vaddr":6442481328,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
+{"/rva":43056,"/size":0,"/vaddr":6442494000,"@id":"NtUserSetWindowStationUser"}
+{"/rva":43408,"/size":0,"/vaddr":6442494352,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"NtUserTrackMouseEvent"}
+{"/rva":13360,"/size":32,"/vaddr":6442464304,"@id":"ZwDCompositionCommitSynchronizationObject"}
+{"/rva":15152,"/size":32,"/vaddr":6442466096,"@id":"ZwDxgkOutputDuplPresentToHwQueue"}
+{"/rva":5360,"/size":32,"/vaddr":6442456304,"@id":"ZwGdiDeleteObjectApp"}
+{"/rva":37328,"/size":32,"/vaddr":6442488272,"@id":"ZwUserGetTopLevelWindow"}
+{"/rva":39504,"/size":32,"/vaddr":6442490448,"@id":"ZwUserModifyWindowTouchCapability"}

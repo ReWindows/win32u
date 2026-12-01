@@ -1,0 +1,4 @@
+{"@id":"NtDCompositionDestroyChannel","symbol_ids":["NtDCompositionDestroyChannel","ZwDCompositionDestroyChannel"]}
+{"@id":"NtGdiGetRandomRgn","symbol_ids":["NtGdiGetRandomRgn","ZwGdiGetRandomRgn"]}
+{"@id":"NtUserLockWorkStation","symbol_ids":["NtUserLockWorkStation","ZwUserLockWorkStation"]}
+{"@id":"NtUserThunkedMenuItemInfo","symbol_ids":["NtUserThunkedMenuItemInfo","ZwUserThunkedMenuItemInfo"]}

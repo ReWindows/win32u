@@ -1,0 +1,14 @@
+{"/rva":14864,"/size":0,"/vaddr":6442465808,"@id":"NtDesktopCaptureBits"}
+{"/rva":18128,"/size":0,"/vaddr":6442469072,"@id":"NtGdiDdDDICreateBundleObject"}
+{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"NtGdiEudcLoadUnloadLink"}
+{"/rva":26032,"/size":0,"/vaddr":6442476976,"@id":"NtGdiGetColorSpaceforBitmap"}
+{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"NtGdiGetSpoolMessage"}
+{"/rva":30128,"/size":0,"/vaddr":6442481072,"@id":"NtMITDeactivateInputProcessing"}
+{"/rva":32016,"/size":0,"/vaddr":6442482960,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
+{"/rva":33744,"/size":0,"/vaddr":6442484688,"@id":"NtUserDestroyActivationObject"}
+{"/rva":34480,"/size":0,"/vaddr":6442485424,"@id":"NtUserDwmValidateWindow"}
+{"/rva":14608,"/size":32,"/vaddr":6442465552,"@id":"ZwDCompositionTelemetryAnimationScenarioReference"}
+{"/rva":12016,"/size":32,"/vaddr":6442462960,"@id":"ZwGdiCloseFigure"}
+{"/rva":28144,"/size":32,"/vaddr":6442479088,"@id":"ZwGdiPlgBlt"}
+{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserDeferWindowDpiChanges"}
+{"/rva":41200,"/size":32,"/vaddr":6442492144,"@id":"ZwUserSetActivationFilter"}

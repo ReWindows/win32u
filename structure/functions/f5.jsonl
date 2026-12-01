@@ -1,0 +1,5 @@
+{"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc","ZwGdiAbortDoc"]}
+{"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC","ZwGdiCreateCompatibleDC"]}
+{"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation","ZwGdiDdDDIChangeVideoMemoryReservation"]}
+{"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal","ZwGdiStretchDIBitsInternal"]}
+{"@id":"NtUserSetFeatureReportResponse","symbol_ids":["NtUserSetFeatureReportResponse","ZwUserSetFeatureReportResponse"]}

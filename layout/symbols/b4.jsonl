@@ -1,0 +1,13 @@
+{"/rva":15952,"/size":0,"/vaddr":6442466896,"@id":"NtFlipObjectReadNextMessageToProducer"}
+{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"NtGdiGetUFI"}
+{"/rva":40240,"/size":0,"/vaddr":6442491184,"@id":"NtUserRegisterDManipHook"}
+{"/rva":9648,"/size":32,"/vaddr":6442460592,"@id":"ZwGdiCreatePatternBrushInternal"}
+{"/rva":17328,"/size":32,"/vaddr":6442468272,"@id":"ZwGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":20656,"/size":32,"/vaddr":6442471600,"@id":"ZwGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDdDDIQueryVideoMemoryInfo"}
+{"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiEllipse"}
+{"/rva":30064,"/size":32,"/vaddr":6442481008,"@id":"ZwMITActivateInputProcessing"}
+{"/rva":10544,"/size":32,"/vaddr":6442461488,"@id":"ZwUserEnableMenuItem"}
+{"/rva":35184,"/size":32,"/vaddr":6442486128,"@id":"ZwUserGetCaretPos"}
+{"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwUserGetWindowDC"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserLockWindowStation"}

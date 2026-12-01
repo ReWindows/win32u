@@ -1,0 +1,14 @@
+{"/rva":23440,"/size":0,"/vaddr":6442474384,"@id":"NtGdiDdDDIUpdateOverlay"}
+{"/rva":24208,"/size":0,"/vaddr":6442475152,"@id":"NtGdiEngBitBlt"}
+{"/rva":26864,"/size":0,"/vaddr":6442477808,"@id":"NtGdiGetOPMInformation"}
+{"/rva":31664,"/size":0,"/vaddr":6442482608,"@id":"NtRIMUnregisterForInput"}
+{"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"NtUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":32976,"/size":0,"/vaddr":6442483920,"@id":"NtUserCheckProcessForClipboardAccess"}
+{"/rva":34096,"/size":0,"/vaddr":6442485040,"@id":"NtUserDoSoundDisconnect"}
+{"/rva":38160,"/size":0,"/vaddr":6442489104,"@id":"NtUserInitialize"}
+{"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"NtUserPaintMenuBar"}
+{"/rva":42704,"/size":0,"/vaddr":6442493648,"@id":"NtUserSetThreadInputBlocked"}
+{"/rva":42800,"/size":0,"/vaddr":6442493744,"@id":"NtUserSetWindowBand"}
+{"/rva":17360,"/size":32,"/vaddr":6442468304,"@id":"ZwGdiDDCCIGetTimingReport"}
+{"/rva":31088,"/size":32,"/vaddr":6442482032,"@id":"ZwRIMAreSiblingDevices"}
+{"/rva":11728,"/size":32,"/vaddr":6442462672,"@id":"ZwUserEnumDisplayDevices"}

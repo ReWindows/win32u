@@ -1,0 +1,6 @@
+{"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserIsTouchWindow"}
+{"/rva":11472,"/size":0,"/vaddr":6442462416,"@id":"NtUserSetKeyboardState"}
+{"/rva":31760,"/size":32,"/vaddr":6442482704,"@id":"ZwSetCompositionSurfaceBufferUsage"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserMenuItemFromPoint"}
+{"/rva":39952,"/size":32,"/vaddr":6442490896,"@id":"ZwUserQueryActivationObject"}
+{"/rva":41232,"/size":32,"/vaddr":6442492176,"@id":"ZwUserSetActiveProcessForMonitor"}

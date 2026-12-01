@@ -1,0 +1,6 @@
+{"@id":"NtCloseCompositionInputSink","symbol_ids":["NtCloseCompositionInputSink","ZwCloseCompositionInputSink"]}
+{"@id":"NtGdiExtSelectClipRgn","symbol_ids":["NtGdiExtSelectClipRgn","ZwGdiExtSelectClipRgn"]}
+{"@id":"NtGdiFontIsLinked","symbol_ids":["NtGdiFontIsLinked","ZwGdiFontIsLinked"]}
+{"@id":"NtUserGetGuiResources","symbol_ids":["NtUserGetGuiResources","ZwUserGetGuiResources"]}
+{"@id":"NtUserGetPointerInputTransform","symbol_ids":["NtUserGetPointerInputTransform","ZwUserGetPointerInputTransform"]}
+{"@id":"NtUserGetRawPointerDeviceData","symbol_ids":["NtUserGetRawPointerDeviceData","ZwUserGetRawPointerDeviceData"]}

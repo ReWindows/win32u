@@ -1,0 +1,3 @@
+{"@id":"NtGdiCreateClientObj","symbol_ids":["NtGdiCreateClientObj","ZwGdiCreateClientObj"]}
+{"@id":"NtGdiEngStretchBltROP","symbol_ids":["NtGdiEngStretchBltROP","ZwGdiEngStretchBltROP"]}
+{"@id":"NtUserGetKeyNameText","symbol_ids":["NtUserGetKeyNameText","ZwUserGetKeyNameText"]}

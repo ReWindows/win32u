@@ -1,0 +1,5 @@
+{"@id":"NtGdiSelectPen","symbol_ids":["NtGdiSelectPen","ZwGdiSelectPen"]}
+{"@id":"NtUserCreatePalmRejectionDelayZone","symbol_ids":["NtUserCreatePalmRejectionDelayZone","ZwUserCreatePalmRejectionDelayZone"]}
+{"@id":"NtUserDrawCaption","symbol_ids":["NtUserDrawCaption","ZwUserDrawCaption"]}
+{"@id":"NtUserGetPointerFrameTimes","symbol_ids":["NtUserGetPointerFrameTimes","ZwUserGetPointerFrameTimes"]}
+{"@id":"NtUserRegisterTasklist","symbol_ids":["NtUserRegisterTasklist","ZwUserRegisterTasklist"]}

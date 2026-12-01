@@ -1,0 +1,12 @@
+{"/rva":14448,"/size":0,"/vaddr":6442465392,"@id":"NtDCompositionSetMaterialProperty"}
+{"/rva":16272,"/size":0,"/vaddr":6442467216,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":30032,"/size":0,"/vaddr":6442480976,"@id":"NtIsOneCoreTransformMode"}
+{"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"NtUserDisableImmersiveOwner"}
+{"/rva":6960,"/size":0,"/vaddr":6442457904,"@id":"NtUserGetClipboardSequenceNumber"}
+{"/rva":40880,"/size":0,"/vaddr":6442491824,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/rva":41424,"/size":0,"/vaddr":6442492368,"@id":"NtUserSetChildWindowNoActivate"}
+{"/rva":11248,"/size":0,"/vaddr":6442462192,"@id":"NtUserSetWindowWord"}
+{"/rva":43184,"/size":0,"/vaddr":6442494128,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/rva":13296,"/size":32,"/vaddr":6442464240,"@id":"ZwDCompositionBeginFrame"}
+{"/rva":32400,"/size":32,"/vaddr":6442483344,"@id":"ZwUserAddVisualIdentifier"}
+{"/rva":42960,"/size":32,"/vaddr":6442493904,"@id":"ZwUserSetWindowGroup"}

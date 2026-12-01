@@ -1,0 +1,10 @@
+{"/rva":27792,"/size":0,"/vaddr":6442478736,"@id":"NtGdiMakeObjectXferable"}
+{"/rva":30672,"/size":0,"/vaddr":6442481616,"@id":"NtOpenCompositionSurfaceDirtyRegion"}
+{"/rva":30960,"/size":0,"/vaddr":6442481904,"@id":"NtQueryCompositionSurfaceHDRMetaData"}
+{"/rva":12400,"/size":0,"/vaddr":6442463344,"@id":"NtUserCallHwnd"}
+{"/rva":35312,"/size":0,"/vaddr":6442486256,"@id":"NtUserGetComboBoxInfo"}
+{"/rva":19216,"/size":32,"/vaddr":6442470160,"@id":"ZwGdiDdDDIEscape"}
+{"/rva":32272,"/size":32,"/vaddr":6442483216,"@id":"ZwUpdateInputSinkTransforms"}
+{"/rva":10128,"/size":32,"/vaddr":6442461072,"@id":"ZwUserSetClassLong"}
+{"/rva":41776,"/size":32,"/vaddr":6442492720,"@id":"ZwUserSetFallbackForeground"}
+{"/rva":43184,"/size":32,"/vaddr":6442494128,"@id":"ZwUserShutdownBlockReasonQuery"}

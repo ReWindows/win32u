@@ -1,0 +1,11 @@
+{"/rva":16400,"/size":32,"/vaddr":6442467344,"@id":"ZwGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":19408,"/size":32,"/vaddr":6442470352,"@id":"ZwGdiDdDDIGetAllocationPriority"}
+{"/rva":21936,"/size":32,"/vaddr":6442472880,"@id":"ZwGdiDdDDIReclaimAllocations"}
+{"/rva":22672,"/size":32,"/vaddr":6442473616,"@id":"ZwGdiDdDDISetStablePowerState"}
+{"/rva":25296,"/size":32,"/vaddr":6442476240,"@id":"ZwGdiFONTOBJ_cGetGlyphs"}
+{"/rva":27696,"/size":32,"/vaddr":6442478640,"@id":"ZwGdiMakeFontDir"}
+{"/rva":11920,"/size":32,"/vaddr":6442462864,"@id":"ZwUserConvertMemHandle"}
+{"/rva":34672,"/size":32,"/vaddr":6442485616,"@id":"ZwUserEnableResizeLayoutSynchronization"}
+{"/rva":6800,"/size":32,"/vaddr":6442457744,"@id":"ZwUserExcludeUpdateRgn"}
+{"/rva":34992,"/size":32,"/vaddr":6442485936,"@id":"ZwUserFrostCrashedWindow"}
+{"/rva":35984,"/size":32,"/vaddr":6442486928,"@id":"ZwUserGetInputContainerId"}

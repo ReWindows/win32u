@@ -1,0 +1,3 @@
+{"@id":"NtFlipObjectReadNextMessageToProducer","symbol_ids":["NtFlipObjectReadNextMessageToProducer","ZwFlipObjectReadNextMessageToProducer"]}
+{"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI","ZwGdiGetUFI"]}
+{"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","ZwUserRegisterDManipHook"]}

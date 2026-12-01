@@ -1,0 +1,10 @@
+{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtDCompositionConnectPipe"}
+{"/rva":21136,"/size":0,"/vaddr":6442472080,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":24240,"/size":0,"/vaddr":6442475184,"@id":"NtGdiEngCheckAbort"}
+{"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"NtGdiStartDoc"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/rva":41616,"/size":0,"/vaddr":6442492560,"@id":"NtUserSetDesktopColorTransform"}
+{"/rva":12176,"/size":0,"/vaddr":6442463120,"@id":"NtUserUnhookWinEvent"}
+{"/rva":20144,"/size":32,"/vaddr":6442471088,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
+{"/rva":24336,"/size":32,"/vaddr":6442475280,"@id":"ZwGdiEngCreateBitmap"}
+{"/rva":28752,"/size":32,"/vaddr":6442479696,"@id":"ZwGdiScaleWindowExtEx"}

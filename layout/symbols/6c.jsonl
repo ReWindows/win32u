@@ -1,0 +1,6 @@
+{"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserBuildHwndList"}
+{"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"NtUserSetMenu"}
+{"/rva":21264,"/size":32,"/vaddr":6442472208,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":29488,"/size":32,"/vaddr":6442480432,"@id":"ZwGdiStartPage"}
+{"/rva":4304,"/size":32,"/vaddr":6442455248,"@id":"ZwUserCallOneParam"}
+{"/rva":4624,"/size":32,"/vaddr":6442455568,"@id":"ZwUserWaitMessage"}

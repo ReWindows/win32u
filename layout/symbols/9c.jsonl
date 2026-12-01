@@ -1,0 +1,11 @@
+{"/rva":25808,"/size":0,"/vaddr":6442476752,"@id":"NtGdiGetCertificate"}
+{"/rva":27344,"/size":0,"/vaddr":6442478288,"@id":"NtGdiGetTextExtentExW"}
+{"/rva":18416,"/size":32,"/vaddr":6442469360,"@id":"ZwGdiDdDDICreateOutputDupl"}
+{"/rva":25840,"/size":32,"/vaddr":6442476784,"@id":"ZwGdiGetCertificateByHandle"}
+{"/rva":9712,"/size":32,"/vaddr":6442460656,"@id":"ZwGdiGetOutlineTextMetricsInternalW"}
+{"/rva":28912,"/size":32,"/vaddr":6442479856,"@id":"ZwGdiSetBrushAttributes"}
+{"/rva":30384,"/size":32,"/vaddr":6442481328,"@id":"ZwMITSetKeyboardInputRoutingPolicy"}
+{"/rva":4976,"/size":32,"/vaddr":6442455920,"@id":"ZwUserBeginPaint"}
+{"/rva":35536,"/size":32,"/vaddr":6442486480,"@id":"ZwUserGetDisplayAutoRotationPreferences"}
+{"/rva":36784,"/size":32,"/vaddr":6442487728,"@id":"ZwUserGetPointerInputTransform"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserLogicalToPerMonitorDPIPhysicalPoint"}
