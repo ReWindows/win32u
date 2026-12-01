@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15088,"/size":32,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19152,"/size":32,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28560,"/size":32,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":32,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtQueryCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":32,"@id":"NtUserIsMouseInPointerEnabled"}

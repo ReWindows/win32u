@@ -1,0 +1,10 @@
+{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtGdiGetDIBitsInternal"}
+{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"NtGdiRoundRect"}
+{"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/rva":32016,"/size":0,"/vaddr":6442482960,"@id":"NtUserDrawAnimatedRects"}
+{"/rva":7664,"/size":0,"/vaddr":6442458608,"@id":"NtUserGetObjectInformation"}
+{"/rva":15856,"/size":32,"/vaddr":6442466800,"@id":"ZwGdiCreateBitmapFromDxSurface"}
+{"/rva":30288,"/size":32,"/vaddr":6442481232,"@id":"ZwSetCompositionSurfaceHDRMetaData"}
+{"/rva":30544,"/size":32,"/vaddr":6442481488,"@id":"ZwTokenManagerThread"}
+{"/rva":34512,"/size":32,"/vaddr":6442485456,"@id":"ZwUserGetTouchValidationStatus"}
+{"/rva":10672,"/size":32,"/vaddr":6442461616,"@id":"ZwUserSetWindowRgn"}

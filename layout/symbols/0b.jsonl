@@ -1,0 +1,7 @@
+{"/rva":9296,"/size":0,"/vaddr":6442460240,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/rva":35920,"/size":0,"/vaddr":6442486864,"@id":"NtUserLoadKeyboardLayoutEx"}
+{"/rva":5008,"/size":0,"/vaddr":6442455952,"@id":"NtUserSetTimer"}
+{"/rva":20272,"/size":32,"/vaddr":6442471216,"@id":"ZwGdiDdDDIQueryResourceInfo"}
+{"/rva":22128,"/size":32,"/vaddr":6442473072,"@id":"ZwGdiDdGetAvailDriverMemory"}
+{"/rva":26928,"/size":32,"/vaddr":6442477872,"@id":"ZwGdiGetStats"}
+{"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwUserDoSoundConnect"}

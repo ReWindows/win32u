@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16368,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22032,"/size":32,"@id":"NtGdiDdEndMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"NtGdiGetBitmapBits"}

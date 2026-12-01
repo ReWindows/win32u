@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":12880,"/size":32,"@id":"NtGdiAddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17648,"/size":32,"@id":"NtGdiDdDDICreateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22832,"/size":32,"@id":"NtGdiDdSetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":32,"@id":"NtGdiSetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":32,"@id":"NtQueryCompositionInputIsImplicit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6896,"/size":32,"@id":"NtUserGetUpdateRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":32,"@id":"NtUserGetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"NtUserSetWindowLong"}

@@ -1,0 +1,7 @@
+{"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"NtGdiExtCreateRegion"}
+{"/rva":28176,"/size":0,"/vaddr":6442479120,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"NtUserNotifyIMEStatus"}
+{"/rva":22320,"/size":32,"/vaddr":6442473264,"@id":"ZwGdiDdGetFlipStatus"}
+{"/rva":22768,"/size":32,"/vaddr":6442473712,"@id":"ZwGdiDdSetColorKey"}
+{"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"ZwGdiHLSurfGetInformation"}
+{"/rva":5584,"/size":32,"/vaddr":6442456528,"@id":"ZwUserCallTwoParam"}

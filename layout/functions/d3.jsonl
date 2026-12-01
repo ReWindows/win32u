@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":32,"@id":"NtUserEnableIAMAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":32,"@id":"NtUserGetRawInputData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserShowCaret"}

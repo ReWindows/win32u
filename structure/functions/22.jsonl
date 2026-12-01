@@ -1,0 +1,3 @@
+{"@id":"NtUserConsoleControl","symbol_ids":["NtUserConsoleControl","ZwUserConsoleControl"]}
+{"@id":"NtUserGetThreadState","symbol_ids":["NtUserGetThreadState","ZwUserGetThreadState"]}
+{"@id":"NtUserScrollDC","symbol_ids":["NtUserScrollDC","ZwUserScrollDC"]}

@@ -1,0 +1,3 @@
+{"@id":"NtGdiSetBoundsRect","symbol_ids":["NtGdiSetBoundsRect","ZwGdiSetBoundsRect"]}
+{"@id":"NtUserDragDetect","symbol_ids":["NtUserDragDetect","ZwUserDragDetect"]}
+{"@id":"NtUserGetDC","symbol_ids":["NtUserGetDC","ZwUserGetDC"]}

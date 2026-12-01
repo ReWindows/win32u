@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21552,"/size":32,"@id":"NtGdiDdDDIUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":32,"@id":"NtGdiDdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27568,"/size":32,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31120,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40240,"/size":32,"@id":"NtUserValidateHandleSecure"}

@@ -1,0 +1,13 @@
+{"/rva":17360,"/size":0,"/vaddr":6442468304,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/rva":24176,"/size":0,"/vaddr":6442475120,"@id":"NtGdiEngCreateBitmap"}
+{"/rva":27280,"/size":0,"/vaddr":6442478224,"@id":"NtGdiIcmBrushInfo"}
+{"/rva":4752,"/size":0,"/vaddr":6442455696,"@id":"NtUserQueryWindow"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"NtUserRealChildWindowFromPoint"}
+{"/rva":10160,"/size":32,"/vaddr":6442461104,"@id":"ZwGdiCreateClientObj"}
+{"/rva":16848,"/size":32,"/vaddr":6442467792,"@id":"ZwGdiDdDDIAbandonSwapChain"}
+{"/rva":17584,"/size":32,"/vaddr":6442468528,"@id":"ZwGdiDdDDICreateKeyedMutex2"}
+{"/rva":7504,"/size":32,"/vaddr":6442458448,"@id":"ZwGdiGetRgnBox"}
+{"/rva":28912,"/size":32,"/vaddr":6442479856,"@id":"ZwGdiSetSizeDevice"}
+{"/rva":28976,"/size":32,"/vaddr":6442479920,"@id":"ZwGdiSetTextJustification"}
+{"/rva":37872,"/size":32,"/vaddr":6442488816,"@id":"ZwUserSetBrokeredForeground"}
+{"/rva":38832,"/size":32,"/vaddr":6442489776,"@id":"ZwUserSetProcessUIAccessZorder"}

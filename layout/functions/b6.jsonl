@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13840,"/size":32,"@id":"NtDCompositionCurrentBatchId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10096,"/size":32,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17680,"/size":32,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27984,"/size":32,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":32,"@id":"NtUserSetCursorIconData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":32,"@id":"NtUserSetInternalWindowPos"}

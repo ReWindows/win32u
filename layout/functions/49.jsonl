@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6864,"/size":32,"@id":"NtGdiExtGetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6320,"/size":32,"@id":"NtGdiLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":32,"@id":"NtUserCheckWindowThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":32,"@id":"NtUserGetClassName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":32,"@id":"NtUserSetMenuDefaultItem"}

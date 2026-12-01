@@ -1,0 +1,3 @@
+{"/rva":8752,"/size":0,"/vaddr":6442459696,"@id":"NtGdiUnrealizeObject"}
+{"/rva":11664,"/size":0,"/vaddr":6442462608,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":34288,"/size":32,"/vaddr":6442485232,"@id":"ZwUserGetRawInputData"}

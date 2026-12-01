@@ -1,0 +1,14 @@
+{"/rva":16144,"/size":0,"/vaddr":6442467088,"@id":"NtGdiCreateServerMetaFile"}
+{"/rva":24912,"/size":0,"/vaddr":6442475856,"@id":"NtGdiEngUnlockSurface"}
+{"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"NtGdiGetETM"}
+{"/rva":26064,"/size":0,"/vaddr":6442477008,"@id":"NtGdiGetEmbedFonts"}
+{"/rva":28816,"/size":0,"/vaddr":6442479760,"@id":"NtGdiSetPUMPDOBJ"}
+{"/rva":6736,"/size":0,"/vaddr":6442457680,"@id":"NtUserSBGetParms"}
+{"/rva":15376,"/size":32,"/vaddr":6442466320,"@id":"ZwGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":22544,"/size":32,"/vaddr":6442473488,"@id":"ZwGdiDdNotifyFullscreenSpriteUpdate"}
+{"/rva":23760,"/size":32,"/vaddr":6442474704,"@id":"ZwGdiDwmCreatedBitmapRemotingOutput"}
+{"/rva":24592,"/size":32,"/vaddr":6442475536,"@id":"ZwGdiEngLockSurface"}
+{"/rva":8144,"/size":32,"/vaddr":6442459088,"@id":"ZwUserGetClassName"}
+{"/rva":33392,"/size":32,"/vaddr":6442484336,"@id":"ZwUserGetInputLocaleInfo"}
+{"/rva":35344,"/size":32,"/vaddr":6442486288,"@id":"ZwUserInjectDeviceInput"}
+{"/rva":37520,"/size":32,"/vaddr":6442488464,"@id":"ZwUserRemoteStopScreenUpdates"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26928,"/size":32,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}

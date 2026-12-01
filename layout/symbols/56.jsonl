@@ -1,0 +1,6 @@
+{"/rva":10576,"/size":0,"/vaddr":6442461520,"@id":"NtGdiGetCharWidthW"}
+{"/rva":33776,"/size":0,"/vaddr":6442484720,"@id":"NtUserGetPointerCursorId"}
+{"/rva":18096,"/size":32,"/vaddr":6442469040,"@id":"ZwGdiDdDDIEnumAdapters"}
+{"/rva":23600,"/size":32,"/vaddr":6442474544,"@id":"ZwGdiDvpGetVideoPortOutputFormats"}
+{"/rva":11664,"/size":32,"/vaddr":6442462608,"@id":"ZwUserRealInternalGetMessage"}
+{"/rva":40576,"/size":2,"/vaddr":6442491520,"@id":"_guard_dispatch_icall_nop"}

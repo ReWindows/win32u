@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":32,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":32,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29872,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtUserGetPointerInfoList"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":32,"@id":"NtDCompositionConnectPipe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"NtGdiEngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiStartDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32880,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12528,"/size":32,"@id":"NtUserUnhookWinEvent"}

@@ -1,0 +1,4 @@
+{"@id":"NtGdiCreateMetafileDC","symbol_ids":["NtGdiCreateMetafileDC","ZwGdiCreateMetafileDC"]}
+{"@id":"NtGdiDdReenableDirectDrawObject","symbol_ids":["NtGdiDdReenableDirectDrawObject","ZwGdiDdReenableDirectDrawObject"]}
+{"@id":"NtGdiEngEraseSurface","symbol_ids":["NtGdiEngEraseSurface","ZwGdiEngEraseSurface"]}
+{"@id":"NtUserCtxDisplayIOCtl","symbol_ids":["NtUserCtxDisplayIOCtl","ZwUserCtxDisplayIOCtl"]}

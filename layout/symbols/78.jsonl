@@ -1,0 +1,5 @@
+{"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"NtGdiCreateMetafileDC"}
+{"/rva":22672,"/size":0,"/vaddr":6442473616,"@id":"NtGdiDdReenableDirectDrawObject"}
+{"/rva":24464,"/size":0,"/vaddr":6442475408,"@id":"NtGdiEngEraseSurface"}
+{"/rva":31504,"/size":0,"/vaddr":6442482448,"@id":"NtUserCtxDisplayIOCtl"}
+{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwUserDisplayConfigSetDeviceInfo"}

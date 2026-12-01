@@ -1,0 +1,10 @@
+{"/rva":16752,"/size":0,"/vaddr":6442467696,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"NtGdiSetMagicColors"}
+{"/rva":29904,"/size":0,"/vaddr":6442480848,"@id":"NtQueryCompositionSurfaceBinding"}
+{"/rva":13168,"/size":0,"/vaddr":6442464112,"@id":"NtUserChangeClipboardChain"}
+{"/rva":13200,"/size":0,"/vaddr":6442464144,"@id":"NtUserSetClipboardViewer"}
+{"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"ZwDCompositionWaitForChannel"}
+{"/rva":22384,"/size":32,"/vaddr":6442473328,"@id":"ZwGdiDdGetMoCompBuffInfo"}
+{"/rva":25552,"/size":32,"/vaddr":6442476496,"@id":"ZwGdiGetCertificate"}
+{"/rva":8464,"/size":32,"/vaddr":6442459408,"@id":"ZwGdiGetDIBitsInternal"}
+{"/rva":11920,"/size":32,"/vaddr":6442462864,"@id":"ZwUserGetCursorFrameInfo"}

@@ -1,0 +1,6 @@
+{"@id":"NtGdiDvpReleaseNotification","symbol_ids":["NtGdiDvpReleaseNotification","ZwGdiDvpReleaseNotification"]}
+{"@id":"NtGdiDvpWaitForVideoPortSync","symbol_ids":["NtGdiDvpWaitForVideoPortSync","ZwGdiDvpWaitForVideoPortSync"]}
+{"@id":"NtGdiEngLockSurface","symbol_ids":["NtGdiEngLockSurface","ZwGdiEngLockSurface"]}
+{"@id":"NtGdiFONTOBJ_vGetInfo","symbol_ids":["NtGdiFONTOBJ_vGetInfo","ZwGdiFONTOBJ_vGetInfo"]}
+{"@id":"NtGdiGetCharABCWidthsW","symbol_ids":["NtGdiGetCharABCWidthsW","ZwGdiGetCharABCWidthsW"]}
+{"@id":"NtUserIsWindowBroadcastingDpiToChildren","symbol_ids":["NtUserIsWindowBroadcastingDpiToChildren","ZwUserIsWindowBroadcastingDpiToChildren"]}

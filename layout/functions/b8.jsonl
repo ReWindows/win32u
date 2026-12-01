@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27696,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":32,"@id":"NtUserGetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":32,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":32,"@id":"NtUserSetPrecisionTouchPadConfiguration"}

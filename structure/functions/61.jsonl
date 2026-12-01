@@ -1,0 +1,8 @@
+{"@id":"NtGdiDdDDIOpenSwapChain","symbol_ids":["NtGdiDdDDIOpenSwapChain","ZwGdiDdDDIOpenSwapChain"]}
+{"@id":"NtUserBuildNameList","symbol_ids":["NtUserBuildNameList","ZwUserBuildNameList"]}
+{"@id":"NtUserCallMsgFilter","symbol_ids":["NtUserCallMsgFilter","ZwUserCallMsgFilter"]}
+{"@id":"NtUserExcludeUpdateRgn","symbol_ids":["NtUserExcludeUpdateRgn","ZwUserExcludeUpdateRgn"]}
+{"@id":"NtUserGetAtomName","symbol_ids":["NtUserGetAtomName","ZwUserGetAtomName"]}
+{"@id":"NtUserHideCaret","symbol_ids":["NtUserHideCaret","ZwUserHideCaret"]}
+{"@id":"NtUserSetAppImeLevel","symbol_ids":["NtUserSetAppImeLevel","ZwUserSetAppImeLevel"]}
+{"@id":"NtUserTrackPopupMenuEx","symbol_ids":["NtUserTrackPopupMenuEx","ZwUserTrackPopupMenuEx"]}

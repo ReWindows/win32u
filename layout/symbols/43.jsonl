@@ -1,0 +1,9 @@
+{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/rva":22032,"/size":0,"/vaddr":6442472976,"@id":"NtGdiDdEndMoCompFrame"}
+{"/rva":11280,"/size":0,"/vaddr":6442462224,"@id":"NtGdiGetBitmapBits"}
+{"/rva":17328,"/size":32,"/vaddr":6442468272,"@id":"ZwGdiDdDDICloseAdapter"}
+{"/rva":17840,"/size":32,"/vaddr":6442468784,"@id":"ZwGdiDdDDIDestroyContext"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwGdiExtCreatePen"}
+{"/rva":29296,"/size":32,"/vaddr":6442480240,"@id":"ZwGdiUnmapMemFont"}
+{"/rva":7792,"/size":32,"/vaddr":6442458736,"@id":"ZwUserUnhookWindowsHookEx"}

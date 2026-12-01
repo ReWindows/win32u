@@ -1,0 +1,4 @@
+{"@id":"NtGdiDdDDIDestroyAllocation","symbol_ids":["NtGdiDdDDIDestroyAllocation","ZwGdiDdDDIDestroyAllocation"]}
+{"@id":"NtUserEnableIAMAccess","symbol_ids":["NtUserEnableIAMAccess","ZwUserEnableIAMAccess"]}
+{"@id":"NtUserGetRawInputData","symbol_ids":["NtUserGetRawInputData","ZwUserGetRawInputData"]}
+{"@id":"NtUserShowCaret","symbol_ids":["NtUserShowCaret","ZwUserShowCaret"]}

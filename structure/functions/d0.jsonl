@@ -1,0 +1,5 @@
+{"@id":"NtGdiMonoBitmap","symbol_ids":["NtGdiMonoBitmap","ZwGdiMonoBitmap"]}
+{"@id":"NtUnBindCompositionSurface","symbol_ids":["NtUnBindCompositionSurface","ZwUnBindCompositionSurface"]}
+{"@id":"NtUserLayoutCompleted","symbol_ids":["NtUserLayoutCompleted","ZwUserLayoutCompleted"]}
+{"@id":"NtUserLockWindowUpdate","symbol_ids":["NtUserLockWindowUpdate","ZwUserLockWindowUpdate"]}
+{"@id":"NtUserSetProcessInteractionFlags","symbol_ids":["NtUserSetProcessInteractionFlags","ZwUserSetProcessInteractionFlags"]}

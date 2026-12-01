@@ -1,0 +1,5 @@
+{"/rva":14448,"/size":32,"/vaddr":6442465392,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
+{"/rva":18960,"/size":32,"/vaddr":6442469904,"@id":"ZwGdiDdDDILock2"}
+{"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwGdiGetWidthTable"}
+{"/rva":7760,"/size":32,"/vaddr":6442458704,"@id":"ZwGdiPolyPatBlt"}
+{"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}

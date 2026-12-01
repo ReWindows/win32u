@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14896,"/size":32,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21296,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24560,"/size":32,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtUserInvalidateRgn"}

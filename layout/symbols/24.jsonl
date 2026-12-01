@@ -1,0 +1,9 @@
+{"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiEndDoc"}
+{"/rva":24016,"/size":0,"/vaddr":6442474960,"@id":"NtGdiEngAssociateSurface"}
+{"/rva":27856,"/size":0,"/vaddr":6442478800,"@id":"NtGdiPolyDraw"}
+{"/rva":28048,"/size":0,"/vaddr":6442478992,"@id":"NtGdiRemoveMergeFont"}
+{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"NtUserAutoRotateScreen"}
+{"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"NtUserGetIconSize"}
+{"/rva":33424,"/size":0,"/vaddr":6442484368,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/rva":17680,"/size":32,"/vaddr":6442468624,"@id":"ZwGdiDdDDICreatePagingQueue"}
+{"/rva":21200,"/size":32,"/vaddr":6442472144,"@id":"ZwGdiDdDDISetVidPnSourceOwner1"}

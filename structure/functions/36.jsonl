@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionWaitForChannel","symbol_ids":["NtDCompositionWaitForChannel","ZwDCompositionWaitForChannel"]}
+{"@id":"NtUserCountClipboardFormats","symbol_ids":["NtUserCountClipboardFormats","ZwUserCountClipboardFormats"]}
+{"@id":"NtUserInitializeClientPfnArrays","symbol_ids":["NtUserInitializeClientPfnArrays","ZwUserInitializeClientPfnArrays"]}
+{"@id":"NtUserQueryInformationThread","symbol_ids":["NtUserQueryInformationThread","ZwUserQueryInformationThread"]}
+{"@id":"NtUserRegisterClassExWOW","symbol_ids":["NtUserRegisterClassExWOW","ZwUserRegisterClassExWOW"]}
+{"@id":"NtUserSetCalibrationData","symbol_ids":["NtUserSetCalibrationData","ZwUserSetCalibrationData"]}

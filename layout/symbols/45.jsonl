@@ -1,0 +1,9 @@
+{"/rva":17712,"/size":0,"/vaddr":6442468656,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/rva":19632,"/size":0,"/vaddr":6442470576,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":24272,"/size":0,"/vaddr":6442475216,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/rva":6064,"/size":0,"/vaddr":6442457008,"@id":"NtGdiSelectFont"}
+{"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserSetShellWindowEx"}
+{"/rva":40368,"/size":0,"/vaddr":6442491312,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/rva":22800,"/size":32,"/vaddr":6442473744,"@id":"ZwGdiDdSetExclusiveMode"}
+{"/rva":25616,"/size":32,"/vaddr":6442476560,"@id":"ZwGdiGetCertificateSize"}
+{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserShutdownBlockReasonCreate"}

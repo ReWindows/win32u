@@ -1,0 +1,11 @@
+{"/rva":14224,"/size":0,"/vaddr":6442465168,"@id":"NtDCompositionGetFrameStatistics"}
+{"/rva":6512,"/size":0,"/vaddr":6442457456,"@id":"NtGdiDoPalette"}
+{"/rva":28528,"/size":0,"/vaddr":6442479472,"@id":"NtGdiSetBrushAttributes"}
+{"/rva":28912,"/size":0,"/vaddr":6442479856,"@id":"NtGdiSetSizeDevice"}
+{"/rva":4272,"/size":0,"/vaddr":6442455216,"@id":"NtUserPeekMessage"}
+{"/rva":38480,"/size":0,"/vaddr":6442489424,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/rva":16784,"/size":32,"/vaddr":6442467728,"@id":"ZwGdiDdCreateFullscreenSprite"}
+{"/rva":32144,"/size":32,"/vaddr":6442483088,"@id":"ZwUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":37072,"/size":32,"/vaddr":6442488016,"@id":"ZwUserRegisterPointerDeviceNotifications"}
+{"/rva":9584,"/size":32,"/vaddr":6442460528,"@id":"ZwUserSetProcessWindowStation"}
+{"/rva":40464,"/size":32,"/vaddr":6442491408,"@id":"ZwVisualCaptureBits"}

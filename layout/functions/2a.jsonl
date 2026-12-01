@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":32,"@id":"NtGdiGetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":32,"@id":"NtGdiGetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27312,"/size":32,"@id":"NtGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":32,"@id":"NtGdiSetSystemPaletteUse"}

@@ -1,0 +1,10 @@
+{"/rva":11856,"/size":0,"/vaddr":6442462800,"@id":"NtGdiCombineTransform"}
+{"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"NtGdiDdDDIDestroyPagingQueue"}
+{"/rva":21040,"/size":0,"/vaddr":6442471984,"@id":"NtGdiDdDDISetStablePowerState"}
+{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"NtGdiDdDDIWaitForIdle"}
+{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/rva":24688,"/size":0,"/vaddr":6442475632,"@id":"NtGdiEngPlgBlt"}
+{"/rva":25584,"/size":0,"/vaddr":6442476528,"@id":"NtGdiGetCertificateByHandle"}
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"NtGdiGetGlyphIndicesW"}
+{"/rva":10768,"/size":0,"/vaddr":6442461712,"@id":"NtUserValidateRect"}
+{"/rva":18032,"/size":32,"/vaddr":6442468976,"@id":"ZwGdiDdDDIDestroyPagingQueue"}

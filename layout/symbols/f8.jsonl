@@ -1,0 +1,10 @@
+{"/rva":16400,"/size":0,"/vaddr":6442467344,"@id":"NtGdiDDCCIGetTimingReport"}
+{"/rva":22864,"/size":0,"/vaddr":6442473808,"@id":"NtGdiDdSetOverlayPosition"}
+{"/rva":24880,"/size":0,"/vaddr":6442475824,"@id":"NtGdiEngTransparentBlt"}
+{"/rva":27760,"/size":0,"/vaddr":6442478704,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/rva":29584,"/size":0,"/vaddr":6442480528,"@id":"NtHWCursorUpdatePointer"}
+{"/rva":6192,"/size":0,"/vaddr":6442457136,"@id":"NtUserShowScrollBar"}
+{"/rva":19696,"/size":32,"/vaddr":6442470640,"@id":"ZwGdiDdDDIOpenSynchronizationObject"}
+{"/rva":13072,"/size":32,"/vaddr":6442464016,"@id":"ZwGdiExtEscape"}
+{"/rva":10736,"/size":32,"/vaddr":6442461680,"@id":"ZwGdiGetCharWidthInfo"}
+{"/rva":6448,"/size":32,"/vaddr":6442457392,"@id":"ZwUserGetCPD"}

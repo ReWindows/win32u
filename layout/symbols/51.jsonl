@@ -1,0 +1,14 @@
+{"/rva":21584,"/size":0,"/vaddr":6442472528,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
+{"/rva":26480,"/size":0,"/vaddr":6442477424,"@id":"NtGdiGetMonitorID"}
+{"/rva":30480,"/size":0,"/vaddr":6442481424,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
+{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"NtUserAcquireIAMKey"}
+{"/rva":30992,"/size":0,"/vaddr":6442481936,"@id":"NtUserCallHwndOpt"}
+{"/rva":33904,"/size":0,"/vaddr":6442484848,"@id":"NtUserGetPointerDeviceRects"}
+{"/rva":40080,"/size":0,"/vaddr":6442491024,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/rva":21296,"/size":32,"/vaddr":6442472240,"@id":"ZwGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":21456,"/size":32,"/vaddr":6442472400,"@id":"ZwGdiDdDDISubmitCommand"}
+{"/rva":7568,"/size":32,"/vaddr":6442458512,"@id":"ZwGdiMaskBlt"}
+{"/rva":29744,"/size":32,"/vaddr":6442480688,"@id":"ZwQueryCompositionInputIsImplicit"}
+{"/rva":35024,"/size":32,"/vaddr":6442485968,"@id":"ZwUserHwndQueryRedirectionInfo"}
+{"/rva":39248,"/size":32,"/vaddr":6442490192,"@id":"ZwUserSetWindowRgnEx"}
+{"/rva":41168,"/size":0,"/vaddr":6442492112,"@id":"__guard_check_icall_fptr"}

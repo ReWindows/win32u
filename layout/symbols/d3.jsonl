@@ -1,0 +1,5 @@
+{"/rva":17776,"/size":0,"/vaddr":6442468720,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"NtUserEnableIAMAccess"}
+{"/rva":34288,"/size":0,"/vaddr":6442485232,"@id":"NtUserGetRawInputData"}
+{"/rva":5424,"/size":0,"/vaddr":6442456368,"@id":"NtUserShowCaret"}
+{"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwUserGetInteractiveControlInfo"}

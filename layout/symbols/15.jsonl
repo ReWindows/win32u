@@ -1,0 +1,9 @@
+{"/rva":14384,"/size":0,"/vaddr":6442465328,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
+{"/rva":26032,"/size":0,"/vaddr":6442476976,"@id":"NtGdiGetEmbUFI"}
+{"/rva":11568,"/size":0,"/vaddr":6442462512,"@id":"NtGdiGetRasterizerCaps"}
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
+{"/rva":34576,"/size":0,"/vaddr":6442485520,"@id":"NtUserGetWOWClass"}
+{"/rva":36208,"/size":0,"/vaddr":6442487152,"@id":"NtUserMagSetContextInformation"}
+{"/rva":15216,"/size":32,"/vaddr":6442466160,"@id":"ZwGdiAngleArc"}
+{"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwGdiCreateMetafileDC"}
+{"/rva":26224,"/size":32,"/vaddr":6442477168,"@id":"ZwGdiGetFontResourceInfoInternalW"}

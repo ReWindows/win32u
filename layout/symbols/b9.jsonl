@@ -1,0 +1,9 @@
+{"/rva":15088,"/size":0,"/vaddr":6442466032,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":19152,"/size":0,"/vaddr":6442470096,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":21872,"/size":0,"/vaddr":6442472816,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/rva":28560,"/size":0,"/vaddr":6442479504,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":29008,"/size":0,"/vaddr":6442479952,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":29808,"/size":0,"/vaddr":6442480752,"@id":"NtQueryCompositionInputSink"}
+{"/rva":35664,"/size":0,"/vaddr":6442486608,"@id":"NtUserIsMouseInPointerEnabled"}
+{"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionGetConnectionBatch"}
+{"/rva":7952,"/size":32,"/vaddr":6442458896,"@id":"ZwGdiGetTextMetricsW"}

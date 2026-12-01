@@ -1,0 +1,9 @@
+{"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"NtGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":10736,"/size":0,"/vaddr":6442461680,"@id":"NtGdiGetCharWidthInfo"}
+{"/rva":11952,"/size":0,"/vaddr":6442462896,"@id":"NtUserGetAltTabInfo"}
+{"/rva":9424,"/size":32,"/vaddr":6442460368,"@id":"ZwGdiDdCreateSurface"}
+{"/rva":17200,"/size":32,"/vaddr":6442468144,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":21648,"/size":32,"/vaddr":6442472592,"@id":"ZwGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":34832,"/size":32,"/vaddr":6442485776,"@id":"ZwUserGhostWindowFromHungWindow"}
+{"/rva":8016,"/size":32,"/vaddr":6442458960,"@id":"ZwUserSetParent"}
+{"/rva":41176,"/size":0,"/vaddr":6442492120,"@id":"__guard_dispatch_icall_fptr"}

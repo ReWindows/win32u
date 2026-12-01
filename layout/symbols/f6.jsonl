@@ -1,0 +1,8 @@
+{"/rva":8656,"/size":0,"/vaddr":6442459600,"@id":"NtGdiComputeXformCoefficients"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":14224,"/size":32,"/vaddr":6442465168,"@id":"ZwDCompositionGetFrameStatistics"}
+{"/rva":19024,"/size":32,"/vaddr":6442469968,"@id":"ZwGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":22640,"/size":32,"/vaddr":6442473584,"@id":"ZwGdiDdQueryVisRgnUniqueness"}
+{"/rva":30832,"/size":32,"/vaddr":6442481776,"@id":"ZwUserBlockInput"}
+{"/rva":31760,"/size":32,"/vaddr":6442482704,"@id":"ZwUserDisableThreadIme"}
+{"/rva":34768,"/size":32,"/vaddr":6442485712,"@id":"ZwUserGetWindowMinimizeRect"}

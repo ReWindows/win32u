@@ -1,0 +1,7 @@
+{"@id":"NtDesktopCaptureBits","symbol_ids":["NtDesktopCaptureBits","ZwDesktopCaptureBits"]}
+{"@id":"NtGdiDdSetColorKey","symbol_ids":["NtGdiDdSetColorKey","ZwGdiDdSetColorKey"]}
+{"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink","ZwGdiEudcLoadUnloadLink"]}
+{"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap","ZwGdiGetColorSpaceforBitmap"]}
+{"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage","ZwGdiGetSpoolMessage"]}
+{"@id":"NtTokenManagerCreateCompositionTokenHandle","symbol_ids":["NtTokenManagerCreateCompositionTokenHandle","ZwTokenManagerCreateCompositionTokenHandle"]}
+{"@id":"NtUserDwmValidateWindow","symbol_ids":["NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}

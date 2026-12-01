@@ -1,0 +1,11 @@
+{"/rva":13648,"/size":0,"/vaddr":6442464592,"@id":"NtDCompositionConfirmFrame"}
+{"/rva":30128,"/size":0,"/vaddr":6442481072,"@id":"NtRIMRemoveInputObserver"}
+{"/rva":30736,"/size":0,"/vaddr":6442481680,"@id":"NtUserAssociateInputContext"}
+{"/rva":31792,"/size":0,"/vaddr":6442482736,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/rva":4624,"/size":0,"/vaddr":6442455568,"@id":"NtUserWaitMessage"}
+{"/rva":14800,"/size":32,"/vaddr":6442465744,"@id":"ZwDCompositionTelemetryTouchInteractionBegin"}
+{"/rva":21872,"/size":32,"/vaddr":6442472816,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/rva":13136,"/size":32,"/vaddr":6442464080,"@id":"ZwGdiSetFontEnumeration"}
+{"/rva":35088,"/size":32,"/vaddr":6442486032,"@id":"ZwUserImpersonateDdeClientWindow"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserRegisterTouchHitTestingWindow"}
+{"/rva":39792,"/size":32,"/vaddr":6442490736,"@id":"ZwUserUnloadKeyboardLayout"}

@@ -1,0 +1,7 @@
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtGdiDdDDIDestroyContext"}
+{"/rva":9648,"/size":0,"/vaddr":6442460592,"@id":"NtGdiDdResetVisrgn"}
+{"/rva":33712,"/size":0,"/vaddr":6442484656,"@id":"NtUserGetMouseMovePointsEx"}
+{"/rva":7120,"/size":0,"/vaddr":6442458064,"@id":"NtUserMapVirtualKeyEx"}
+{"/rva":7792,"/size":0,"/vaddr":6442458736,"@id":"NtUserUnhookWindowsHookEx"}
+{"/rva":15984,"/size":32,"/vaddr":6442466928,"@id":"ZwGdiCreateHatchBrushInternal"}
+{"/rva":32400,"/size":32,"/vaddr":6442483344,"@id":"ZwUserEnableMouseInputForCursorSuppression"}

@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIConfigureSharedResource","symbol_ids":["NtGdiDdDDIConfigureSharedResource","ZwGdiDdDDIConfigureSharedResource"]}
+{"@id":"NtGdiEngCreateBitmap","symbol_ids":["NtGdiEngCreateBitmap","ZwGdiEngCreateBitmap"]}
+{"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo","ZwGdiIcmBrushInfo"]}
+{"@id":"NtUserQueryWindow","symbol_ids":["NtUserQueryWindow","ZwUserQueryWindow"]}
+{"@id":"NtUserRealChildWindowFromPoint","symbol_ids":["NtUserRealChildWindowFromPoint","ZwUserRealChildWindowFromPoint"]}

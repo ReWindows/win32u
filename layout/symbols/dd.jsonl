@@ -1,0 +1,8 @@
+{"/rva":14576,"/size":0,"/vaddr":6442465520,"@id":"NtDCompositionSetDebugCounter"}
+{"/rva":17200,"/size":0,"/vaddr":6442468144,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":5488,"/size":0,"/vaddr":6442456432,"@id":"NtUserCallHwndParamLock"}
+{"/rva":15536,"/size":32,"/vaddr":6442466480,"@id":"ZwGdiCLIPOBJ_cEnumStart"}
+{"/rva":8432,"/size":32,"/vaddr":6442459376,"@id":"ZwGdiCreateRectRgn"}
+{"/rva":26672,"/size":32,"/vaddr":6442477616,"@id":"ZwGdiGetPerBandInfo"}
+{"/rva":29648,"/size":32,"/vaddr":6442480592,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
+{"/rva":40552,"/size":0,"/vaddr":6442491496,"@id":"gDispatchTableValues"}

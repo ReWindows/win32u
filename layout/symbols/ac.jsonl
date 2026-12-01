@@ -1,0 +1,9 @@
+{"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"NtGdiD3dContextCreate"}
+{"/rva":9904,"/size":0,"/vaddr":6442460848,"@id":"NtUserGetAncestor"}
+{"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"NtUserOpenDesktop"}
+{"/rva":6000,"/size":0,"/vaddr":6442456944,"@id":"NtUserRegisterWindowMessage"}
+{"/rva":23856,"/size":32,"/vaddr":6442474800,"@id":"ZwGdiEnableEudc"}
+{"/rva":25008,"/size":32,"/vaddr":6442475952,"@id":"ZwGdiEudcLoadUnloadLink"}
+{"/rva":27440,"/size":32,"/vaddr":6442478384,"@id":"ZwGdiMakeObjectUnXferable"}
+{"/rva":5872,"/size":32,"/vaddr":6442456816,"@id":"ZwGdiRectVisible"}
+{"/rva":39984,"/size":32,"/vaddr":6442490928,"@id":"ZwUserUpdateInputContext"}
