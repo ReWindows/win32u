@@ -3,7 +3,7 @@
 {"/rva":18976,"/size":0,"/vaddr":6442469920,"@id":"NtGdiDdDDICloseAdapter"}
 {"/rva":31072,"/size":0,"/vaddr":6442482016,"@id":"NtMITAccessibilityTimerNotification"}
 {"/rva":8416,"/size":0,"/vaddr":6442459360,"@id":"NtUserGetControlBrush"}
-{"/rva":49216,"/size":0,"/vaddr":6442500160,"@id":"NtUserSetSysColors"}
+{"/rva":49248,"/size":0,"/vaddr":6442500192,"@id":"NtUserSetSysColors"}
 {"/rva":17856,"/size":32,"/vaddr":6442468800,"@id":"ZwGdiConvertMetafileRect"}
 {"/rva":27008,"/size":32,"/vaddr":6442477952,"@id":"ZwGdiGetDCDpiScaleValue"}
 {"/rva":32288,"/size":32,"/vaddr":6442483232,"@id":"ZwModerncoreDestroyDCompositionHwndTarget"}
@@ -11,5 +11,5 @@
 {"/rva":38848,"/size":32,"/vaddr":6442489792,"@id":"ZwUserGetCursorInfo"}
 {"/rva":45728,"/size":32,"/vaddr":6442496672,"@id":"ZwUserRegisterShellHookWindow"}
 {"/rva":45824,"/size":32,"/vaddr":6442496768,"@id":"ZwUserRegisterTasklist"}
-{"/rva":51968,"/size":32,"/vaddr":6442502912,"@id":"ZwUserSetClassLongPtr"}
-{"/rva":51520,"/size":32,"/vaddr":6442502464,"@id":"ZwUserUpdateWindows"}
+{"/rva":52000,"/size":32,"/vaddr":6442502944,"@id":"ZwUserSetClassLongPtr"}
+{"/rva":51552,"/size":32,"/vaddr":6442502496,"@id":"ZwUserUpdateWindows"}

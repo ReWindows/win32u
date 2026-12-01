@@ -5,8 +5,8 @@
 {"/rva":30496,"/size":0,"/vaddr":6442481440,"@id":"NtGdiUMPDEngFreeUserMem"}
 {"/rva":4800,"/size":0,"/vaddr":6442455744,"@id":"NtUserGetKeyState"}
 {"/rva":7648,"/size":0,"/vaddr":6442458592,"@id":"NtUserGetSystemMenu"}
-{"/rva":50176,"/size":0,"/vaddr":6442501120,"@id":"NtUserShellMigrateWindow"}
-{"/rva":51168,"/size":0,"/vaddr":6442502112,"@id":"NtUserUnregisterUserApiHook"}
+{"/rva":50208,"/size":0,"/vaddr":6442501152,"@id":"NtUserShellMigrateWindow"}
+{"/rva":51200,"/size":0,"/vaddr":6442502144,"@id":"NtUserUnregisterUserApiHook"}
 {"/rva":5376,"/size":0,"/vaddr":6442456320,"@id":"NtUserValidateTimerCallback"}
 {"/rva":16672,"/size":32,"/vaddr":6442467616,"@id":"ZwFlipObjectEnablePresentStatisticsType"}
 {"/rva":17280,"/size":32,"/vaddr":6442468224,"@id":"ZwGdiAnyLinkedFonts"}
@@ -14,5 +14,5 @@
 {"/rva":29440,"/size":32,"/vaddr":6442480384,"@id":"ZwGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":40800,"/size":32,"/vaddr":6442491744,"@id":"ZwUserGetProp2"}
 {"/rva":47200,"/size":32,"/vaddr":6442498144,"@id":"ZwUserSetAutoRotation"}
-{"/rva":51680,"/size":32,"/vaddr":6442502624,"@id":"ZwUserWaitAvailableMessageEx"}
+{"/rva":51712,"/size":32,"/vaddr":6442502656,"@id":"ZwUserWaitAvailableMessageEx"}
 {"/rva":53624,"/size":0,"/vaddr":6442504568,"@id":"__imp_RtlCaptureContext"}

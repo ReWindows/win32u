@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38560,"/size":32,"@id":"NtUserGetClassIcoCur"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8960,"/size":32,"@id":"NtUserSetWindowsHookEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":32,"@id":"NtUserUpdateWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51456,"/size":32,"@id":"NtUserUpdateWindow"}

@@ -11,4 +11,4 @@
 {"/rva":31168,"/size":32,"/vaddr":6442482112,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
 {"/rva":38208,"/size":32,"/vaddr":6442489152,"@id":"ZwUserEvent"}
 {"/rva":41920,"/size":32,"/vaddr":6442492864,"@id":"ZwUserGetWindowTrackInfoAsync"}
-{"/rva":51552,"/size":32,"/vaddr":6442502496,"@id":"ZwUserUserHandleGrantAccess"}
+{"/rva":51584,"/size":32,"/vaddr":6442502528,"@id":"ZwUserUserHandleGrantAccess"}

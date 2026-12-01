@@ -7,5 +7,5 @@
 {"/rva":46496,"/size":0,"/vaddr":6442497440,"@id":"NtUserRemoteShadowStart"}
 {"/rva":5920,"/size":32,"/vaddr":6442456864,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
 {"/rva":41600,"/size":32,"/vaddr":6442492544,"@id":"ZwUserGetWindowBand"}
-{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserSetWindowState"}
-{"/rva":51776,"/size":32,"/vaddr":6442502720,"@id":"ZwUserWakeRITForShutdown"}
+{"/rva":50016,"/size":32,"/vaddr":6442500960,"@id":"ZwUserSetWindowState"}
+{"/rva":51808,"/size":32,"/vaddr":6442502752,"@id":"ZwUserWakeRITForShutdown"}

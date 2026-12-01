@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8128,"/size":32,"@id":"NtGdiGetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35808,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":32,"@id":"NtUserGetProcessDefaultLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}

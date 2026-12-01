@@ -10,4 +10,4 @@
 {"/rva":44608,"/size":32,"/vaddr":6442495552,"@id":"ZwUserPrepareForLogoff"}
 {"/rva":5600,"/size":32,"/vaddr":6442456544,"@id":"ZwUserSelectPalette"}
 {"/rva":48768,"/size":32,"/vaddr":6442499712,"@id":"ZwUserSetObjectInformation"}
-{"/rva":50688,"/size":32,"/vaddr":6442501632,"@id":"ZwUserSwitchDesktop"}
+{"/rva":50720,"/size":32,"/vaddr":6442501664,"@id":"ZwUserSwitchDesktop"}

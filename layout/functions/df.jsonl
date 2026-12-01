@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":32,"@id":"NtUserDragObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":32,"@id":"NtUserEnableScrollBar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":32,"@id":"NtUserGetSysMenuOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":32,"@id":"NtUserSetWaitForQueueAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49664,"/size":32,"@id":"NtUserSetWaitForQueueAttach"}

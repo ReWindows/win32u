@@ -2829,6 +2829,8 @@ extern "C" {
 // Export: ZwUserSetProcessRestrictionExemption (ABI unverified)
 // Export: NtUserSetProcessUIAccessZorder (ABI unverified)
 // Export: ZwUserSetProcessUIAccessZorder (ABI unverified)
+// Export: NtUserSetProcessWin32Capabilities (ABI unverified)
+// Export: ZwUserSetProcessWin32Capabilities (ABI unverified)
 // Export: NtUserSetProgmanWindow (ABI unverified)
 // Export: ZwUserSetProgmanWindow (ABI unverified)
 // Export: NtUserSetProp2 (ABI unverified)

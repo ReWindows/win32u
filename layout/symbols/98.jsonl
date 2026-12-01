@@ -3,7 +3,7 @@
 {"/rva":27296,"/size":0,"/vaddr":6442478240,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":9152,"/size":0,"/vaddr":6442460096,"@id":"NtUserGetDCEx"}
 {"/rva":38176,"/size":0,"/vaddr":6442489120,"@id":"NtUserSetSensorPresence"}
-{"/rva":49920,"/size":0,"/vaddr":6442500864,"@id":"NtUserSetWindowRgnEx"}
+{"/rva":49952,"/size":0,"/vaddr":6442500896,"@id":"NtUserSetWindowRgnEx"}
 {"/rva":17600,"/size":32,"/vaddr":6442468544,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}
 {"/rva":8896,"/size":32,"/vaddr":6442459840,"@id":"ZwGdiExtCreateRegion"}
 {"/rva":31200,"/size":32,"/vaddr":6442482144,"@id":"ZwMITDeactivateInputProcessing"}

@@ -7,3 +7,4 @@
 {"/rva":34784,"/size":32,"/vaddr":6442485728,"@id":"ZwUserAutoRotateScreen"}
 {"/rva":36480,"/size":32,"/vaddr":6442487424,"@id":"ZwUserDestroyCaret"}
 {"/rva":45024,"/size":32,"/vaddr":6442495968,"@id":"ZwUserRealizePalette"}
+{"/rva":49024,"/size":32,"/vaddr":6442499968,"@id":"ZwUserSetProcessWin32Capabilities"}

@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44544,"/size":32,"@id":"NtUserPostKeyboardInputMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49440,"/size":32,"@id":"NtUserSetTaskmanWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":32,"@id":"NtUserShellHandwritingDelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49472,"/size":32,"@id":"NtUserSetTaskmanWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":32,"@id":"NtUserShellHandwritingDelegateInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13152,"/size":32,"@id":"NtUserShowWindowAsync"}

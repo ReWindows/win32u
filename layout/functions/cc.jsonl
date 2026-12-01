@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9088,"/size":32,"@id":"NtGdiRectangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":32,"@id":"NtUserBlockInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11648,"/size":32,"@id":"NtUserCreateLocalMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49792,"/size":32,"@id":"NtUserSetWindowContextHelpId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":32,"@id":"NtUserSetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50304,"/size":32,"@id":"NtUserShowOwnedPopups"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49824,"/size":32,"@id":"NtUserSetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49888,"/size":32,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"NtUserShowOwnedPopups"}

@@ -5,4 +5,4 @@
 {"/rva":34080,"/size":0,"/vaddr":6442485024,"@id":"NtSetCursorInputSpace"}
 {"/rva":44480,"/size":32,"/vaddr":6442495424,"@id":"ZwUserPhysicalToLogicalPoint"}
 {"/rva":48096,"/size":32,"/vaddr":6442499040,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
-{"/rva":51584,"/size":32,"/vaddr":6442502528,"@id":"ZwUserUserPowerCalloutWorker"}
+{"/rva":51616,"/size":32,"/vaddr":6442502560,"@id":"ZwUserUserPowerCalloutWorker"}

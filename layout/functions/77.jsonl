@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":32,"@id":"NtUserSetActiveProcessForMonitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47264,"/size":32,"@id":"NtUserSetBrokeredForeground"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":32,"@id":"NtUserSetModernAppWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49536,"/size":32,"@id":"NtUserSetThreadQueueMergeSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49568,"/size":32,"@id":"NtUserSetThreadQueueMergeSetting"}

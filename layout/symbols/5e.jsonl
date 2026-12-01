@@ -10,4 +10,4 @@
 {"/rva":33920,"/size":32,"/vaddr":6442484864,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
 {"/rva":39616,"/size":32,"/vaddr":6442490560,"@id":"ZwUserGetInputDesktop"}
 {"/rva":43712,"/size":32,"/vaddr":6442494656,"@id":"ZwUserLogicalToPhysicalPoint"}
-{"/rva":50624,"/size":32,"/vaddr":6442501568,"@id":"ZwUserSuppressWindowDisplayChange"}
+{"/rva":50656,"/size":32,"/vaddr":6442501600,"@id":"ZwUserSuppressWindowDisplayChange"}

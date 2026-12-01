@@ -3,7 +3,7 @@
 {"/rva":38656,"/size":0,"/vaddr":6442489600,"@id":"NtUserGetClipboardMetadata"}
 {"/rva":46144,"/size":0,"/vaddr":6442497088,"@id":"NtUserRemoteConnectState"}
 {"/rva":48736,"/size":0,"/vaddr":6442499680,"@id":"NtUserSetMsgBox"}
-{"/rva":50272,"/size":0,"/vaddr":6442501216,"@id":"NtUserShowCursor"}
+{"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"NtUserShowCursor"}
 {"/rva":7200,"/size":32,"/vaddr":6442458144,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":12160,"/size":32,"/vaddr":6442463104,"@id":"ZwGdiSetBoundsRect"}
 {"/rva":32672,"/size":32,"/vaddr":6442483616,"@id":"ZwModerncoreUnregisterNavigationWindowHandle"}

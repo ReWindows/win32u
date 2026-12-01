@@ -9,4 +9,4 @@
 {"/rva":30208,"/size":32,"/vaddr":6442481152,"@id":"ZwGdiSetSystemPaletteUse"}
 {"/rva":39328,"/size":32,"/vaddr":6442490272,"@id":"ZwUserGetGestureExtArgs"}
 {"/rva":48000,"/size":32,"/vaddr":6442498944,"@id":"ZwUserSetForegroundRedirectionForActivationObject"}
-{"/rva":51168,"/size":32,"/vaddr":6442502112,"@id":"ZwUserUnregisterUserApiHook"}
+{"/rva":51200,"/size":32,"/vaddr":6442502144,"@id":"ZwUserUnregisterUserApiHook"}

@@ -7,6 +7,6 @@
 {"/rva":30912,"/size":32,"/vaddr":6442481856,"@id":"ZwHWCursorUpdatePointer"}
 {"/rva":37312,"/size":32,"/vaddr":6442488256,"@id":"ZwUserDwmGetRemoteSessionOcclusionState"}
 {"/rva":44160,"/size":32,"/vaddr":6442495104,"@id":"ZwUserMsgWaitForMultipleObjectsEx"}
-{"/rva":49216,"/size":32,"/vaddr":6442500160,"@id":"ZwUserSetSysColors"}
+{"/rva":49248,"/size":32,"/vaddr":6442500192,"@id":"ZwUserSetSysColors"}
 {"/rva":9248,"/size":32,"/vaddr":6442460192,"@id":"ZwUserSetWindowFNID"}
-{"/rva":51744,"/size":32,"/vaddr":6442502688,"@id":"ZwUserWaitForRedirectionStartComplete"}
+{"/rva":51776,"/size":32,"/vaddr":6442502720,"@id":"ZwUserWaitForRedirectionStartComplete"}

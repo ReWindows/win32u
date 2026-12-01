@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":32,"@id":"NtUserGetInteractiveControlInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":32,"@id":"NtUserMapPointsByVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51232,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4704,"/size":32,"@id":"_guard_check_icall_nop"}

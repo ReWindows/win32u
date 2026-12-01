@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34336,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveTokenEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34496,"/size":32,"@id":"NtUserAcquireIAMKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":32,"@id":"NtUserGetPointerDeviceRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51392,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":32,"@id":"NtUserUpdatePerUserSystemParameters"}
