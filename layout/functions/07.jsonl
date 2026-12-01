@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22912,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26592,"/size":32,"@id":"NtGdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":32,"@id":"NtGdiPolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30560,"/size":32,"@id":"NtGdiUnmapMemFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36320,"/size":32,"@id":"NtUserDelegateCapturePointers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10592,"/size":32,"@id":"NtUserGetClipboardOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":32,"@id":"NtUserMinMaximize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6912,"/size":32,"@id":"NtUserSetCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26608,"/size":32,"@id":"NtGdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":32,"@id":"NtGdiPolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtGdiUnmapMemFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserDelegateCapturePointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtUserGetClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":32,"@id":"NtUserMinMaximize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":32,"@id":"NtUserSetCapture"}

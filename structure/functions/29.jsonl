@@ -7,4 +7,5 @@
 {"@id":"NtUserAlterWindowStyle","symbol_ids":["NtUserAlterWindowStyle","ZwUserAlterWindowStyle"]}
 {"@id":"NtUserDwmWindowNotificationsEnabled","symbol_ids":["NtUserDwmWindowNotificationsEnabled","ZwUserDwmWindowNotificationsEnabled"]}
 {"@id":"NtUserGetCursorInfo","symbol_ids":["NtUserGetCursorInfo","ZwUserGetCursorInfo"]}
+{"@id":"NtUserGetLatestInputMessageData","symbol_ids":["NtUserGetLatestInputMessageData","ZwUserGetLatestInputMessageData"]}
 {"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}

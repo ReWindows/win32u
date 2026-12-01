@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17728,"/size":32,"@id":"NtGdiClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17952,"/size":32,"@id":"NtGdiCreateColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18976,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":32,"@id":"NtMITAccessibilityTimerNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8416,"/size":32,"@id":"NtUserGetControlBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":32,"@id":"NtUserSetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtGdiCreateColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":32,"@id":"NtMITAccessibilityTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"NtUserGetControlBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49360,"/size":32,"@id":"NtUserSetSysColors"}

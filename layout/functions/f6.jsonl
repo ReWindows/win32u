@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15328,"/size":32,"@id":"NtDxgkCreateTrackedWorkload"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8928,"/size":32,"@id":"NtGdiComputeXformCoefficients"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21152,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30944,"/size":32,"@id":"NtInputSpaceRegionFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37600,"/size":32,"@id":"NtUserEnableMouseInPointerForThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15344,"/size":32,"@id":"NtDxgkCreateTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8944,"/size":32,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":32,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":32,"@id":"NtGdiDdDDIGetYieldPercentage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":32,"@id":"NtInputSpaceRegionFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37616,"/size":32,"@id":"NtUserEnableMouseInPointerForThread"}

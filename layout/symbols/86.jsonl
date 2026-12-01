@@ -1,7 +1,8 @@
-{"/rva":26688,"/size":0,"/vaddr":6442477632,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
-{"/rva":28448,"/size":0,"/vaddr":6442479392,"@id":"NtGdiHT_Get8BPPMaskPalette"}
-{"/rva":7776,"/size":0,"/vaddr":6442458720,"@id":"NtGdiInvertRgn"}
-{"/rva":7584,"/size":0,"/vaddr":6442458528,"@id":"NtUserPostThreadMessage"}
-{"/rva":28288,"/size":32,"/vaddr":6442479232,"@id":"ZwGdiGetUFIPathname"}
-{"/rva":41472,"/size":32,"/vaddr":6442492416,"@id":"ZwUserGetUpdatedClipboardFormats"}
-{"/rva":46944,"/size":32,"/vaddr":6442497888,"@id":"ZwUserScheduleDispatchNotification"}
+{"/rva":4224,"/size":32,"/vaddr":6442455168,"@id":"ABI_Get_cbwndExtraInternal"}
+{"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":28464,"/size":0,"/vaddr":6442479408,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":7792,"/size":0,"/vaddr":6442458736,"@id":"NtGdiInvertRgn"}
+{"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"NtUserPostThreadMessage"}
+{"/rva":28304,"/size":32,"/vaddr":6442479248,"@id":"ZwGdiGetUFIPathname"}
+{"/rva":41552,"/size":32,"/vaddr":6442492496,"@id":"ZwUserGetUpdatedClipboardFormats"}
+{"/rva":47056,"/size":32,"/vaddr":6442498000,"@id":"ZwUserScheduleDispatchNotification"}

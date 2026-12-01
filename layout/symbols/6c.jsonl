@@ -1,8 +1,8 @@
-{"/rva":5568,"/size":0,"/vaddr":6442456512,"@id":"NtUserBuildHwndList"}
-{"/rva":37632,"/size":0,"/vaddr":6442488576,"@id":"NtUserEnableMouseInPointerForWindow"}
-{"/rva":48512,"/size":0,"/vaddr":6442499456,"@id":"NtUserSetMenu"}
-{"/rva":22240,"/size":32,"/vaddr":6442473184,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":30336,"/size":32,"/vaddr":6442481280,"@id":"ZwGdiStartPage"}
-{"/rva":36640,"/size":32,"/vaddr":6442487584,"@id":"ZwUserDisableProcessWindowsGhosting"}
-{"/rva":37056,"/size":32,"/vaddr":6442488000,"@id":"ZwUserDrainThreadCoreMessagingCompletions2"}
-{"/rva":5056,"/size":32,"/vaddr":6442456000,"@id":"ZwUserWaitMessage"}
+{"/rva":5584,"/size":0,"/vaddr":6442456528,"@id":"NtUserBuildHwndList"}
+{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"NtUserEnableMouseInPointerForWindow"}
+{"/rva":48624,"/size":0,"/vaddr":6442499568,"@id":"NtUserSetMenu"}
+{"/rva":22256,"/size":32,"/vaddr":6442473200,"@id":"ZwGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":30352,"/size":32,"/vaddr":6442481296,"@id":"ZwGdiStartPage"}
+{"/rva":36656,"/size":32,"/vaddr":6442487600,"@id":"ZwUserDisableProcessWindowsGhosting"}
+{"/rva":37072,"/size":32,"/vaddr":6442488016,"@id":"ZwUserDrainThreadCoreMessagingCompletions2"}
+{"/rva":5072,"/size":32,"/vaddr":6442456016,"@id":"ZwUserWaitMessage"}
