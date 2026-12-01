@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14752,"/size":32,"@id":"NtDCompositionSetChannelConnectionId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":32,"@id":"NtDxgkVailConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":32,"@id":"NtGdiMakeObjectUnXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30784,"/size":32,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":32,"@id":"NtMinQSuspendInputProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39616,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49120,"/size":32,"@id":"NtUserSetSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":32,"@id":"NtUserShowSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":32,"@id":"NtDCompositionSetChannelConnectionId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16224,"/size":32,"@id":"NtDxgkVailConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28672,"/size":32,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30816,"/size":32,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32128,"/size":32,"@id":"NtMinQSuspendInputProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":32,"@id":"NtUserSetSysMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"NtUserShowSystemCursor"}

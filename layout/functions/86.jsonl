@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26656,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28416,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26688,"/size":32,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":32,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7776,"/size":32,"@id":"NtGdiInvertRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7584,"/size":32,"@id":"NtUserPostThreadMessage"}

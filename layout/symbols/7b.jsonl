@@ -1,9 +1,9 @@
-{"/rva":14336,"/size":0,"/vaddr":6442465280,"@id":"NtDCompositionGetFrameLegacyTokens"}
-{"/rva":15104,"/size":0,"/vaddr":6442466048,"@id":"NtDuplicateCompositionInputSink"}
-{"/rva":24544,"/size":0,"/vaddr":6442475488,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/rva":14368,"/size":0,"/vaddr":6442465312,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/rva":15136,"/size":0,"/vaddr":6442466080,"@id":"NtDuplicateCompositionInputSink"}
+{"/rva":24576,"/size":0,"/vaddr":6442475520,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":27904,"/size":0,"/vaddr":6442478848,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
 {"/rva":6016,"/size":0,"/vaddr":6442456960,"@id":"NtUserNotifyWinEvent"}
-{"/rva":23648,"/size":32,"/vaddr":6442474592,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":23680,"/size":32,"/vaddr":6442474624,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":8128,"/size":32,"/vaddr":6442459072,"@id":"ZwGdiGetNearestColor"}
 {"/rva":11744,"/size":32,"/vaddr":6442462688,"@id":"ZwUserPaintMenuBar"}
-{"/rva":51584,"/size":32,"/vaddr":6442502528,"@id":"ZwUserWaitForInputIdle"}
+{"/rva":51680,"/size":32,"/vaddr":6442502624,"@id":"ZwUserWaitForInputIdle"}

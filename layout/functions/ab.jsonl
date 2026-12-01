@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":32,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25312,"/size":32,"@id":"NtGdiEngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38912,"/size":32,"@id":"NtUserGetDesktopID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":32,"@id":"NtUserRemoteShadowStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49600,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51392,"/size":32,"@id":"NtUserUpdateWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20576,"/size":32,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":32,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":32,"@id":"NtUserGetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46496,"/size":32,"@id":"NtUserRemoteShadowStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51488,"/size":32,"@id":"NtUserUpdateWindows"}

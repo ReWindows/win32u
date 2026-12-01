@@ -1,8 +1,8 @@
-{"/rva":15552,"/size":0,"/vaddr":6442466496,"@id":"NtDxgkDuplicateHandle"}
-{"/rva":15776,"/size":0,"/vaddr":6442466720,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
-{"/rva":26496,"/size":0,"/vaddr":6442477440,"@id":"NtGdiForceUFIMapping"}
-{"/rva":44704,"/size":0,"/vaddr":6442495648,"@id":"NtUserQueryDisplayConfig"}
-{"/rva":50432,"/size":0,"/vaddr":6442501376,"@id":"NtUserSoundSentry"}
+{"/rva":15584,"/size":0,"/vaddr":6442466528,"@id":"NtDxgkDuplicateHandle"}
+{"/rva":15808,"/size":0,"/vaddr":6442466752,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
+{"/rva":26528,"/size":0,"/vaddr":6442477472,"@id":"NtGdiForceUFIMapping"}
+{"/rva":44768,"/size":0,"/vaddr":6442495712,"@id":"NtUserQueryDisplayConfig"}
+{"/rva":50528,"/size":0,"/vaddr":6442501472,"@id":"NtUserSoundSentry"}
 {"/rva":6944,"/size":32,"/vaddr":6442457888,"@id":"ZwUserEnumDisplayMonitors"}
-{"/rva":51168,"/size":32,"/vaddr":6442502112,"@id":"ZwUserUpdateInstance"}
+{"/rva":51264,"/size":32,"/vaddr":6442502208,"@id":"ZwUserUpdateInstance"}
 {"/rva":53688,"/size":0,"/vaddr":6442504632,"@id":"__castguard_check_failure_os_handled_fptr"}

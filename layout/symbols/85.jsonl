@@ -1,7 +1,7 @@
 {"/rva":13408,"/size":0,"/vaddr":6442464352,"@id":"NtCompositorNotifyExitWindows"}
-{"/rva":43072,"/size":0,"/vaddr":6442494016,"@id":"NtUserIsTouchWindow"}
+{"/rva":43136,"/size":0,"/vaddr":6442494080,"@id":"NtUserIsTouchWindow"}
 {"/rva":11776,"/size":0,"/vaddr":6442462720,"@id":"NtUserSetKeyboardState"}
-{"/rva":33920,"/size":32,"/vaddr":6442484864,"@id":"ZwSetCompositionSurfaceBufferUsage"}
-{"/rva":42816,"/size":32,"/vaddr":6442493760,"@id":"ZwUserInternalToUnicode"}
-{"/rva":43904,"/size":32,"/vaddr":6442494848,"@id":"ZwUserMenuItemFromPoint"}
-{"/rva":46976,"/size":32,"/vaddr":6442497920,"@id":"ZwUserSetActiveProcessForMonitor"}
+{"/rva":33952,"/size":32,"/vaddr":6442484896,"@id":"ZwSetCompositionSurfaceBufferUsage"}
+{"/rva":42880,"/size":32,"/vaddr":6442493824,"@id":"ZwUserInternalToUnicode"}
+{"/rva":43968,"/size":32,"/vaddr":6442494912,"@id":"ZwUserMenuItemFromPoint"}
+{"/rva":47040,"/size":32,"/vaddr":6442497984,"@id":"ZwUserSetActiveProcessForMonitor"}
