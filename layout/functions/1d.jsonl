@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":32,"@id":"NtGdiDrawStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":32,"@id":"NtMITPostWindowEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":32,"@id":"NtUserClearWindowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37552,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserGetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7712,"/size":32,"@id":"NtGdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31552,"/size":32,"@id":"NtMITPostWindowEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35520,"/size":32,"@id":"NtUserClearWindowState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41056,"/size":32,"@id":"NtUserGetQueueStatus"}

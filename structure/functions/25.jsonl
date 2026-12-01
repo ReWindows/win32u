@@ -1,3 +1,4 @@
+{"@id":"ABI_Get_DpiMetricsArray","symbol_ids":["ABI_Get_DpiMetricsArray"]}
 {"@id":"ABI_Get_currentMonitorTopologyId","symbol_ids":["ABI_Get_currentMonitorTopologyId"]}
 {"@id":"NtDCompositionEnableMMCSS","symbol_ids":["NtDCompositionEnableMMCSS","ZwDCompositionEnableMMCSS"]}
 {"@id":"NtGdiCLIPOBJ_ppoGetPath","symbol_ids":["NtGdiCLIPOBJ_ppoGetPath","ZwGdiCLIPOBJ_ppoGetPath"]}

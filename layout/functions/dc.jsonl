@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17040,"/size":32,"@id":"NtFlipObjectSetContent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":32,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":32,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":32,"@id":"NtUserGetDpiForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17024,"/size":32,"@id":"NtFlipObjectSetContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18016,"/size":32,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":32,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":32,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39296,"/size":32,"@id":"NtUserGetDpiForMonitor"}

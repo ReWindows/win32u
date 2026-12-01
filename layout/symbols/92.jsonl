@@ -1,4 +1,4 @@
-{"/rva":15248,"/size":0,"/vaddr":6442466192,"@id":"NtDxgkConnectDoorbell"}
-{"/rva":31664,"/size":32,"/vaddr":6442482608,"@id":"ZwMITProcessDelegateCapturedPointers"}
-{"/rva":33136,"/size":32,"/vaddr":6442484080,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
-{"/rva":35760,"/size":32,"/vaddr":6442486704,"@id":"ZwUserConvertToInterceptWindow"}
+{"/rva":15232,"/size":0,"/vaddr":6442466176,"@id":"NtDxgkConnectDoorbell"}
+{"/rva":31648,"/size":32,"/vaddr":6442482592,"@id":"ZwMITProcessDelegateCapturedPointers"}
+{"/rva":33120,"/size":32,"/vaddr":6442484064,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
+{"/rva":35744,"/size":32,"/vaddr":6442486688,"@id":"ZwUserConvertToInterceptWindow"}
