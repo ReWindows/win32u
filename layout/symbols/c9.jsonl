@@ -1,9 +1,9 @@
-{"/rva":17584,"/size":0,"/vaddr":6442468528,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":20048,"/size":0,"/vaddr":6442470992,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":17552,"/size":0,"/vaddr":6442468496,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":20016,"/size":0,"/vaddr":6442470960,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"NtUserDelegateInput"}
 {"/rva":44848,"/size":0,"/vaddr":6442495792,"@id":"NtUserPromoteMouseInPointer"}
-{"/rva":14800,"/size":32,"/vaddr":6442465744,"@id":"ZwDCompositionSendDwmLpcMessage"}
-{"/rva":17136,"/size":32,"/vaddr":6442468080,"@id":"ZwFlipObjectRemoveContent"}
-{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDICreateProtectedSession"}
+{"/rva":14768,"/size":32,"/vaddr":6442465712,"@id":"ZwDCompositionSendDwmLpcMessage"}
+{"/rva":17104,"/size":32,"/vaddr":6442468048,"@id":"ZwFlipObjectRemoveContent"}
+{"/rva":19632,"/size":32,"/vaddr":6442470576,"@id":"ZwGdiDdDDICreateProtectedSession"}
 {"/rva":41680,"/size":32,"/vaddr":6442492624,"@id":"ZwUserGetWinStationInfo"}
 {"/rva":44784,"/size":32,"/vaddr":6442495728,"@id":"ZwUserPrintWindow"}

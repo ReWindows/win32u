@@ -1,5 +1,5 @@
-{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":20240,"/size":0,"/vaddr":6442471184,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":19760,"/size":0,"/vaddr":6442470704,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":20208,"/size":0,"/vaddr":6442471152,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
 {"/rva":37584,"/size":0,"/vaddr":6442488528,"@id":"NtUserEnableIAMAccess"}
 {"/rva":40496,"/size":0,"/vaddr":6442491440,"@id":"NtUserGetPointerDeviceOrientation"}
 {"/rva":41104,"/size":0,"/vaddr":6442492048,"@id":"NtUserGetRawInputData"}

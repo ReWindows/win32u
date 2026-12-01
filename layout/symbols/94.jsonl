@@ -1,5 +1,5 @@
 {"/rva":128416,"/size":0,"/vaddr":6442579360,"@id":"HotPatchSpareGlobals"}
-{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/rva":34352,"/size":0,"/vaddr":6442485296,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
 {"/rva":6960,"/size":0,"/vaddr":6442457904,"@id":"NtUserEnumDisplayMonitors"}
 {"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"NtUserFrostCrashedWindow"}
 {"/rva":39888,"/size":0,"/vaddr":6442490832,"@id":"NtUserGetKeyboardInputThreadId"}
@@ -8,5 +8,5 @@
 {"/rva":43792,"/size":0,"/vaddr":6442494736,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/rva":10640,"/size":0,"/vaddr":6442461584,"@id":"NtUserSetWindowRgn"}
 {"/rva":6256,"/size":32,"/vaddr":6442457200,"@id":"ZwGdiCombineRgn"}
-{"/rva":29712,"/size":32,"/vaddr":6442480656,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":29680,"/size":32,"/vaddr":6442480624,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":44336,"/size":32,"/vaddr":6442495280,"@id":"ZwUserNavigateFocus"}

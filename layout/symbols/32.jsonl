@@ -1,10 +1,10 @@
-{"/rva":35728,"/size":0,"/vaddr":6442486672,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":35696,"/size":0,"/vaddr":6442486640,"@id":"NtUserConfirmResizeCommit"}
 {"/rva":4880,"/size":0,"/vaddr":6442455824,"@id":"NtUserGetMessage"}
 {"/rva":4649,"/size":12,"/vaddr":6442455593,"@id":"RtlCaptureContext"}
-{"/rva":25744,"/size":32,"/vaddr":6442476688,"@id":"ZwGdiEngDeleteSurface"}
-{"/rva":32880,"/size":32,"/vaddr":6442483824,"@id":"ZwModerncoreSetNavigationServiceSid"}
+{"/rva":25712,"/size":32,"/vaddr":6442476656,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":32848,"/size":32,"/vaddr":6442483792,"@id":"ZwModerncoreSetNavigationServiceSid"}
 {"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"ZwUserCreateBaseWindow"}
 {"/rva":41584,"/size":32,"/vaddr":6442492528,"@id":"ZwUserGetUnpredictedMessagePos"}
 {"/rva":43920,"/size":32,"/vaddr":6442494864,"@id":"ZwUserMNDragOver"}
-{"/rva":49648,"/size":32,"/vaddr":6442500592,"@id":"ZwUserSetTaskmanWindow"}
-{"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwUserShowWindowAsync"}
+{"/rva":49616,"/size":32,"/vaddr":6442500560,"@id":"ZwUserSetTaskmanWindow"}
+{"/rva":13136,"/size":32,"/vaddr":6442464080,"@id":"ZwUserShowWindowAsync"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20240,"/size":32,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20208,"/size":32,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":32,"@id":"NtUserEnableIAMAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":32,"@id":"NtUserGetPointerDeviceOrientation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41104,"/size":32,"@id":"NtUserGetRawInputData"}

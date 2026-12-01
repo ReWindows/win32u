@@ -1,11 +1,11 @@
-{"/rva":18096,"/size":0,"/vaddr":6442469040,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":18064,"/size":0,"/vaddr":6442469008,"@id":"NtGdiCreateBitmapFromDxSurface"}
 {"/rva":9424,"/size":0,"/vaddr":6442460368,"@id":"NtGdiCreateDIBSection"}
 {"/rva":8144,"/size":0,"/vaddr":6442459088,"@id":"NtGdiGetNearestColor"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserAllowForegroundActivation"}
 {"/rva":35856,"/size":0,"/vaddr":6442486800,"@id":"NtUserCreateDCompositionHwndTarget"}
 {"/rva":40848,"/size":0,"/vaddr":6442491792,"@id":"NtUserGetProcessDefaultLayout"}
-{"/rva":51856,"/size":0,"/vaddr":6442502800,"@id":"NtUserWaitAvailableMessageEx"}
-{"/rva":13552,"/size":32,"/vaddr":6442464496,"@id":"ZwCreateImplicitCompositionInputSink"}
-{"/rva":26480,"/size":32,"/vaddr":6442477424,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":51824,"/size":0,"/vaddr":6442502768,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":13520,"/size":32,"/vaddr":6442464464,"@id":"ZwCreateImplicitCompositionInputSink"}
+{"/rva":26448,"/size":32,"/vaddr":6442477392,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":41072,"/size":32,"/vaddr":6442492016,"@id":"ZwUserGetRawInputBuffer"}
-{"/rva":46352,"/size":32,"/vaddr":6442497296,"@id":"ZwUserRemoteConnectState"}
+{"/rva":46320,"/size":32,"/vaddr":6442497264,"@id":"ZwUserRemoteConnectState"}

@@ -1,8 +1,8 @@
-{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"NtFlipObjectPresentCancel"}
-{"/rva":19568,"/size":0,"/vaddr":6442470512,"@id":"NtGdiDdDDICreateOutputDupl"}
-{"/rva":28272,"/size":0,"/vaddr":6442479216,"@id":"NtGdiGetServerMetaFileBits"}
+{"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"NtFlipObjectPresentCancel"}
+{"/rva":19536,"/size":0,"/vaddr":6442470480,"@id":"NtGdiDdDDICreateOutputDupl"}
+{"/rva":28240,"/size":0,"/vaddr":6442479184,"@id":"NtGdiGetServerMetaFileBits"}
 {"/rva":10352,"/size":0,"/vaddr":6442461296,"@id":"NtGdiRectInRegion"}
-{"/rva":30576,"/size":0,"/vaddr":6442481520,"@id":"NtGdiStartPage"}
+{"/rva":30544,"/size":0,"/vaddr":6442481488,"@id":"NtGdiStartPage"}
 {"/rva":6160,"/size":0,"/vaddr":6442457104,"@id":"NtGdiStretchBlt"}
 {"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"NtUserAlterWindowStyle"}
 {"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"NtUserDwmWindowNotificationsEnabled"}
@@ -10,8 +10,8 @@
 {"/rva":40016,"/size":0,"/vaddr":6442490960,"@id":"NtUserGetLatestInputMessageData"}
 {"/rva":42096,"/size":0,"/vaddr":6442493040,"@id":"NtUserGrantJobUIRestrictionException"}
 {"/rva":42384,"/size":0,"/vaddr":6442493328,"@id":"NtUserHwndSetRedirectionInfo"}
-{"/rva":22512,"/size":32,"/vaddr":6442473456,"@id":"ZwGdiDdDDIPresent"}
-{"/rva":24720,"/size":32,"/vaddr":6442475664,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
-{"/rva":29648,"/size":32,"/vaddr":6442480592,"@id":"ZwGdiSTROBJ_bEnum"}
-{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserChangeDisplaySettings"}
-{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetJobUILimits"}
+{"/rva":22480,"/size":32,"/vaddr":6442473424,"@id":"ZwGdiDdDDIPresent"}
+{"/rva":24688,"/size":32,"/vaddr":6442475632,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":29616,"/size":32,"/vaddr":6442480560,"@id":"ZwGdiSTROBJ_bEnum"}
+{"/rva":35184,"/size":32,"/vaddr":6442486128,"@id":"ZwUserChangeDisplaySettings"}
+{"/rva":48528,"/size":32,"/vaddr":6442499472,"@id":"ZwUserSetJobUILimits"}
