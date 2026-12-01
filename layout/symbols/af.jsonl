@@ -8,4 +8,4 @@
 {"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwGdiHfontCreate"}
 {"/rva":34768,"/size":32,"/vaddr":6442485712,"@id":"ZwUserAutoPromoteMouseInPointer"}
 {"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserGetPointerDevice"}
-{"/rva":50288,"/size":32,"/vaddr":6442501232,"@id":"ZwUserShellHandwritingDelegateInput"}
+{"/rva":50320,"/size":32,"/vaddr":6442501264,"@id":"ZwUserShellHandwritingDelegateInput"}

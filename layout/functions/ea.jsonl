@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":32,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":32,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43824,"/size":32,"@id":"NtUserLogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48784,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":32,"@id":"NtUserSetProp"}

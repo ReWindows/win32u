@@ -2,7 +2,7 @@
 {"/rva":22000,"/size":0,"/vaddr":6442472944,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":27984,"/size":0,"/vaddr":6442478928,"@id":"NtGdiGetProcessSessionFonts"}
 {"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"NtGdiSetMetaRgn"}
-{"/rva":50832,"/size":0,"/vaddr":6442501776,"@id":"NtUserSuppressWindowDisplayChange"}
+{"/rva":50864,"/size":0,"/vaddr":6442501808,"@id":"NtUserSuppressWindowDisplayChange"}
 {"/rva":13648,"/size":32,"/vaddr":6442464592,"@id":"ZwDCompositionBoostCompositorClock"}
 {"/rva":15408,"/size":32,"/vaddr":6442466352,"@id":"ZwDxgkDestroyTrackedWorkload"}
 {"/rva":18192,"/size":32,"/vaddr":6442469136,"@id":"ZwGdiCreateServerMetaFile"}
@@ -12,5 +12,5 @@
 {"/rva":41104,"/size":32,"/vaddr":6442492048,"@id":"ZwUserGetRawInputDeviceList"}
 {"/rva":42512,"/size":32,"/vaddr":6442493456,"@id":"ZwUserInitThreadCoreMessagingIocp2"}
 {"/rva":12016,"/size":32,"/vaddr":6442462960,"@id":"ZwUserProcessConnect"}
-{"/rva":52080,"/size":32,"/vaddr":6442503024,"@id":"ZwUserZapActiveAndFocus"}
-{"/rva":52368,"/size":6,"/vaddr":6442503312,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":52112,"/size":32,"/vaddr":6442503056,"@id":"ZwUserZapActiveAndFocus"}
+{"/rva":52400,"/size":6,"/vaddr":6442503344,"@id":"_guard_xfg_dispatch_icall_nop"}

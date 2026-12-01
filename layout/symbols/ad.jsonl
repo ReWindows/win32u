@@ -6,4 +6,4 @@
 {"/rva":22928,"/size":32,"/vaddr":6442473872,"@id":"ZwGdiDdDDIReclaimAllocations2"}
 {"/rva":24176,"/size":32,"/vaddr":6442475120,"@id":"ZwGdiDdDDITrimProcessCommitment"}
 {"/rva":44656,"/size":32,"/vaddr":6442495600,"@id":"ZwUserPostKeyboardInputMessage"}
-{"/rva":49392,"/size":32,"/vaddr":6442500336,"@id":"ZwUserSetShellWindowEx"}
+{"/rva":49424,"/size":32,"/vaddr":6442500368,"@id":"ZwUserSetShellWindowEx"}

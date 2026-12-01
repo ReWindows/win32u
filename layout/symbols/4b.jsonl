@@ -11,6 +11,6 @@
 {"/rva":40176,"/size":32,"/vaddr":6442491120,"@id":"ZwUserGetModernAppWindow"}
 {"/rva":40496,"/size":32,"/vaddr":6442491440,"@id":"ZwUserGetPointerDeviceRects"}
 {"/rva":47504,"/size":32,"/vaddr":6442498448,"@id":"ZwUserSetCancelRotationDelayHintWindow"}
-{"/rva":50032,"/size":32,"/vaddr":6442500976,"@id":"ZwUserSetWindowDisplayAffinity"}
+{"/rva":50064,"/size":32,"/vaddr":6442501008,"@id":"ZwUserSetWindowDisplayAffinity"}
 {"/rva":11568,"/size":32,"/vaddr":6442462512,"@id":"ZwUserSetWindowWord"}
-{"/rva":51312,"/size":32,"/vaddr":6442502256,"@id":"ZwUserUnregisterHotKey"}
+{"/rva":51344,"/size":32,"/vaddr":6442502288,"@id":"ZwUserUnregisterHotKey"}

@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38768,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44016,"/size":32,"@id":"NtUserMapDesktopObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47824,"/size":32,"@id":"NtUserSetDesktopColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49104,"/size":32,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12496,"/size":32,"@id":"NtUserUnhookWinEvent"}

@@ -8,5 +8,5 @@
 {"/rva":30992,"/size":32,"/vaddr":6442481936,"@id":"ZwIsOneCoreTransformMode"}
 {"/rva":4880,"/size":32,"/vaddr":6442455824,"@id":"ZwUserGetMessage"}
 {"/rva":44976,"/size":32,"/vaddr":6442495920,"@id":"ZwUserQueryInformationThread"}
-{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetLayeredWindowAttributes"}
+{"/rva":48592,"/size":32,"/vaddr":6442499536,"@id":"ZwUserSetLayeredWindowAttributes"}
 {"/rva":5232,"/size":32,"/vaddr":6442456176,"@id":"ZwUserTranslateAccelerator"}

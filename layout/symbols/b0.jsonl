@@ -6,12 +6,12 @@
 {"/rva":30192,"/size":0,"/vaddr":6442481136,"@id":"NtGdiSetSizeDevice"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserInternalStartMoveSize"}
 {"/rva":4784,"/size":0,"/vaddr":6442455728,"@id":"NtUserPeekMessage"}
-{"/rva":48560,"/size":0,"/vaddr":6442499504,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/rva":50864,"/size":0,"/vaddr":6442501808,"@id":"NtUserSwapMouseButton"}
+{"/rva":48592,"/size":0,"/vaddr":6442499536,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/rva":50896,"/size":0,"/vaddr":6442501840,"@id":"NtUserSwapMouseButton"}
 {"/rva":18448,"/size":32,"/vaddr":6442469392,"@id":"ZwGdiDdCreateFullscreenSprite"}
 {"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"ZwUserDwmGetRemoteSessionOcclusionEvent"}
 {"/rva":38000,"/size":32,"/vaddr":6442488944,"@id":"ZwUserEnableWindowShellWindowManagementBehavior"}
 {"/rva":45744,"/size":32,"/vaddr":6442496688,"@id":"ZwUserRegisterPointerDeviceNotifications"}
-{"/rva":49104,"/size":32,"/vaddr":6442500048,"@id":"ZwUserSetProcessMousewheelRoutingMode"}
+{"/rva":49136,"/size":32,"/vaddr":6442500080,"@id":"ZwUserSetProcessMousewheelRoutingMode"}
 {"/rva":9712,"/size":32,"/vaddr":6442460656,"@id":"ZwUserSetProcessWindowStation"}
-{"/rva":52144,"/size":32,"/vaddr":6442503088,"@id":"ZwVisualCaptureBits"}
+{"/rva":52176,"/size":32,"/vaddr":6442503120,"@id":"ZwVisualCaptureBits"}

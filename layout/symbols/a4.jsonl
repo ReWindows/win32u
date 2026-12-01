@@ -8,4 +8,4 @@
 {"/rva":22416,"/size":32,"/vaddr":6442473360,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay3"}
 {"/rva":22576,"/size":32,"/vaddr":6442473520,"@id":"ZwGdiDdDDIQueryFSEBlock"}
 {"/rva":27824,"/size":32,"/vaddr":6442478768,"@id":"ZwGdiGetPath"}
-{"/rva":51408,"/size":32,"/vaddr":6442502352,"@id":"ZwUserUpdateClientRect"}
+{"/rva":51440,"/size":32,"/vaddr":6442502384,"@id":"ZwUserUpdateClientRect"}

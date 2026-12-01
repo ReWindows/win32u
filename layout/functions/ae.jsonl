@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":32,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":32,"@id":"NtGdiExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetMenuItemRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50640,"/size":32,"@id":"NtUserShutdownBlockReasonCreate"}

@@ -8,9 +8,9 @@
 {"/rva":40240,"/size":0,"/vaddr":6442491184,"@id":"NtUserGetOemBitmapSize"}
 {"/rva":40688,"/size":0,"/vaddr":6442491632,"@id":"NtUserGetPointerProprietaryId"}
 {"/rva":46448,"/size":0,"/vaddr":6442497392,"@id":"NtUserRemotePassthruDisable"}
-{"/rva":48656,"/size":0,"/vaddr":6442499600,"@id":"NtUserSetMaxTouchpadSensitivity"}
+{"/rva":48688,"/size":0,"/vaddr":6442499632,"@id":"NtUserSetMaxTouchpadSensitivity"}
 {"/rva":26384,"/size":32,"/vaddr":6442477328,"@id":"ZwGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":30672,"/size":32,"/vaddr":6442481616,"@id":"ZwGdiWaitForTextReady"}
 {"/rva":37968,"/size":32,"/vaddr":6442488912,"@id":"ZwUserEnableWindowResizeOptimization"}
 {"/rva":7184,"/size":32,"/vaddr":6442458128,"@id":"ZwUserSetFocus"}
-{"/rva":50512,"/size":32,"/vaddr":6442501456,"@id":"ZwUserShowOwnedPopups"}
+{"/rva":50544,"/size":32,"/vaddr":6442501488,"@id":"ZwUserShowOwnedPopups"}

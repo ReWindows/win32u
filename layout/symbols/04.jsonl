@@ -1,7 +1,7 @@
 {"/rva":18032,"/size":0,"/vaddr":6442468976,"@id":"NtGdiCreateHatchBrushInternal"}
 {"/rva":27280,"/size":0,"/vaddr":6442478224,"@id":"NtGdiGetEntry"}
 {"/rva":29040,"/size":0,"/vaddr":6442479984,"@id":"NtGdiPathToRegion"}
-{"/rva":48720,"/size":0,"/vaddr":6442499664,"@id":"NtUserSetMenuContextHelpId"}
+{"/rva":48752,"/size":0,"/vaddr":6442499696,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":18224,"/size":32,"/vaddr":6442469168,"@id":"ZwGdiCreateSessionMappedDIBSection"}
 {"/rva":27632,"/size":32,"/vaddr":6442478576,"@id":"ZwGdiGetMiterLimit"}
 {"/rva":40304,"/size":32,"/vaddr":6442491248,"@id":"ZwUserGetPointerCursorId"}

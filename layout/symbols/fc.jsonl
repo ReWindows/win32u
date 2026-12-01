@@ -4,4 +4,4 @@
 {"/rva":22128,"/size":32,"/vaddr":6442473072,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}
 {"/rva":38960,"/size":32,"/vaddr":6442489904,"@id":"ZwUserGetDesktopID"}
 {"/rva":43280,"/size":32,"/vaddr":6442494224,"@id":"ZwUserIsTouchWindow"}
-{"/rva":49072,"/size":32,"/vaddr":6442500016,"@id":"ZwUserSetProcessLaunchForegroundPolicy"}
+{"/rva":49104,"/size":32,"/vaddr":6442500048,"@id":"ZwUserSetProcessLaunchForegroundPolicy"}

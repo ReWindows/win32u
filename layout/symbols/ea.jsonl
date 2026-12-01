@@ -3,7 +3,7 @@
 {"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":43824,"/size":0,"/vaddr":6442494768,"@id":"NtUserLogicalToPhysicalPoint"}
-{"/rva":48784,"/size":0,"/vaddr":6442499728,"@id":"NtUserSetMessageExtraInfo"}
+{"/rva":48816,"/size":0,"/vaddr":6442499760,"@id":"NtUserSetMessageExtraInfo"}
 {"/rva":7024,"/size":0,"/vaddr":6442457968,"@id":"NtUserSetProp"}
 {"/rva":45232,"/size":32,"/vaddr":6442496176,"@id":"ZwUserRedrawFrame"}
 {"/rva":6832,"/size":32,"/vaddr":6442457776,"@id":"ZwUserRemoveProp"}

@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27632,"/size":32,"@id":"NtGdiGetMiterLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6480,"/size":32,"@id":"NtGdiSaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41872,"/size":32,"@id":"NtUserGetWindowMinimizeRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":32,"@id":"NtUserUnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":32,"@id":"NtUserUnhookWindowsHook"}

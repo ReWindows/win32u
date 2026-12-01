@@ -3,5 +3,5 @@
 {"/rva":35536,"/size":32,"/vaddr":6442486480,"@id":"ZwUserClipCursor"}
 {"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserGetRegisteredRawInputDevices"}
 {"/rva":41936,"/size":32,"/vaddr":6442492880,"@id":"ZwUserGetWindowRgnEx"}
-{"/rva":48816,"/size":32,"/vaddr":6442499760,"@id":"ZwUserSetMirrorRendering"}
-{"/rva":50064,"/size":32,"/vaddr":6442501008,"@id":"ZwUserSetWindowFeedbackSetting"}
+{"/rva":48848,"/size":32,"/vaddr":6442499792,"@id":"ZwUserSetMirrorRendering"}
+{"/rva":50096,"/size":32,"/vaddr":6442501040,"@id":"ZwUserSetWindowFeedbackSetting"}

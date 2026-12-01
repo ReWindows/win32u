@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10320,"/size":32,"@id":"NtUserDeleteMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42160,"/size":32,"@id":"NtUserHardErrorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":32,"@id":"NtUserSystemParametersInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52016,"/size":32,"@id":"NtUserWindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52048,"/size":32,"@id":"NtUserWindowFromDC"}

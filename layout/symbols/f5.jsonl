@@ -6,9 +6,9 @@
 {"/rva":32112,"/size":0,"/vaddr":6442483056,"@id":"NtMinQPeekForInput"}
 {"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"NtUserGetPointerDeviceInputSpace"}
 {"/rva":48144,"/size":0,"/vaddr":6442499088,"@id":"NtUserSetFeatureReportResponse"}
-{"/rva":48880,"/size":0,"/vaddr":6442499824,"@id":"NtUserSetMonitorWorkArea"}
+{"/rva":48912,"/size":0,"/vaddr":6442499856,"@id":"NtUserSetMonitorWorkArea"}
 {"/rva":15248,"/size":32,"/vaddr":6442466192,"@id":"ZwDxgkConnectDoorbell"}
 {"/rva":31184,"/size":32,"/vaddr":6442482128,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
 {"/rva":38160,"/size":32,"/vaddr":6442489104,"@id":"ZwUserEvent"}
 {"/rva":42000,"/size":32,"/vaddr":6442492944,"@id":"ZwUserGetWindowTrackInfoAsync"}
-{"/rva":51760,"/size":32,"/vaddr":6442502704,"@id":"ZwUserUserHandleGrantAccess"}
+{"/rva":51792,"/size":32,"/vaddr":6442502736,"@id":"ZwUserUserHandleGrantAccess"}

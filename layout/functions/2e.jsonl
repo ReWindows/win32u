@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":32,"@id":"NtUserDoUninitMessagePumpHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42320,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":32,"@id":"NtUserRemoteShadowCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":32,"@id":"NtUserSetWindowMessageCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":32,"@id":"NtUserSetWindowMessageCapability"}

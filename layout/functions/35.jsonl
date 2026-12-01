@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":32,"@id":"NtUserGetMenuIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46224,"/size":32,"@id":"NtUserReleaseDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":32,"@id":"NtUserSetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49136,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49168,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}

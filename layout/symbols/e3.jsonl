@@ -8,6 +8,6 @@
 {"/rva":46736,"/size":0,"/vaddr":6442497680,"@id":"NtUserRemoteStopScreenUpdates"}
 {"/rva":47600,"/size":0,"/vaddr":6442498544,"@id":"NtUserSetChildWindowNoActivate"}
 {"/rva":11568,"/size":0,"/vaddr":6442462512,"@id":"NtUserSetWindowWord"}
-{"/rva":50640,"/size":0,"/vaddr":6442501584,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/rva":50672,"/size":0,"/vaddr":6442501616,"@id":"NtUserShutdownBlockReasonQuery"}
 {"/rva":13616,"/size":32,"/vaddr":6442464560,"@id":"ZwDCompositionBeginFrame"}
 {"/rva":34608,"/size":32,"/vaddr":6442485552,"@id":"ZwUserAddVisualIdentifier"}

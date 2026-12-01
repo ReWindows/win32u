@@ -4,11 +4,11 @@
 {"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"NtUserDisplayConfigSetDeviceInfo"}
 {"/rva":39728,"/size":0,"/vaddr":6442490672,"@id":"NtUserGetInteractiveControlInfo"}
 {"/rva":44048,"/size":0,"/vaddr":6442494992,"@id":"NtUserMapPointsByVisualIdentifier"}
-{"/rva":51440,"/size":0,"/vaddr":6442502384,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/rva":51472,"/size":0,"/vaddr":6442502416,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
 {"/rva":17552,"/size":32,"/vaddr":6442468496,"@id":"ZwGdiCLIPOBJ_bEnum"}
 {"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIDestroyOverlay"}
 {"/rva":26960,"/size":32,"/vaddr":6442477904,"@id":"ZwGdiGetColorSpaceforBitmap"}
 {"/rva":29968,"/size":32,"/vaddr":6442480912,"@id":"ZwGdiSetIcmMode"}
 {"/rva":48400,"/size":32,"/vaddr":6442499344,"@id":"ZwUserSetImeOwnerWindow"}
-{"/rva":50480,"/size":32,"/vaddr":6442501424,"@id":"ZwUserShowCursor"}
+{"/rva":50512,"/size":32,"/vaddr":6442501456,"@id":"ZwUserShowCursor"}
 {"/rva":4720,"/size":32,"/vaddr":6442455664,"@id":"_guard_check_icall_nop"}

@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":32,"@id":"NtUserRealizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47408,"/size":32,"@id":"NtUserSetBridgeWindowChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51056,"/size":32,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":32,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
