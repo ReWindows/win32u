@@ -1,4 +1,3 @@
-{"@id":"NtDCompositionDiscardFrame","symbol_ids":["NtDCompositionDiscardFrame","ZwDCompositionDiscardFrame"]}
 {"@id":"NtDCompositionTelemetryTouchInteractionUpdate","symbol_ids":["NtDCompositionTelemetryTouchInteractionUpdate","ZwDCompositionTelemetryTouchInteractionUpdate"]}
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt","ZwGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt","ZwGdiMaskBlt"]}

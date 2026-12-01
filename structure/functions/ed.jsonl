@@ -5,4 +5,6 @@
 {"@id":"NtRIMDeviceIoControl","symbol_ids":["NtRIMDeviceIoControl","ZwRIMDeviceIoControl"]}
 {"@id":"NtUserEnumDisplayDevices","symbol_ids":["NtUserEnumDisplayDevices","ZwUserEnumDisplayDevices"]}
 {"@id":"NtUserGetControlColor","symbol_ids":["NtUserGetControlColor","ZwUserGetControlColor"]}
+{"@id":"NtUserRegisterGhostWindow","symbol_ids":["NtUserRegisterGhostWindow","ZwUserRegisterGhostWindow"]}
+{"@id":"NtUserReleaseCapture","symbol_ids":["NtUserReleaseCapture","ZwUserReleaseCapture"]}
 {"@id":"NtUserSetWindowLongPtr","symbol_ids":["NtUserSetWindowLongPtr","ZwUserSetWindowLongPtr"]}

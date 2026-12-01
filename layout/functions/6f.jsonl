@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":32,"@id":"NtDCompositionGetConnectionBatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":32,"@id":"NtGdiDdDDIMakeResident"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":32,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"NtGdiGetDeviceCapsAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":32,"@id":"NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":32,"@id":"NtDCompositionGetConnectionBatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21440,"/size":32,"@id":"NtGdiDdDDIMakeResident"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":32,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27168,"/size":32,"@id":"NtGdiGetDeviceCapsAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29088,"/size":32,"@id":"NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":32,"@id":"NtUserCreateSystemThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43872,"/size":32,"@id":"NtUserMessageBeep"}

@@ -3,4 +3,5 @@
 {"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform","ZwGdiGetTransform"]}
 {"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits","ZwGdiSetBitmapBits"]}
 {"@id":"NtUserGetKeyboardState","symbol_ids":["NtUserGetKeyboardState","ZwUserGetKeyboardState"]}
+{"@id":"NtUserSetAdditionalForegroundBoostProcesses","symbol_ids":["NtUserSetAdditionalForegroundBoostProcesses","ZwUserSetAdditionalForegroundBoostProcesses"]}
 {"@id":"NtUserUpdateLayeredWindow","symbol_ids":["NtUserUpdateLayeredWindow","ZwUserUpdateLayeredWindow"]}

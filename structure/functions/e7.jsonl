@@ -1,3 +1,5 @@
+{"@id":"NtDCompositionWaitForCompositorClock","symbol_ids":["NtDCompositionWaitForCompositorClock","ZwDCompositionWaitForCompositorClock"]}
 {"@id":"NtGdiGetBitmapDpiScaleValue","symbol_ids":["NtGdiGetBitmapDpiScaleValue","ZwGdiGetBitmapDpiScaleValue"]}
+{"@id":"NtKSTInitialize","symbol_ids":["NtKSTInitialize","ZwKSTInitialize"]}
 {"@id":"NtUserInjectPointerInput","symbol_ids":["NtUserInjectPointerInput","ZwUserInjectPointerInput"]}
 {"@id":"NtUserSetImeHotKey","symbol_ids":["NtUserSetImeHotKey","ZwUserSetImeHotKey"]}

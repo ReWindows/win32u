@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5840,"/size":32,"@id":"NtGdiGetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"NtUserGetInputContainerId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":32,"@id":"NtUserQuerySendMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43536,"/size":32,"@id":"NtUserSetFallbackForeground"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":32,"@id":"NtUserSetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6528,"/size":32,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":32,"@id":"NtUserGetInputContainerId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44736,"/size":32,"@id":"NtUserQuerySendMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47680,"/size":32,"@id":"NtUserSetFallbackForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":32,"@id":"NtUserSetWindowPlacement"}

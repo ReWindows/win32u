@@ -3,4 +3,5 @@
 {"@id":"NtUserAddVisualIdentifier","symbol_ids":["NtUserAddVisualIdentifier","ZwUserAddVisualIdentifier"]}
 {"@id":"NtUserGetMenuIndex","symbol_ids":["NtUserGetMenuIndex","ZwUserGetMenuIndex"]}
 {"@id":"NtUserReleaseDC","symbol_ids":["NtUserReleaseDC","ZwUserReleaseDC"]}
+{"@id":"NtUserSetCaretPos","symbol_ids":["NtUserSetCaretPos","ZwUserSetCaretPos"]}
 {"@id":"NtUserSetProcessRestrictionExemption","symbol_ids":["NtUserSetProcessRestrictionExemption","ZwUserSetProcessRestrictionExemption"]}

@@ -3,4 +3,5 @@
 {"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette","ZwGdiColorCorrectPalette"]}
 {"@id":"NtUserGetWindowDisplayAffinity","symbol_ids":["NtUserGetWindowDisplayAffinity","ZwUserGetWindowDisplayAffinity"]}
 {"@id":"NtUserOpenInputDesktop","symbol_ids":["NtUserOpenInputDesktop","ZwUserOpenInputDesktop"]}
+{"@id":"NtUserRemoteConsoleShadowStop","symbol_ids":["NtUserRemoteConsoleShadowStop","ZwUserRemoteConsoleShadowStop"]}
 {"@id":"NtUserTransformPoint","symbol_ids":["NtUserTransformPoint","ZwUserTransformPoint"]}

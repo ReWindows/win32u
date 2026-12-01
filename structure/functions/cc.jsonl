@@ -4,4 +4,6 @@
 {"@id":"NtGdiRectangle","symbol_ids":["NtGdiRectangle","ZwGdiRectangle"]}
 {"@id":"NtUserBlockInput","symbol_ids":["NtUserBlockInput","ZwUserBlockInput"]}
 {"@id":"NtUserCreateLocalMemHandle","symbol_ids":["NtUserCreateLocalMemHandle","ZwUserCreateLocalMemHandle"]}
+{"@id":"NtUserSetWindowContextHelpId","symbol_ids":["NtUserSetWindowContextHelpId","ZwUserSetWindowContextHelpId"]}
 {"@id":"NtUserSetWindowFeedbackSetting","symbol_ids":["NtUserSetWindowFeedbackSetting","ZwUserSetWindowFeedbackSetting"]}
+{"@id":"NtUserShowOwnedPopups","symbol_ids":["NtUserShowOwnedPopups","ZwUserShowOwnedPopups"]}

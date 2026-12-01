@@ -1,4 +1,5 @@
 {"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityClass","ZwGdiDdDDISetProcessSchedulingPriorityClass"]}
+{"@id":"NtUserBroadcastImeShowStatusChange","symbol_ids":["NtUserBroadcastImeShowStatusChange","ZwUserBroadcastImeShowStatusChange"]}
 {"@id":"NtUserCheckProcessSession","symbol_ids":["NtUserCheckProcessSession","ZwUserCheckProcessSession"]}
 {"@id":"NtUserDestroyCursor","symbol_ids":["NtUserDestroyCursor","ZwUserDestroyCursor"]}
 {"@id":"NtUserDwmGetRemoteSessionOcclusionState","symbol_ids":["NtUserDwmGetRemoteSessionOcclusionState","ZwUserDwmGetRemoteSessionOcclusionState"]}

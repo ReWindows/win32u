@@ -1,2 +1,3 @@
 {"@id":"NtGdiDdDDIQueryFSEBlock","symbol_ids":["NtGdiDdDDIQueryFSEBlock","ZwGdiDdDDIQueryFSEBlock"]}
 {"@id":"NtModerncoreGetResizeDCompositionSynchronizationObject","symbol_ids":["NtModerncoreGetResizeDCompositionSynchronizationObject","ZwModerncoreGetResizeDCompositionSynchronizationObject"]}
+{"@id":"NtUserSetVisible","symbol_ids":["NtUserSetVisible","ZwUserSetVisible"]}

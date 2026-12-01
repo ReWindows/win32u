@@ -3,3 +3,4 @@
 {"@id":"NtRIMObserveNextInput","symbol_ids":["NtRIMObserveNextInput","ZwRIMObserveNextInput"]}
 {"@id":"NtUserEnableSoftwareCursorForScreenCapture","symbol_ids":["NtUserEnableSoftwareCursorForScreenCapture","ZwUserEnableSoftwareCursorForScreenCapture"]}
 {"@id":"NtUserGetDisplayConfigBufferSizes","symbol_ids":["NtUserGetDisplayConfigBufferSizes","ZwUserGetDisplayConfigBufferSizes"]}
+{"@id":"NtUserKillSystemTimer","symbol_ids":["NtUserKillSystemTimer","ZwUserKillSystemTimer"]}

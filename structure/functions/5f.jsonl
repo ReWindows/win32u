@@ -2,4 +2,5 @@
 {"@id":"NtUserCreatePalmRejectionDelayZone","symbol_ids":["NtUserCreatePalmRejectionDelayZone","ZwUserCreatePalmRejectionDelayZone"]}
 {"@id":"NtUserDrawCaption","symbol_ids":["NtUserDrawCaption","ZwUserDrawCaption"]}
 {"@id":"NtUserGetPointerFrameTimes","symbol_ids":["NtUserGetPointerFrameTimes","ZwUserGetPointerFrameTimes"]}
+{"@id":"NtUserPrepareForLogoff","symbol_ids":["NtUserPrepareForLogoff","ZwUserPrepareForLogoff"]}
 {"@id":"NtUserRegisterTasklist","symbol_ids":["NtUserRegisterTasklist","ZwUserRegisterTasklist"]}

@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":32,"@id":"NtDCompositionGetMaterialProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26224,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":32,"@id":"NtUserBuildHimcList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14688,"/size":32,"@id":"NtDCompositionGetMaterialProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16192,"/size":32,"@id":"NtDxgkSetProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18848,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34976,"/size":32,"@id":"NtUserBuildHimcList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":32,"@id":"NtUserInitRunThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

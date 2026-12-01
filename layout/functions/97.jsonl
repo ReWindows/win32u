@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13936,"/size":32,"@id":"NtDCompositionGetDeletedResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40368,"/size":32,"@id":"NtUserIsMouseInputEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":32,"@id":"NtUserUpdateWindowTrackingInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14496,"/size":32,"@id":"NtDCompositionGetDeletedResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22848,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":32,"@id":"NtUserIsMouseInputEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50944,"/size":32,"@id":"NtUserUpdateWindowTrackingInfo"}

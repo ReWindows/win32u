@@ -1,3 +1,4 @@
 {"@id":"NtGdiCreateDIBBrush","symbol_ids":["NtGdiCreateDIBBrush","ZwGdiCreateDIBBrush"]}
 {"@id":"NtGdiDdDDIDDisplayEnum","symbol_ids":["NtGdiDdDDIDDisplayEnum","ZwGdiDdDDIDDisplayEnum"]}
 {"@id":"NtGdiGetRealizationInfo","symbol_ids":["NtGdiGetRealizationInfo","ZwGdiGetRealizationInfo"]}
+{"@id":"NtUserClearRunWakeBit","symbol_ids":["NtUserClearRunWakeBit","ZwUserClearRunWakeBit"]}

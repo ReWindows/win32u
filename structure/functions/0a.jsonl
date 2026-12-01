@@ -2,4 +2,6 @@
 {"@id":"NtGdiSetMagicColors","symbol_ids":["NtGdiSetMagicColors","ZwGdiSetMagicColors"]}
 {"@id":"NtQueryCompositionSurfaceBinding","symbol_ids":["NtQueryCompositionSurfaceBinding","ZwQueryCompositionSurfaceBinding"]}
 {"@id":"NtUserChangeClipboardChain","symbol_ids":["NtUserChangeClipboardChain","ZwUserChangeClipboardChain"]}
+{"@id":"NtUserGetDCompositionHwndBitmap","symbol_ids":["NtUserGetDCompositionHwndBitmap","ZwUserGetDCompositionHwndBitmap"]}
+{"@id":"NtUserRedrawTitle","symbol_ids":["NtUserRedrawTitle","ZwUserRedrawTitle"]}
 {"@id":"NtUserSetClipboardViewer","symbol_ids":["NtUserSetClipboardViewer","ZwUserSetClipboardViewer"]}

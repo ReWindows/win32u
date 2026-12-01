@@ -1,3 +1,4 @@
 {"@id":"NtGdiGetTextMetricsW","symbol_ids":["NtGdiGetTextMetricsW","ZwGdiGetTextMetricsW"]}
 {"@id":"NtGdiMakeFontDir","symbol_ids":["NtGdiMakeFontDir","ZwGdiMakeFontDir"]}
 {"@id":"NtMITPrepareReceiveInputMessage","symbol_ids":["NtMITPrepareReceiveInputMessage","ZwMITPrepareReceiveInputMessage"]}
+{"@id":"NtUserRegisterSiblingFrostWindow","symbol_ids":["NtUserRegisterSiblingFrostWindow","ZwUserRegisterSiblingFrostWindow"]}

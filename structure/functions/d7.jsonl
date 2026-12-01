@@ -3,3 +3,4 @@
 {"@id":"NtGdiResizePalette","symbol_ids":["NtGdiResizePalette","ZwGdiResizePalette"]}
 {"@id":"NtMITSetInputDelegationMode","symbol_ids":["NtMITSetInputDelegationMode","ZwMITSetInputDelegationMode"]}
 {"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","ZwRIMGetDevicePreparsedDataLockfree"]}
+{"@id":"NtUserGetCursorPos","symbol_ids":["NtUserGetCursorPos","ZwUserGetCursorPos"]}

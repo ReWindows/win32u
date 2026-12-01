@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":32,"@id":"NtDCompositionDestroyChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5520,"/size":32,"@id":"NtGdiGetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":32,"@id":"NtUserLockWorkStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtUserThunkedMenuItemInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14240,"/size":32,"@id":"NtDCompositionDestroyChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6208,"/size":32,"@id":"NtGdiGetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":32,"@id":"NtUserLockWorkStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46080,"/size":32,"@id":"NtUserRemoteReconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47296,"/size":32,"@id":"NtUserSetCursorIconDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9600,"/size":32,"@id":"NtUserThunkedMenuItemInfo"}

@@ -1,5 +1,4 @@
 {"@id":"NtCompositionInputThread","symbol_ids":["NtCompositionInputThread","ZwCompositionInputThread"]}
 {"@id":"NtDCompositionCreateChannel","symbol_ids":["NtDCompositionCreateChannel","ZwDCompositionCreateChannel"]}
 {"@id":"NtMITPostThreadEventMessage","symbol_ids":["NtMITPostThreadEventMessage","ZwMITPostThreadEventMessage"]}
-{"@id":"NtUserCreateActivationGroup","symbol_ids":["NtUserCreateActivationGroup","ZwUserCreateActivationGroup"]}
 {"@id":"NtUserPaintDesktop","symbol_ids":["NtUserPaintDesktop","ZwUserPaintDesktop"]}

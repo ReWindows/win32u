@@ -1,4 +1,5 @@
 {"@id":"NtGdiGetCharWidthW","symbol_ids":["NtGdiGetCharWidthW","ZwGdiGetCharWidthW"]}
+{"@id":"NtKSTWait","symbol_ids":["NtKSTWait","ZwKSTWait"]}
 {"@id":"NtMITSetInputCallbacks","symbol_ids":["NtMITSetInputCallbacks","ZwMITSetInputCallbacks"]}
 {"@id":"NtUserGetPointerCursorId","symbol_ids":["NtUserGetPointerCursorId","ZwUserGetPointerCursorId"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

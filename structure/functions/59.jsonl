@@ -3,4 +3,5 @@
 {"@id":"NtGdiSetVirtualResolution","symbol_ids":["NtGdiSetVirtualResolution","ZwGdiSetVirtualResolution"]}
 {"@id":"NtUserDisplayConfigGetDeviceInfo","symbol_ids":["NtUserDisplayConfigGetDeviceInfo","ZwUserDisplayConfigGetDeviceInfo"]}
 {"@id":"NtUserGetWindowFeedbackSetting","symbol_ids":["NtUserGetWindowFeedbackSetting","ZwUserGetWindowFeedbackSetting"]}
+{"@id":"NtUserInitThreadCoreMessagingIocp","symbol_ids":["NtUserInitThreadCoreMessagingIocp","ZwUserInitThreadCoreMessagingIocp"]}
 {"@id":"NtUserShutdownReasonDestroy","symbol_ids":["NtUserShutdownReasonDestroy","ZwUserShutdownReasonDestroy"]}

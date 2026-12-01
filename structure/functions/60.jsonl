@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionGetFrameId","symbol_ids":["NtDCompositionGetFrameId","ZwDCompositionGetFrameId"]}
 {"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDIQueryVidPnExclusiveOwnership","ZwGdiDdDDIQueryVidPnExclusiveOwnership"]}
 {"@id":"NtUserChangeDisplaySettings","symbol_ids":["NtUserChangeDisplaySettings","ZwUserChangeDisplaySettings"]}
 {"@id":"NtUserEnableTouchPad","symbol_ids":["NtUserEnableTouchPad","ZwUserEnableTouchPad"]}

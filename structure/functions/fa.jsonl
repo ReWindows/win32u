@@ -2,5 +2,5 @@
 {"@id":"NtGdiDdDDIEnumAdapters","symbol_ids":["NtGdiDdDDIEnumAdapters","ZwGdiDdDDIEnumAdapters"]}
 {"@id":"NtGdiGetRgnBox","symbol_ids":["NtGdiGetRgnBox","ZwGdiGetRgnBox"]}
 {"@id":"NtUserCopyAcceleratorTable","symbol_ids":["NtUserCopyAcceleratorTable","ZwUserCopyAcceleratorTable"]}
-{"@id":"NtUserRequestMoveSizeOperation","symbol_ids":["NtUserRequestMoveSizeOperation","ZwUserRequestMoveSizeOperation"]}
+{"@id":"NtUserRemotePassthruEnable","symbol_ids":["NtUserRemotePassthruEnable","ZwUserRemotePassthruEnable"]}
 {"@id":"NtUserSetWindowFNID","symbol_ids":["NtUserSetWindowFNID","ZwUserSetWindowFNID"]}

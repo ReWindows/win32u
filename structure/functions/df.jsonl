@@ -3,3 +3,5 @@
 {"@id":"NtGdiScaleWindowExtEx","symbol_ids":["NtGdiScaleWindowExtEx","ZwGdiScaleWindowExtEx"]}
 {"@id":"NtUserDragObject","symbol_ids":["NtUserDragObject","ZwUserDragObject"]}
 {"@id":"NtUserEnableScrollBar","symbol_ids":["NtUserEnableScrollBar","ZwUserEnableScrollBar"]}
+{"@id":"NtUserGetSysMenuOffset","symbol_ids":["NtUserGetSysMenuOffset","ZwUserGetSysMenuOffset"]}
+{"@id":"NtUserSetWaitForQueueAttach","symbol_ids":["NtUserSetWaitForQueueAttach","ZwUserSetWaitForQueueAttach"]}

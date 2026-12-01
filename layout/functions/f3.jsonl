@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21488,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26992,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":32,"@id":"NtMinGetInputTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":32,"@id":"NtUserCreateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":32,"@id":"NtUserInitializePointerDeviceInjectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":32,"@id":"NtDCompositionNotifySuperWetInkWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22368,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":32,"@id":"NtMinGetInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35904,"/size":32,"@id":"NtUserCreateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41856,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":32,"@id":"NtUserInitializePointerDeviceInjectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42528,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":32,"@id":"NtUserRegisterLogonProcess"}

@@ -6,3 +6,4 @@
 {"@id":"NtUserAutoRotateScreen","symbol_ids":["NtUserAutoRotateScreen","ZwUserAutoRotateScreen"]}
 {"@id":"NtUserGetIconSize","symbol_ids":["NtUserGetIconSize","ZwUserGetIconSize"]}
 {"@id":"NtUserGetInteractiveControlDeviceInfo","symbol_ids":["NtUserGetInteractiveControlDeviceInfo","ZwUserGetInteractiveControlDeviceInfo"]}
+{"@id":"NtUserGetMessagePos","symbol_ids":["NtUserGetMessagePos","ZwUserGetMessagePos"]}

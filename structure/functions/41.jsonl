@@ -1,6 +1,7 @@
 {"@id":"NtGdiDdDDIUnlock2","symbol_ids":["NtGdiDdDDIUnlock2","ZwGdiDdDDIUnlock2"]}
 {"@id":"NtGdiMoveTo","symbol_ids":["NtGdiMoveTo","ZwGdiMoveTo"]}
 {"@id":"NtRIMGetDevicePropertiesLockfree","symbol_ids":["NtRIMGetDevicePropertiesLockfree","ZwRIMGetDevicePropertiesLockfree"]}
+{"@id":"NtTerminateProcess","symbol_ids":["NtTerminateProcess"]}
 {"@id":"NtTokenManagerOpenSectionAndEvents","symbol_ids":["NtTokenManagerOpenSectionAndEvents","ZwTokenManagerOpenSectionAndEvents"]}
 {"@id":"NtUserCheckAccessForIntegrityLevel","symbol_ids":["NtUserCheckAccessForIntegrityLevel","ZwUserCheckAccessForIntegrityLevel"]}
 {"@id":"NtUserValidateHandleSecure","symbol_ids":["NtUserValidateHandleSecure","ZwUserValidateHandleSecure"]}

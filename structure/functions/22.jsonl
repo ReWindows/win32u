@@ -1,4 +1,4 @@
 {"@id":"NtUserConsoleControl","symbol_ids":["NtUserConsoleControl","ZwUserConsoleControl"]}
 {"@id":"NtUserGetThreadState","symbol_ids":["NtUserGetThreadState","ZwUserGetThreadState"]}
+{"@id":"NtUserRedrawFrame","symbol_ids":["NtUserRedrawFrame","ZwUserRedrawFrame"]}
 {"@id":"NtUserScrollDC","symbol_ids":["NtUserScrollDC","ZwUserScrollDC"]}
-{"@id":"NtUserSetWindowGroup","symbol_ids":["NtUserSetWindowGroup","ZwUserSetWindowGroup"]}

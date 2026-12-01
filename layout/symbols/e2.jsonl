@@ -1,3 +1,5 @@
-{"/rva":12528,"/size":0,"/vaddr":6442463472,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":33264,"/size":0,"/vaddr":6442484208,"@id":"NtSetPointerDeviceInputSpace"}
-{"/rva":22704,"/size":32,"/vaddr":6442473648,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}
+{"/rva":13152,"/size":0,"/vaddr":6442464096,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":34112,"/size":0,"/vaddr":6442485056,"@id":"NtSetPointerDeviceInputSpace"}
+{"/rva":37344,"/size":0,"/vaddr":6442488288,"@id":"NtUserDwmLockScreenUpdates"}
+{"/rva":37696,"/size":0,"/vaddr":6442488640,"@id":"NtUserEnableSessionForMMCSS"}
+{"/rva":23584,"/size":32,"/vaddr":6442474528,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}

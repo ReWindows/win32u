@@ -1,8 +1,8 @@
-{"/rva":45360,"/size":0,"/vaddr":6442496304,"@id":"NtUserTestForInteractiveUser"}
-{"/rva":21200,"/size":32,"/vaddr":6442472144,"@id":"ZwGdiDdDDIOpenSwapChain"}
-{"/rva":23536,"/size":32,"/vaddr":6442474480,"@id":"ZwGdiDdDDIUpdateAllocationProperty"}
-{"/rva":8656,"/size":32,"/vaddr":6442459600,"@id":"ZwGdiRectangle"}
-{"/rva":10256,"/size":32,"/vaddr":6442461200,"@id":"ZwUserBitBltSysBmp"}
-{"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserDwmKernelShutdown"}
-{"/rva":10992,"/size":32,"/vaddr":6442461936,"@id":"ZwUserGetControlColor"}
-{"/rva":44560,"/size":32,"/vaddr":6442495504,"@id":"ZwUserSetSystemTimer"}
+{"/rva":50240,"/size":0,"/vaddr":6442501184,"@id":"NtUserTestForInteractiveUser"}
+{"/rva":22080,"/size":32,"/vaddr":6442473024,"@id":"ZwGdiDdDDIOpenSwapChain"}
+{"/rva":24416,"/size":32,"/vaddr":6442475360,"@id":"ZwGdiDdDDIUpdateAllocationProperty"}
+{"/rva":9344,"/size":32,"/vaddr":6442460288,"@id":"ZwGdiRectangle"}
+{"/rva":10912,"/size":32,"/vaddr":6442461856,"@id":"ZwUserBitBltSysBmp"}
+{"/rva":37280,"/size":32,"/vaddr":6442488224,"@id":"ZwUserDwmKernelShutdown"}
+{"/rva":11648,"/size":32,"/vaddr":6442462592,"@id":"ZwUserGetControlColor"}
+{"/rva":49056,"/size":32,"/vaddr":6442500000,"@id":"ZwUserSetSystemTimer"}

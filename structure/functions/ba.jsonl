@@ -1,4 +1,4 @@
-{"@id":"NtCompositorUpdateLastInputTime","symbol_ids":["NtCompositorUpdateLastInputTime","ZwCompositorUpdateLastInputTime"]}
 {"@id":"NtGdiDdDDICreateDevice","symbol_ids":["NtGdiDdDDICreateDevice","ZwGdiDdDDICreateDevice"]}
 {"@id":"NtUserFindWindowEx","symbol_ids":["NtUserFindWindowEx","ZwUserFindWindowEx"]}
+{"@id":"NtUserRegisterSystemThread","symbol_ids":["NtUserRegisterSystemThread","ZwUserRegisterSystemThread"]}
 {"@id":"NtUserSetInformationThread","symbol_ids":["NtUserSetInformationThread","ZwUserSetInformationThread"]}

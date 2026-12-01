@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25872,"/size":32,"@id":"NtGdiGetBitmapDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":32,"@id":"NtUserInjectPointerInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43696,"/size":32,"@id":"NtUserSetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15584,"/size":32,"@id":"NtDCompositionWaitForCompositorClock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":32,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":32,"@id":"NtKSTInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":32,"@id":"NtUserInjectPointerInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47904,"/size":32,"@id":"NtUserSetImeHotKey"}

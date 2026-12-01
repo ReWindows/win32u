@@ -6,4 +6,5 @@
 {"@id":"NtUserIsNonClientDpiScalingEnabled","symbol_ids":["NtUserIsNonClientDpiScalingEnabled","ZwUserIsNonClientDpiScalingEnabled"]}
 {"@id":"NtUserPostKeyboardInputMessage","symbol_ids":["NtUserPostKeyboardInputMessage","ZwUserPostKeyboardInputMessage"]}
 {"@id":"NtUserProcessInkFeedbackCommand","symbol_ids":["NtUserProcessInkFeedbackCommand","ZwUserProcessInkFeedbackCommand"]}
+{"@id":"NtUserSetTaskmanWindow","symbol_ids":["NtUserSetTaskmanWindow","ZwUserSetTaskmanWindow"]}
 {"@id":"NtUserShowWindowAsync","symbol_ids":["NtUserShowWindowAsync","ZwUserShowWindowAsync"]}

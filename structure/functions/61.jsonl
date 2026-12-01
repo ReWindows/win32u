@@ -6,3 +6,4 @@
 {"@id":"NtUserHideCaret","symbol_ids":["NtUserHideCaret","ZwUserHideCaret"]}
 {"@id":"NtUserSetAppImeLevel","symbol_ids":["NtUserSetAppImeLevel","ZwUserSetAppImeLevel"]}
 {"@id":"NtUserTrackPopupMenuEx","symbol_ids":["NtUserTrackPopupMenuEx","ZwUserTrackPopupMenuEx"]}
+{"@id":"RtlUnhandledExceptionFilter","symbol_ids":["RtlUnhandledExceptionFilter"]}

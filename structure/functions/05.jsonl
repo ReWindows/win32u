@@ -2,4 +2,7 @@
 {"@id":"NtGdiDdDDICacheHybridQueryValue","symbol_ids":["NtGdiDdDDICacheHybridQueryValue","ZwGdiDdDDICacheHybridQueryValue"]}
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts","ZwGdiEnumFonts"]}
 {"@id":"NtUserBuildPropList","symbol_ids":["NtUserBuildPropList","ZwUserBuildPropList"]}
+{"@id":"NtUserRemoteShadowSetup","symbol_ids":["NtUserRemoteShadowSetup","ZwUserRemoteShadowSetup"]}
+{"@id":"NtUserSetDialogPointer","symbol_ids":["NtUserSetDialogPointer","ZwUserSetDialogPointer"]}
+{"@id":"NtUserSwitchToThisWindow","symbol_ids":["NtUserSwitchToThisWindow","ZwUserSwitchToThisWindow"]}
 {"@id":"NtUserUnlockWindowStation","symbol_ids":["NtUserUnlockWindowStation","ZwUserUnlockWindowStation"]}

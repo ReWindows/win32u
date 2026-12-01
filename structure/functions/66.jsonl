@@ -2,5 +2,4 @@
 {"@id":"NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager","symbol_ids":["NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager","ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"]}
 {"@id":"NtGdiGetOPMRandomNumber","symbol_ids":["NtGdiGetOPMRandomNumber","ZwGdiGetOPMRandomNumber"]}
 {"@id":"NtSetCompositionSurfaceDirectFlipState","symbol_ids":["NtSetCompositionSurfaceDirectFlipState","ZwSetCompositionSurfaceDirectFlipState"]}
-{"@id":"NtUserCallHwndLock","symbol_ids":["NtUserCallHwndLock","ZwUserCallHwndLock"]}
 {"@id":"NtUserHandleDelegatedInput","symbol_ids":["NtUserHandleDelegatedInput","ZwUserHandleDelegatedInput"]}

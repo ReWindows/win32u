@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8304,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":32,"@id":"NtGdiRoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35664,"/size":32,"@id":"NtUserDrawAnimatedRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":32,"@id":"NtUserGetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14560,"/size":32,"@id":"NtDCompositionGetFrameIdFromBatchId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21920,"/size":32,"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8992,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29408,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32288,"/size":32,"@id":"NtModerncoreDestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34944,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8224,"/size":32,"@id":"NtUserGetObjectInformation"}

@@ -4,3 +4,5 @@
 {"@id":"NtUserCallNextHookEx","symbol_ids":["NtUserCallNextHookEx","ZwUserCallNextHookEx"]}
 {"@id":"NtUserCompositionInputSinkViewInstanceIdFromPoint","symbol_ids":["NtUserCompositionInputSinkViewInstanceIdFromPoint","ZwUserCompositionInputSinkViewInstanceIdFromPoint"]}
 {"@id":"NtUserGetPrecisionTouchPadConfiguration","symbol_ids":["NtUserGetPrecisionTouchPadConfiguration","ZwUserGetPrecisionTouchPadConfiguration"]}
+{"@id":"NtUserRemoteNotify","symbol_ids":["NtUserRemoteNotify","ZwUserRemoteNotify"]}
+{"@id":"NtUserRemoveQueueCompletion","symbol_ids":["NtUserRemoveQueueCompletion","ZwUserRemoveQueueCompletion"]}

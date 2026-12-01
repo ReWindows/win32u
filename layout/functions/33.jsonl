@@ -1,5 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19056,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":32,"@id":"NtUserSetWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24640,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29568,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32064,"/size":32,"@id":"NtMinInteropCoreMessagingWithInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":32,"@id":"NtUserDWP_GetEnabledPopupOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":32,"@id":"NtUserGetClassIcoCur"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9216,"/size":32,"@id":"NtUserSetWindowsHookEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50880,"/size":32,"@id":"NtUserUpdateWindow"}

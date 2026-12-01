@@ -2,4 +2,7 @@
 {"@id":"NtGdiDdDDIWaitForVerticalBlankEvent","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
 {"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
 {"@id":"NtMinInteropCoreMessagingWithInput","symbol_ids":["NtMinInteropCoreMessagingWithInput","ZwMinInteropCoreMessagingWithInput"]}
+{"@id":"NtUserDWP_GetEnabledPopupOffset","symbol_ids":["NtUserDWP_GetEnabledPopupOffset","ZwUserDWP_GetEnabledPopupOffset"]}
+{"@id":"NtUserGetClassIcoCur","symbol_ids":["NtUserGetClassIcoCur","ZwUserGetClassIcoCur"]}
 {"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}
+{"@id":"NtUserUpdateWindow","symbol_ids":["NtUserUpdateWindow","ZwUserUpdateWindow"]}

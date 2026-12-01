@@ -2,6 +2,7 @@
 {"@id":"NtGdiAddRemoteMMInstanceToDC","symbol_ids":["NtGdiAddRemoteMMInstanceToDC","ZwGdiAddRemoteMMInstanceToDC"]}
 {"@id":"NtIsOneCoreTransformMode","symbol_ids":["NtIsOneCoreTransformMode","ZwIsOneCoreTransformMode"]}
 {"@id":"NtModerncoreProcessConnect","symbol_ids":["NtModerncoreProcessConnect","ZwModerncoreProcessConnect"]}
+{"@id":"NtUserCitSetInfo","symbol_ids":["NtUserCitSetInfo","ZwUserCitSetInfo"]}
 {"@id":"NtUserDisableImmersiveOwner","symbol_ids":["NtUserDisableImmersiveOwner","ZwUserDisableImmersiveOwner"]}
 {"@id":"NtUserGetClipboardSequenceNumber","symbol_ids":["NtUserGetClipboardSequenceNumber","ZwUserGetClipboardSequenceNumber"]}
 {"@id":"NtUserRemoteStopScreenUpdates","symbol_ids":["NtUserRemoteStopScreenUpdates","ZwUserRemoteStopScreenUpdates"]}

@@ -3,5 +3,7 @@
 {"@id":"NtGdiEngCheckAbort","symbol_ids":["NtGdiEngCheckAbort","ZwGdiEngCheckAbort"]}
 {"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc","ZwGdiStartDoc"]}
 {"@id":"NtUserGetCurrentInputMessageSource","symbol_ids":["NtUserGetCurrentInputMessageSource","ZwUserGetCurrentInputMessageSource"]}
+{"@id":"NtUserMapDesktopObject","symbol_ids":["NtUserMapDesktopObject","ZwUserMapDesktopObject"]}
 {"@id":"NtUserSetDesktopColorTransform","symbol_ids":["NtUserSetDesktopColorTransform","ZwUserSetDesktopColorTransform"]}
+{"@id":"NtUserSetProcessLaunchForegroundPolicy","symbol_ids":["NtUserSetProcessLaunchForegroundPolicy","ZwUserSetProcessLaunchForegroundPolicy"]}
 {"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","ZwUserUnhookWinEvent"]}

@@ -1,3 +1,4 @@
+{"@id":"NtDxgkCheckSinglePlaneForMultiPlaneOverlaySupport","symbol_ids":["NtDxgkCheckSinglePlaneForMultiPlaneOverlaySupport","ZwDxgkCheckSinglePlaneForMultiPlaneOverlaySupport"]}
 {"@id":"NtGdiDdDDIFreeGpuVirtualAddress","symbol_ids":["NtGdiDdDDIFreeGpuVirtualAddress","ZwGdiDdDDIFreeGpuVirtualAddress"]}
 {"@id":"NtGdiEngDeletePath","symbol_ids":["NtGdiEngDeletePath","ZwGdiEngDeletePath"]}
 {"@id":"NtUserGetWindowCompositionInfo","symbol_ids":["NtUserGetWindowCompositionInfo","ZwUserGetWindowCompositionInfo"]}

@@ -3,4 +3,5 @@
 {"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromCpu","ZwGdiDdDDISignalSynchronizationObjectFromCpu"]}
 {"@id":"NtGdiSetBrushOrg","symbol_ids":["NtGdiSetBrushOrg","ZwGdiSetBrushOrg"]}
 {"@id":"NtRIMGetDeviceProperties","symbol_ids":["NtRIMGetDeviceProperties","ZwRIMGetDeviceProperties"]}
+{"@id":"NtUserPostQuitMessage","symbol_ids":["NtUserPostQuitMessage","ZwUserPostQuitMessage"]}
 {"@id":"NtUserSetParent","symbol_ids":["NtUserSetParent","ZwUserSetParent"]}

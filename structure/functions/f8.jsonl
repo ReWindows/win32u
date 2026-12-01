@@ -4,4 +4,6 @@
 {"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt","ZwGdiEngTransparentBlt"]}
 {"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","ZwGdiPATHOBJ_vGetBounds"]}
 {"@id":"NtHWCursorUpdatePointer","symbol_ids":["NtHWCursorUpdatePointer","ZwHWCursorUpdatePointer"]}
+{"@id":"NtUserInitAnsiOem","symbol_ids":["NtUserInitAnsiOem","ZwUserInitAnsiOem"]}
 {"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ZwUserShowScrollBar"]}
+{"@id":"NtUserWakeRITForShutdown","symbol_ids":["NtUserWakeRITForShutdown","ZwUserWakeRITForShutdown"]}

@@ -3,3 +3,4 @@
 {"@id":"NtMITSynthesizeKeyboardInput","symbol_ids":["NtMITSynthesizeKeyboardInput","ZwMITSynthesizeKeyboardInput"]}
 {"@id":"NtUserGetAltTabInfo","symbol_ids":["NtUserGetAltTabInfo","ZwUserGetAltTabInfo"]}
 {"@id":"NtUserMsgWaitForMultipleObjectsEx","symbol_ids":["NtUserMsgWaitForMultipleObjectsEx","ZwUserMsgWaitForMultipleObjectsEx"]}
+{"@id":"NtUserRemoteDisconnect","symbol_ids":["NtUserRemoteDisconnect","ZwUserRemoteDisconnect"]}

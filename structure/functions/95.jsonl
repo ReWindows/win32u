@@ -3,3 +3,4 @@
 {"@id":"NtGdiDdDDICreateKeyedMutex","symbol_ids":["NtGdiDdDDICreateKeyedMutex","ZwGdiDdDDICreateKeyedMutex"]}
 {"@id":"NtUserGetThreadDesktop","symbol_ids":["NtUserGetThreadDesktop","ZwUserGetThreadDesktop"]}
 {"@id":"NtUserProcessConnect","symbol_ids":["NtUserProcessConnect","ZwUserProcessConnect"]}
+{"@id":"NtUserRedrawFrameAndHook","symbol_ids":["NtUserRedrawFrameAndHook","ZwUserRedrawFrameAndHook"]}

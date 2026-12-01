@@ -4,3 +4,4 @@
 {"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath","ZwGdiFlattenPath"]}
 {"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC","ZwGdiRestoreDC"]}
 {"@id":"NtUserDrawMenuBarTemp","symbol_ids":["NtUserDrawMenuBarTemp","ZwUserDrawMenuBarTemp"]}
+{"@id":"NtUserGetSendMessageReceiver","symbol_ids":["NtUserGetSendMessageReceiver","ZwUserGetSendMessageReceiver"]}

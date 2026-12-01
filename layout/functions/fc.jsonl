@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19536,"/size":32,"@id":"NtGdiDdDDIFlipOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":32,"@id":"NtUserGetRawInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40976,"/size":32,"@id":"NtUserMagGetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15424,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20384,"/size":32,"@id":"NtGdiDdDDIFlipOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40736,"/size":32,"@id":"NtUserGetRawInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":32,"@id":"NtUserMagGetContextInformation"}

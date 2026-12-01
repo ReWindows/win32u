@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionGetFrameIdFromBatchId","symbol_ids":["NtDCompositionGetFrameIdFromBatchId","ZwDCompositionGetFrameIdFromBatchId"]}
 {"@id":"NtGdiDdDDIOpenKeyedMutexFromNtHandle","symbol_ids":["NtGdiDdDDIOpenKeyedMutexFromNtHandle","ZwGdiDdDDIOpenKeyedMutexFromNtHandle"]}
 {"@id":"NtGdiGetDIBitsInternal","symbol_ids":["NtGdiGetDIBitsInternal","ZwGdiGetDIBitsInternal"]}
 {"@id":"NtGdiRoundRect","symbol_ids":["NtGdiRoundRect","ZwGdiRoundRect"]}

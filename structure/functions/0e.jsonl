@@ -4,4 +4,5 @@
 {"@id":"NtGdiGetDCforBitmap","symbol_ids":["NtGdiGetDCforBitmap","ZwGdiGetDCforBitmap"]}
 {"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize","symbol_ids":["NtGdiGetSuggestedOPMProtectedOutputArraySize","ZwGdiGetSuggestedOPMProtectedOutputArraySize"]}
 {"@id":"NtUserGetImeInfoEx","symbol_ids":["NtUserGetImeInfoEx","ZwUserGetImeInfoEx"]}
+{"@id":"NtUserHideCursorNoCapture","symbol_ids":["NtUserHideCursorNoCapture","ZwUserHideCursorNoCapture"]}
 {"@id":"NtUserLinkDpiCursor","symbol_ids":["NtUserLinkDpiCursor","ZwUserLinkDpiCursor"]}

@@ -1,3 +1,5 @@
+{"@id":"NtUserCreateBaseWindow","symbol_ids":["NtUserCreateBaseWindow","ZwUserCreateBaseWindow"]}
+{"@id":"NtUserDrainThreadCoreMessagingCompletions","symbol_ids":["NtUserDrainThreadCoreMessagingCompletions","ZwUserDrainThreadCoreMessagingCompletions"]}
 {"@id":"NtUserFillWindow","symbol_ids":["NtUserFillWindow","ZwUserFillWindow"]}
 {"@id":"NtUserGetWindowCompositionAttribute","symbol_ids":["NtUserGetWindowCompositionAttribute","ZwUserGetWindowCompositionAttribute"]}
 {"@id":"NtUserGetWindowRgnEx","symbol_ids":["NtUserGetWindowRgnEx","ZwUserGetWindowRgnEx"]}

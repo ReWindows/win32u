@@ -6,3 +6,8 @@
 {"@id":"NtGdiSetPixelFormat","symbol_ids":["NtGdiSetPixelFormat","ZwGdiSetPixelFormat"]}
 {"@id":"NtMITDispatchCompletion","symbol_ids":["NtMITDispatchCompletion","ZwMITDispatchCompletion"]}
 {"@id":"NtSetCompositionSurfaceBufferUsage","symbol_ids":["NtSetCompositionSurfaceBufferUsage","ZwSetCompositionSurfaceBufferUsage"]}
+{"@id":"NtUserDeregisterShellHookWindow","symbol_ids":["NtUserDeregisterShellHookWindow","ZwUserDeregisterShellHookWindow"]}
+{"@id":"NtUserDirectedYield","symbol_ids":["NtUserDirectedYield","ZwUserDirectedYield"]}
+{"@id":"NtUserGetUnpredictedMessagePos","symbol_ids":["NtUserGetUnpredictedMessagePos","ZwUserGetUnpredictedMessagePos"]}
+{"@id":"NtUserUpdatePerUserImmEnabling","symbol_ids":["NtUserUpdatePerUserImmEnabling","ZwUserUpdatePerUserImmEnabling"]}
+{"@id":"RtlVirtualUnwind","symbol_ids":["RtlVirtualUnwind"]}

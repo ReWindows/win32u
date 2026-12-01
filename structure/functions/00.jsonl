@@ -2,3 +2,4 @@
 {"@id":"NtUserGetKeyboardLayoutName","symbol_ids":["NtUserGetKeyboardLayoutName","ZwUserGetKeyboardLayoutName"]}
 {"@id":"NtUserInitializeInputDeviceInjection","symbol_ids":["NtUserInitializeInputDeviceInjection","ZwUserInitializeInputDeviceInjection"]}
 {"@id":"NtUserRegisterErrorReportingDialog","symbol_ids":["NtUserRegisterErrorReportingDialog","ZwUserRegisterErrorReportingDialog"]}
+{"@id":"NtUserUserPowerCalloutWorker","symbol_ids":["NtUserUserPowerCalloutWorker","ZwUserUserPowerCalloutWorker"]}

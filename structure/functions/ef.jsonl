@@ -1,4 +1,6 @@
 {"@id":"NtDCompositionDestroyChannel","symbol_ids":["NtDCompositionDestroyChannel","ZwDCompositionDestroyChannel"]}
 {"@id":"NtGdiGetRandomRgn","symbol_ids":["NtGdiGetRandomRgn","ZwGdiGetRandomRgn"]}
 {"@id":"NtUserLockWorkStation","symbol_ids":["NtUserLockWorkStation","ZwUserLockWorkStation"]}
+{"@id":"NtUserRemoteReconnect","symbol_ids":["NtUserRemoteReconnect","ZwUserRemoteReconnect"]}
+{"@id":"NtUserSetCursorIconDataEx","symbol_ids":["NtUserSetCursorIconDataEx","ZwUserSetCursorIconDataEx"]}
 {"@id":"NtUserThunkedMenuItemInfo","symbol_ids":["NtUserThunkedMenuItemInfo","ZwUserThunkedMenuItemInfo"]}

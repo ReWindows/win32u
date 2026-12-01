@@ -1,3 +1,5 @@
 {"@id":"NtFlipObjectReadNextMessageToProducer","symbol_ids":["NtFlipObjectReadNextMessageToProducer","ZwFlipObjectReadNextMessageToProducer"]}
 {"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI","ZwGdiGetUFI"]}
+{"@id":"NtOpenCompositionSurfaceRealizationInfo","symbol_ids":["NtOpenCompositionSurfaceRealizationInfo","ZwOpenCompositionSurfaceRealizationInfo"]}
+{"@id":"NtUserEnumClipboardFormats","symbol_ids":["NtUserEnumClipboardFormats","ZwUserEnumClipboardFormats"]}
 {"@id":"NtUserRegisterDManipHook","symbol_ids":["NtUserRegisterDManipHook","ZwUserRegisterDManipHook"]}

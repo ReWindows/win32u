@@ -2,3 +2,6 @@
 {"@id":"NtGdiDdDDINetDispGetNextChunkInfo","symbol_ids":["NtGdiDdDDINetDispGetNextChunkInfo","ZwGdiDdDDINetDispGetNextChunkInfo"]}
 {"@id":"NtGdiDdDDIOpenAdapterFromDeviceName","symbol_ids":["NtGdiDdDDIOpenAdapterFromDeviceName","ZwGdiDdDDIOpenAdapterFromDeviceName"]}
 {"@id":"NtGdiRectVisible","symbol_ids":["NtGdiRectVisible","ZwGdiRectVisible"]}
+{"@id":"NtQueryCompositionSurfaceFrameRate","symbol_ids":["NtQueryCompositionSurfaceFrameRate","ZwQueryCompositionSurfaceFrameRate"]}
+{"@id":"NtUserEnableShellWindowManagementBehavior","symbol_ids":["NtUserEnableShellWindowManagementBehavior","ZwUserEnableShellWindowManagementBehavior"]}
+{"@id":"NtUserRemoteShadowStart","symbol_ids":["NtUserRemoteShadowStart","ZwUserRemoteShadowStart"]}

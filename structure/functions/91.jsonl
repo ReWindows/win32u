@@ -1,4 +1,3 @@
 {"@id":"NtDxgkVailDisconnect","symbol_ids":["NtDxgkVailDisconnect","ZwDxgkVailDisconnect"]}
-{"@id":"NtGdiSetPrivateDeviceGammaRamp","symbol_ids":["NtGdiSetPrivateDeviceGammaRamp","ZwGdiSetPrivateDeviceGammaRamp"]}
 {"@id":"NtMapVisualRelativePoints","symbol_ids":["NtMapVisualRelativePoints","ZwMapVisualRelativePoints"]}
 {"@id":"NtUserIsTopLevelWindow","symbol_ids":["NtUserIsTopLevelWindow","ZwUserIsTopLevelWindow"]}

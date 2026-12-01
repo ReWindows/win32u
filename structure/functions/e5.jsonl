@@ -5,3 +5,5 @@
 {"@id":"NtGdiGetEmbedFonts","symbol_ids":["NtGdiGetEmbedFonts","ZwGdiGetEmbedFonts"]}
 {"@id":"NtGdiSetPUMPDOBJ","symbol_ids":["NtGdiSetPUMPDOBJ","ZwGdiSetPUMPDOBJ"]}
 {"@id":"NtUserSBGetParms","symbol_ids":["NtUserSBGetParms","ZwUserSBGetParms"]}
+{"@id":"NtUserSetTSFEventState","symbol_ids":["NtUserSetTSFEventState","ZwUserSetTSFEventState"]}
+{"@id":"NtUserShowStartGlass","symbol_ids":["NtUserShowStartGlass","ZwUserShowStartGlass"]}

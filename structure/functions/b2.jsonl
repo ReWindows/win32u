@@ -5,3 +5,4 @@
 {"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification","ZwGdiSetTextJustification"]}
 {"@id":"NtUserFunctionalizeDisplayConfig","symbol_ids":["NtUserFunctionalizeDisplayConfig","ZwUserFunctionalizeDisplayConfig"]}
 {"@id":"NtUserGetDoubleClickTime","symbol_ids":["NtUserGetDoubleClickTime","ZwUserGetDoubleClickTime"]}
+{"@id":"NtUserGetWinStationInfo","symbol_ids":["NtUserGetWinStationInfo","ZwUserGetWinStationInfo"]}
