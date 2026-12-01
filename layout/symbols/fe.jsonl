@@ -4,6 +4,7 @@
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallHwndParam"}
 {"/rva":12400,"/size":0,"/vaddr":6442463344,"@id":"NtUserCheckMenuItem"}
 {"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"NtUserCsDdeUninitialize"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetSuppressedWindowActions"}
 {"/rva":42736,"/size":0,"/vaddr":6442493680,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserPostMessage"}
 {"/rva":6256,"/size":32,"/vaddr":6442457200,"@id":"ZwGdiGetDCObject"}

@@ -4,6 +4,7 @@
 {"/rva":28496,"/size":0,"/vaddr":6442479440,"@id":"NtGdiInit2"}
 {"/rva":29776,"/size":0,"/vaddr":6442480720,"@id":"NtGdiSetBrushAttributes"}
 {"/rva":30128,"/size":0,"/vaddr":6442481072,"@id":"NtGdiSetSizeDevice"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserInternalStartMoveSize"}
 {"/rva":4752,"/size":0,"/vaddr":6442455696,"@id":"NtUserPeekMessage"}
 {"/rva":48272,"/size":0,"/vaddr":6442499216,"@id":"NtUserSetLayeredWindowAttributes"}
 {"/rva":50512,"/size":0,"/vaddr":6442501456,"@id":"NtUserSwapMouseButton"}
