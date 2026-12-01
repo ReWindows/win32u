@@ -4,4 +4,4 @@
 {"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwModerncoreSetNavigationServiceSid"}
 {"/rva":40880,"/size":32,"/vaddr":6442491824,"@id":"ZwUserMNDragOver"}
 {"/rva":12784,"/size":32,"/vaddr":6442463728,"@id":"ZwUserShowWindowAsync"}
-{"/rva":45904,"/size":32,"/vaddr":6442496848,"@id":"ZwUserWOWCleanup"}
+{"/rva":45936,"/size":32,"/vaddr":6442496880,"@id":"ZwUserWOWCleanup"}

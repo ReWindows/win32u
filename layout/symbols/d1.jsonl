@@ -9,4 +9,4 @@
 {"/rva":21392,"/size":32,"/vaddr":6442472336,"@id":"ZwGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":24784,"/size":32,"/vaddr":6442475728,"@id":"ZwGdiEngFillPath"}
 {"/rva":45456,"/size":32,"/vaddr":6442496400,"@id":"ZwUserUndelegateInput"}
-{"/rva":46096,"/size":32,"/vaddr":6442497040,"@id":"ZwUserWindowFromPhysicalPoint"}
+{"/rva":46128,"/size":32,"/vaddr":6442497072,"@id":"ZwUserWindowFromPhysicalPoint"}

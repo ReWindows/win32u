@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":32,"@id":"NtUserHardErrorControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtUserSystemParametersInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserUnloadKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"NtUserWindowFromDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":32,"@id":"NtUserWindowFromDC"}
