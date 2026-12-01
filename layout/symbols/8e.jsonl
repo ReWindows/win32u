@@ -1,10 +1,10 @@
-{"/rva":24272,"/size":0,"/vaddr":6442475216,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":24976,"/size":0,"/vaddr":6442475920,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":24304,"/size":0,"/vaddr":6442475248,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":11472,"/size":0,"/vaddr":6442462416,"@id":"NtUserEnableMenuItem"}
 {"/rva":9808,"/size":0,"/vaddr":6442460752,"@id":"NtUserGetScrollBarInfo"}
-{"/rva":23344,"/size":32,"/vaddr":6442474288,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
-{"/rva":34192,"/size":32,"/vaddr":6442485136,"@id":"ZwRIMSetDeadzoneRotation"}
+{"/rva":23376,"/size":32,"/vaddr":6442474320,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":34224,"/size":32,"/vaddr":6442485168,"@id":"ZwRIMSetDeadzoneRotation"}
 {"/rva":11664,"/size":32,"/vaddr":6442462608,"@id":"ZwUserGetOpenClipboardWindow"}
-{"/rva":40848,"/size":32,"/vaddr":6442491792,"@id":"ZwUserGetPointerProprietaryId"}
-{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserKillSystemTimer"}
-{"/rva":51280,"/size":32,"/vaddr":6442502224,"@id":"ZwUserUpdateLayeredWindow"}
+{"/rva":40880,"/size":32,"/vaddr":6442491824,"@id":"ZwUserGetPointerProprietaryId"}
+{"/rva":43536,"/size":32,"/vaddr":6442494480,"@id":"ZwUserKillSystemTimer"}
+{"/rva":51312,"/size":32,"/vaddr":6442502256,"@id":"ZwUserUpdateLayeredWindow"}

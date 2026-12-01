@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19152,"/size":32,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":32,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23056,"/size":32,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":32,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":32,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":32,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtUserCreateWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":32,"@id":"NtUserGetOwnerTransformedMonitorRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":32,"@id":"NtUserInjectTouchInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":32,"@id":"NtUserMNDragLeave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44432,"/size":32,"@id":"NtUserNlsKbdSendIMENotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50896,"/size":32,"@id":"NtUserTransformRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":32,"@id":"NtUserGetOwnerTransformedMonitorRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43120,"/size":32,"@id":"NtUserInjectTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"NtUserMNDragLeave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":32,"@id":"NtUserNlsKbdSendIMENotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":32,"@id":"NtUserTransformRect"}

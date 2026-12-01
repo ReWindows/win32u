@@ -1,8 +1,8 @@
-{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"NtGdiDeleteColorTransform"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":14736,"/size":32,"/vaddr":6442465680,"@id":"ZwDCompositionEnableMMCSS"}
-{"/rva":19312,"/size":32,"/vaddr":6442470256,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/rva":21296,"/size":32,"/vaddr":6442472240,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
-{"/rva":32272,"/size":32,"/vaddr":6442483216,"@id":"ZwMITSynthesizeKeyboardInput"}
+{"/rva":19344,"/size":32,"/vaddr":6442470288,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":21328,"/size":32,"/vaddr":6442472272,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
+{"/rva":32304,"/size":32,"/vaddr":6442483248,"@id":"ZwMITSynthesizeKeyboardInput"}
 {"/rva":7920,"/size":32,"/vaddr":6442458864,"@id":"ZwUserGetClipboardSequenceNumber"}
-{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserGetMinuserIdForBaseWindow"}
+{"/rva":40368,"/size":32,"/vaddr":6442491312,"@id":"ZwUserGetMinuserIdForBaseWindow"}
 {"/rva":4912,"/size":334,"/vaddr":6442455856,"@id":"__report_gsfailure"}

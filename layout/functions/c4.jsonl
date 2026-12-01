@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":32,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22704,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25936,"/size":32,"@id":"NtGdiEngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"NtGdiEngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtGdiSetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35568,"/size":32,"@id":"NtUserChangeWindowMessageFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19472,"/size":32,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22736,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25968,"/size":32,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":32,"@id":"NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35600,"/size":32,"@id":"NtUserChangeWindowMessageFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13328,"/size":32,"@id":"NtUserDdeInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":32,"@id":"NtUserQueryInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37040,"/size":32,"@id":"NtUserDisableProcessWindowFiltering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":32,"@id":"NtUserQueryInputContext"}

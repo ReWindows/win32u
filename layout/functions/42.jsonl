@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":32,"@id":"NtDCompositionBeginFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":32,"@id":"NtGdiGetUFIPathname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":32,"@id":"NtGdiPolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32336,"/size":32,"@id":"NtMITSynthesizeTouchInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34128,"/size":32,"@id":"NtRIMRegisterForInputEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserCancelQueueEventCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":32,"@id":"NtMITSynthesizeTouchInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34160,"/size":32,"@id":"NtRIMRegisterForInputEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":32,"@id":"NtUserCancelQueueEventCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10256,"/size":32,"@id":"NtUserCloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36656,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"NtUserGetUniformSpaceMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45808,"/size":32,"@id":"NtUserRegisterServicesProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36688,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":32,"@id":"NtUserGetUniformSpaceMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45840,"/size":32,"@id":"NtUserRegisterServicesProcess"}

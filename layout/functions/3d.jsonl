@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15248,"/size":32,"@id":"NtDCompositionRegisterThumbnailVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":32,"@id":"NtGdiDdDDICreateContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29904,"/size":32,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":32,"@id":"NtGdiXFORMOBJ_bApplyXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19664,"/size":32,"@id":"NtGdiDdDDICreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":32,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":32,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9936,"/size":32,"@id":"NtUserCalcMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":32,"@id":"NtUserEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"NtUserMNDragOver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":32,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":32,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38448,"/size":32,"@id":"NtUserEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44016,"/size":32,"@id":"NtUserMNDragOver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":32,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45200,"/size":32,"@id":"NtUserRealWaitMessageEx"}

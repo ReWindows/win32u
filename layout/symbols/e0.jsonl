@@ -1,11 +1,11 @@
 {"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"NtCompositionInputThread"}
 {"/rva":14448,"/size":0,"/vaddr":6442465392,"@id":"NtDCompositionCreateChannel"}
-{"/rva":31920,"/size":0,"/vaddr":6442482864,"@id":"NtMITPostThreadEventMessage"}
+{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtMITPostThreadEventMessage"}
 {"/rva":13584,"/size":0,"/vaddr":6442464528,"@id":"NtUserPaintDesktop"}
 {"/rva":15088,"/size":32,"/vaddr":6442466032,"@id":"ZwDCompositionGetStatistics"}
 {"/rva":10416,"/size":32,"/vaddr":6442461360,"@id":"ZwGdiCreatePaletteInternal"}
 {"/rva":8656,"/size":32,"/vaddr":6442459600,"@id":"ZwUserFindWindowEx"}
 {"/rva":12528,"/size":32,"/vaddr":6442463472,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":7856,"/size":32,"/vaddr":6442458800,"@id":"ZwUserGetUpdateRect"}
-{"/rva":48016,"/size":32,"/vaddr":6442498960,"@id":"ZwUserSetDpiForWindow"}
-{"/rva":51856,"/size":32,"/vaddr":6442502800,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":48048,"/size":32,"/vaddr":6442498992,"@id":"ZwUserSetDpiForWindow"}
+{"/rva":51888,"/size":32,"/vaddr":6442502832,"@id":"ZwValidateCompositionSurfaceHandle"}

@@ -1,9 +1,9 @@
-{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/rva":41584,"/size":0,"/vaddr":6442492528,"@id":"NtUserGetTopLevelWindow"}
-{"/rva":44688,"/size":0,"/vaddr":6442495632,"@id":"NtUserPhysicalToLogicalPoint"}
+{"/rva":17904,"/size":0,"/vaddr":6442468848,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":41616,"/size":0,"/vaddr":6442492560,"@id":"NtUserGetTopLevelWindow"}
+{"/rva":44720,"/size":0,"/vaddr":6442495664,"@id":"NtUserPhysicalToLogicalPoint"}
 {"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"NtUserSetClipboardData"}
-{"/rva":22288,"/size":32,"/vaddr":6442473232,"@id":"ZwGdiDdDDIOpenKeyedMutex2"}
+{"/rva":22320,"/size":32,"/vaddr":6442473264,"@id":"ZwGdiDdDDIOpenKeyedMutex2"}
 {"/rva":6576,"/size":32,"/vaddr":6442457520,"@id":"ZwGdiGetRandomRgn"}
-{"/rva":29328,"/size":32,"/vaddr":6442480272,"@id":"ZwGdiPATHOBJ_bEnumClipLines"}
-{"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserClearForeground"}
+{"/rva":29360,"/size":32,"/vaddr":6442480304,"@id":"ZwGdiPATHOBJ_bEnumClipLines"}
+{"/rva":35888,"/size":32,"/vaddr":6442486832,"@id":"ZwUserClearForeground"}
 {"/rva":6096,"/size":32,"/vaddr":6442457040,"@id":"ZwUserEndPaint"}

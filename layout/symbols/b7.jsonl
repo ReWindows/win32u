@@ -1,8 +1,8 @@
-{"/rva":26320,"/size":0,"/vaddr":6442477264,"@id":"NtGdiEngStretchBlt"}
+{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"NtGdiEngStretchBlt"}
 {"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtGdiMaskBlt"}
-{"/rva":41040,"/size":0,"/vaddr":6442491984,"@id":"NtUserGetProcessUIContextInformation"}
-{"/rva":41392,"/size":0,"/vaddr":6442492336,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
-{"/rva":33392,"/size":32,"/vaddr":6442484336,"@id":"ZwQueryCompositionInputSinkViewId"}
+{"/rva":41072,"/size":0,"/vaddr":6442492016,"@id":"NtUserGetProcessUIContextInformation"}
+{"/rva":41424,"/size":0,"/vaddr":6442492368,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":33424,"/size":32,"/vaddr":6442484368,"@id":"ZwQueryCompositionInputSinkViewId"}
 {"/rva":7184,"/size":32,"/vaddr":6442458128,"@id":"ZwUserFindExistingCursorIcon"}
-{"/rva":43568,"/size":32,"/vaddr":6442494512,"@id":"ZwUserLayoutCompleted"}
-{"/rva":47120,"/size":32,"/vaddr":6442498064,"@id":"ZwUserSendEventMessage"}
+{"/rva":43600,"/size":32,"/vaddr":6442494544,"@id":"ZwUserLayoutCompleted"}
+{"/rva":47152,"/size":32,"/vaddr":6442498096,"@id":"ZwUserSendEventMessage"}
