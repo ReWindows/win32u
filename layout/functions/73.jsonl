@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":32,"@id":"NtGdiGetStats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":32,"@id":"NtModerncoreIdleTimerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48976,"/size":32,"@id":"NtUserSetSharedWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21632,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28096,"/size":32,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32448,"/size":32,"@id":"NtModerncoreIdleTimerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48992,"/size":32,"@id":"NtUserSetSharedWindowData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}

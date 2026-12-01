@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14896,"/size":32,"@id":"NtDCompositionSynchronize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtDxgkRegisterVailProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19248,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8656,"/size":32,"@id":"NtUserGetThreadDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11984,"/size":32,"@id":"NtUserProcessConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":32,"@id":"NtUserRedrawFrameAndHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14912,"/size":32,"@id":"NtDCompositionSynchronize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15968,"/size":32,"@id":"NtDxgkRegisterVailProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19264,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":32,"@id":"NtUserGetThreadDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":32,"@id":"NtUserProcessConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45024,"/size":32,"@id":"NtUserRedrawFrameAndHook"}

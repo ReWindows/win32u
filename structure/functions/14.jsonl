@@ -1,4 +1,3 @@
 {"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps","symbol_ids":["NtGdiDdDDIGetMultiPlaneOverlayCaps","ZwGdiDdDDIGetMultiPlaneOverlayCaps"]}
 {"@id":"NtRIMGetSourceProcessId","symbol_ids":["NtRIMGetSourceProcessId","ZwRIMGetSourceProcessId"]}
-{"@id":"NtUserRegisterPrecisionTouchpadWindow","symbol_ids":["NtUserRegisterPrecisionTouchpadWindow","ZwUserRegisterPrecisionTouchpadWindow"]}
 {"@id":"NtUserRestoreWindowDpiChanges","symbol_ids":["NtUserRestoreWindowDpiChanges","ZwUserRestoreWindowDpiChanges"]}

@@ -1,3 +1,3 @@
-{"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtGdiOffsetRgn"}
-{"/rva":6768,"/size":0,"/vaddr":6442457712,"@id":"NtUserGetCPD"}
-{"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserGetImeInfoEx"}
+{"/rva":8512,"/size":0,"/vaddr":6442459456,"@id":"NtGdiOffsetRgn"}
+{"/rva":6784,"/size":0,"/vaddr":6442457728,"@id":"NtUserGetCPD"}
+{"/rva":39488,"/size":32,"/vaddr":6442490432,"@id":"ZwUserGetImeInfoEx"}

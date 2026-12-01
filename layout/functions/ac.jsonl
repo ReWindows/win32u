@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":32,"@id":"NtUserDrainThreadCoreMessagingCompletions2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":32,"@id":"NtUserGetAncestor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":32,"@id":"NtUserOpenDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6320,"/size":32,"@id":"NtUserRegisterWindowMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37024,"/size":32,"@id":"NtUserDrainThreadCoreMessagingCompletions2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9984,"/size":32,"@id":"NtUserGetAncestor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9664,"/size":32,"@id":"NtUserOpenDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6336,"/size":32,"@id":"NtUserRegisterWindowMessage"}
