@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15264,"/size":32,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27744,"/size":32,"@id":"NtGdiGetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12032,"/size":32,"@id":"NtGdiSetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41952,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42592,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50400,"/size":32,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15312,"/size":32,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":32,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":32,"@id":"NtGdiSetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42608,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":32,"@id":"NtUserShutdownReasonDestroy"}

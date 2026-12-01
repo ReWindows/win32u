@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17056,"/size":32,"@id":"NtFlipObjectCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11552,"/size":32,"@id":"NtGdiGetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38144,"/size":32,"@id":"NtUserEnableWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11584,"/size":32,"@id":"NtUserGetOpenClipboardWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":32,"@id":"NtUserSetClassLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":32,"@id":"NtFlipObjectCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":32,"@id":"NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38192,"/size":32,"@id":"NtUserEnableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":32,"@id":"NtUserGetOpenClipboardWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":32,"@id":"NtUserSetClassLongPtr"}

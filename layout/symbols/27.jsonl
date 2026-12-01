@@ -1,7 +1,6 @@
-{"/rva":15584,"/size":0,"/vaddr":6442466528,"@id":"NtDCompositionTelemetrySetApplicationId"}
-{"/rva":17568,"/size":0,"/vaddr":6442468512,"@id":"NtGdiAddFontResourceW"}
-{"/rva":23648,"/size":0,"/vaddr":6442474592,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/rva":42112,"/size":0,"/vaddr":6442493056,"@id":"NtUserGetWindowTrackInfoAsync"}
-{"/rva":28096,"/size":32,"/vaddr":6442479040,"@id":"ZwGdiGetNumberOfPhysicalMonitors"}
-{"/rva":35392,"/size":32,"/vaddr":6442486336,"@id":"ZwUserCanBrokerForceForeground"}
-{"/rva":45312,"/size":32,"/vaddr":6442496256,"@id":"ZwUserRegisterBSDRWindow"}
+{"/rva":15632,"/size":0,"/vaddr":6442466576,"@id":"NtDCompositionTelemetrySetApplicationId"}
+{"/rva":17616,"/size":0,"/vaddr":6442468560,"@id":"NtGdiAddFontResourceW"}
+{"/rva":23696,"/size":0,"/vaddr":6442474640,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/rva":42128,"/size":0,"/vaddr":6442493072,"@id":"NtUserGetWindowTrackInfoAsync"}
+{"/rva":28144,"/size":32,"/vaddr":6442479088,"@id":"ZwGdiGetNumberOfPhysicalMonitors"}
+{"/rva":45328,"/size":32,"/vaddr":6442496272,"@id":"ZwUserRegisterBSDRWindow"}
