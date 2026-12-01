@@ -4,6 +4,5 @@
 {"@id":"NtMinGetInputTransform","symbol_ids":["NtMinGetInputTransform","ZwMinGetInputTransform"]}
 {"@id":"NtUserCreateInputContext","symbol_ids":["NtUserCreateInputContext","ZwUserCreateInputContext"]}
 {"@id":"NtUserHandleSystemThreadCreationFailure","symbol_ids":["NtUserHandleSystemThreadCreationFailure","ZwUserHandleSystemThreadCreationFailure"]}
-{"@id":"NtUserInitializePointerDeviceInjectionEx","symbol_ids":["NtUserInitializePointerDeviceInjectionEx","ZwUserInitializePointerDeviceInjectionEx"]}
 {"@id":"NtUserInjectDeviceInput","symbol_ids":["NtUserInjectDeviceInput","ZwUserInjectDeviceInput"]}
 {"@id":"NtUserRegisterLogonProcess","symbol_ids":["NtUserRegisterLogonProcess","ZwUserRegisterLogonProcess"]}

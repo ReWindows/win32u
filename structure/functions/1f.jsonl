@@ -1,5 +1,7 @@
+{"@id":"NtDCompositionSyncWait","symbol_ids":["NtDCompositionSyncWait","ZwDCompositionSyncWait"]}
 {"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC","ZwGdiCancelDC"]}
 {"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn","ZwGdiOffsetClipRgn"]}
+{"@id":"NtUserCreateSyntheticPointerDevice2","symbol_ids":["NtUserCreateSyntheticPointerDevice2","ZwUserCreateSyntheticPointerDevice2"]}
 {"@id":"NtUserDisableProcessWindowsGhosting","symbol_ids":["NtUserDisableProcessWindowsGhosting","ZwUserDisableProcessWindowsGhosting"]}
 {"@id":"NtUserGetGestureConfig","symbol_ids":["NtUserGetGestureConfig","ZwUserGetGestureConfig"]}
 {"@id":"NtUserGetHimetricScaleFactorFromPixelLocation","symbol_ids":["NtUserGetHimetricScaleFactorFromPixelLocation","ZwUserGetHimetricScaleFactorFromPixelLocation"]}

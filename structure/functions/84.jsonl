@@ -1,4 +1,3 @@
 {"@id":"NtGdiDdDDIQueryVideoMemoryInfo","symbol_ids":["NtGdiDdDDIQueryVideoMemoryInfo","ZwGdiDdDDIQueryVideoMemoryInfo"]}
-{"@id":"NtUserCallTwoParam","symbol_ids":["NtUserCallTwoParam"]}
 {"@id":"NtUserConfigureActivationObject","symbol_ids":["NtUserConfigureActivationObject","ZwUserConfigureActivationObject"]}
 {"@id":"NtUserSetSystemContentRects","symbol_ids":["NtUserSetSystemContentRects","ZwUserSetSystemContentRects"]}

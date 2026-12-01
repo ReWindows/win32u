@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":32,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":32,"@id":"NtUserGetDeviceChangeInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50064,"/size":32,"@id":"NtUserSetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11760,"/size":32,"@id":"NtUserTrackMouseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":32,"@id":"NtConfirmCompositionSurfaceIndependentFlipEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":32,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":32,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":32,"@id":"NtUserGetDeviceChangeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49840,"/size":32,"@id":"NtUserSetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":32,"@id":"NtUserTrackMouseEvent"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":32,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"NtGdiGetEmbUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12144,"/size":32,"@id":"NtGdiGetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"NtUserForceWindowToDpiForTest"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41808,"/size":32,"@id":"NtUserGetWOWClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":32,"@id":"NtUserMagSetContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":32,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":32,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":32,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":32,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":32,"@id":"NtUserForceWindowToDpiForTest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":32,"@id":"NtUserGetWOWClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43728,"/size":32,"@id":"NtUserMagSetContextInformation"}

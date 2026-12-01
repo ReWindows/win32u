@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":32,"@id":"NtGdiGetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":32,"@id":"NtKSTWait"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMITSetInputCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40528,"/size":32,"@id":"NtUserGetPointerCursorId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":32,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":32,"@id":"NtKSTWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtMITSetInputCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":32,"@id":"NtUserGetPointerCursorId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51968,"/size":48,"@id":"_guard_dispatch_icall_nop"}

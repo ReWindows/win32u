@@ -1,8 +1,9 @@
-{"/rva":15632,"/size":0,"/vaddr":6442466576,"@id":"NtDCompositionSuspendAnimations"}
-{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtFlipObjectOpen"}
-{"/rva":22288,"/size":0,"/vaddr":6442473232,"@id":"NtGdiDdDDIOpenKeyedMutex"}
-{"/rva":6736,"/size":0,"/vaddr":6442457680,"@id":"NtUserSetScrollInfo"}
-{"/rva":33968,"/size":32,"/vaddr":6442484912,"@id":"ZwRIMObserveNextInput"}
-{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserAutoRotateScreen"}
-{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserDestroyCaret"}
-{"/rva":45232,"/size":32,"/vaddr":6442496176,"@id":"ZwUserRealizePalette"}
+{"/rva":14832,"/size":0,"/vaddr":6442465776,"@id":"NtDCompositionSuspendAnimations"}
+{"/rva":16656,"/size":0,"/vaddr":6442467600,"@id":"NtFlipObjectOpen"}
+{"/rva":21680,"/size":0,"/vaddr":6442472624,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":6096,"/size":0,"/vaddr":6442457040,"@id":"NtUserSetScrollInfo"}
+{"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwRIMObserveNextInput"}
+{"/rva":34608,"/size":32,"/vaddr":6442485552,"@id":"ZwUserApplyWindowAction"}
+{"/rva":34736,"/size":32,"/vaddr":6442485680,"@id":"ZwUserAutoRotateScreen"}
+{"/rva":36368,"/size":32,"/vaddr":6442487312,"@id":"ZwUserDestroyCaret"}
+{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserRealizePalette"}

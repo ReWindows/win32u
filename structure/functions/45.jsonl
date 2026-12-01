@@ -1,3 +1,4 @@
+{"@id":"NtDxgkDisplayMuxSwitchExecute","symbol_ids":["NtDxgkDisplayMuxSwitchExecute","ZwDxgkDisplayMuxSwitchExecute"]}
 {"@id":"NtFlipObjectQueryBufferAvailableEvent","symbol_ids":["NtFlipObjectQueryBufferAvailableEvent","ZwFlipObjectQueryBufferAvailableEvent"]}
 {"@id":"NtGdiDdDDICreateSwapChain","symbol_ids":["NtGdiDdDDICreateSwapChain","ZwGdiDdDDICreateSwapChain"]}
 {"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle2","ZwGdiDdDDIOpenSyncObjectFromNtHandle2"]}

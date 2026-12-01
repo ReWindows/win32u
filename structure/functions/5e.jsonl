@@ -1,7 +1,6 @@
 {"@id":"NtDCompositionGetBatchId","symbol_ids":["NtDCompositionGetBatchId","ZwDCompositionGetBatchId"]}
 {"@id":"NtDxgkResetTrackedWorkloadStatistics","symbol_ids":["NtDxgkResetTrackedWorkloadStatistics","ZwDxgkResetTrackedWorkloadStatistics"]}
 {"@id":"NtUserBeginDeferWindowPos","symbol_ids":["NtUserBeginDeferWindowPos","ZwUserBeginDeferWindowPos"]}
-{"@id":"NtUserCanCurrentThreadChangeForeground","symbol_ids":["NtUserCanCurrentThreadChangeForeground","ZwUserCanCurrentThreadChangeForeground"]}
 {"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau","symbol_ids":["NtUserEnsureDpiDepSysMetCacheForPlateau","ZwUserEnsureDpiDepSysMetCacheForPlateau"]}
 {"@id":"NtUserGetInputDesktop","symbol_ids":["NtUserGetInputDesktop","ZwUserGetInputDesktop"]}
 {"@id":"NtUserSetDpiForWindow","symbol_ids":["NtUserSetDpiForWindow","ZwUserSetDpiForWindow"]}

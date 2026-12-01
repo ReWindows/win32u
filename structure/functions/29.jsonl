@@ -5,5 +5,6 @@
 {"@id":"NtGdiStartPage","symbol_ids":["NtGdiStartPage","ZwGdiStartPage"]}
 {"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt","ZwGdiStretchBlt"]}
 {"@id":"NtUserAlterWindowStyle","symbol_ids":["NtUserAlterWindowStyle","ZwUserAlterWindowStyle"]}
+{"@id":"NtUserDwmWindowNotificationsEnabled","symbol_ids":["NtUserDwmWindowNotificationsEnabled","ZwUserDwmWindowNotificationsEnabled"]}
 {"@id":"NtUserGetCursorInfo","symbol_ids":["NtUserGetCursorInfo","ZwUserGetCursorInfo"]}
 {"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}

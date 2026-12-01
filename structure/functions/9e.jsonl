@@ -8,4 +8,3 @@
 {"@id":"NtUserGetOemBitmapSize","symbol_ids":["NtUserGetOemBitmapSize","ZwUserGetOemBitmapSize"]}
 {"@id":"NtUserGetPointerProprietaryId","symbol_ids":["NtUserGetPointerProprietaryId","ZwUserGetPointerProprietaryId"]}
 {"@id":"NtUserRemotePassthruDisable","symbol_ids":["NtUserRemotePassthruDisable","ZwUserRemotePassthruDisable"]}
-{"@id":"NtUserSetMaxTouchpadSensitivity","symbol_ids":["NtUserSetMaxTouchpadSensitivity","ZwUserSetMaxTouchpadSensitivity"]}

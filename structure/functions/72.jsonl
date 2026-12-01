@@ -1,4 +1,5 @@
 {"@id":"NtGdiGetSystemPaletteUse","symbol_ids":["NtGdiGetSystemPaletteUse","ZwGdiGetSystemPaletteUse"]}
 {"@id":"NtUserGetUpdateRgn","symbol_ids":["NtUserGetUpdateRgn","ZwUserGetUpdateRgn"]}
+{"@id":"NtUserRaiseLowerShellWindow","symbol_ids":["NtUserRaiseLowerShellWindow","ZwUserRaiseLowerShellWindow"]}
 {"@id":"NtUserSetProcessMousewheelRoutingMode","symbol_ids":["NtUserSetProcessMousewheelRoutingMode","ZwUserSetProcessMousewheelRoutingMode"]}
 {"@id":"NtUserShellRegisterHotKey","symbol_ids":["NtUserShellRegisterHotKey","ZwUserShellRegisterHotKey"]}

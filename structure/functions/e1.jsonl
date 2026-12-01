@@ -1,3 +1,4 @@
+{"@id":"NtConfirmCompositionSurfaceIndependentFlipEntry","symbol_ids":["NtConfirmCompositionSurfaceIndependentFlipEntry","ZwConfirmCompositionSurfaceIndependentFlipEntry"]}
 {"@id":"NtGdiBRUSHOBJ_pvAllocRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvAllocRbrush","ZwGdiBRUSHOBJ_pvAllocRbrush"]}
 {"@id":"NtGdiDDCCIGetCapabilitiesString","symbol_ids":["NtGdiDDCCIGetCapabilitiesString","ZwGdiDDCCIGetCapabilitiesString"]}
 {"@id":"NtMITSetKeyboardInputRoutingPolicy","symbol_ids":["NtMITSetKeyboardInputRoutingPolicy","ZwMITSetKeyboardInputRoutingPolicy"]}

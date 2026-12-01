@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"NtDxgkVailPromoteCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":32,"@id":"NtGdiGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"NtRIMEnableMonitorMappingForDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49264,"/size":32,"@id":"NtUserSetShellChangeNotifyHWND"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":48,"@id":"NtUserWOWCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":32,"@id":"NtDxgkVailPromoteCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18224,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18768,"/size":32,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11216,"/size":32,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtRIMEnableMonitorMappingForDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48976,"/size":32,"@id":"NtUserSetShellChangeNotifyHWND"}

@@ -5,3 +5,4 @@
 {"@id":"NtUserInternalGetWindowText","symbol_ids":["NtUserInternalGetWindowText","ZwUserInternalGetWindowText"]}
 {"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint","symbol_ids":["NtUserPerMonitorDPIPhysicalToLogicalPoint","ZwUserPerMonitorDPIPhysicalToLogicalPoint"]}
 {"@id":"NtUserRemoveVisualIdentifier","symbol_ids":["NtUserRemoveVisualIdentifier","ZwUserRemoveVisualIdentifier"]}
+{"@id":"NtUserShellForegroundBoostProcess","symbol_ids":["NtUserShellForegroundBoostProcess","ZwUserShellForegroundBoostProcess"]}

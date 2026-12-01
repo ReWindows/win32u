@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17424,"/size":32,"@id":"NtFlipObjectQueryNextMessageToProducer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":32,"@id":"NtGdiSetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtMITProcessDelegateCapturedPointers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserDragDetect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5616,"/size":32,"@id":"NtUserGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":32,"@id":"NtUserGetDesktopVisualTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtFlipObjectQueryNextMessageToProducer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12144,"/size":32,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":32,"@id":"NtMITProcessDelegateCapturedPointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":32,"@id":"NtUserDragDetect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":32,"@id":"NtUserGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38864,"/size":32,"@id":"NtUserGetDesktopVisualTransform"}

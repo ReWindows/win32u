@@ -2,4 +2,3 @@
 {"@id":"NtRIMOnTimerNotification","symbol_ids":["NtRIMOnTimerNotification","ZwRIMOnTimerNotification"]}
 {"@id":"NtUserGetGUIThreadInfo","symbol_ids":["NtUserGetGUIThreadInfo","ZwUserGetGUIThreadInfo"]}
 {"@id":"NtUserRegisterBSDRWindow","symbol_ids":["NtUserRegisterBSDRWindow","ZwUserRegisterBSDRWindow"]}
-{"@id":"NtUserSetPrecisionTouchPadConfiguration","symbol_ids":["NtUserSetPrecisionTouchPadConfiguration","ZwUserSetPrecisionTouchPadConfiguration"]}

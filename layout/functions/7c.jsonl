@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28432,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtRIMOnAsyncPnpWorkNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46064,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4864,"/size":48,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":32,"@id":"NtRIMOnAsyncPnpWorkNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45744,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":32,"@id":"NtUserSetMouseInputRateLimitingTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51904,"/size":64,"@id":"__security_check_cookie"}

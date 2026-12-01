@@ -2,9 +2,10 @@
 {"@id":"NtGdiDdDDIUnOrderedPresentSwapChain","symbol_ids":["NtGdiDdDDIUnOrderedPresentSwapChain","ZwGdiDdDDIUnOrderedPresentSwapChain"]}
 {"@id":"NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["NtGdiDdNotifyFullscreenSpriteUpdate","ZwGdiDdNotifyFullscreenSpriteUpdate"]}
 {"@id":"NtUserEnableWindowResizeOptimization","symbol_ids":["NtUserEnableWindowResizeOptimization","ZwUserEnableWindowResizeOptimization"]}
+{"@id":"NtUserGetDwmCursorShape","symbol_ids":["NtUserGetDwmCursorShape","ZwUserGetDwmCursorShape"]}
 {"@id":"NtUserInitializeTouchInjection","symbol_ids":["NtUserInitializeTouchInjection","ZwUserInitializeTouchInjection"]}
+{"@id":"NtUserIsWindowDisplayChangeSuppressed","symbol_ids":["NtUserIsWindowDisplayChangeSuppressed","ZwUserIsWindowDisplayChangeSuppressed"]}
 {"@id":"NtUserSetCaretBlinkTime","symbol_ids":["NtUserSetCaretBlinkTime","ZwUserSetCaretBlinkTime"]}
-{"@id":"NtUserSetCursorContents","symbol_ids":["NtUserSetCursorContents"]}
 {"@id":"NtUserSetDisplayMapping","symbol_ids":["NtUserSetDisplayMapping","ZwUserSetDisplayMapping"]}
 {"@id":"NtUserThunkedMenuInfo","symbol_ids":["NtUserThunkedMenuInfo","ZwUserThunkedMenuInfo"]}
 {"@id":"NtUserValidateRgn","symbol_ids":["NtUserValidateRgn","ZwUserValidateRgn"]}

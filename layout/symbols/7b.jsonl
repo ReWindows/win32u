@@ -1,8 +1,9 @@
-{"/rva":14960,"/size":0,"/vaddr":6442465904,"@id":"NtDCompositionGetFrameLegacyTokens"}
-{"/rva":15856,"/size":0,"/vaddr":6442466800,"@id":"NtDuplicateCompositionInputSink"}
-{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/rva":6640,"/size":0,"/vaddr":6442457584,"@id":"NtUserNotifyWinEvent"}
-{"/rva":24240,"/size":32,"/vaddr":6442475184,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/rva":8752,"/size":32,"/vaddr":6442459696,"@id":"ZwGdiGetNearestColor"}
-{"/rva":12368,"/size":32,"/vaddr":6442463312,"@id":"ZwUserPaintMenuBar"}
-{"/rva":51696,"/size":32,"/vaddr":6442502640,"@id":"ZwUserWaitForInputIdle"}
+{"/rva":14320,"/size":0,"/vaddr":6442465264,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/rva":15088,"/size":0,"/vaddr":6442466032,"@id":"NtDuplicateCompositionInputSink"}
+{"/rva":24528,"/size":0,"/vaddr":6442475472,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":27856,"/size":0,"/vaddr":6442478800,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/rva":6000,"/size":0,"/vaddr":6442456944,"@id":"NtUserNotifyWinEvent"}
+{"/rva":23632,"/size":32,"/vaddr":6442474576,"@id":"ZwGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwGdiGetNearestColor"}
+{"/rva":11728,"/size":32,"/vaddr":6442462672,"@id":"ZwUserPaintMenuBar"}
+{"/rva":51568,"/size":32,"/vaddr":6442502512,"@id":"ZwUserWaitForInputIdle"}

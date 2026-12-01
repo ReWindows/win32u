@@ -9,5 +9,4 @@
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
 {"@id":"NtModerncoreGetNavigationWindowVisual","symbol_ids":["NtModerncoreGetNavigationWindowVisual","ZwModerncoreGetNavigationWindowVisual"]}
 {"@id":"NtUserGetKeyboardType","symbol_ids":["NtUserGetKeyboardType","ZwUserGetKeyboardType"]}
-{"@id":"NtUserRegisterUserHungAppHandlers","symbol_ids":["NtUserRegisterUserHungAppHandlers"]}
 {"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}

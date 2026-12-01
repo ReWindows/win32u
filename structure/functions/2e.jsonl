@@ -4,3 +4,4 @@
 {"@id":"NtUserDoUninitMessagePumpHook","symbol_ids":["NtUserDoUninitMessagePumpHook","ZwUserDoUninitMessagePumpHook"]}
 {"@id":"NtUserHwndQueryRedirectionInfo","symbol_ids":["NtUserHwndQueryRedirectionInfo","ZwUserHwndQueryRedirectionInfo"]}
 {"@id":"NtUserRemoteShadowCleanup","symbol_ids":["NtUserRemoteShadowCleanup","ZwUserRemoteShadowCleanup"]}
+{"@id":"NtUserSetWindowMessageCapability","symbol_ids":["NtUserSetWindowMessageCapability","ZwUserSetWindowMessageCapability"]}

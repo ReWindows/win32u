@@ -1,8 +1,6 @@
-{"@id":"NtDCompositionGetMaterialProperty","symbol_ids":["NtDCompositionGetMaterialProperty","ZwDCompositionGetMaterialProperty"]}
+{"@id":"NtDCompositionGetMaterialProperty","symbol_ids":["NtDCompositionGetMaterialProperty","NtDCompositionSetMaterialProperty","NtRIMRegisterForInput","NtUserAllowForegroundActivation","NtUserCallHwnd","NtUserCallHwndLock","NtUserCallHwndLockSafe","NtUserCallHwndOpt","NtUserCallHwndParam","NtUserCallHwndParamLock","NtUserCallHwndParamLockSafe","NtUserCallHwndSafe","NtUserCallNoParam","NtUserCallOneParam","NtUserCallTwoParam","NtUserDirectedYield","NtUserEnablePerMonitorMenuScaling","NtUserGetInternalWindowPos","NtUserGetPrecisionTouchPadConfiguration","NtUserInitTask","NtUserInitializePointerDeviceInjection","NtUserInitializePointerDeviceInjectionEx","NtUserIsQueueAttached","NtUserRegisterShellPTPListener","NtUserRegisterUserHungAppHandlers","NtUserSetCursorContents","NtUserSetPrecisionTouchPadConfiguration","NtUserSetWindowArrangement","NtUserWOWCleanup","NtUserWOWModuleUnload","NtUserWaitForMsgAndEvent","NtUserYieldTask"]}
 {"@id":"NtDxgkSetProperties","symbol_ids":["NtDxgkSetProperties","ZwDxgkSetProperties"]}
 {"@id":"NtGdiDdDDICheckExclusiveOwnership","symbol_ids":["NtGdiDdDDICheckExclusiveOwnership","ZwGdiDdDDICheckExclusiveOwnership"]}
 {"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityClass","ZwGdiDdDDIGetProcessSchedulingPriorityClass"]}
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo","ZwGdiGetCurrentDpiInfo"]}
 {"@id":"NtUserBuildHimcList","symbol_ids":["NtUserBuildHimcList","ZwUserBuildHimcList"]}
-{"@id":"NtUserInitRunThread","symbol_ids":["NtUserInitRunThread","ZwUserInitRunThread"]}
-{"@id":"NtUserInitializePointerDeviceInjection","symbol_ids":["NtUserInitializePointerDeviceInjection","ZwUserInitializePointerDeviceInjection"]}
