@@ -36,6 +36,7 @@ extern "C" {
 // Export: NtUserCanBrokerForceForeground (ABI unverified)
 // Export: NtUserDirectedYield (ABI unverified)
 // Export: NtUserEnablePerMonitorMenuScaling (ABI unverified)
+// Export: NtUserForceMaxTouchpadSensitivityForCurrentProcess (ABI unverified)
 // Export: NtUserGetInternalWindowPos (ABI unverified)
 // Export: NtUserGetPrecisionTouchPadConfiguration (ABI unverified)
 // Export: NtUserGetSuppressedWindowActions (ABI unverified)

@@ -15,4 +15,4 @@
 {"/rva":39680,"/size":32,"/vaddr":6442490624,"@id":"ZwUserGetInputLocaleInfo"}
 {"/rva":42592,"/size":32,"/vaddr":6442493536,"@id":"ZwUserInjectDeviceInput"}
 {"/rva":46560,"/size":32,"/vaddr":6442497504,"@id":"ZwUserRemoteStopScreenUpdates"}
-{"/rva":123856,"/size":0,"/vaddr":6442574800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":123920,"/size":0,"/vaddr":6442574864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
