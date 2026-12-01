@@ -1,3 +1,4 @@
 {"@id":"NtGdiDdDDIQueryVideoMemoryInfo","symbol_ids":["NtGdiDdDDIQueryVideoMemoryInfo","ZwGdiDdDDIQueryVideoMemoryInfo"]}
 {"@id":"NtUserConfigureActivationObject","symbol_ids":["NtUserConfigureActivationObject","ZwUserConfigureActivationObject"]}
+{"@id":"NtUserDwmGetThreadDesktopID","symbol_ids":["NtUserDwmGetThreadDesktopID","ZwUserDwmGetThreadDesktopID"]}
 {"@id":"NtUserSetSystemContentRects","symbol_ids":["NtUserSetSystemContentRects","ZwUserSetSystemContentRects"]}

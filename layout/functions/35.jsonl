@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":32,"@id":"NtDCompositionGetFrameSurfaceUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34704,"/size":32,"@id":"NtTokenManagerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34896,"/size":32,"@id":"NtUserAddVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40528,"/size":32,"@id":"NtUserGetMenuIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46672,"/size":32,"@id":"NtUserReleaseDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":32,"@id":"NtUserSetCaretPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":32,"@id":"NtTokenManagerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":32,"@id":"NtUserAddVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":32,"@id":"NtUserGetMenuIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"NtUserReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":32,"@id":"NtUserSetCaretPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49776,"/size":32,"@id":"NtUserSetProcessRestrictionExemption"}

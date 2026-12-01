@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtFlipObjectConsumerPostMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19280,"/size":32,"@id":"NtGdiDdDDIConfigureSharedResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":32,"@id":"NtGdiEngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiIcmBrushInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":32,"@id":"NtUserCreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16880,"/size":32,"@id":"NtFlipObjectConsumerPostMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":32,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":32,"@id":"NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":32,"@id":"NtGdiIcmBrushInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserCreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5264,"/size":32,"@id":"NtUserQueryWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}

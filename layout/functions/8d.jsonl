@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":32,"@id":"NtGdiExcludeClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserEnableNonClientDpiScaling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserGetImeHotKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46992,"/size":32,"@id":"NtUserRemoteRedrawRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":32,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":32,"@id":"NtUserEnableNonClientDpiScaling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetImeHotKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47088,"/size":32,"@id":"NtUserRemoteRedrawRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47664,"/size":32,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":32,"@id":"NtUserSetClassLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":32,"@id":"NtUserSetImeInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48976,"/size":32,"@id":"NtUserSetImeInfoEx"}

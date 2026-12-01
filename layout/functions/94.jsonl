@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":32,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":32,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":32,"@id":"NtUserEnumDisplayMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":32,"@id":"NtUserFrostCrashedWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40304,"/size":32,"@id":"NtUserGetKeyboardInputThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserGetPointerDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":32,"@id":"NtUserFrostCrashedWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40400,"/size":32,"@id":"NtUserGetKeyboardInputThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserGetPointerDeviceProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":32,"@id":"NtUserInvalidateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":32,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":32,"@id":"NtUserSetWindowRgn"}

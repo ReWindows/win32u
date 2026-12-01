@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtDxgkGetNativeFenceLogDetail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":32,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtDxgkGetNativeFenceLogDetail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiAngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":32,"@id":"NtUserGetProp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44208,"/size":32,"@id":"NtUserLockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44304,"/size":32,"@id":"NtUserLockWindowStation"}
