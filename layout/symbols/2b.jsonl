@@ -1,8 +1,8 @@
-{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"NtFlipObjectRemoveContent"}
-{"/rva":29328,"/size":0,"/vaddr":6442480272,"@id":"NtGdiResetDC"}
-{"/rva":30672,"/size":0,"/vaddr":6442481616,"@id":"NtGdiWaitForTextReady"}
-{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"NtMITSetInputObservationState"}
-{"/rva":48976,"/size":0,"/vaddr":6442499920,"@id":"NtUserSetObjectInformation"}
+{"/rva":16976,"/size":0,"/vaddr":6442467920,"@id":"NtFlipObjectRemoveContent"}
+{"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"NtGdiResetDC"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"NtGdiWaitForTextReady"}
+{"/rva":31760,"/size":0,"/vaddr":6442482704,"@id":"NtMITSetInputObservationState"}
+{"/rva":49008,"/size":0,"/vaddr":6442499952,"@id":"NtUserSetObjectInformation"}
 {"/rva":5104,"/size":0,"/vaddr":6442456048,"@id":"NtUserTranslateMessage"}
-{"/rva":16976,"/size":32,"/vaddr":6442467920,"@id":"ZwFlipObjectRemovePoolBuffer"}
-{"/rva":17776,"/size":32,"/vaddr":6442468720,"@id":"ZwGdiClearBrushAttributes"}
+{"/rva":17008,"/size":32,"/vaddr":6442467952,"@id":"ZwFlipObjectRemovePoolBuffer"}
+{"/rva":17808,"/size":32,"/vaddr":6442468752,"@id":"ZwGdiClearBrushAttributes"}

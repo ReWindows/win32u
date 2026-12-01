@@ -1,9 +1,9 @@
-{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"NtGdiConvertMetafileRect"}
-{"/rva":19184,"/size":0,"/vaddr":6442470128,"@id":"NtGdiDdDDICreateDCFromMemory"}
-{"/rva":29648,"/size":0,"/vaddr":6442480592,"@id":"NtGdiScaleViewportExtEx"}
-{"/rva":30544,"/size":0,"/vaddr":6442481488,"@id":"NtGdiUnloadPrinterDriver"}
-{"/rva":34192,"/size":0,"/vaddr":6442485136,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
-{"/rva":51952,"/size":0,"/vaddr":6442502896,"@id":"NtUserWaitForInputIdle"}
+{"/rva":17904,"/size":0,"/vaddr":6442468848,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":19216,"/size":0,"/vaddr":6442470160,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"NtGdiScaleViewportExtEx"}
+{"/rva":30576,"/size":0,"/vaddr":6442481520,"@id":"NtGdiUnloadPrinterDriver"}
+{"/rva":34224,"/size":0,"/vaddr":6442485168,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":51984,"/size":0,"/vaddr":6442502928,"@id":"NtUserWaitForInputIdle"}
 {"/rva":9424,"/size":32,"/vaddr":6442460368,"@id":"ZwGdiCreateDIBSection"}
-{"/rva":18000,"/size":32,"/vaddr":6442468944,"@id":"ZwGdiCreateEllipticRgn"}
-{"/rva":24880,"/size":32,"/vaddr":6442475824,"@id":"ZwGdiDrawEscape"}
+{"/rva":18032,"/size":32,"/vaddr":6442468976,"@id":"ZwGdiCreateEllipticRgn"}
+{"/rva":24912,"/size":32,"/vaddr":6442475856,"@id":"ZwGdiDrawEscape"}

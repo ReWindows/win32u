@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":16,"@id":"ABI_Get_currentMonitorTopologyId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14128,"/size":32,"@id":"NtDCompositionEnableMMCSS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17616,"/size":32,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17648,"/size":32,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":32,"@id":"NtGdiCloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtSetCursorInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34128,"/size":32,"@id":"NtSetCursorInputSpace"}

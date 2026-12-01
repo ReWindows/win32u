@@ -1,10 +1,10 @@
 {"/rva":4192,"/size":16,"/vaddr":6442455136,"@id":"ABI_Get_apfnClientWorkerNtDll"}
-{"/rva":15504,"/size":0,"/vaddr":6442466448,"@id":"NtDxgkDisplayMuxSwitchFinish"}
+{"/rva":15536,"/size":0,"/vaddr":6442466480,"@id":"NtDxgkDisplayMuxSwitchFinish"}
 {"/rva":11472,"/size":0,"/vaddr":6442462416,"@id":"NtGdiSetMiterLimit"}
-{"/rva":33200,"/size":0,"/vaddr":6442484144,"@id":"NtRIMAreSiblingDevices"}
-{"/rva":33648,"/size":0,"/vaddr":6442484592,"@id":"NtRIMQueryDevicePath"}
-{"/rva":36464,"/size":0,"/vaddr":6442487408,"@id":"NtUserDestroyCaret"}
-{"/rva":48208,"/size":0,"/vaddr":6442499152,"@id":"NtUserSetForegroundWindow"}
+{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":33680,"/size":0,"/vaddr":6442484624,"@id":"NtRIMQueryDevicePath"}
+{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"NtUserDestroyCaret"}
+{"/rva":48240,"/size":0,"/vaddr":6442499184,"@id":"NtUserSetForegroundWindow"}
 {"/rva":11216,"/size":32,"/vaddr":6442462160,"@id":"ZwUserDestroyMenu"}
-{"/rva":46704,"/size":32,"/vaddr":6442497648,"@id":"ZwUserRemoteShadowStop"}
-{"/rva":48240,"/size":32,"/vaddr":6442499184,"@id":"ZwUserSetForegroundWindowForApplication"}
+{"/rva":46736,"/size":32,"/vaddr":6442497680,"@id":"ZwUserRemoteShadowStop"}
+{"/rva":48272,"/size":32,"/vaddr":6442499216,"@id":"ZwUserSetForegroundWindowForApplication"}
