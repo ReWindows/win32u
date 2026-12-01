@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15936,"/size":32,"@id":"NtDxgkOutputDuplPresentToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":32,"@id":"NtGdiCLIPOBJ_cEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30624,"/size":32,"@id":"NtGdiUpdateTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31232,"/size":32,"@id":"NtMITDisableMouseIntercept"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":32,"@id":"NtUserDeferWindowDpiChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtDxgkOutputDuplPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30640,"/size":32,"@id":"NtGdiUpdateTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31248,"/size":32,"@id":"NtMITDisableMouseIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36240,"/size":32,"@id":"NtUserDeferWindowDpiChanges"}

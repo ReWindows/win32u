@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18144,"/size":32,"@id":"NtGdiCreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18944,"/size":32,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22752,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":32,"@id":"NtUserGetInteractiveControlInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43904,"/size":32,"@id":"NtUserMapPointsByVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4704,"/size":32,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18160,"/size":32,"@id":"NtGdiCreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18960,"/size":32,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":32,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"NtUserDisplayConfigSetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39728,"/size":32,"@id":"NtUserGetInteractiveControlInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":32,"@id":"NtUserMapPointsByVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":32,"@id":"NtUserUpdateDefaultDesktopThumbnail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":32,"@id":"_guard_check_icall_nop"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26304,"/size":32,"@id":"NtGdiFONTOBJ_pfdg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":32,"@id":"NtGdiGetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6464,"/size":32,"@id":"NtGdiSaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":32,"@id":"NtUserGetWindowMinimizeRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":32,"@id":"NtUserUnhookWindowsHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"NtGdiFONTOBJ_pfdg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27632,"/size":32,"@id":"NtGdiGetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6480,"/size":32,"@id":"NtGdiSaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41840,"/size":32,"@id":"NtUserGetWindowMinimizeRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51152,"/size":32,"@id":"NtUserUnhookWindowsHook"}

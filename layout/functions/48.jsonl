@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":32,"@id":"NtGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25600,"/size":32,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":32,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5536,"/size":32,"@id":"NtUserKillTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47488,"/size":32,"@id":"NtUserSetCoreWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4643,"/size":12,"@id":"RtlLookupFunctionEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21136,"/size":32,"@id":"NtGdiDdDDIGetSwapChainSurfacePhysicalAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":32,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":32,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5552,"/size":32,"@id":"NtUserKillTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47600,"/size":32,"@id":"NtUserSetCoreWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4659,"/size":12,"@id":"RtlLookupFunctionEntry"}

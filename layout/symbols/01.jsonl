@@ -1,8 +1,8 @@
-{"/rva":14176,"/size":0,"/vaddr":6442465120,"@id":"NtDCompositionGetChannels"}
-{"/rva":21536,"/size":0,"/vaddr":6442472480,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/rva":10976,"/size":0,"/vaddr":6442461920,"@id":"NtGdiModifyWorldTransform"}
-{"/rva":33088,"/size":0,"/vaddr":6442484032,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
-{"/rva":11680,"/size":0,"/vaddr":6442462624,"@id":"NtUserAttachThreadInput"}
-{"/rva":36800,"/size":0,"/vaddr":6442487744,"@id":"NtUserDoInitMessagePumpHook"}
-{"/rva":5888,"/size":0,"/vaddr":6442456832,"@id":"NtUserVkKeyScanEx"}
-{"/rva":12960,"/size":32,"/vaddr":6442463904,"@id":"ZwUserPaintDesktop"}
+{"/rva":14192,"/size":0,"/vaddr":6442465136,"@id":"NtDCompositionGetChannels"}
+{"/rva":21552,"/size":0,"/vaddr":6442472496,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":10992,"/size":0,"/vaddr":6442461936,"@id":"NtGdiModifyWorldTransform"}
+{"/rva":33104,"/size":0,"/vaddr":6442484048,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/rva":11696,"/size":0,"/vaddr":6442462640,"@id":"NtUserAttachThreadInput"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"NtUserDoInitMessagePumpHook"}
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"NtUserVkKeyScanEx"}
+{"/rva":12976,"/size":32,"/vaddr":6442463920,"@id":"ZwUserPaintDesktop"}
