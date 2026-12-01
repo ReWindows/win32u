@@ -1,0 +1,4 @@
+{"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette","ZwGdiColorCorrectPalette"]}
+{"@id":"NtUserGetWindowDisplayAffinity","symbol_ids":["NtUserGetWindowDisplayAffinity","ZwUserGetWindowDisplayAffinity"]}
+{"@id":"NtUserOpenInputDesktop","symbol_ids":["NtUserOpenInputDesktop","ZwUserOpenInputDesktop"]}
+{"@id":"NtUserTransformPoint","symbol_ids":["NtUserTransformPoint","ZwUserTransformPoint"]}

@@ -1,0 +1,4 @@
+{"@id":"NtDCompositionDestroyConnection","symbol_ids":["NtDCompositionDestroyConnection","ZwDCompositionDestroyConnection"]}
+{"@id":"NtGdiEqualRgn","symbol_ids":["NtGdiEqualRgn","ZwGdiEqualRgn"]}
+{"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification","ZwGdiSetTextJustification"]}
+{"@id":"NtUserGetDoubleClickTime","symbol_ids":["NtUserGetDoubleClickTime","ZwUserGetDoubleClickTime"]}

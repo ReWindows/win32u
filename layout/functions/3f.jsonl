@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17232,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtUserGetPointerType"}

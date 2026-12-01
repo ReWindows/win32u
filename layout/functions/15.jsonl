@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14384,"/size":32,"@id":"NtDCompositionRegisterVirtualDesktopVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11568,"/size":32,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31344,"/size":32,"@id":"NtUserCompositionInputSinkLuidFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":32,"@id":"NtUserGetWOWClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserMagSetContextInformation"}

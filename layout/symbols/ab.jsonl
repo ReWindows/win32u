@@ -1,0 +1,8 @@
+{"/rva":24240,"/size":0,"/vaddr":6442475184,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/rva":33008,"/size":0,"/vaddr":6442483952,"@id":"NtUserGetDesktopID"}
+{"/rva":39120,"/size":0,"/vaddr":6442490064,"@id":"NtUserSetWindowCompositionAttribute"}
+{"/rva":14000,"/size":32,"/vaddr":6442464944,"@id":"ZwDCompositionDuplicateSwapchainHandleToDwm"}
+{"/rva":15056,"/size":32,"/vaddr":6442466000,"@id":"ZwGdiAbortPath"}
+{"/rva":15600,"/size":32,"/vaddr":6442466544,"@id":"ZwGdiCancelDC"}
+{"/rva":18896,"/size":32,"/vaddr":6442469840,"@id":"ZwGdiDdDDIInvalidateCache"}
+{"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserSetMenu"}

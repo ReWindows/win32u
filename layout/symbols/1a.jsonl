@@ -1,0 +1,9 @@
+{"/rva":12656,"/size":0,"/vaddr":6442463600,"@id":"NtGdiBeginPath"}
+{"/rva":20784,"/size":0,"/vaddr":6442471728,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/rva":21264,"/size":0,"/vaddr":6442472208,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":11920,"/size":0,"/vaddr":6442462864,"@id":"NtUserGetCursorFrameInfo"}
+{"/rva":4176,"/size":0,"/vaddr":6442455120,"@id":"NtUserYieldTask"}
+{"/rva":20208,"/size":32,"/vaddr":6442471152,"@id":"ZwGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":8240,"/size":32,"/vaddr":6442459184,"@id":"ZwGdiOffsetRgn"}
+{"/rva":40528,"/size":48,"/vaddr":6442491472,"@id":"ZwUserSetWindowLongPtr"}
+{"/rva":7024,"/size":32,"/vaddr":6442457968,"@id":"ZwUserShowWindow"}

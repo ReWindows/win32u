@@ -1,0 +1,4 @@
+{"@id":"NtGdiDdDDISignalSynchronizationObject","symbol_ids":["NtGdiDdDDISignalSynchronizationObject","ZwGdiDdDDISignalSynchronizationObject"]}
+{"@id":"NtGdiSetDeviceGammaRamp","symbol_ids":["NtGdiSetDeviceGammaRamp","ZwGdiSetDeviceGammaRamp"]}
+{"@id":"NtUserGetTouchValidationStatus","symbol_ids":["NtUserGetTouchValidationStatus","ZwUserGetTouchValidationStatus"]}
+{"@id":"NtUserInitTask","symbol_ids":["NtUserInitTask","ZwUserInitTask"]}

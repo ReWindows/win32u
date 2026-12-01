@@ -1,0 +1,10 @@
+{"/rva":9424,"/size":0,"/vaddr":6442460368,"@id":"NtGdiDdCreateSurface"}
+{"/rva":26736,"/size":0,"/vaddr":6442477680,"@id":"NtGdiGetPhysicalMonitors"}
+{"/rva":30320,"/size":0,"/vaddr":6442481264,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/rva":37296,"/size":0,"/vaddr":6442488240,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/rva":24272,"/size":32,"/vaddr":6442475216,"@id":"ZwGdiEngCreateDeviceSurface"}
+{"/rva":24560,"/size":32,"/vaddr":6442475504,"@id":"ZwGdiEngLineTo"}
+{"/rva":30736,"/size":32,"/vaddr":6442481680,"@id":"ZwUserAssociateInputContext"}
+{"/rva":35568,"/size":32,"/vaddr":6442486512,"@id":"ZwUserInternalClipCursor"}
+{"/rva":8688,"/size":32,"/vaddr":6442459632,"@id":"ZwUserSetWindowsHookEx"}
+{"/rva":6352,"/size":32,"/vaddr":6442457296,"@id":"ZwUserSystemParametersInfo"}

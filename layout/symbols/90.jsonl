@@ -1,0 +1,10 @@
+{"/rva":21328,"/size":0,"/vaddr":6442472272,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"NtUserInitTask"}
+{"/rva":20848,"/size":32,"/vaddr":6442471792,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":21776,"/size":32,"/vaddr":6442472720,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":24336,"/size":32,"/vaddr":6442475280,"@id":"ZwGdiEngDeleteClip"}
+{"/rva":25040,"/size":32,"/vaddr":6442475984,"@id":"ZwGdiExtFloodFill"}
+{"/rva":26544,"/size":32,"/vaddr":6442477488,"@id":"ZwGdiGetOPMInformation"}
+{"/rva":28656,"/size":32,"/vaddr":6442479600,"@id":"ZwGdiSetFontXform"}

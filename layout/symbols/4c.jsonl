@@ -1,0 +1,5 @@
+{"/rva":23024,"/size":0,"/vaddr":6442473968,"@id":"NtGdiDeleteColorTransform"}
+{"/rva":14064,"/size":32,"/vaddr":6442465008,"@id":"ZwDCompositionEnableMMCSS"}
+{"/rva":17136,"/size":32,"/vaddr":6442468080,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":18608,"/size":32,"/vaddr":6442469552,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
+{"/rva":6960,"/size":32,"/vaddr":6442457904,"@id":"ZwUserGetClipboardSequenceNumber"}

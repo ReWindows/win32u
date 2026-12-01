@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14192,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5680,"/size":32,"@id":"NtUserNotifyWinEvent"}

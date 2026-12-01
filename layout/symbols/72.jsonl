@@ -1,0 +1,6 @@
+{"/rva":12944,"/size":0,"/vaddr":6442463888,"@id":"NtGdiGetSystemPaletteUse"}
+{"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtUserGetUpdateRgn"}
+{"/rva":13680,"/size":32,"/vaddr":6442464624,"@id":"ZwDCompositionConnectPipe"}
+{"/rva":27984,"/size":32,"/vaddr":6442478928,"@id":"ZwGdiQueryFonts"}
+{"/rva":37168,"/size":32,"/vaddr":6442488112,"@id":"ZwUserRegisterServicesProcess"}
+{"/rva":6672,"/size":32,"/vaddr":6442457616,"@id":"ZwUserSetProp"}

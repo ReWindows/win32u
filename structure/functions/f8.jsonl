@@ -1,0 +1,6 @@
+{"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport","ZwGdiDDCCIGetTimingReport"]}
+{"@id":"NtGdiDdSetOverlayPosition","symbol_ids":["NtGdiDdSetOverlayPosition","ZwGdiDdSetOverlayPosition"]}
+{"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt","ZwGdiEngTransparentBlt"]}
+{"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds","ZwGdiPATHOBJ_vGetBounds"]}
+{"@id":"NtHWCursorUpdatePointer","symbol_ids":["NtHWCursorUpdatePointer","ZwHWCursorUpdatePointer"]}
+{"@id":"NtUserShowScrollBar","symbol_ids":["NtUserShowScrollBar","ZwUserShowScrollBar"]}

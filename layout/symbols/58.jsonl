@@ -1,0 +1,9 @@
+{"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"NtGdiD3dValidateTextureStageState"}
+{"/rva":23568,"/size":0,"/vaddr":6442474512,"@id":"NtGdiDvpGetVideoPortLine"}
+{"/rva":5712,"/size":0,"/vaddr":6442456656,"@id":"NtGdiExtSelectClipRgn"}
+{"/rva":25360,"/size":0,"/vaddr":6442476304,"@id":"NtGdiFontIsLinked"}
+{"/rva":33264,"/size":0,"/vaddr":6442484208,"@id":"NtUserGetGuiResources"}
+{"/rva":34032,"/size":0,"/vaddr":6442484976,"@id":"NtUserGetPointerInputTransform"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"NtUserGetRawPointerDeviceData"}
+{"/rva":31696,"/size":32,"/vaddr":6442482640,"@id":"ZwUserDisableImmersiveOwner"}
+{"/rva":6768,"/size":32,"/vaddr":6442457712,"@id":"ZwUserGetIconInfo"}

@@ -1,0 +1,9 @@
+{"/rva":13520,"/size":0,"/vaddr":6442464464,"@id":"NtCreateImplicitCompositionInputSink"}
+{"/rva":13296,"/size":0,"/vaddr":6442464240,"@id":"NtGdiDeleteColorSpace"}
+{"/rva":34224,"/size":0,"/vaddr":6442485168,"@id":"NtUserGetQueueStatusReadonly"}
+{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"NtUserResolveDesktopForWOW"}
+{"/rva":18768,"/size":32,"/vaddr":6442469712,"@id":"ZwGdiDdDDIGetSetSwapChainMetadata"}
+{"/rva":27632,"/size":32,"/vaddr":6442478576,"@id":"ZwGdiPATHOBJ_bEnum"}
+{"/rva":31120,"/size":32,"/vaddr":6442482064,"@id":"ZwUserCheckAccessForIntegrityLevel"}
+{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserGetLayeredWindowAttributes"}
+{"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserQueryDisplayConfig"}

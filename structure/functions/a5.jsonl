@@ -1,0 +1,4 @@
+{"@id":"NtGdiDdDDISetStereoEnabled","symbol_ids":["NtGdiDdDDISetStereoEnabled","ZwGdiDdDDISetStereoEnabled"]}
+{"@id":"NtGdiDdUpdateOverlay","symbol_ids":["NtGdiDdUpdateOverlay","ZwGdiDdUpdateOverlay"]}
+{"@id":"NtRIMObserveNextInput","symbol_ids":["NtRIMObserveNextInput","ZwRIMObserveNextInput"]}
+{"@id":"NtUserGetDisplayConfigBufferSizes","symbol_ids":["NtUserGetDisplayConfigBufferSizes","ZwUserGetDisplayConfigBufferSizes"]}

@@ -1,0 +1,14 @@
+{"/rva":18928,"/size":0,"/vaddr":6442469872,"@id":"NtGdiDdDDILock"}
+{"/rva":26672,"/size":0,"/vaddr":6442477616,"@id":"NtGdiGetPerBandInfo"}
+{"/rva":32560,"/size":0,"/vaddr":6442483504,"@id":"NtUserFlashWindowEx"}
+{"/rva":34128,"/size":0,"/vaddr":6442485072,"@id":"NtUserGetPriorityClipboardFormat"}
+{"/rva":34928,"/size":0,"/vaddr":6442485872,"@id":"NtUserHidePointerContactVisualization"}
+{"/rva":35088,"/size":0,"/vaddr":6442486032,"@id":"NtUserImpersonateDdeClientWindow"}
+{"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"NtUserSendInteractiveControlHapticsReport"}
+{"/rva":21712,"/size":32,"/vaddr":6442472656,"@id":"ZwGdiDdDDIWaitForIdle"}
+{"/rva":6032,"/size":32,"/vaddr":6442456976,"@id":"ZwGdiExtTextOutW"}
+{"/rva":10928,"/size":32,"/vaddr":6442461872,"@id":"ZwUserAlterWindowStyle"}
+{"/rva":5968,"/size":32,"/vaddr":6442456912,"@id":"ZwUserDispatchMessage"}
+{"/rva":32848,"/size":32,"/vaddr":6442483792,"@id":"ZwUserGetComboBoxInfo"}
+{"/rva":34640,"/size":32,"/vaddr":6442485584,"@id":"ZwUserGetWindowCompositionAttribute"}
+{"/rva":39344,"/size":32,"/vaddr":6442490288,"@id":"ZwUserShowSystemCursor"}

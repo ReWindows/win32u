@@ -1,0 +1,9 @@
+{"/rva":23152,"/size":0,"/vaddr":6442474096,"@id":"NtGdiDoBanding"}
+{"/rva":27184,"/size":0,"/vaddr":6442478128,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIPinDirectFlipResources"}
+{"/rva":23568,"/size":32,"/vaddr":6442474512,"@id":"ZwGdiDvpGetVideoPortLine"}
+{"/rva":25328,"/size":32,"/vaddr":6442476272,"@id":"ZwGdiFlattenPath"}
+{"/rva":28592,"/size":32,"/vaddr":6442479536,"@id":"ZwGdiSetColorSpace"}
+{"/rva":30064,"/size":32,"/vaddr":6442481008,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
+{"/rva":7632,"/size":32,"/vaddr":6442458576,"@id":"ZwUserScrollDC"}
+{"/rva":39600,"/size":32,"/vaddr":6442490544,"@id":"ZwUserSystemParametersInfoForDpi"}

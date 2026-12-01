@@ -1,0 +1,9 @@
+{"@id":"NtGdiD3dContextDestroyAll","symbol_ids":["NtGdiD3dContextDestroyAll","ZwGdiD3dContextDestroyAll"]}
+{"@id":"NtGdiDdDDIReleaseSwapChain","symbol_ids":["NtGdiDdDDIReleaseSwapChain","ZwGdiDdDDIReleaseSwapChain"]}
+{"@id":"NtGdiDdDDISetGammaRamp","symbol_ids":["NtGdiDdDDISetGammaRamp","ZwGdiDdDDISetGammaRamp"]}
+{"@id":"NtGdiDvpCreateVideoPort","symbol_ids":["NtGdiDvpCreateVideoPort","ZwGdiDvpCreateVideoPort"]}
+{"@id":"NtGdiSetColorSpace","symbol_ids":["NtGdiSetColorSpace","ZwGdiSetColorSpace"]}
+{"@id":"NtUserBeginPaint","symbol_ids":["NtUserBeginPaint","ZwUserBeginPaint"]}
+{"@id":"NtUserClearForeground","symbol_ids":["NtUserClearForeground","ZwUserClearForeground"]}
+{"@id":"NtUserInjectGesture","symbol_ids":["NtUserInjectGesture","ZwUserInjectGesture"]}
+{"@id":"NtUserMoveWindow","symbol_ids":["NtUserMoveWindow","ZwUserMoveWindow"]}

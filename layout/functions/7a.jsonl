@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":32,"@id":"NtDCompositionSetChannelCallbackId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27440,"/size":32,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29520,"/size":32,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33392,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":32,"@id":"NtUserShowSystemCursor"}

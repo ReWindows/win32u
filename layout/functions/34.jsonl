@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17584,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":32,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11216,"/size":32,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":32,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":32,"@id":"NtUserGetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40048,"/size":32,"@id":"NtUserUpdateLayeredWindow"}

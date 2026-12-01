@@ -1,0 +1,9 @@
+{"/rva":15312,"/size":32,"/vaddr":6442466256,"@id":"ZwGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":16720,"/size":32,"/vaddr":6442467664,"@id":"ZwGdiDdCreateD3DBuffer"}
+{"/rva":20432,"/size":32,"/vaddr":6442471376,"@id":"ZwGdiDdDDIReclaimAllocations"}
+{"/rva":21040,"/size":32,"/vaddr":6442471984,"@id":"ZwGdiDdDDISetStablePowerState"}
+{"/rva":25104,"/size":32,"/vaddr":6442476048,"@id":"ZwGdiFONTOBJ_cGetGlyphs"}
+{"/rva":27376,"/size":32,"/vaddr":6442478320,"@id":"ZwGdiMakeFontDir"}
+{"/rva":12272,"/size":32,"/vaddr":6442463216,"@id":"ZwUserConvertMemHandle"}
+{"/rva":6800,"/size":32,"/vaddr":6442457744,"@id":"ZwUserExcludeUpdateRgn"}
+{"/rva":32592,"/size":32,"/vaddr":6442483536,"@id":"ZwUserFrostCrashedWindow"}

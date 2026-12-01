@@ -1,0 +1,5 @@
+{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":18256,"/size":0,"/vaddr":6442469200,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":14672,"/size":32,"/vaddr":6442465616,"@id":"ZwDCompositionTelemetryAnimationScenarioBegin"}
+{"/rva":6864,"/size":32,"/vaddr":6442457808,"@id":"ZwGdiExtGetObjectW"}
+{"/rva":12208,"/size":32,"/vaddr":6442463152,"@id":"ZwGdiSetBoundsRect"}

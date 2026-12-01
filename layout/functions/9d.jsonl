@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":32,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30864,"/size":32,"@id":"NtUserBroadcastThemeChangeEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":32,"@id":"NtUserDrawAnimatedRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7664,"/size":32,"@id":"NtUserGetObjectInformation"}

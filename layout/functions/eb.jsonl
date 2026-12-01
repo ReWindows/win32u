@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":32,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27344,"/size":32,"@id":"NtGdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13136,"/size":32,"@id":"NtGdiSetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":32,"@id":"NtUserGetKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":32,"@id":"NtUserGetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":32,"@id":"NtUserUnregisterUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":32,"@id":"NtUserValidateTimerCallback"}

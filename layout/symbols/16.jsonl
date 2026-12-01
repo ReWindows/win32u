@@ -1,0 +1,9 @@
+{"/rva":16240,"/size":0,"/vaddr":6442467184,"@id":"NtGdiD3dContextDestroy"}
+{"/rva":21200,"/size":0,"/vaddr":6442472144,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
+{"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"NtGdiEngTextOut"}
+{"/rva":18384,"/size":32,"/vaddr":6442469328,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":27952,"/size":32,"/vaddr":6442478896,"@id":"ZwGdiPtVisible"}
+{"/rva":28304,"/size":32,"/vaddr":6442479248,"@id":"ZwGdiSTROBJ_vEnumStart"}
+{"/rva":31952,"/size":32,"/vaddr":6442482896,"@id":"ZwUserDragDetect"}
+{"/rva":33520,"/size":32,"/vaddr":6442484464,"@id":"ZwUserGetKeyNameText"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserShutdownReasonDestroy"}

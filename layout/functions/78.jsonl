@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":32,"@id":"NtGdiCreateMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22672,"/size":32,"@id":"NtGdiDdReenableDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":32,"@id":"NtGdiEngEraseSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":32,"@id":"NtUserCtxDisplayIOCtl"}

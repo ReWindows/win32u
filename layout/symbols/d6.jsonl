@@ -1,0 +1,15 @@
+{"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"NtGdiDDCCIGetVCPFeature"}
+{"/rva":24368,"/size":0,"/vaddr":6442475312,"@id":"NtGdiEngDeletePalette"}
+{"/rva":25648,"/size":0,"/vaddr":6442476592,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/rva":25840,"/size":0,"/vaddr":6442476784,"@id":"NtGdiGetDeviceCaps"}
+{"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"NtGdiGetWidthTable"}
+{"/rva":4592,"/size":0,"/vaddr":6442455536,"@id":"NtGdiSelectBitmap"}
+{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":32624,"/size":0,"/vaddr":6442483568,"@id":"NtUserGetAppImeLevel"}
+{"/rva":10992,"/size":0,"/vaddr":6442461936,"@id":"NtUserGetWindowPlacement"}
+{"/rva":18128,"/size":32,"/vaddr":6442469072,"@id":"ZwGdiDdDDIEnumAdapters2"}
+{"/rva":9360,"/size":32,"/vaddr":6442460304,"@id":"ZwGdiDdDeleteSurfaceObject"}
+{"/rva":29104,"/size":32,"/vaddr":6442480048,"@id":"ZwGdiStrokeAndFillPath"}
+{"/rva":31088,"/size":32,"/vaddr":6442482032,"@id":"ZwUserChangeWindowMessageFilterEx"}
+{"/rva":35056,"/size":32,"/vaddr":6442486000,"@id":"ZwUserHwndSetRedirectionInfo"}
+{"/rva":35152,"/size":32,"/vaddr":6442486096,"@id":"ZwUserInitTask"}

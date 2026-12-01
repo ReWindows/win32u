@@ -1,0 +1,4 @@
+{"/rva":21840,"/size":0,"/vaddr":6442472784,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":28304,"/size":0,"/vaddr":6442479248,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":8688,"/size":0,"/vaddr":6442459632,"@id":"NtUserSetWindowsHookEx"}
+{"/rva":24048,"/size":32,"/vaddr":6442474992,"@id":"ZwGdiEngBitBlt"}

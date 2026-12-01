@@ -1,0 +1,8 @@
+{"/rva":27536,"/size":0,"/vaddr":6442478480,"@id":"NtGdiMonoBitmap"}
+{"/rva":30576,"/size":0,"/vaddr":6442481520,"@id":"NtUnBindCompositionSurface"}
+{"/rva":35856,"/size":0,"/vaddr":6442486800,"@id":"NtUserLayoutCompleted"}
+{"/rva":12560,"/size":0,"/vaddr":6442463504,"@id":"NtUserLockWindowUpdate"}
+{"/rva":38768,"/size":0,"/vaddr":6442489712,"@id":"NtUserSetProcessInteractionFlags"}
+{"/rva":20336,"/size":32,"/vaddr":6442471280,"@id":"ZwGdiDdDDIQueryStatistics"}
+{"/rva":6096,"/size":32,"/vaddr":6442457040,"@id":"ZwGdiRestoreDC"}
+{"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserSignalRedirectionStartComplete"}

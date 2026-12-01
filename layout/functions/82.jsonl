@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":11760,"/size":32,"@id":"NtGdiCreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":32,"@id":"NtGdiDdCreateSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23088,"/size":32,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":32,"@id":"NtGdiDvpColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25328,"/size":32,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":32,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtUserDrawMenuBarTemp"}

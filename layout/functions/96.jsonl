@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":32,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"NtGdiDdDDIAbandonSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18768,"/size":32,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18800,"/size":32,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10800,"/size":32,"@id":"NtUserCloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":32,"@id":"NtUserGetAutoRotationState"}

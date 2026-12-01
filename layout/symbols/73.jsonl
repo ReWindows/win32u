@@ -1,0 +1,10 @@
+{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"NtGdiDdAddAttachedSurface"}
+{"/rva":19376,"/size":0,"/vaddr":6442470320,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":26928,"/size":0,"/vaddr":6442477872,"@id":"NtGdiGetStats"}
+{"/rva":39184,"/size":0,"/vaddr":6442490128,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/rva":26384,"/size":32,"/vaddr":6442477328,"@id":"ZwGdiGetKerningPairs"}
+{"/rva":9776,"/size":32,"/vaddr":6442460720,"@id":"ZwUserBuildNameList"}
+{"/rva":31216,"/size":32,"/vaddr":6442482160,"@id":"ZwUserCheckWindowThreadDesktop"}
+{"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ZwUserSetGestureConfig"}
+{"/rva":4208,"/size":32,"/vaddr":6442455152,"@id":"ZwUserSetSensorPresence"}
+{"/rva":39888,"/size":32,"/vaddr":6442490832,"@id":"ZwUserUnregisterSessionPort"}

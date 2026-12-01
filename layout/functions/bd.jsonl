@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13968,"/size":32,"@id":"NtDCompositionDuplicateHandleToProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14000,"/size":32,"@id":"NtDCompositionDuplicateSwapchainHandleToDwm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":32,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":32,"@id":"NtUserDestroyAcceleratorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12592,"/size":32,"@id":"NtUserSetSystemMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":32,"@id":"NtUserUpdateInputContext"}

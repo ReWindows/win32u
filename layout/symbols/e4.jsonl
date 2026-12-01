@@ -1,0 +1,5 @@
+{"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":37328,"/size":0,"/vaddr":6442488272,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":22352,"/size":32,"/vaddr":6442473296,"@id":"ZwGdiDdGetInternalMoCompInfo"}
+{"/rva":22928,"/size":32,"/vaddr":6442473872,"@id":"ZwGdiDdUnlock"}
+{"/rva":6736,"/size":32,"/vaddr":6442457680,"@id":"ZwUserSBGetParms"}

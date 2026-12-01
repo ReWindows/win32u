@@ -1,0 +1,9 @@
+{
+  "file": "win32u.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "CE777C7E22FC4E43A47A1D6EF5E1AF03",
+  "pdb_name": "win32u.pdb",
+  "sha256": "a2be23da7aadfa9118130c939cd59d86e590957172ff404511ee6c5ec5147f15",
+  "timestamp": "1468636147"
+}

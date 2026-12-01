@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":17840,"/size":32,"@id":"NtGdiDdDDIDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9648,"/size":32,"@id":"NtGdiDdResetVisrgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"NtUserGetMouseMovePointsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7120,"/size":32,"@id":"NtUserMapVirtualKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7792,"/size":32,"@id":"NtUserUnhookWindowsHookEx"}

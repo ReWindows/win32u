@@ -1,0 +1,12 @@
+{"/rva":26352,"/size":0,"/vaddr":6442477296,"@id":"NtGdiGetGlyphOutline"}
+{"/rva":32144,"/size":0,"/vaddr":6442483088,"@id":"NtUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"NtUserGetGestureInfo"}
+{"/rva":36304,"/size":0,"/vaddr":6442487248,"@id":"NtUserModifyWindowTouchCapability"}
+{"/rva":37488,"/size":0,"/vaddr":6442488432,"@id":"NtUserRemoteRedrawScreen"}
+{"/rva":19824,"/size":32,"/vaddr":6442470768,"@id":"ZwGdiDdDDIOutputDuplPresent"}
+{"/rva":13296,"/size":32,"/vaddr":6442464240,"@id":"ZwGdiDeleteColorSpace"}
+{"/rva":28080,"/size":32,"/vaddr":6442479024,"@id":"ZwGdiResetDC"}
+{"/rva":31664,"/size":32,"/vaddr":6442482608,"@id":"ZwUserDestroyInputContext"}
+{"/rva":33232,"/size":32,"/vaddr":6442484176,"@id":"ZwUserGetGestureInfo"}
+{"/rva":12432,"/size":32,"/vaddr":6442463376,"@id":"ZwUserSetMenuDefaultItem"}
+{"/rva":94208,"/size":0,"/vaddr":6442545152,"@id":"__security_cookie"}

@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIGetMultisampleMethodList","symbol_ids":["NtGdiDdDDIGetMultisampleMethodList","ZwGdiDdDDIGetMultisampleMethodList"]}
+{"@id":"NtGdiDdDDIReclaimAllocations","symbol_ids":["NtGdiDdDDIReclaimAllocations","ZwGdiDdDDIReclaimAllocations"]}
+{"@id":"NtGdiDdGetDriverState","symbol_ids":["NtGdiDdGetDriverState","ZwGdiDdGetDriverState"]}
+{"@id":"NtGdiPatBlt","symbol_ids":["NtGdiPatBlt","ZwGdiPatBlt"]}
+{"@id":"NtUserRegisterUserApiHook","symbol_ids":["NtUserRegisterUserApiHook","ZwUserRegisterUserApiHook"]}

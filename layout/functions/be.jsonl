@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23600,"/size":32,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":32,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26960,"/size":32,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":32,"@id":"NtUserCallNoParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10288,"/size":32,"@id":"NtUserScrollWindowEx"}

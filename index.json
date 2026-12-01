@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.14393.0",
+      "key": "1468636147-CE777C7E22FC4E43A47A1D6EF5E1AF03-1",
+      "sha256": "a2be23da7aadfa9118130c939cd59d86e590957172ff404511ee6c5ec5147f15"
+    }
+  ],
+  "format": 2,
+  "module": "win32u"
+}

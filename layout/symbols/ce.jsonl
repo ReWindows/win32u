@@ -1,0 +1,7 @@
+{"/rva":8944,"/size":0,"/vaddr":6442459888,"@id":"NtGdiGetTextExtent"}
+{"/rva":32496,"/size":0,"/vaddr":6442483440,"@id":"NtUserEndMenu"}
+{"/rva":5072,"/size":0,"/vaddr":6442456016,"@id":"NtUserSetCursor"}
+{"/rva":26032,"/size":32,"/vaddr":6442476976,"@id":"ZwGdiGetEmbUFI"}
+{"/rva":26960,"/size":32,"/vaddr":6442477904,"@id":"ZwGdiGetStringBitmapW"}
+{"/rva":29456,"/size":32,"/vaddr":6442480400,"@id":"ZwGdiXFORMOBJ_iGetXform"}
+{"/rva":33552,"/size":32,"/vaddr":6442484496,"@id":"ZwUserGetKeyboardLayoutName"}

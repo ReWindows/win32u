@@ -1,0 +1,9 @@
+{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/rva":18448,"/size":0,"/vaddr":6442469392,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/rva":18608,"/size":0,"/vaddr":6442469552,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/rva":34064,"/size":0,"/vaddr":6442485008,"@id":"NtUserGetPointerType"}
+{"/rva":13936,"/size":32,"/vaddr":6442464880,"@id":"ZwDCompositionDiscardFrame"}
+{"/rva":27472,"/size":32,"/vaddr":6442478416,"@id":"ZwGdiMakeObjectXferable"}
+{"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwGdiXFORMOBJ_bApplyXform"}
+{"/rva":31920,"/size":32,"/vaddr":6442482864,"@id":"ZwUserDoSoundDisconnect"}
+{"/rva":38416,"/size":32,"/vaddr":6442489360,"@id":"ZwUserSetInteractiveCtrlRotationAngle"}

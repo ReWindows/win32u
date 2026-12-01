@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIDestroyContext","symbol_ids":["NtGdiDdDDIDestroyContext","ZwGdiDdDDIDestroyContext"]}
+{"@id":"NtGdiDdResetVisrgn","symbol_ids":["NtGdiDdResetVisrgn","ZwGdiDdResetVisrgn"]}
+{"@id":"NtUserGetMouseMovePointsEx","symbol_ids":["NtUserGetMouseMovePointsEx","ZwUserGetMouseMovePointsEx"]}
+{"@id":"NtUserMapVirtualKeyEx","symbol_ids":["NtUserMapVirtualKeyEx","ZwUserMapVirtualKeyEx"]}
+{"@id":"NtUserUnhookWindowsHookEx","symbol_ids":["NtUserUnhookWindowsHookEx","ZwUserUnhookWindowsHookEx"]}

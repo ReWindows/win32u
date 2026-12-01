@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":32,"@id":"NtGdiDDCCIGetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24368,"/size":32,"@id":"NtGdiEngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25648,"/size":32,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":32,"@id":"NtGdiGetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtGdiGetWidthTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":32,"@id":"NtGdiSelectBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32624,"/size":32,"@id":"NtUserGetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10992,"/size":32,"@id":"NtUserGetWindowPlacement"}

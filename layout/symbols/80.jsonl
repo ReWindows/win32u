@@ -1,0 +1,9 @@
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":29392,"/size":0,"/vaddr":6442480336,"@id":"NtGdiWidenPath"}
+{"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/rva":35440,"/size":0,"/vaddr":6442486384,"@id":"NtUserInjectMouseInput"}
+{"/rva":39856,"/size":0,"/vaddr":6442490800,"@id":"NtUserUnregisterHotKey"}
+{"/rva":20624,"/size":32,"/vaddr":6442471568,"@id":"ZwGdiDdDDIRender"}
+{"/rva":4336,"/size":32,"/vaddr":6442455280,"@id":"ZwUserGetKeyState"}
+{"/rva":4240,"/size":32,"/vaddr":6442455184,"@id":"ZwUserGetThreadState"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserSetWindowCompositionTransition"}

@@ -1,0 +1,14 @@
+{"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"NtDCompositionCurrentBatchId"}
+{"/rva":10096,"/size":0,"/vaddr":6442461040,"@id":"NtGdiCreateSolidBrush"}
+{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"NtGdiDdDDICreatePagingQueue"}
+{"/rva":27984,"/size":0,"/vaddr":6442478928,"@id":"NtGdiQueryFonts"}
+{"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"NtUserSetCursorIconData"}
+{"/rva":38448,"/size":0,"/vaddr":6442489392,"@id":"NtUserSetInternalWindowPos"}
+{"/rva":15088,"/size":32,"/vaddr":6442466032,"@id":"ZwGdiAddEmbFontToDC"}
+{"/rva":18544,"/size":32,"/vaddr":6442469488,"@id":"ZwGdiDdDDIGetOverlayState"}
+{"/rva":20528,"/size":32,"/vaddr":6442471472,"@id":"ZwGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":7472,"/size":32,"/vaddr":6442458416,"@id":"ZwGdiInvertRgn"}
+{"/rva":30672,"/size":32,"/vaddr":6442481616,"@id":"ZwUserAcquireInteractiveControlBackgroundAccess"}
+{"/rva":10800,"/size":32,"/vaddr":6442461744,"@id":"ZwUserCloseClipboard"}
+{"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwUserDwmKernelStartup"}
+{"/rva":38128,"/size":32,"/vaddr":6442489072,"@id":"ZwUserSetDisplayConfig"}

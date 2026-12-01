@@ -1,0 +1,3 @@
+{"@id":"NtGdiDvpGetVideoPortBandwidth","symbol_ids":["NtGdiDvpGetVideoPortBandwidth","ZwGdiDvpGetVideoPortBandwidth"]}
+{"@id":"NtGdiDvpGetVideoPortConnectInfo","symbol_ids":["NtGdiDvpGetVideoPortConnectInfo","ZwGdiDvpGetVideoPortConnectInfo"]}
+{"@id":"NtUserGetMessage","symbol_ids":["NtUserGetMessage","ZwUserGetMessage"]}

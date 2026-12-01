@@ -1,0 +1,8 @@
+{"/rva":22320,"/size":0,"/vaddr":6442473264,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":27920,"/size":0,"/vaddr":6442478864,"@id":"NtGdiPtInRegion"}
+{"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"NtUserGetKeyboardLayoutName"}
+{"/rva":35248,"/size":0,"/vaddr":6442486192,"@id":"NtUserInitializeInputDeviceInjection"}
+{"/rva":36976,"/size":0,"/vaddr":6442487920,"@id":"NtUserRegisterErrorReportingDialog"}
+{"/rva":28816,"/size":32,"/vaddr":6442479760,"@id":"ZwGdiSetPUMPDOBJ"}
+{"/rva":32688,"/size":32,"/vaddr":6442483632,"@id":"ZwUserGetCIMSSM"}
+{"/rva":34096,"/size":32,"/vaddr":6442485040,"@id":"ZwUserGetPrecisionTouchPadConfiguration"}

@@ -1,0 +1,6 @@
+{"/rva":23408,"/size":0,"/vaddr":6442474352,"@id":"NtGdiDvpGetVideoPortBandwidth"}
+{"/rva":23440,"/size":0,"/vaddr":6442474384,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
+{"/rva":4432,"/size":0,"/vaddr":6442455376,"@id":"NtUserGetMessage"}
+{"/rva":24432,"/size":32,"/vaddr":6442475376,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":36112,"/size":32,"/vaddr":6442487056,"@id":"ZwUserMNDragOver"}
+{"/rva":13232,"/size":32,"/vaddr":6442464176,"@id":"ZwUserShowWindowAsync"}

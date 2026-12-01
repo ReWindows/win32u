@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13776,"/size":32,"@id":"NtDCompositionCreateConnection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":32,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9232,"/size":32,"@id":"NtUserDestroyWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":32,"@id":"NtUserSetInteractiveControlFocus"}

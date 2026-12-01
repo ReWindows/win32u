@@ -1,0 +1,11 @@
+{"/rva":16720,"/size":0,"/vaddr":6442467664,"@id":"NtGdiDdCreateD3DBuffer"}
+{"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"NtGdiEllipse"}
+{"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"NtUserDefSetText"}
+{"/rva":37136,"/size":0,"/vaddr":6442488080,"@id":"NtUserRegisterRawInputDevices"}
+{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/rva":37872,"/size":0,"/vaddr":6442488816,"@id":"NtUserSetBrokeredForeground"}
+{"/rva":15472,"/size":32,"/vaddr":6442466416,"@id":"ZwGdiBeginGdiRendering"}
+{"/rva":16560,"/size":32,"/vaddr":6442467504,"@id":"ZwGdiDdAlphaBlt"}
+{"/rva":27856,"/size":32,"/vaddr":6442478800,"@id":"ZwGdiPolyDraw"}
+{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserInitializeClientPfnArrays"}
+{"/rva":36784,"/size":32,"/vaddr":6442487728,"@id":"ZwUserQuerySendMessage"}

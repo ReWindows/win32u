@@ -1,0 +1,2 @@
+{"@id":"NtUserInjectPointerInput","symbol_ids":["NtUserInjectPointerInput","ZwUserInjectPointerInput"]}
+{"@id":"NtUserSetImeHotKey","symbol_ids":["NtUserSetImeHotKey","ZwUserSetImeHotKey"]}

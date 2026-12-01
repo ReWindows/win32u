@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":9360,"/size":32,"@id":"NtGdiDdDeleteSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":32,"@id":"NtGdiDdUnlockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":32,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":32,"@id":"NtGdiEngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25424,"/size":32,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":32,"@id":"NtUserEnableMouseInputForCursorSuppression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11632,"/size":32,"@id":"NtUserGetClipboardFormatName"}

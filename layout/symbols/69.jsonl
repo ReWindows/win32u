@@ -1,0 +1,10 @@
+{"/rva":17904,"/size":0,"/vaddr":6442468848,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/rva":20944,"/size":0,"/vaddr":6442471888,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/rva":29872,"/size":0,"/vaddr":6442480816,"@id":"NtQueryCompositionInputSinkViewId"}
+{"/rva":34000,"/size":0,"/vaddr":6442484944,"@id":"NtUserGetPointerInfoList"}
+{"/rva":13616,"/size":32,"/vaddr":6442464560,"@id":"ZwDCompositionCommitChannel"}
+{"/rva":14864,"/size":32,"/vaddr":6442465808,"@id":"ZwDCompositionTelemetryTouchInteractionUpdate"}
+{"/rva":6320,"/size":32,"/vaddr":6442457264,"@id":"ZwGdiLineTo"}
+{"/rva":28944,"/size":32,"/vaddr":6442479888,"@id":"ZwGdiSetSystemPaletteUse"}
+{"/rva":33200,"/size":32,"/vaddr":6442484144,"@id":"ZwUserGetGestureExtArgs"}
+{"/rva":39920,"/size":32,"/vaddr":6442490864,"@id":"ZwUserUnregisterUserApiHook"}

@@ -1,0 +1,11 @@
+{"/rva":17584,"/size":0,"/vaddr":6442468528,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/rva":18064,"/size":0,"/vaddr":6442469008,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":11216,"/size":0,"/vaddr":6442462160,"@id":"NtGdiGetTransform"}
+{"/rva":9968,"/size":0,"/vaddr":6442460912,"@id":"NtGdiSetBitmapBits"}
+{"/rva":8048,"/size":0,"/vaddr":6442458992,"@id":"NtUserGetKeyboardState"}
+{"/rva":40048,"/size":0,"/vaddr":6442490992,"@id":"NtUserUpdateLayeredWindow"}
+{"/rva":17072,"/size":32,"/vaddr":6442468016,"@id":"ZwGdiDdDDICheckExclusiveOwnership"}
+{"/rva":22416,"/size":32,"/vaddr":6442473360,"@id":"ZwGdiDdGetMoCompFormats"}
+{"/rva":24976,"/size":32,"/vaddr":6442475920,"@id":"ZwGdiEnumObjects"}
+{"/rva":29904,"/size":32,"/vaddr":6442480848,"@id":"ZwQueryCompositionSurfaceBinding"}
+{"/rva":11184,"/size":32,"/vaddr":6442462128,"@id":"ZwUserTrackMouseEvent"}

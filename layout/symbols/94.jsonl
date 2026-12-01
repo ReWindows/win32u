@@ -1,0 +1,9 @@
+{"/rva":6608,"/size":0,"/vaddr":6442457552,"@id":"NtUserEnumDisplayMonitors"}
+{"/rva":32592,"/size":0,"/vaddr":6442483536,"@id":"NtUserFrostCrashedWindow"}
+{"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"NtUserGetPointerDeviceProperties"}
+{"/rva":4368,"/size":0,"/vaddr":6442455312,"@id":"NtUserInvalidateRect"}
+{"/rva":36016,"/size":0,"/vaddr":6442486960,"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint"}
+{"/rva":10672,"/size":0,"/vaddr":6442461616,"@id":"NtUserSetWindowRgn"}
+{"/rva":5904,"/size":32,"/vaddr":6442456848,"@id":"ZwGdiCombineRgn"}
+{"/rva":28240,"/size":32,"/vaddr":6442479184,"@id":"ZwGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":36336,"/size":32,"/vaddr":6442487280,"@id":"ZwUserNavigateFocus"}

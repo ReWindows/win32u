@@ -1,0 +1,7 @@
+{"/rva":25136,"/size":0,"/vaddr":6442476080,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":29840,"/size":0,"/vaddr":6442480784,"@id":"NtQueryCompositionInputSinkLuid"}
+{"/rva":12144,"/size":0,"/vaddr":6442463088,"@id":"NtUserGetClipboardData"}
+{"/rva":17808,"/size":32,"/vaddr":6442468752,"@id":"ZwGdiDdDDIDestroyAllocation2"}
+{"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwGdiGetPixel"}
+{"/rva":10608,"/size":32,"/vaddr":6442461552,"@id":"ZwUserInvalidateRgn"}
+{"/rva":38512,"/size":32,"/vaddr":6442489456,"@id":"ZwUserSetManipulationInputTarget"}

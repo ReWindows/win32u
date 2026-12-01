@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionConnectPipe","symbol_ids":["NtDCompositionConnectPipe","ZwDCompositionConnectPipe"]}
+{"@id":"NtGdiDdDDIOutputDuplGetFrameInfo","symbol_ids":["NtGdiDdDDIOutputDuplGetFrameInfo","ZwGdiDdDDIOutputDuplGetFrameInfo"]}
+{"@id":"NtGdiEngCheckAbort","symbol_ids":["NtGdiEngCheckAbort","ZwGdiEngCheckAbort"]}
+{"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc","ZwGdiStartDoc"]}
+{"@id":"NtUserGetCurrentInputMessageSource","symbol_ids":["NtUserGetCurrentInputMessageSource","ZwUserGetCurrentInputMessageSource"]}
+{"@id":"NtUserUnhookWinEvent","symbol_ids":["NtUserUnhookWinEvent","ZwUserUnhookWinEvent"]}

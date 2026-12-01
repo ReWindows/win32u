@@ -1,0 +1,13 @@
+{"/rva":19344,"/size":0,"/vaddr":6442470288,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":9680,"/size":0,"/vaddr":6442460624,"@id":"NtGdiExtCreatePen"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":27408,"/size":0,"/vaddr":6442478352,"@id":"NtGdiMakeInfoDC"}
+{"/rva":12112,"/size":0,"/vaddr":6442463056,"@id":"NtUserEmptyClipboard"}
+{"/rva":20880,"/size":32,"/vaddr":6442471824,"@id":"ZwGdiDdDDISetFSEBlock"}
+{"/rva":27056,"/size":32,"/vaddr":6442478000,"@id":"ZwGdiGetUFI"}
+{"/rva":30416,"/size":32,"/vaddr":6442481360,"@id":"ZwTokenManagerCreateCompositionTokenHandle"}
+{"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwUserGetControlBrush"}
+{"/rva":33904,"/size":32,"/vaddr":6442484848,"@id":"ZwUserGetPointerDeviceRects"}
+{"/rva":39184,"/size":32,"/vaddr":6442490128,"@id":"ZwUserSetWindowDisplayAffinity"}
+{"/rva":11600,"/size":32,"/vaddr":6442462544,"@id":"ZwUserSetWindowWord"}
+{"/rva":39856,"/size":32,"/vaddr":6442490800,"@id":"ZwUserUnregisterHotKey"}

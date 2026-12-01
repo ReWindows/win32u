@@ -1,0 +1,6 @@
+{"/rva":23984,"/size":0,"/vaddr":6442474928,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":24624,"/size":0,"/vaddr":6442475568,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"NtUserSetAutoRotation"}
+{"/rva":21584,"/size":32,"/vaddr":6442472528,"@id":"ZwGdiDdDDIUnpinDirectFlipResources"}
+{"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiEngAlphaBlend"}
+{"/rva":5328,"/size":32,"/vaddr":6442456272,"@id":"ZwUserGetProcessWindowStation"}

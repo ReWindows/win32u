@@ -1,0 +1,4 @@
+{"/rva":28080,"/size":0,"/vaddr":6442479024,"@id":"NtGdiResetDC"}
+{"/rva":38672,"/size":0,"/vaddr":6442489616,"@id":"NtUserSetObjectInformation"}
+{"/rva":4656,"/size":0,"/vaddr":6442455600,"@id":"NtUserTranslateMessage"}
+{"/rva":15728,"/size":32,"/vaddr":6442466672,"@id":"ZwGdiClearBrushAttributes"}

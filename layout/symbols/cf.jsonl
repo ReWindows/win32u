@@ -1,0 +1,5 @@
+{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"NtGdiForceUFIMapping"}
+{"/rva":36688,"/size":0,"/vaddr":6442487632,"@id":"NtUserQueryDisplayConfig"}
+{"/rva":39536,"/size":0,"/vaddr":6442490480,"@id":"NtUserSoundSentry"}
+{"/rva":6608,"/size":32,"/vaddr":6442457552,"@id":"ZwUserEnumDisplayMonitors"}
+{"/rva":40016,"/size":32,"/vaddr":6442490960,"@id":"ZwUserUpdateInstance"}

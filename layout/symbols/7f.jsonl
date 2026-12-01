@@ -1,0 +1,5 @@
+{"/rva":25968,"/size":0,"/vaddr":6442476912,"@id":"NtGdiGetDhpdev"}
+{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":5200,"/size":0,"/vaddr":6442456144,"@id":"NtUserCallNextHookEx"}
+{"/rva":34096,"/size":0,"/vaddr":6442485040,"@id":"NtUserGetPrecisionTouchPadConfiguration"}
+{"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwGdiGetAndSetDCDword"}

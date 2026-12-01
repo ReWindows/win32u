@@ -1,0 +1,12 @@
+{"/rva":15824,"/size":0,"/vaddr":6442466768,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":17488,"/size":0,"/vaddr":6442468432,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":23248,"/size":0,"/vaddr":6442474192,"@id":"NtGdiDvpCanCreateVideoPort"}
+{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"NtGdiScaleViewportExtEx"}
+{"/rva":29264,"/size":0,"/vaddr":6442480208,"@id":"NtGdiUnloadPrinterDriver"}
+{"/rva":30384,"/size":0,"/vaddr":6442481328,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
+{"/rva":40304,"/size":0,"/vaddr":6442491248,"@id":"NtUserWaitForInputIdle"}
+{"/rva":9136,"/size":32,"/vaddr":6442460080,"@id":"ZwGdiCreateDIBSection"}
+{"/rva":15952,"/size":32,"/vaddr":6442466896,"@id":"ZwGdiCreateEllipticRgn"}
+{"/rva":9648,"/size":32,"/vaddr":6442460592,"@id":"ZwGdiDdResetVisrgn"}
+{"/rva":23184,"/size":32,"/vaddr":6442474128,"@id":"ZwGdiDrawEscape"}
+{"/rva":23504,"/size":32,"/vaddr":6442474448,"@id":"ZwGdiDvpGetVideoPortFlipStatus"}

@@ -1,0 +1,3 @@
+{"@id":"NtGdiGetCharWidthW","symbol_ids":["NtGdiGetCharWidthW","ZwGdiGetCharWidthW"]}
+{"@id":"NtUserGetPointerCursorId","symbol_ids":["NtUserGetPointerCursorId","ZwUserGetPointerCursorId"]}
+{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

@@ -1,0 +1,7 @@
+{"/rva":17520,"/size":0,"/vaddr":6442468464,"@id":"NtGdiDdDDICreateDevice"}
+{"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"NtUserFindWindowEx"}
+{"/rva":11376,"/size":0,"/vaddr":6442462320,"@id":"NtUserSetInformationThread"}
+{"/rva":16528,"/size":32,"/vaddr":6442467472,"@id":"ZwGdiDdAddAttachedSurface"}
+{"/rva":25360,"/size":32,"/vaddr":6442476304,"@id":"ZwGdiFontIsLinked"}
+{"/rva":27344,"/size":32,"/vaddr":6442478288,"@id":"ZwGdiInitSpool"}
+{"/rva":39120,"/size":32,"/vaddr":6442490064,"@id":"ZwUserSetWindowCompositionAttribute"}

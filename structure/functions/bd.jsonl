@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionDuplicateHandleToProcess","symbol_ids":["NtDCompositionDuplicateHandleToProcess","ZwDCompositionDuplicateHandleToProcess"]}
+{"@id":"NtDCompositionDuplicateSwapchainHandleToDwm","symbol_ids":["NtDCompositionDuplicateSwapchainHandleToDwm","ZwDCompositionDuplicateSwapchainHandleToDwm"]}
+{"@id":"NtGdiTransparentBlt","symbol_ids":["NtGdiTransparentBlt","ZwGdiTransparentBlt"]}
+{"@id":"NtUserDestroyAcceleratorTable","symbol_ids":["NtUserDestroyAcceleratorTable","ZwUserDestroyAcceleratorTable"]}
+{"@id":"NtUserSetSystemMenu","symbol_ids":["NtUserSetSystemMenu","ZwUserSetSystemMenu"]}
+{"@id":"NtUserUpdateInputContext","symbol_ids":["NtUserUpdateInputContext","ZwUserUpdateInputContext"]}

@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIQueryAdapterInfo","symbol_ids":["NtGdiDdDDIQueryAdapterInfo","ZwGdiDdDDIQueryAdapterInfo"]}
+{"@id":"NtGdiDescribePixelFormat","symbol_ids":["NtGdiDescribePixelFormat","ZwGdiDescribePixelFormat"]}
+{"@id":"NtGdiGetPhysicalMonitorDescription","symbol_ids":["NtGdiGetPhysicalMonitorDescription","ZwGdiGetPhysicalMonitorDescription"]}
+{"@id":"NtUserDispatchMessage","symbol_ids":["NtUserDispatchMessage","ZwUserDispatchMessage"]}
+{"@id":"NtUserGetAsyncKeyState","symbol_ids":["NtUserGetAsyncKeyState","ZwUserGetAsyncKeyState"]}

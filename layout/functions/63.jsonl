@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21520,"/size":32,"@id":"NtGdiDdDDIUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":32,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12816,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}

@@ -1,0 +1,5 @@
+{"@id":"NtGdiGetDIBitsInternal","symbol_ids":["NtGdiGetDIBitsInternal","ZwGdiGetDIBitsInternal"]}
+{"@id":"NtGdiRoundRect","symbol_ids":["NtGdiRoundRect","ZwGdiRoundRect"]}
+{"@id":"NtUserBroadcastThemeChangeEvent","symbol_ids":["NtUserBroadcastThemeChangeEvent","ZwUserBroadcastThemeChangeEvent"]}
+{"@id":"NtUserDrawAnimatedRects","symbol_ids":["NtUserDrawAnimatedRects","ZwUserDrawAnimatedRects"]}
+{"@id":"NtUserGetObjectInformation","symbol_ids":["NtUserGetObjectInformation","ZwUserGetObjectInformation"]}

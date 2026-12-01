@@ -1,0 +1,11 @@
+{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":31696,"/size":0,"/vaddr":6442482640,"@id":"NtUserDisableImmersiveOwner"}
+{"/rva":6960,"/size":0,"/vaddr":6442457904,"@id":"NtUserGetClipboardSequenceNumber"}
+{"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserSetChildWindowNoActivate"}
+{"/rva":11600,"/size":0,"/vaddr":6442462544,"@id":"NtUserSetWindowWord"}
+{"/rva":39408,"/size":0,"/vaddr":6442490352,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/rva":13584,"/size":32,"/vaddr":6442464528,"@id":"ZwDCompositionBeginFrame"}
+{"/rva":16688,"/size":32,"/vaddr":6442467632,"@id":"ZwGdiDdColorControl"}
+{"/rva":10512,"/size":32,"/vaddr":6442461456,"@id":"ZwGdiDdLockD3D"}
+{"/rva":23408,"/size":32,"/vaddr":6442474352,"@id":"ZwGdiDvpGetVideoPortBandwidth"}

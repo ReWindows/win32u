@@ -1,0 +1,4 @@
+{"/rva":35760,"/size":0,"/vaddr":6442486704,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":16080,"/size":32,"/vaddr":6442467024,"@id":"ZwGdiCreateOPMProtectedOutputs"}
+{"/rva":23088,"/size":32,"/vaddr":6442474032,"@id":"ZwGdiDestroyOPMProtectedOutput"}
+{"/rva":12240,"/size":32,"/vaddr":6442463184,"@id":"ZwGdiGetBitmapDimension"}
