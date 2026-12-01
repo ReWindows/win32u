@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtFlipObjectDisconnectEndpoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24848,"/size":32,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"NtFlipObjectDisconnectEndpoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":32,"@id":"NtGdiEngGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":32,"@id":"NtUserEndDeferWindowPosEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44400,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":32,"@id":"NtUserShowWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":32,"@id":"NtUserUnregisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46160,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46096,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}

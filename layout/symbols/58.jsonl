@@ -1,10 +1,10 @@
 {"/rva":12944,"/size":0,"/vaddr":6442463888,"@id":"NtCloseCompositionInputSink"}
 {"/rva":5616,"/size":0,"/vaddr":6442456560,"@id":"NtGdiExtSelectClipRgn"}
-{"/rva":25712,"/size":0,"/vaddr":6442476656,"@id":"NtGdiFontIsLinked"}
-{"/rva":37296,"/size":0,"/vaddr":6442488240,"@id":"NtUserGetGuiResources"}
-{"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"NtUserGetPointerInputTransform"}
-{"/rva":38736,"/size":0,"/vaddr":6442489680,"@id":"NtUserGetRawPointerDeviceData"}
-{"/rva":30416,"/size":32,"/vaddr":6442481360,"@id":"ZwMITDisableMouseIntercept"}
-{"/rva":35248,"/size":32,"/vaddr":6442486192,"@id":"ZwUserDestroyPalmRejectionDelayZone"}
-{"/rva":35280,"/size":32,"/vaddr":6442486224,"@id":"ZwUserDisableImmersiveOwner"}
+{"/rva":25680,"/size":0,"/vaddr":6442476624,"@id":"NtGdiFontIsLinked"}
+{"/rva":37264,"/size":0,"/vaddr":6442488208,"@id":"NtUserGetGuiResources"}
+{"/rva":38288,"/size":0,"/vaddr":6442489232,"@id":"NtUserGetPointerInputTransform"}
+{"/rva":38704,"/size":0,"/vaddr":6442489648,"@id":"NtUserGetRawPointerDeviceData"}
+{"/rva":30384,"/size":32,"/vaddr":6442481328,"@id":"ZwMITDisableMouseIntercept"}
+{"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserDestroyPalmRejectionDelayZone"}
+{"/rva":35248,"/size":32,"/vaddr":6442486192,"@id":"ZwUserDisableImmersiveOwner"}
 {"/rva":6672,"/size":32,"/vaddr":6442457616,"@id":"ZwUserGetIconInfo"}

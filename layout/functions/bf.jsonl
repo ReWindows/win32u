@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31408,"/size":32,"@id":"NtMinQUpdateWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":32,"@id":"NtMinQUpdateWakeMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43408,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}

@@ -1,10 +1,10 @@
 {"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtGdiBitBlt"}
-{"/rva":22224,"/size":0,"/vaddr":6442473168,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
-{"/rva":38032,"/size":0,"/vaddr":6442488976,"@id":"NtUserGetPointerDevice"}
-{"/rva":46064,"/size":0,"/vaddr":6442497008,"@id":"NtUserWaitForMsgAndEvent"}
-{"/rva":29808,"/size":32,"/vaddr":6442480752,"@id":"ZwGdiTransparentBlt"}
-{"/rva":32624,"/size":32,"/vaddr":6442483568,"@id":"ZwRIMGetDevicePropertiesLockfree"}
-{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwRIMRemoveInputObserver"}
-{"/rva":33936,"/size":32,"/vaddr":6442484880,"@id":"ZwUserBroadcastThemeChangeEvent"}
+{"/rva":22192,"/size":0,"/vaddr":6442473136,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":38000,"/size":0,"/vaddr":6442488944,"@id":"NtUserGetPointerDevice"}
+{"/rva":46000,"/size":0,"/vaddr":6442496944,"@id":"NtUserWaitForMsgAndEvent"}
+{"/rva":29776,"/size":32,"/vaddr":6442480720,"@id":"ZwGdiTransparentBlt"}
+{"/rva":32592,"/size":32,"/vaddr":6442483536,"@id":"ZwRIMGetDevicePropertiesLockfree"}
+{"/rva":32880,"/size":32,"/vaddr":6442483824,"@id":"ZwRIMRemoveInputObserver"}
+{"/rva":33904,"/size":32,"/vaddr":6442484848,"@id":"ZwUserBroadcastThemeChangeEvent"}
 {"/rva":11440,"/size":32,"/vaddr":6442462384,"@id":"ZwUserCreateAcceleratorTable"}
 {"/rva":12176,"/size":32,"/vaddr":6442463120,"@id":"ZwUserThunkedMenuInfo"}

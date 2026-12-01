@@ -1,6 +1,6 @@
 {"/rva":6896,"/size":0,"/vaddr":6442457840,"@id":"NtGdiCreatePen"}
-{"/rva":20656,"/size":0,"/vaddr":6442471600,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
-{"/rva":20848,"/size":0,"/vaddr":6442471792,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":20624,"/size":0,"/vaddr":6442471568,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/rva":20816,"/size":0,"/vaddr":6442471760,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/rva":5776,"/size":0,"/vaddr":6442456720,"@id":"NtGdiRectVisible"}
 {"/rva":5456,"/size":32,"/vaddr":6442456400,"@id":"ZwGdiSetDIBitsToDeviceInternal"}
-{"/rva":39120,"/size":32,"/vaddr":6442490064,"@id":"ZwUserGetWindowBand"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserGetWindowBand"}

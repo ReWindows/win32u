@@ -1,9 +1,9 @@
-{"/rva":21488,"/size":0,"/vaddr":6442472432,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":26992,"/size":0,"/vaddr":6442477936,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"NtMinGetInputTransform"}
-{"/rva":34800,"/size":0,"/vaddr":6442485744,"@id":"NtUserCreateInputContext"}
-{"/rva":39920,"/size":0,"/vaddr":6442490864,"@id":"NtUserInitializePointerDeviceInjectionEx"}
-{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserInjectDeviceInput"}
-{"/rva":16400,"/size":32,"/vaddr":6442467344,"@id":"ZwGdiAddFontResourceW"}
+{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":26960,"/size":0,"/vaddr":6442477904,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtMinGetInputTransform"}
+{"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"NtUserCreateInputContext"}
+{"/rva":39888,"/size":0,"/vaddr":6442490832,"@id":"NtUserInitializePointerDeviceInjectionEx"}
+{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"NtUserInjectDeviceInput"}
+{"/rva":16368,"/size":32,"/vaddr":6442467312,"@id":"ZwGdiAddFontResourceW"}
 {"/rva":11120,"/size":32,"/vaddr":6442462064,"@id":"ZwGdiGetRasterizerCaps"}
 {"/rva":12528,"/size":32,"/vaddr":6442463472,"@id":"ZwGdiRemoveFontMemResourceEx"}

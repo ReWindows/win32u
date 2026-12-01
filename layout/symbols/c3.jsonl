@@ -1,7 +1,7 @@
-{"/rva":22928,"/size":0,"/vaddr":6442473872,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/rva":27120,"/size":0,"/vaddr":6442478064,"@id":"NtGdiGetPath"}
+{"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":27088,"/size":0,"/vaddr":6442478032,"@id":"NtGdiGetPath"}
 {"/rva":14064,"/size":32,"/vaddr":6442465008,"@id":"ZwDCompositionGetMaterialProperty"}
-{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":19632,"/size":32,"/vaddr":6442470576,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":12720,"/size":32,"/vaddr":6442463664,"@id":"ZwUserChangeClipboardChain"}
-{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":45872,"/size":32,"/vaddr":6442496816,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":43472,"/size":32,"/vaddr":6442494416,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":45840,"/size":32,"/vaddr":6442496784,"@id":"ZwUserUpdateWindowTrackingInfo"}

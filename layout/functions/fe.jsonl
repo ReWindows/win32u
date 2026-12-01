@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22544,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9104,"/size":32,"@id":"NtUserCallHwndParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40176,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":32,"@id":"NtUserPostMessage"}

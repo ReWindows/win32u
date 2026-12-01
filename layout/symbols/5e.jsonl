@@ -1,7 +1,7 @@
 {"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"NtDCompositionGetBatchId"}
-{"/rva":15344,"/size":0,"/vaddr":6442466288,"@id":"NtDxgkResetTrackedWorkloadStatistics"}
-{"/rva":44112,"/size":0,"/vaddr":6442495056,"@id":"NtUserSetMirrorRendering"}
-{"/rva":27504,"/size":32,"/vaddr":6442478448,"@id":"ZwGdiGetTextExtentExW"}
-{"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
-{"/rva":34640,"/size":32,"/vaddr":6442485584,"@id":"ZwUserCreateActivationGroup"}
-{"/rva":40848,"/size":32,"/vaddr":6442491792,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"NtDxgkResetTrackedWorkloadStatistics"}
+{"/rva":44080,"/size":0,"/vaddr":6442495024,"@id":"NtUserSetMirrorRendering"}
+{"/rva":27472,"/size":32,"/vaddr":6442478416,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":34608,"/size":32,"/vaddr":6442485552,"@id":"ZwUserCreateActivationGroup"}
+{"/rva":40816,"/size":32,"/vaddr":6442491760,"@id":"ZwUserLogicalToPhysicalPoint"}

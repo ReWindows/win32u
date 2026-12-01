@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13744,"/size":32,"@id":"NtDCompositionDuplicateHandleToProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13776,"/size":32,"@id":"NtDCompositionDuplicateSwapchainHandleToDwm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtGdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":32,"@id":"NtRIMGetDevicePreparsedData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":32,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32496,"/size":32,"@id":"NtRIMGetDevicePreparsedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":32,"@id":"NtUserDestroyAcceleratorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12144,"/size":32,"@id":"NtUserSetSystemMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45712,"/size":32,"@id":"NtUserUpdateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45680,"/size":32,"@id":"NtUserUpdateInputContext"}

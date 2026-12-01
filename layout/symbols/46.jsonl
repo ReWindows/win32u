@@ -1,10 +1,10 @@
 {"/rva":14128,"/size":0,"/vaddr":6442465072,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
-{"/rva":15408,"/size":0,"/vaddr":6442466352,"@id":"NtDxgkSubmitPresentToHwQueue"}
-{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"NtGdiDdDDIOutputDuplPresent"}
-{"/rva":22032,"/size":0,"/vaddr":6442472976,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/rva":15376,"/size":0,"/vaddr":6442466320,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/rva":21424,"/size":0,"/vaddr":6442472368,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/rva":22000,"/size":0,"/vaddr":6442472944,"@id":"NtGdiDdDDIQueryStatistics"}
 {"/rva":9616,"/size":0,"/vaddr":6442460560,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionReferenceSharedResourceOnDwmChannel"}
-{"/rva":30768,"/size":32,"/vaddr":6442481712,"@id":"ZwMITPrepareReceiveInputMessage"}
+{"/rva":30736,"/size":32,"/vaddr":6442481680,"@id":"ZwMITPrepareReceiveInputMessage"}
 {"/rva":9584,"/size":32,"/vaddr":6442460528,"@id":"ZwUserGetAncestor"}
 {"/rva":8240,"/size":32,"/vaddr":6442459184,"@id":"ZwUserGetThreadDesktop"}
 {"/rva":5648,"/size":32,"/vaddr":6442456592,"@id":"ZwUserIsClipboardFormatAvailable"}

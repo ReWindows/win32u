@@ -1,9 +1,9 @@
-{"/rva":21808,"/size":0,"/vaddr":6442472752,"@id":"NtGdiDdDDIQueryFSEBlock"}
-{"/rva":31664,"/size":0,"/vaddr":6442482608,"@id":"NtModerncoreGetResizeDCompositionSynchronizationObject"}
-{"/rva":26288,"/size":32,"/vaddr":6442477232,"@id":"ZwGdiGetDeviceCaps"}
-{"/rva":26576,"/size":32,"/vaddr":6442477520,"@id":"ZwGdiGetEudcTimeStampEx"}
-{"/rva":27216,"/size":32,"/vaddr":6442478160,"@id":"ZwGdiGetPhysicalMonitors"}
-{"/rva":30512,"/size":32,"/vaddr":6442481456,"@id":"ZwMITGetCursorUpdateHandle"}
-{"/rva":35696,"/size":32,"/vaddr":6442486640,"@id":"ZwUserDrawCaption"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"NtGdiDdDDIQueryFSEBlock"}
+{"/rva":31632,"/size":0,"/vaddr":6442482576,"@id":"NtModerncoreGetResizeDCompositionSynchronizationObject"}
+{"/rva":26256,"/size":32,"/vaddr":6442477200,"@id":"ZwGdiGetDeviceCaps"}
+{"/rva":26544,"/size":32,"/vaddr":6442477488,"@id":"ZwGdiGetEudcTimeStampEx"}
+{"/rva":27184,"/size":32,"/vaddr":6442478128,"@id":"ZwGdiGetPhysicalMonitors"}
+{"/rva":30480,"/size":32,"/vaddr":6442481424,"@id":"ZwMITGetCursorUpdateHandle"}
+{"/rva":35664,"/size":32,"/vaddr":6442486608,"@id":"ZwUserDrawCaption"}
 {"/rva":12560,"/size":32,"/vaddr":6442463504,"@id":"ZwUserEnumDisplaySettings"}
 {"/rva":7024,"/size":32,"/vaddr":6442457968,"@id":"ZwUserMapVirtualKeyEx"}

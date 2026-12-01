@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":32,"@id":"NtCompositorUpdateLastInputTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18480,"/size":32,"@id":"NtGdiDdDDICreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiDdDDICreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtUserFindWindowEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":32,"@id":"NtUserSetInformationThread"}

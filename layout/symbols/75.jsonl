@@ -1,9 +1,9 @@
 {"/rva":9840,"/size":0,"/vaddr":6442460784,"@id":"NtGdiCreateClientObj"}
-{"/rva":25072,"/size":0,"/vaddr":6442476016,"@id":"NtGdiEngStretchBltROP"}
-{"/rva":37648,"/size":0,"/vaddr":6442488592,"@id":"NtUserGetKeyNameText"}
-{"/rva":24048,"/size":32,"/vaddr":6442474992,"@id":"ZwGdiDoBanding"}
-{"/rva":25840,"/size":32,"/vaddr":6442476784,"@id":"ZwGdiGetAppliedDeviceGammaRamp"}
-{"/rva":28080,"/size":32,"/vaddr":6442479024,"@id":"ZwGdiOffsetClipRgn"}
-{"/rva":33168,"/size":32,"/vaddr":6442484112,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
+{"/rva":25040,"/size":0,"/vaddr":6442475984,"@id":"NtGdiEngStretchBltROP"}
+{"/rva":37616,"/size":0,"/vaddr":6442488560,"@id":"NtUserGetKeyNameText"}
+{"/rva":24016,"/size":32,"/vaddr":6442474960,"@id":"ZwGdiDoBanding"}
+{"/rva":25808,"/size":32,"/vaddr":6442476752,"@id":"ZwGdiGetAppliedDeviceGammaRamp"}
+{"/rva":28048,"/size":32,"/vaddr":6442478992,"@id":"ZwGdiOffsetClipRgn"}
+{"/rva":33136,"/size":32,"/vaddr":6442484080,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":11280,"/size":32,"/vaddr":6442462224,"@id":"ZwUserAttachThreadInput"}
 {"/rva":7280,"/size":32,"/vaddr":6442458224,"@id":"ZwUserInternalGetWindowText"}

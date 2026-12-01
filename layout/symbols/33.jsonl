@@ -1,8 +1,8 @@
-{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/rva":23760,"/size":0,"/vaddr":6442474704,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/rva":31312,"/size":0,"/vaddr":6442482256,"@id":"NtMinInteropCoreMessagingWithInput"}
+{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/rva":23728,"/size":0,"/vaddr":6442474672,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"NtMinInteropCoreMessagingWithInput"}
 {"/rva":8528,"/size":0,"/vaddr":6442459472,"@id":"NtUserSetWindowsHookEx"}
-{"/rva":24368,"/size":32,"/vaddr":6442475312,"@id":"ZwGdiEngBitBlt"}
-{"/rva":31408,"/size":32,"/vaddr":6442482352,"@id":"ZwMinQUpdateWakeMask"}
-{"/rva":32784,"/size":32,"/vaddr":6442483728,"@id":"ZwRIMOnTimerNotification"}
+{"/rva":24336,"/size":32,"/vaddr":6442475280,"@id":"ZwGdiEngBitBlt"}
+{"/rva":31376,"/size":32,"/vaddr":6442482320,"@id":"ZwMinQUpdateWakeMask"}
+{"/rva":32752,"/size":32,"/vaddr":6442483696,"@id":"ZwRIMOnTimerNotification"}

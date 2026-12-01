@@ -1,9 +1,9 @@
 {"/rva":13328,"/size":0,"/vaddr":6442464272,"@id":"NtDCompositionCommitChannel"}
-{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtModerncoreSetNavigationServiceSid"}
-{"/rva":32112,"/size":0,"/vaddr":6442483056,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/rva":31856,"/size":0,"/vaddr":6442482800,"@id":"NtModerncoreSetNavigationServiceSid"}
+{"/rva":32080,"/size":0,"/vaddr":6442483024,"@id":"NtQueryCompositionInputQueueAndTransform"}
 {"/rva":7280,"/size":0,"/vaddr":6442458224,"@id":"NtUserInternalGetWindowText"}
-{"/rva":41424,"/size":0,"/vaddr":6442492368,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/rva":42704,"/size":0,"/vaddr":6442493648,"@id":"NtUserRemoveVisualIdentifier"}
+{"/rva":41392,"/size":0,"/vaddr":6442492336,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":42672,"/size":0,"/vaddr":6442493616,"@id":"NtUserRemoveVisualIdentifier"}
 {"/rva":8176,"/size":32,"/vaddr":6442459120,"@id":"ZwGdiStretchDIBitsInternal"}
-{"/rva":34768,"/size":32,"/vaddr":6442485712,"@id":"ZwUserCreateEmptyCursorObject"}
+{"/rva":34736,"/size":32,"/vaddr":6442485680,"@id":"ZwUserCreateEmptyCursorObject"}
 {"/rva":6096,"/size":32,"/vaddr":6442457040,"@id":"ZwUserShowScrollBar"}
