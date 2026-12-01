@@ -1,11 +1,11 @@
 {"/rva":21552,"/size":0,"/vaddr":6442472496,"@id":"NtGdiDdDDIInvalidateCache"}
 {"/rva":6544,"/size":0,"/vaddr":6442457488,"@id":"NtUserGetForegroundWindow"}
-{"/rva":48080,"/size":0,"/vaddr":6442499024,"@id":"NtUserSetCursorPos"}
+{"/rva":48176,"/size":0,"/vaddr":6442499120,"@id":"NtUserSetCursorPos"}
 {"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"ZwDCompositionSetChildRootVisual"}
 {"/rva":23888,"/size":32,"/vaddr":6442474832,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":24688,"/size":32,"/vaddr":6442475632,"@id":"ZwGdiDdDDIUpdateOverlay"}
 {"/rva":26160,"/size":32,"/vaddr":6442477104,"@id":"ZwGdiEngStretchBlt"}
 {"/rva":31376,"/size":32,"/vaddr":6442482320,"@id":"ZwKSTInitialize"}
-{"/rva":43408,"/size":32,"/vaddr":6442494352,"@id":"ZwUserIsMouseInPointerEnabled"}
-{"/rva":44688,"/size":32,"/vaddr":6442495632,"@id":"ZwUserNotifyOverlayWindow"}
+{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserIsMouseInPointerEnabled"}
+{"/rva":44784,"/size":32,"/vaddr":6442495728,"@id":"ZwUserNotifyOverlayWindow"}
 {"/rva":12144,"/size":32,"/vaddr":6442463088,"@id":"ZwUserRemoveMenu"}

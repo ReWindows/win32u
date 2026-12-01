@@ -1,10 +1,10 @@
 {"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"NtGdiCreateHatchBrushInternal"}
 {"/rva":27600,"/size":0,"/vaddr":6442478544,"@id":"NtGdiGetEntry"}
 {"/rva":29392,"/size":0,"/vaddr":6442480336,"@id":"NtGdiPathToRegion"}
-{"/rva":49008,"/size":0,"/vaddr":6442499952,"@id":"NtUserSetMenuContextHelpId"}
+{"/rva":49136,"/size":0,"/vaddr":6442500080,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":18544,"/size":32,"/vaddr":6442469488,"@id":"ZwGdiCreateSessionMappedDIBSection"}
 {"/rva":27952,"/size":32,"/vaddr":6442478896,"@id":"ZwGdiGetMiterLimit"}
-{"/rva":40624,"/size":32,"/vaddr":6442491568,"@id":"ZwUserGetPointerCursorId"}
+{"/rva":40688,"/size":32,"/vaddr":6442491632,"@id":"ZwUserGetPointerCursorId"}
 {"/rva":5584,"/size":32,"/vaddr":6442456528,"@id":"ZwUserKillTimer"}
-{"/rva":46384,"/size":32,"/vaddr":6442497328,"@id":"ZwUserRegisterUserApiHook"}
-{"/rva":46672,"/size":32,"/vaddr":6442497616,"@id":"ZwUserRemoteNotify"}
+{"/rva":46480,"/size":32,"/vaddr":6442497424,"@id":"ZwUserRegisterUserApiHook"}
+{"/rva":46768,"/size":32,"/vaddr":6442497712,"@id":"ZwUserRemoteNotify"}

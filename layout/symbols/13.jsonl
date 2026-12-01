@@ -1,10 +1,10 @@
 {"/rva":13904,"/size":0,"/vaddr":6442464848,"@id":"NtDCompositionCreateConnection"}
 {"/rva":13040,"/size":0,"/vaddr":6442463984,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"NtUserDestroyWindow"}
-{"/rva":48720,"/size":0,"/vaddr":6442499664,"@id":"NtUserSetInteractiveControlFocus"}
+{"/rva":48848,"/size":0,"/vaddr":6442499792,"@id":"NtUserSetInteractiveControlFocus"}
 {"/rva":22192,"/size":32,"/vaddr":6442473136,"@id":"ZwGdiDdDDIOpenProtectedSessionFromNtHandle"}
 {"/rva":22320,"/size":32,"/vaddr":6442473264,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":30960,"/size":32,"/vaddr":6442481904,"@id":"ZwGdiUpdateColors"}
-{"/rva":36208,"/size":32,"/vaddr":6442487152,"@id":"ZwUserCreatePopupMenu"}
-{"/rva":36304,"/size":32,"/vaddr":6442487248,"@id":"ZwUserCreateWindowStation"}
-{"/rva":48400,"/size":32,"/vaddr":6442499344,"@id":"ZwUserSetFeatureReportResponse"}
+{"/rva":36240,"/size":32,"/vaddr":6442487184,"@id":"ZwUserCreatePopupMenu"}
+{"/rva":36336,"/size":32,"/vaddr":6442487280,"@id":"ZwUserCreateWindowStation"}
+{"/rva":48496,"/size":32,"/vaddr":6442499440,"@id":"ZwUserSetFeatureReportResponse"}

@@ -1,9 +1,9 @@
 {"/rva":16784,"/size":0,"/vaddr":6442467728,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
 {"/rva":30320,"/size":0,"/vaddr":6442481264,"@id":"NtGdiSetIcmMode"}
 {"/rva":9104,"/size":0,"/vaddr":6442460048,"@id":"NtUserGetTitleBarInfo"}
-{"/rva":43376,"/size":0,"/vaddr":6442494320,"@id":"NtUserIsInterceptWindow"}
+{"/rva":43472,"/size":0,"/vaddr":6442494416,"@id":"NtUserIsInterceptWindow"}
 {"/rva":12144,"/size":0,"/vaddr":6442463088,"@id":"NtUserRemoveMenu"}
-{"/rva":47280,"/size":0,"/vaddr":6442498224,"@id":"NtUserResetDblClk"}
+{"/rva":47376,"/size":0,"/vaddr":6442498320,"@id":"NtUserResetDblClk"}
 {"/rva":13296,"/size":32,"/vaddr":6442464240,"@id":"ZwBindCompositionSurface"}
 {"/rva":23376,"/size":32,"/vaddr":6442474320,"@id":"ZwGdiDdDDIReleaseSwapChain"}
 {"/rva":6640,"/size":32,"/vaddr":6442457584,"@id":"ZwGdiGetDCDword"}

@@ -1,8 +1,8 @@
 {"/rva":9584,"/size":0,"/vaddr":6442460528,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"NtUserDestroyPalmRejectionDelayZone"}
+{"/rva":36816,"/size":0,"/vaddr":6442487760,"@id":"NtUserDestroyPalmRejectionDelayZone"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetSystemContentRects"}
-{"/rva":43856,"/size":0,"/vaddr":6442494800,"@id":"NtUserLoadKeyboardLayoutEx"}
+{"/rva":43952,"/size":0,"/vaddr":6442494896,"@id":"NtUserLoadKeyboardLayoutEx"}
 {"/rva":5488,"/size":0,"/vaddr":6442456432,"@id":"NtUserSetTimer"}
 {"/rva":23056,"/size":32,"/vaddr":6442474000,"@id":"ZwGdiDdDDIQueryResourceInfo"}
 {"/rva":28464,"/size":32,"/vaddr":6442479408,"@id":"ZwGdiGetStats"}
-{"/rva":37072,"/size":32,"/vaddr":6442488016,"@id":"ZwUserDoSoundConnect"}
+{"/rva":37104,"/size":32,"/vaddr":6442488048,"@id":"ZwUserDoSoundConnect"}

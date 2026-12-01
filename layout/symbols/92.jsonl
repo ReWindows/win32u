@@ -1,5 +1,5 @@
 {"/rva":15344,"/size":0,"/vaddr":6442466288,"@id":"NtDxgkConnectDoorbell"}
-{"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"NtUserEnsureOemBitmapInfoForDpi"}
+{"/rva":38448,"/size":0,"/vaddr":6442489392,"@id":"NtUserEnsureOemBitmapInfoForDpi"}
 {"/rva":31984,"/size":32,"/vaddr":6442482928,"@id":"ZwMITProcessDelegateCapturedPointers"}
 {"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
 {"/rva":35920,"/size":32,"/vaddr":6442486864,"@id":"ZwUserConvertToInterceptWindow"}

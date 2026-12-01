@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":32,"@id":"NtUserExcludeUpdateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9776,"/size":32,"@id":"NtUserGetAtomName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":32,"@id":"NtUserHideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":32,"@id":"NtUserSetAppImeLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":32,"@id":"NtUserTrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47728,"/size":32,"@id":"NtUserSetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":32,"@id":"NtUserTrackPopupMenuEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4717,"/size":35,"@id":"RtlUnhandledExceptionFilter"}

@@ -2,12 +2,12 @@
 {"/rva":28464,"/size":0,"/vaddr":6442479408,"@id":"NtGdiGetStats"}
 {"/rva":32848,"/size":0,"/vaddr":6442483792,"@id":"NtModerncoreIdleTimerThread"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserForceMaxTouchpadSensitivityForCurrentProcess"}
-{"/rva":49584,"/size":0,"/vaddr":6442500528,"@id":"NtUserSetSharedWindowData"}
-{"/rva":50288,"/size":0,"/vaddr":6442501232,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/rva":49712,"/size":0,"/vaddr":6442500656,"@id":"NtUserSetSharedWindowData"}
+{"/rva":50416,"/size":0,"/vaddr":6442501360,"@id":"NtUserSetWindowDisplayAffinity"}
 {"/rva":27888,"/size":32,"/vaddr":6442478832,"@id":"ZwGdiGetKerningPairs"}
 {"/rva":9904,"/size":32,"/vaddr":6442460848,"@id":"ZwUserBuildNameList"}
 {"/rva":35536,"/size":32,"/vaddr":6442486480,"@id":"ZwUserCheckWindowThreadDesktop"}
-{"/rva":38864,"/size":32,"/vaddr":6442489808,"@id":"ZwUserGetClassIcoCur"}
-{"/rva":48560,"/size":32,"/vaddr":6442499504,"@id":"ZwUserSetGestureConfig"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserGetClassIcoCur"}
+{"/rva":48688,"/size":32,"/vaddr":6442499632,"@id":"ZwUserSetGestureConfig"}
 {"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserSetSensorPresence"}
-{"/rva":51600,"/size":32,"/vaddr":6442502544,"@id":"ZwUserUnregisterSessionPort"}
+{"/rva":51728,"/size":32,"/vaddr":6442502672,"@id":"ZwUserUnregisterSessionPort"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29840,"/size":32,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":32,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9360,"/size":32,"@id":"NtUserCalcMenuBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":32,"@id":"NtUserEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":32,"@id":"NtUserMNDragOver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":32,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45392,"/size":32,"@id":"NtUserRealWaitMessageEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":32,"@id":"NtUserEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":32,"@id":"NtUserMNDragOver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":32,"@id":"NtUserPhysicalToLogicalDpiPointForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserRealWaitMessageEx"}

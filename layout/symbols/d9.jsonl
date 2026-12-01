@@ -5,6 +5,6 @@
 {"/rva":33872,"/size":32,"/vaddr":6442484816,"@id":"ZwRIMObserveNextInput"}
 {"/rva":34864,"/size":32,"/vaddr":6442485808,"@id":"ZwUserApplyWindowAction"}
 {"/rva":34992,"/size":32,"/vaddr":6442485936,"@id":"ZwUserAutoRotateScreen"}
-{"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserDestroyCaret"}
-{"/rva":45424,"/size":32,"/vaddr":6442496368,"@id":"ZwUserRealizePalette"}
-{"/rva":49488,"/size":32,"/vaddr":6442500432,"@id":"ZwUserSetProcessWin32Capabilities"}
+{"/rva":36720,"/size":32,"/vaddr":6442487664,"@id":"ZwUserDestroyCaret"}
+{"/rva":45520,"/size":32,"/vaddr":6442496464,"@id":"ZwUserRealizePalette"}
+{"/rva":49616,"/size":32,"/vaddr":6442500560,"@id":"ZwUserSetProcessWin32Capabilities"}

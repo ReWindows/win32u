@@ -1,11 +1,11 @@
 {"/rva":16592,"/size":0,"/vaddr":6442467536,"@id":"NtDxgkVailDisconnect"}
 {"/rva":32368,"/size":0,"/vaddr":6442483312,"@id":"NtMapVisualRelativePoints"}
-{"/rva":43536,"/size":0,"/vaddr":6442494480,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":43632,"/size":0,"/vaddr":6442494576,"@id":"NtUserIsTopLevelWindow"}
 {"/rva":18448,"/size":32,"/vaddr":6442469392,"@id":"ZwGdiCreateOPMProtectedOutputs"}
 {"/rva":25072,"/size":32,"/vaddr":6442476016,"@id":"ZwGdiDestroyOPMProtectedOutput"}
 {"/rva":12208,"/size":32,"/vaddr":6442463152,"@id":"ZwGdiGetBitmapDimension"}
 {"/rva":31504,"/size":32,"/vaddr":6442482448,"@id":"ZwMITConfigureVirtualTouchpad"}
 {"/rva":35440,"/size":32,"/vaddr":6442486384,"@id":"ZwUserCheckImeShowStatusInThread"}
-{"/rva":41552,"/size":32,"/vaddr":6442492496,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}
-{"/rva":44624,"/size":32,"/vaddr":6442495568,"@id":"ZwUserNlsKbdSendIMENotification"}
+{"/rva":41616,"/size":32,"/vaddr":6442492560,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":44720,"/size":32,"/vaddr":6442495664,"@id":"ZwUserNlsKbdSendIMENotification"}
 {"/rva":53640,"/size":0,"/vaddr":6442504584,"@id":"__imp_NtTerminateProcess"}

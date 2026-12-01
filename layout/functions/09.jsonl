@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":32,"@id":"NtFlipObjectAddContent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtRIMRemoveInputObserver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":32,"@id":"NtUserAssociateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":32,"@id":"NtUserDiscardPointerFrameMessages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36976,"/size":32,"@id":"NtUserDiscardPointerFrameMessages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5104,"/size":32,"@id":"NtUserWaitMessage"}

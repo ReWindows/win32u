@@ -5,5 +5,5 @@
 {"/rva":15664,"/size":32,"/vaddr":6442466608,"@id":"ZwDxgkDisplayMuxSwitchExecute"}
 {"/rva":23248,"/size":32,"/vaddr":6442474192,"@id":"ZwGdiDdDDIReclaimAllocations2"}
 {"/rva":24496,"/size":32,"/vaddr":6442475440,"@id":"ZwGdiDdDDITrimProcessCommitment"}
-{"/rva":44944,"/size":32,"/vaddr":6442495888,"@id":"ZwUserPostKeyboardInputMessage"}
-{"/rva":49680,"/size":32,"/vaddr":6442500624,"@id":"ZwUserSetShellWindowEx"}
+{"/rva":45040,"/size":32,"/vaddr":6442495984,"@id":"ZwUserPostKeyboardInputMessage"}
+{"/rva":49808,"/size":32,"/vaddr":6442500752,"@id":"ZwUserSetShellWindowEx"}

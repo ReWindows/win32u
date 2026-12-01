@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23568,"/size":32,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":32,"@id":"NtGdiStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":32,"@id":"NtModerncoreGetWindowContentVisual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40560,"/size":32,"@id":"NtUserGetOemBitmapSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserGetPointerProprietaryId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46704,"/size":32,"@id":"NtUserRemotePassthruDisable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48944,"/size":32,"@id":"NtUserSetMaxTouchpadSensitivity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":32,"@id":"NtUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":32,"@id":"NtUserGetOemBitmapSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41072,"/size":32,"@id":"NtUserGetPointerProprietaryId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":32,"@id":"NtUserRemotePassthruDisable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetMaxTouchpadSensitivity"}

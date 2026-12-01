@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22320,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11472,"/size":32,"@id":"NtGdiSetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51088,"/size":32,"@id":"NtUserSuppressWindowDisplayChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52592,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":32,"@id":"NtUserSuppressWindowDisplayChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52720,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}

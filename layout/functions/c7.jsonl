@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":32,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25616,"/size":32,"@id":"NtGdiEngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":32,"@id":"NtGdiIcmBrushInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36144,"/size":32,"@id":"NtUserCreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39440,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"NtUserCreateMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5232,"/size":32,"@id":"NtUserQueryWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45360,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}

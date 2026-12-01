@@ -4,13 +4,13 @@
 {"/rva":33904,"/size":0,"/vaddr":6442484848,"@id":"NtRIMOnAsyncPnpWorkNotification"}
 {"/rva":34352,"/size":0,"/vaddr":6442485296,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":35920,"/size":0,"/vaddr":6442486864,"@id":"NtUserConvertToInterceptWindow"}
-{"/rva":46288,"/size":0,"/vaddr":6442497232,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/rva":46384,"/size":0,"/vaddr":6442497328,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/rva":25712,"/size":32,"/vaddr":6442476656,"@id":"ZwGdiEngCreateDeviceSurface"}
 {"/rva":26000,"/size":32,"/vaddr":6442476944,"@id":"ZwGdiEngLineTo"}
 {"/rva":33744,"/size":32,"/vaddr":6442484688,"@id":"ZwRIMGetDeviceProperties"}
 {"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserAssociateInputContext"}
-{"/rva":36656,"/size":32,"/vaddr":6442487600,"@id":"ZwUserDestroyActivationObject"}
-{"/rva":50000,"/size":32,"/vaddr":6442500944,"@id":"ZwUserSetThreadQueueMergeSetting"}
+{"/rva":36688,"/size":32,"/vaddr":6442487632,"@id":"ZwUserDestroyActivationObject"}
+{"/rva":50128,"/size":32,"/vaddr":6442501072,"@id":"ZwUserSetThreadQueueMergeSetting"}
 {"/rva":9008,"/size":32,"/vaddr":6442459952,"@id":"ZwUserSetWindowsHookEx"}
 {"/rva":6736,"/size":32,"/vaddr":6442457680,"@id":"ZwUserSystemParametersInfo"}
-{"/rva":52480,"/size":64,"/vaddr":6442503424,"@id":"__security_check_cookie"}
+{"/rva":52608,"/size":64,"/vaddr":6442503552,"@id":"__security_check_cookie"}

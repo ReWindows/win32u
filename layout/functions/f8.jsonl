@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"NtGdiEngTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29360,"/size":32,"@id":"NtGdiPATHOBJ_vGetBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":32,"@id":"NtHWCursorUpdatePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserInitAnsiOem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":32,"@id":"NtUserInitAnsiOem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6576,"/size":32,"@id":"NtUserShowScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52208,"/size":32,"@id":"NtUserWakeRITForShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":32,"@id":"NtUserWakeRITForShutdown"}

@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30704,"/size":32,"@id":"NtGdiStartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":32,"@id":"NtGdiStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":32,"@id":"NtUserAlterWindowStyle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37680,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39152,"/size":32,"@id":"NtUserGetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40272,"/size":32,"@id":"NtUserGetLatestInputMessageData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42352,"/size":32,"@id":"NtUserGrantJobUIRestrictionException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39216,"/size":32,"@id":"NtUserGetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40336,"/size":32,"@id":"NtUserGetLatestInputMessageData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":32,"@id":"NtUserGrantJobUIRestrictionException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}

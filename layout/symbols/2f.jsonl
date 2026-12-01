@@ -1,7 +1,7 @@
 {"/rva":21904,"/size":0,"/vaddr":6442472848,"@id":"NtGdiDdDDIOfferAllocations"}
 {"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"NtUserArrangeIconicWindows"}
 {"/rva":36080,"/size":0,"/vaddr":6442487024,"@id":"NtUserCreateEmptyCursorObject"}
-{"/rva":38800,"/size":0,"/vaddr":6442489744,"@id":"NtUserGetCIMSSM"}
+{"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserGetCIMSSM"}
 {"/rva":9168,"/size":0,"/vaddr":6442460112,"@id":"NtUserSetThreadDesktop"}
 {"/rva":18000,"/size":32,"/vaddr":6442468944,"@id":"ZwGdiChangeGhostFont"}
 {"/rva":7312,"/size":32,"/vaddr":6442458256,"@id":"ZwGdiCreateCompatibleDC"}
