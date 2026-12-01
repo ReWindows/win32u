@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":32,"@id":"NtDCompositionProcessChannelBatchBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8784,"/size":32,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtModerncoreDestroyGDIHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserEnableModernAppWindowKeyboardIntercept"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38512,"/size":32,"@id":"NtUserEnsureDpiMetricsForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40656,"/size":32,"@id":"NtUserGetModernAppWindow"}

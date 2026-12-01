@@ -1,0 +1,8 @@
+{"@id":"NtDCompositionSendDwmLpcMessage","symbol_ids":["NtDCompositionSendDwmLpcMessage","ZwDCompositionSendDwmLpcMessage"]}
+{"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress","ZwGdiDdDDIMapGpuVirtualAddress"]}
+{"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}
+{"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath","ZwGdiWidenPath"]}
+{"@id":"NtUserHungWindowFromGhostWindow","symbol_ids":["NtUserHungWindowFromGhostWindow","ZwUserHungWindowFromGhostWindow"]}
+{"@id":"NtUserInjectMouseInput","symbol_ids":["NtUserInjectMouseInput","ZwUserInjectMouseInput"]}
+{"@id":"NtUserSetForegroundRedirectionForActivationObject","symbol_ids":["NtUserSetForegroundRedirectionForActivationObject","ZwUserSetForegroundRedirectionForActivationObject"]}
+{"@id":"NtUserUnregisterHotKey","symbol_ids":["NtUserUnregisterHotKey","ZwUserUnregisterHotKey"]}

@@ -1,0 +1,11 @@
+{"/rva":15280,"/size":0,"/vaddr":6442466224,"@id":"NtDxgkCheckEngineAccess"}
+{"/rva":35952,"/size":0,"/vaddr":6442486896,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":4944,"/size":0,"/vaddr":6442455888,"@id":"NtUserGetMessage"}
+{"/rva":4711,"/size":12,"/vaddr":6442455655,"@id":"RtlCaptureContext"}
+{"/rva":25808,"/size":32,"/vaddr":6442476752,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwModerncoreSetNavigationServiceSid"}
+{"/rva":36080,"/size":32,"/vaddr":6442487024,"@id":"ZwUserCreateBaseWindow"}
+{"/rva":42032,"/size":32,"/vaddr":6442492976,"@id":"ZwUserGetUnpredictedMessagePos"}
+{"/rva":44400,"/size":32,"/vaddr":6442495344,"@id":"ZwUserMNDragOver"}
+{"/rva":50160,"/size":32,"/vaddr":6442501104,"@id":"ZwUserSetTaskmanWindow"}
+{"/rva":13200,"/size":32,"/vaddr":6442464144,"@id":"ZwUserShowWindowAsync"}

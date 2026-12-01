@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14544,"/size":32,"@id":"NtDCompositionNotifySuperWetInkWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32304,"/size":32,"@id":"NtMinGetInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserCreateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42576,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46128,"/size":32,"@id":"NtUserRegisterLogonProcess"}

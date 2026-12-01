@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13744,"/size":32,"@id":"NtDCompositionCommitSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18832,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20816,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":32,"@id":"NtGdiDisableUMPDSandboxing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27056,"/size":32,"@id":"NtGdiGetCertificateSize"}

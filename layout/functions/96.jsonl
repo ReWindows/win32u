@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18384,"/size":32,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":32,"@id":"NtGdiDdDDIAbandonSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":32,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21296,"/size":32,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10832,"/size":32,"@id":"NtUserCloseClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":32,"@id":"NtUserGetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50864,"/size":32,"@id":"NtUserShellHandwritingUndelegateInput"}

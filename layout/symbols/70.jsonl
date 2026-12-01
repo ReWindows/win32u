@@ -1,0 +1,13 @@
+{"/rva":22576,"/size":0,"/vaddr":6442473520,"@id":"NtGdiDdDDIPresent"}
+{"/rva":32976,"/size":0,"/vaddr":6442483920,"@id":"NtNotifyPresentToCompositionSurface"}
+{"/rva":46224,"/size":0,"/vaddr":6442497168,"@id":"NtUserRegisterPointerInputTarget"}
+{"/rva":9008,"/size":32,"/vaddr":6442459952,"@id":"ZwGdiComputeXformCoefficients"}
+{"/rva":26256,"/size":32,"/vaddr":6442477200,"@id":"ZwGdiEngTransparentBlt"}
+{"/rva":27728,"/size":32,"/vaddr":6442478672,"@id":"ZwGdiGetGlyphIndicesW"}
+{"/rva":27760,"/size":32,"/vaddr":6442478704,"@id":"ZwGdiGetGlyphIndicesWInternal"}
+{"/rva":28752,"/size":32,"/vaddr":6442479696,"@id":"ZwGdiIcmBrushInfo"}
+{"/rva":38576,"/size":32,"/vaddr":6442489520,"@id":"ZwUserEnsureOemBitmapInfoForDpi"}
+{"/rva":41776,"/size":32,"/vaddr":6442492720,"@id":"ZwUserGetSharedWindowData"}
+{"/rva":44016,"/size":32,"/vaddr":6442494960,"@id":"ZwUserLinkDpiCursor"}
+{"/rva":48048,"/size":32,"/vaddr":6442498992,"@id":"ZwUserSetCaretPos"}
+{"/rva":9424,"/size":32,"/vaddr":6442460368,"@id":"ZwUserThunkedMenuItemInfo"}

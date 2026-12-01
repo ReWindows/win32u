@@ -1,0 +1,9 @@
+{"@id":"NtDCompositionUpdatePointerCapture","symbol_ids":["NtDCompositionUpdatePointerCapture","ZwDCompositionUpdatePointerCapture"]}
+{"@id":"NtGdiDdDDISharedPrimaryUnLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryUnLockNotification","ZwGdiDdDDISharedPrimaryUnLockNotification"]}
+{"@id":"NtGdiEngLineTo","symbol_ids":["NtGdiEngLineTo","ZwGdiEngLineTo"]}
+{"@id":"NtUpdateInputSinkTransforms","symbol_ids":["NtUpdateInputSinkTransforms","ZwUpdateInputSinkTransforms"]}
+{"@id":"NtUserGetRequiredCursorSizes","symbol_ids":["NtUserGetRequiredCursorSizes","ZwUserGetRequiredCursorSizes"]}
+{"@id":"NtUserInjectGenericHidInput","symbol_ids":["NtUserInjectGenericHidInput","ZwUserInjectGenericHidInput"]}
+{"@id":"NtUserInvalidateRgn","symbol_ids":["NtUserInvalidateRgn","ZwUserInvalidateRgn"]}
+{"@id":"NtUserSetDesktopVisualInputSink","symbol_ids":["NtUserSetDesktopVisualInputSink","ZwUserSetDesktopVisualInputSink"]}
+{"@id":"NtUserZapActiveAndFocus","symbol_ids":["NtUserZapActiveAndFocus","ZwUserZapActiveAndFocus"]}

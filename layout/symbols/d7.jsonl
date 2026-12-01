@@ -1,0 +1,10 @@
+{"/rva":17712,"/size":0,"/vaddr":6442468656,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":22960,"/size":0,"/vaddr":6442473904,"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
+{"/rva":29616,"/size":0,"/vaddr":6442480560,"@id":"NtGdiResizePalette"}
+{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtMITSetInputDelegationMode"}
+{"/rva":33616,"/size":0,"/vaddr":6442484560,"@id":"NtRIMGetDevicePreparsedDataLockfree"}
+{"/rva":39344,"/size":0,"/vaddr":6442490288,"@id":"NtUserGetCursorPos"}
+{"/rva":16400,"/size":32,"/vaddr":6442467344,"@id":"ZwDxgkUnmapProcessDebugBlob"}
+{"/rva":22544,"/size":32,"/vaddr":6442473488,"@id":"ZwGdiDdDDIPollDisplayChildren"}
+{"/rva":34384,"/size":32,"/vaddr":6442485328,"@id":"ZwSetCursorInputSpace"}
+{"/rva":40336,"/size":32,"/vaddr":6442491280,"@id":"ZwUserGetKeyboardLayout"}

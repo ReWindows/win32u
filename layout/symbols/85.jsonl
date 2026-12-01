@@ -1,0 +1,7 @@
+{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtCompositorNotifyExitWindows"}
+{"/rva":43760,"/size":0,"/vaddr":6442494704,"@id":"NtUserIsTouchWindow"}
+{"/rva":11856,"/size":0,"/vaddr":6442462800,"@id":"NtUserSetKeyboardState"}
+{"/rva":34224,"/size":32,"/vaddr":6442485168,"@id":"ZwSetCompositionSurfaceBufferUsage"}
+{"/rva":43504,"/size":32,"/vaddr":6442494448,"@id":"ZwUserInternalToUnicode"}
+{"/rva":44624,"/size":32,"/vaddr":6442495568,"@id":"ZwUserMenuItemFromPoint"}
+{"/rva":47728,"/size":32,"/vaddr":6442498672,"@id":"ZwUserSetActiveProcessForMonitor"}

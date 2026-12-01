@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIMarkDeviceAsError","symbol_ids":["NtGdiDdDDIMarkDeviceAsError","ZwGdiDdDDIMarkDeviceAsError"]}
+{"@id":"NtGdiDdDDIPresentMultiPlaneOverlay","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay","ZwGdiDdDDIPresentMultiPlaneOverlay"]}
+{"@id":"NtUserDestroyMenu","symbol_ids":["NtUserDestroyMenu","ZwUserDestroyMenu"]}
+{"@id":"NtUserGetProcessWindowStation","symbol_ids":["NtUserGetProcessWindowStation","ZwUserGetProcessWindowStation"]}
+{"@id":"NtUserSetInteractiveCtrlRotationAngle","symbol_ids":["NtUserSetInteractiveCtrlRotationAngle","ZwUserSetInteractiveCtrlRotationAngle"]}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24176,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38096,"/size":32,"@id":"NtUserEnableResizeLayoutSynchronization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41968,"/size":32,"@id":"NtUserGetTouchValidationStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":32,"@id":"NtUserLW_LoadFonts"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"NtFlipObjectConsumerQueryBufferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":32,"@id":"NtGdiDDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20624,"/size":32,"@id":"NtGdiDdDDIGetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":32,"@id":"NtGdiEngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":32,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":32,"@id":"NtHWCursorUpdatePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42896,"/size":32,"@id":"NtUserInitAnsiOem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":32,"@id":"NtUserShowScrollBar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":32,"@id":"NtUserWakeRITForShutdown"}

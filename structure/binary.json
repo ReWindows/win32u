@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "ntdll.dll"
+  ],
+  "file": "win32u.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "FA99B6C359C0171026D9F170C29F1FD4",
+  "pdb_name": "win32u.pdb",
+  "sha256": "aa252b1dbce963eaa7094132c611c1e05a0a373dc9d5e9a04016c10c361d4606",
+  "timestamp": "472905790"
+}

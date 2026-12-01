@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":32,"@id":"NtGdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28688,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":32,"@id":"NtMITPostWindowEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":32,"@id":"NtUserClearWindowState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":32,"@id":"NtUserGetQueueStatus"}

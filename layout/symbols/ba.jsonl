@@ -1,0 +1,12 @@
+{"/rva":19472,"/size":0,"/vaddr":6442470416,"@id":"NtGdiDdDDICreateDevice"}
+{"/rva":8112,"/size":0,"/vaddr":6442459056,"@id":"NtUserFindWindowEx"}
+{"/rva":46416,"/size":0,"/vaddr":6442497360,"@id":"NtUserRegisterSystemThread"}
+{"/rva":11408,"/size":0,"/vaddr":6442462352,"@id":"NtUserSetInformationThread"}
+{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"NtUserSetProp2"}
+{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiFontIsLinked"}
+{"/rva":28848,"/size":32,"/vaddr":6442479792,"@id":"ZwGdiInitSpool"}
+{"/rva":33040,"/size":32,"/vaddr":6442483984,"@id":"ZwOpenCompositionSurfaceRealizationInfo"}
+{"/rva":35760,"/size":32,"/vaddr":6442486704,"@id":"ZwUserClearWakeMask"}
+{"/rva":46928,"/size":32,"/vaddr":6442497872,"@id":"ZwUserRemotePassthruEnable"}
+{"/rva":49328,"/size":32,"/vaddr":6442500272,"@id":"ZwUserSetMessageExtraInfo"}
+{"/rva":50448,"/size":32,"/vaddr":6442501392,"@id":"ZwUserSetWindowCompositionAttribute"}

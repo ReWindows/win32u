@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":32,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":32,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34576,"/size":32,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"NtUserDwmKernelStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":32,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14384,"/size":32,"@id":"NtDCompositionGetFrameLegacyTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":32,"@id":"NtDuplicateCompositionInputSink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":32,"@id":"NtDxgkUnmapProcessDebugBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24848,"/size":32,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28176,"/size":32,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":32,"@id":"NtUserNotifyWinEvent"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDCompositionSendDwmLpcMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30960,"/size":32,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43312,"/size":32,"@id":"NtUserInjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":32,"@id":"NtUserUnregisterHotKey"}

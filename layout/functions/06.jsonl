@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":22128,"/size":32,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26320,"/size":32,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26544,"/size":32,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtQueryCompositionInputSinkLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12144,"/size":32,"@id":"NtUserGetClipboardData"}

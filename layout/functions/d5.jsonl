@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtFlipObjectAddPoolBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23376,"/size":32,"@id":"NtGdiDdDDIRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":32,"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44592,"/size":32,"@id":"NtUserMarkWindowForRawMouse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46544,"/size":32,"@id":"NtUserRegisterTouchpadCapableWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47632,"/size":32,"@id":"NtUserSendEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51696,"/size":32,"@id":"NtUserUndelegateInput"}

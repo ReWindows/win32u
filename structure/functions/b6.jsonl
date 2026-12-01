@@ -1,0 +1,6 @@
+{"@id":"NtGdiCreateSolidBrush","symbol_ids":["NtGdiCreateSolidBrush","ZwGdiCreateSolidBrush"]}
+{"@id":"NtGdiDdDDICreatePagingQueue","symbol_ids":["NtGdiDdDDICreatePagingQueue","ZwGdiDdDDICreatePagingQueue"]}
+{"@id":"NtGdiQueryFonts","symbol_ids":["NtGdiQueryFonts","ZwGdiQueryFonts"]}
+{"@id":"NtUserRequestLowLatencyProfile","symbol_ids":["NtUserRequestLowLatencyProfile","ZwUserRequestLowLatencyProfile"]}
+{"@id":"NtUserSetCursorIconData","symbol_ids":["NtUserSetCursorIconData","ZwUserSetCursorIconData"]}
+{"@id":"NtUserSetInternalWindowPos","symbol_ids":["NtUserSetInternalWindowPos","ZwUserSetInternalWindowPos"]}

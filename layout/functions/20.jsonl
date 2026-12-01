@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15248,"/size":32,"@id":"NtDxgkCancelPresents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21328,"/size":32,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24688,"/size":32,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":32,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"NtUserDestroyInputContext"}

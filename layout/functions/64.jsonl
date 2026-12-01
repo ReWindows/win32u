@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":32,"@id":"NtDxgkCreateNativeFence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22736,"/size":32,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24976,"/size":32,"@id":"NtGdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28144,"/size":32,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":32,"@id":"NtUserDispatchMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":32,"@id":"NtUserGetAsyncKeyState"}

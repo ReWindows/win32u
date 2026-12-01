@@ -1,0 +1,15 @@
+{"/rva":14064,"/size":0,"/vaddr":6442465008,"@id":"NtDCompositionDestroyConnection"}
+{"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"NtGdiDdDDIExtractBundleObject"}
+{"/rva":22704,"/size":0,"/vaddr":6442473648,"@id":"NtGdiDdDDIPresentRedirected"}
+{"/rva":12880,"/size":0,"/vaddr":6442463824,"@id":"NtGdiEqualRgn"}
+{"/rva":30512,"/size":0,"/vaddr":6442481456,"@id":"NtGdiSetTextJustification"}
+{"/rva":38832,"/size":0,"/vaddr":6442489776,"@id":"NtUserFunctionalizeDisplayConfig"}
+{"/rva":10192,"/size":0,"/vaddr":6442461136,"@id":"NtUserGetDoubleClickTime"}
+{"/rva":42128,"/size":0,"/vaddr":6442493072,"@id":"NtUserGetWinStationInfo"}
+{"/rva":14992,"/size":32,"/vaddr":6442465936,"@id":"ZwDCompositionSynchronize"}
+{"/rva":15952,"/size":32,"/vaddr":6442466896,"@id":"ZwDxgkGetProcessList"}
+{"/rva":21456,"/size":32,"/vaddr":6442472400,"@id":"ZwGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":23920,"/size":32,"/vaddr":6442474864,"@id":"ZwGdiDdDDISetStereoEnabled"}
+{"/rva":28048,"/size":32,"/vaddr":6442478992,"@id":"ZwGdiGetObjectBitmapHandle"}
+{"/rva":11248,"/size":32,"/vaddr":6442462192,"@id":"ZwGdiGetTransform"}
+{"/rva":39600,"/size":32,"/vaddr":6442490544,"@id":"ZwUserGetDisplayConfigBufferSizes"}

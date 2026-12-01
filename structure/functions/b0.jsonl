@@ -1,0 +1,9 @@
+{"@id":"NtDCompositionGetFrameStatistics","symbol_ids":["NtDCompositionGetFrameStatistics","ZwDCompositionGetFrameStatistics"]}
+{"@id":"NtDxgkCreateDoorbell","symbol_ids":["NtDxgkCreateDoorbell","ZwDxgkCreateDoorbell"]}
+{"@id":"NtGdiDoPalette","symbol_ids":["NtGdiDoPalette","ZwGdiDoPalette"]}
+{"@id":"NtGdiInit2","symbol_ids":["NtGdiInit2","ZwGdiInit2"]}
+{"@id":"NtGdiSetBrushAttributes","symbol_ids":["NtGdiSetBrushAttributes","ZwGdiSetBrushAttributes"]}
+{"@id":"NtGdiSetSizeDevice","symbol_ids":["NtGdiSetSizeDevice","ZwGdiSetSizeDevice"]}
+{"@id":"NtUserPeekMessage","symbol_ids":["NtUserPeekMessage","ZwUserPeekMessage"]}
+{"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","ZwUserSetLayeredWindowAttributes"]}
+{"@id":"NtUserSwapMouseButton","symbol_ids":["NtUserSwapMouseButton","ZwUserSwapMouseButton"]}

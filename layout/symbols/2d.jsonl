@@ -1,0 +1,13 @@
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtDCompositionGetMaterialProperty"}
+{"/rva":16304,"/size":0,"/vaddr":6442467248,"@id":"NtDxgkSetProperties"}
+{"/rva":18992,"/size":0,"/vaddr":6442469936,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/rva":21136,"/size":0,"/vaddr":6442472080,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":27248,"/size":0,"/vaddr":6442478192,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/rva":35280,"/size":0,"/vaddr":6442486224,"@id":"NtUserBuildHimcList"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/rva":16912,"/size":32,"/vaddr":6442467856,"@id":"ZwFlipObjectDisconnectEndpoint"}
+{"/rva":21104,"/size":32,"/vaddr":6442472048,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":22096,"/size":32,"/vaddr":6442473040,"@id":"ZwGdiDdDDIOpenNtHandleFromName"}
+{"/rva":42544,"/size":32,"/vaddr":6442493488,"@id":"ZwUserHandleDelegatedInput"}
+{"/rva":45552,"/size":32,"/vaddr":6442496496,"@id":"ZwUserRealChildWindowFromPoint"}
+{"/rva":10800,"/size":32,"/vaddr":6442461744,"@id":"ZwUserValidateRect"}

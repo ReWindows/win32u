@@ -1,0 +1,5 @@
+{"@id":"NtGdiDdDDIEscape","symbol_ids":["NtGdiDdDDIEscape","ZwGdiDdDDIEscape"]}
+{"@id":"NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager","symbol_ids":["NtGdiDdDDIGetSharedResourceAdapterLuidFlipManager","ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"]}
+{"@id":"NtGdiGetOPMRandomNumber","symbol_ids":["NtGdiGetOPMRandomNumber","ZwGdiGetOPMRandomNumber"]}
+{"@id":"NtSetCompositionSurfaceDirectFlipState","symbol_ids":["NtSetCompositionSurfaceDirectFlipState","ZwSetCompositionSurfaceDirectFlipState"]}
+{"@id":"NtUserHandleDelegatedInput","symbol_ids":["NtUserHandleDelegatedInput","ZwUserHandleDelegatedInput"]}

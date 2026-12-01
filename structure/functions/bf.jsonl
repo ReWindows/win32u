@@ -1,0 +1,5 @@
+{"@id":"NtMinQUpdateWakeMask","symbol_ids":["NtMinQUpdateWakeMask","ZwMinQUpdateWakeMask"]}
+{"@id":"NtUserForceEnableNumpadTranslation","symbol_ids":["NtUserForceEnableNumpadTranslation","ZwUserForceEnableNumpadTranslation"]}
+{"@id":"NtUserGetPointerDeviceCursors","symbol_ids":["NtUserGetPointerDeviceCursors","ZwUserGetPointerDeviceCursors"]}
+{"@id":"NtUserLoadUserApiHook","symbol_ids":["NtUserLoadUserApiHook","ZwUserLoadUserApiHook"]}
+{"@id":"NtUserSetDisplayAutoRotationPreferences","symbol_ids":["NtUserSetDisplayAutoRotationPreferences","ZwUserSetDisplayAutoRotationPreferences"]}

@@ -1,0 +1,17 @@
+{"/rva":16816,"/size":0,"/vaddr":6442467760,"@id":"NtFlipObjectConsumerPostMessage"}
+{"/rva":19280,"/size":0,"/vaddr":6442470224,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/rva":25552,"/size":0,"/vaddr":6442476496,"@id":"NtGdiEngCreateBitmap"}
+{"/rva":28752,"/size":0,"/vaddr":6442479696,"@id":"NtGdiIcmBrushInfo"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserCreateMenu"}
+{"/rva":39632,"/size":0,"/vaddr":6442490576,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/rva":5264,"/size":0,"/vaddr":6442456208,"@id":"NtUserQueryWindow"}
+{"/rva":45552,"/size":0,"/vaddr":6442496496,"@id":"NtUserRealChildWindowFromPoint"}
+{"/rva":10320,"/size":32,"/vaddr":6442461264,"@id":"ZwGdiCreateClientObj"}
+{"/rva":18736,"/size":32,"/vaddr":6442469680,"@id":"ZwGdiDdDDIAbandonSwapChain"}
+{"/rva":19600,"/size":32,"/vaddr":6442470544,"@id":"ZwGdiDdDDICreateKeyedMutex2"}
+{"/rva":7888,"/size":32,"/vaddr":6442458832,"@id":"ZwGdiGetRgnBox"}
+{"/rva":30448,"/size":32,"/vaddr":6442481392,"@id":"ZwGdiSetSizeDevice"}
+{"/rva":30512,"/size":32,"/vaddr":6442481456,"@id":"ZwGdiSetTextJustification"}
+{"/rva":31568,"/size":32,"/vaddr":6442482512,"@id":"ZwMITEnableMouseIntercept"}
+{"/rva":47920,"/size":32,"/vaddr":6442498864,"@id":"ZwUserSetBrokeredForeground"}
+{"/rva":49712,"/size":32,"/vaddr":6442500656,"@id":"ZwUserSetProcessUIAccessZorder"}

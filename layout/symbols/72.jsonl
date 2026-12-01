@@ -1,0 +1,10 @@
+{"/rva":12912,"/size":0,"/vaddr":6442463856,"@id":"NtGdiGetSystemPaletteUse"}
+{"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtUserGetUpdateRgn"}
+{"/rva":45520,"/size":0,"/vaddr":6442496464,"@id":"NtUserRaiseLowerShellWindow"}
+{"/rva":49648,"/size":0,"/vaddr":6442500592,"@id":"NtUserSetProcessMousewheelRoutingMode"}
+{"/rva":50928,"/size":0,"/vaddr":6442501872,"@id":"NtUserShellRegisterHotKey"}
+{"/rva":13808,"/size":32,"/vaddr":6442464752,"@id":"ZwDCompositionConnectPipe"}
+{"/rva":29488,"/size":32,"/vaddr":6442480432,"@id":"ZwGdiQueryFonts"}
+{"/rva":32464,"/size":32,"/vaddr":6442483408,"@id":"ZwModerncoreBeginLayoutUpdate"}
+{"/rva":46288,"/size":32,"/vaddr":6442497232,"@id":"ZwUserRegisterServicesProcess"}
+{"/rva":7088,"/size":32,"/vaddr":6442458032,"@id":"ZwUserSetProp"}

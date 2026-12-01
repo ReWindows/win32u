@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":32,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23152,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7504,"/size":32,"@id":"NtGdiPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtRIMSetTestModeStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46576,"/size":32,"@id":"NtUserRegisterUserApiHook"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18096,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":32,"@id":"NtGdiSetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":32,"@id":"NtUserSuppressWindowDisplayChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52880,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}

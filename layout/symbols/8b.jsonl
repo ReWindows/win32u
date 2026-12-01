@@ -1,0 +1,10 @@
+{"/rva":26192,"/size":0,"/vaddr":6442477136,"@id":"NtGdiEngStrokePath"}
+{"/rva":26672,"/size":0,"/vaddr":6442477616,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":37520,"/size":0,"/vaddr":6442488464,"@id":"NtUserDrawCaptionTemp"}
+{"/rva":41360,"/size":0,"/vaddr":6442492304,"@id":"NtUserGetProp2"}
+{"/rva":15920,"/size":32,"/vaddr":6442466864,"@id":"ZwDxgkGetNativeFenceLogDetail"}
+{"/rva":16976,"/size":32,"/vaddr":6442467920,"@id":"ZwFlipObjectOpen"}
+{"/rva":8560,"/size":32,"/vaddr":6442459504,"@id":"ZwGdiAlphaBlend"}
+{"/rva":33424,"/size":32,"/vaddr":6442484368,"@id":"ZwRIMAddInputObserver"}
+{"/rva":35376,"/size":32,"/vaddr":6442486320,"@id":"ZwUserCanCurrentThreadChangeForeground"}
+{"/rva":11664,"/size":32,"/vaddr":6442462608,"@id":"ZwUserGetClipboardFormatName"}

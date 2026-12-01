@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":32,"@id":"NtDxgkMapProcessDebugBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23568,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":32,"@id":"NtUserCheckMenuItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserCsDdeUninitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43440,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5232,"/size":32,"@id":"NtUserPostMessage"}

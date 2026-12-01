@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionGetFrameLegacyTokens","symbol_ids":["NtDCompositionGetFrameLegacyTokens","ZwDCompositionGetFrameLegacyTokens"]}
+{"@id":"NtDuplicateCompositionInputSink","symbol_ids":["NtDuplicateCompositionInputSink","ZwDuplicateCompositionInputSink"]}
+{"@id":"NtDxgkUnmapProcessDebugBlob","symbol_ids":["NtDxgkUnmapProcessDebugBlob","ZwDxgkUnmapProcessDebugBlob"]}
+{"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite","ZwGdiDdDestroyFullscreenSprite"]}
+{"@id":"NtGdiGetPhysicalMonitorFromTarget","symbol_ids":["NtGdiGetPhysicalMonitorFromTarget","ZwGdiGetPhysicalMonitorFromTarget"]}
+{"@id":"NtUserNotifyWinEvent","symbol_ids":["NtUserNotifyWinEvent","ZwUserNotifyWinEvent"]}

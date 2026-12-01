@@ -1,0 +1,11 @@
+{"/rva":23792,"/size":0,"/vaddr":6442474736,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":8976,"/size":0,"/vaddr":6442459920,"@id":"NtGdiExtCreateRegion"}
+{"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"NtUserCreatePopupMenu"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserIsQueueAttached"}
+{"/rva":44880,"/size":0,"/vaddr":6442495824,"@id":"NtUserNotifyIMEStatus"}
+{"/rva":45648,"/size":0,"/vaddr":6442496592,"@id":"NtUserReassociateQueueEventCompletionPacket"}
+{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"NtUserSetProcessDefaultLayout"}
+{"/rva":28624,"/size":32,"/vaddr":6442479568,"@id":"ZwGdiHLSurfGetInformation"}
+{"/rva":33744,"/size":32,"/vaddr":6442484688,"@id":"ZwRIMGetSourceProcessId"}
+{"/rva":46800,"/size":32,"/vaddr":6442497744,"@id":"ZwUserRemoteConsoleShadowStop"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":32,"@id":"NtDxgkCheckEngineAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":32,"@id":"NtUserConfirmResizeCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":32,"@id":"NtUserGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4711,"/size":12,"@id":"RtlCaptureContext"}

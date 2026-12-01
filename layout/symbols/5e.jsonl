@@ -1,0 +1,13 @@
+{"/rva":14192,"/size":0,"/vaddr":6442465136,"@id":"NtDCompositionGetBatchId"}
+{"/rva":16272,"/size":0,"/vaddr":6442467216,"@id":"NtDxgkResetTrackedWorkloadStatistics"}
+{"/rva":35120,"/size":0,"/vaddr":6442486064,"@id":"NtUserBeginDeferWindowPos"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtUserCanCurrentThreadChangeForeground"}
+{"/rva":38480,"/size":0,"/vaddr":6442489424,"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau"}
+{"/rva":40080,"/size":0,"/vaddr":6442491024,"@id":"NtUserGetInputDesktop"}
+{"/rva":48592,"/size":0,"/vaddr":6442499536,"@id":"NtUserSetDpiForWindow"}
+{"/rva":49360,"/size":0,"/vaddr":6442500304,"@id":"NtUserSetMirrorRendering"}
+{"/rva":28496,"/size":32,"/vaddr":6442479440,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":34192,"/size":32,"/vaddr":6442485136,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":40080,"/size":32,"/vaddr":6442491024,"@id":"ZwUserGetInputDesktop"}
+{"/rva":44336,"/size":32,"/vaddr":6442495280,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":51344,"/size":32,"/vaddr":6442502288,"@id":"ZwUserSuppressWindowDisplayChange"}

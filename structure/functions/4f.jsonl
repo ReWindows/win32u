@@ -1,0 +1,3 @@
+{"@id":"NtUserDrawMenuBar","symbol_ids":["NtUserDrawMenuBar","ZwUserDrawMenuBar"]}
+{"@id":"NtUserGetKeyboardLayoutList","symbol_ids":["NtUserGetKeyboardLayoutList","ZwUserGetKeyboardLayoutList"]}
+{"@id":"NtUserSetImeOwnerWindow","symbol_ids":["NtUserSetImeOwnerWindow","ZwUserSetImeOwnerWindow"]}

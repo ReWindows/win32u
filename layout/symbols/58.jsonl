@@ -1,0 +1,12 @@
+{"/rva":13360,"/size":0,"/vaddr":6442464304,"@id":"NtCloseCompositionInputSink"}
+{"/rva":6128,"/size":0,"/vaddr":6442457072,"@id":"NtGdiExtSelectClipRgn"}
+{"/rva":26768,"/size":0,"/vaddr":6442477712,"@id":"NtGdiFontIsLinked"}
+{"/rva":39856,"/size":0,"/vaddr":6442490800,"@id":"NtUserGetGuiResources"}
+{"/rva":41136,"/size":0,"/vaddr":6442492080,"@id":"NtUserGetPointerInputTransform"}
+{"/rva":41616,"/size":0,"/vaddr":6442492560,"@id":"NtUserGetRawPointerDeviceData"}
+{"/rva":16080,"/size":32,"/vaddr":6442467024,"@id":"ZwDxgkMapProcessDebugBlob"}
+{"/rva":31504,"/size":32,"/vaddr":6442482448,"@id":"ZwMITDisableMouseIntercept"}
+{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserDestroyPalmRejectionDelayZone"}
+{"/rva":36912,"/size":32,"/vaddr":6442487856,"@id":"ZwUserDisableImmersiveOwner"}
+{"/rva":7184,"/size":32,"/vaddr":6442458128,"@id":"ZwUserGetIconInfo"}
+{"/rva":45200,"/size":32,"/vaddr":6442496144,"@id":"ZwUserPostQuitMessage"}

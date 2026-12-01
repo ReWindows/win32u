@@ -1,0 +1,16 @@
+{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"NtGdiEllipse"}
+{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"NtMITGetCursorUpdateHandle"}
+{"/rva":8624,"/size":0,"/vaddr":6442459568,"@id":"NtUserDefSetText"}
+{"/rva":38544,"/size":0,"/vaddr":6442489488,"@id":"NtUserEnsureDpiServerInfoForDpi"}
+{"/rva":42384,"/size":0,"/vaddr":6442493328,"@id":"NtUserGetWindowProcessHandle"}
+{"/rva":46256,"/size":0,"/vaddr":6442497200,"@id":"NtUserRegisterRawInputDevices"}
+{"/rva":46352,"/size":0,"/vaddr":6442497296,"@id":"NtUserRegisterShellHookWindow"}
+{"/rva":47728,"/size":0,"/vaddr":6442498672,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/rva":47920,"/size":0,"/vaddr":6442498864,"@id":"NtUserSetBrokeredForeground"}
+{"/rva":49392,"/size":0,"/vaddr":6442500336,"@id":"NtUserSetModernAppWindow"}
+{"/rva":50256,"/size":0,"/vaddr":6442501200,"@id":"NtUserSetThreadQueueMergeSetting"}
+{"/rva":17776,"/size":32,"/vaddr":6442468720,"@id":"ZwGdiBeginGdiRendering"}
+{"/rva":29360,"/size":32,"/vaddr":6442480304,"@id":"ZwGdiPolyDraw"}
+{"/rva":36304,"/size":32,"/vaddr":6442487248,"@id":"ZwUserCreatePalmRejectionDelayZone"}
+{"/rva":43024,"/size":32,"/vaddr":6442493968,"@id":"ZwUserInitializeClientPfnArrays"}
+{"/rva":46096,"/size":32,"/vaddr":6442497040,"@id":"ZwUserRegisterLPK"}

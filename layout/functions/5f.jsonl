@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":32,"@id":"NtGdiSelectPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":32,"@id":"NtUserCreatePalmRejectionDelayZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":32,"@id":"NtUserDrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserGetPointerFrameTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserPrepareForLogoff"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":32,"@id":"NtUserRegisterTasklist"}

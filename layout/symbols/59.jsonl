@@ -1,0 +1,10 @@
+{"/rva":14704,"/size":0,"/vaddr":6442465648,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
+{"/rva":27600,"/size":0,"/vaddr":6442478544,"@id":"NtGdiGetFontFileData"}
+{"/rva":11568,"/size":0,"/vaddr":6442462512,"@id":"NtGdiSetVirtualResolution"}
+{"/rva":37072,"/size":0,"/vaddr":6442488016,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/rva":42320,"/size":0,"/vaddr":6442493264,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/rva":42928,"/size":0,"/vaddr":6442493872,"@id":"NtUserInitThreadCoreMessagingIocp"}
+{"/rva":51184,"/size":0,"/vaddr":6442502128,"@id":"NtUserShutdownReasonDestroy"}
+{"/rva":14032,"/size":32,"/vaddr":6442464976,"@id":"ZwDCompositionDestroyChannel"}
+{"/rva":27184,"/size":32,"/vaddr":6442478128,"@id":"ZwGdiGetColorAdjustment"}
+{"/rva":12400,"/size":32,"/vaddr":6442463344,"@id":"ZwUserSetWindowsHookAW"}

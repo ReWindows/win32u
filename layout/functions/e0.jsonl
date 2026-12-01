@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":48,"@id":"NtCompositionInputThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13904,"/size":32,"@id":"NtDCompositionCreateChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":32,"@id":"NtMITPostThreadEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13008,"/size":32,"@id":"NtUserPaintDesktop"}

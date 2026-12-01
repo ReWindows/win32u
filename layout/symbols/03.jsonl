@@ -1,0 +1,11 @@
+{"/rva":15472,"/size":0,"/vaddr":6442466416,"@id":"NtDxgkDDisplayEnum2"}
+{"/rva":15536,"/size":0,"/vaddr":6442466480,"@id":"NtDxgkDestroyTrackedWorkload"}
+{"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"NtGdiEndGdiRendering"}
+{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"NtUserEnableMouseInPointer"}
+{"/rva":39088,"/size":0,"/vaddr":6442490032,"@id":"NtUserGetClipboardAccessToken"}
+{"/rva":39792,"/size":0,"/vaddr":6442490736,"@id":"NtUserGetGestureExtArgs"}
+{"/rva":40464,"/size":0,"/vaddr":6442491408,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/rva":46000,"/size":0,"/vaddr":6442496944,"@id":"NtUserRegisterForTooltipDismissNotification"}
+{"/rva":51312,"/size":0,"/vaddr":6442502256,"@id":"NtUserStopAndEndInertia"}
+{"/rva":12848,"/size":32,"/vaddr":6442463792,"@id":"ZwGdiAddFontMemResourceEx"}
+{"/rva":35568,"/size":32,"/vaddr":6442486512,"@id":"ZwUserCheckProcessForClipboardAccess"}

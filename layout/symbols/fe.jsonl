@@ -1,0 +1,15 @@
+{"/rva":16080,"/size":0,"/vaddr":6442467024,"@id":"NtDxgkMapProcessDebugBlob"}
+{"/rva":16688,"/size":0,"/vaddr":6442467632,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/rva":23568,"/size":0,"/vaddr":6442474512,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":31152,"/size":0,"/vaddr":6442482096,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallHwndParam"}
+{"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"NtUserCheckMenuItem"}
+{"/rva":36496,"/size":0,"/vaddr":6442487440,"@id":"NtUserCsDdeUninitialize"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetSuppressedWindowActions"}
+{"/rva":43440,"/size":0,"/vaddr":6442494384,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":5232,"/size":0,"/vaddr":6442456176,"@id":"NtUserPostMessage"}
+{"/rva":6352,"/size":32,"/vaddr":6442457296,"@id":"ZwGdiGetDCObject"}
+{"/rva":31792,"/size":32,"/vaddr":6442482736,"@id":"ZwMITPostWindowEventMessage"}
+{"/rva":32976,"/size":32,"/vaddr":6442483920,"@id":"ZwNotifyPresentToCompositionSurface"}
+{"/rva":6064,"/size":32,"/vaddr":6442457008,"@id":"ZwUserCopyAcceleratorTable"}
+{"/rva":41328,"/size":32,"/vaddr":6442492272,"@id":"ZwUserGetProcessUIContextInformation"}

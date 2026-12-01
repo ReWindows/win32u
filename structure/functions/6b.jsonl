@@ -1,0 +1,13 @@
+{"@id":"NtDxgkOpenNativeFenceFromNtHandle","symbol_ids":["NtDxgkOpenNativeFenceFromNtHandle","ZwDxgkOpenNativeFenceFromNtHandle"]}
+{"@id":"NtGdiDdDDIUpdateOverlay","symbol_ids":["NtGdiDdDDIUpdateOverlay","ZwGdiDdDDIUpdateOverlay"]}
+{"@id":"NtGdiEngBitBlt","symbol_ids":["NtGdiEngBitBlt","ZwGdiEngBitBlt"]}
+{"@id":"NtGdiGetOPMInformation","symbol_ids":["NtGdiGetOPMInformation","ZwGdiGetOPMInformation"]}
+{"@id":"NtRIMUnregisterForInput","symbol_ids":["NtRIMUnregisterForInput","ZwRIMUnregisterForInput"]}
+{"@id":"NtUserAcquireInteractiveControlBackgroundAccess","symbol_ids":["NtUserAcquireInteractiveControlBackgroundAccess","ZwUserAcquireInteractiveControlBackgroundAccess"]}
+{"@id":"NtUserCheckProcessForClipboardAccess","symbol_ids":["NtUserCheckProcessForClipboardAccess","ZwUserCheckProcessForClipboardAccess"]}
+{"@id":"NtUserCreateLayoutSyncForHwnd","symbol_ids":["NtUserCreateLayoutSyncForHwnd","ZwUserCreateLayoutSyncForHwnd"]}
+{"@id":"NtUserDoSoundDisconnect","symbol_ids":["NtUserDoSoundDisconnect","ZwUserDoSoundDisconnect"]}
+{"@id":"NtUserInitialize","symbol_ids":["NtUserInitialize","ZwUserInitialize"]}
+{"@id":"NtUserPaintMenuBar","symbol_ids":["NtUserPaintMenuBar","ZwUserPaintMenuBar"]}
+{"@id":"NtUserSetThreadInputBlocked","symbol_ids":["NtUserSetThreadInputBlocked","ZwUserSetThreadInputBlocked"]}
+{"@id":"NtUserSetWindowBand","symbol_ids":["NtUserSetWindowBand","ZwUserSetWindowBand"]}

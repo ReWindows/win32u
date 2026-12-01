@@ -1,0 +1,14 @@
+{"@id":"ABI_Get_ForegroundWindow","symbol_ids":["ABI_Get_ForegroundWindow"]}
+{"@id":"NtDxgkDisplayMuxSwitchPrepare","symbol_ids":["NtDxgkDisplayMuxSwitchPrepare","ZwDxgkDisplayMuxSwitchPrepare"]}
+{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC","ZwGdiAddEmbFontToDC"]}
+{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
+{"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle","symbol_ids":["NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle","ZwGdiDdDDIQueryProtectedSessionInfoFromNtHandle"]}
+{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2","ZwGdiDdDDIWaitForVerticalBlankEvent2"]}
+{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment","ZwGdiSetColorAdjustment"]}
+{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState","ZwGdiSetUMPDSandboxState"]}
+{"@id":"NtQueryCompositionInputSink","symbol_ids":["NtQueryCompositionInputSink","ZwQueryCompositionInputSink"]}
+{"@id":"NtRIMGetPhysicalDeviceRect","symbol_ids":["NtRIMGetPhysicalDeviceRect","ZwRIMGetPhysicalDeviceRect"]}
+{"@id":"NtSetShellCursorState","symbol_ids":["NtSetShellCursorState","ZwSetShellCursorState"]}
+{"@id":"NtUserGetInteractiveCtrlSupportedWaveforms","symbol_ids":["NtUserGetInteractiveCtrlSupportedWaveforms","ZwUserGetInteractiveCtrlSupportedWaveforms"]}
+{"@id":"NtUserInitializeUserModeMenus","symbol_ids":["NtUserInitializeUserModeMenus","ZwUserInitializeUserModeMenus"]}
+{"@id":"NtUserIsMouseInPointerEnabled","symbol_ids":["NtUserIsMouseInPointerEnabled","ZwUserIsMouseInPointerEnabled"]}

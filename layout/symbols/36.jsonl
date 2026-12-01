@@ -1,0 +1,12 @@
+{"/rva":15088,"/size":0,"/vaddr":6442466032,"@id":"NtDCompositionWaitForChannel"}
+{"/rva":12816,"/size":0,"/vaddr":6442463760,"@id":"NtUserCountClipboardFormats"}
+{"/rva":43024,"/size":0,"/vaddr":6442493968,"@id":"NtUserInitializeClientPfnArrays"}
+{"/rva":45456,"/size":0,"/vaddr":6442496400,"@id":"NtUserQueryInformationThread"}
+{"/rva":10000,"/size":0,"/vaddr":6442460944,"@id":"NtUserRegisterClassExWOW"}
+{"/rva":47952,"/size":0,"/vaddr":6442498896,"@id":"NtUserSetCalibrationData"}
+{"/rva":12880,"/size":32,"/vaddr":6442463824,"@id":"ZwGdiEqualRgn"}
+{"/rva":31152,"/size":32,"/vaddr":6442482096,"@id":"ZwGdiXLATEOBJ_iXlate"}
+{"/rva":33936,"/size":32,"/vaddr":6442484880,"@id":"ZwRIMReadInput"}
+{"/rva":47440,"/size":32,"/vaddr":6442498384,"@id":"ZwUserRequestLowLatencyProfile"}
+{"/rva":47568,"/size":32,"/vaddr":6442498512,"@id":"ZwUserScaleSystemMetricForDPIWithoutCache"}
+{"/rva":11152,"/size":32,"/vaddr":6442462096,"@id":"ZwUserSetThreadState"}

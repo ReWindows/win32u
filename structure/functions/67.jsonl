@@ -1,0 +1,5 @@
+{"@id":"NtCreateImplicitCompositionInputSink","symbol_ids":["NtCreateImplicitCompositionInputSink","ZwCreateImplicitCompositionInputSink"]}
+{"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace","ZwGdiDeleteColorSpace"]}
+{"@id":"NtUserGetQueueStatusReadonly","symbol_ids":["NtUserGetQueueStatusReadonly","ZwUserGetQueueStatusReadonly"]}
+{"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ZwUserResolveDesktopForWOW"]}
+{"@id":"NtUserSetDialogSystemMenu","symbol_ids":["NtUserSetDialogSystemMenu","ZwUserSetDialogSystemMenu"]}

@@ -1,0 +1,13 @@
+{"/rva":20208,"/size":0,"/vaddr":6442471152,"@id":"NtGdiDdDDIDestroyProtectedSession"}
+{"/rva":23408,"/size":0,"/vaddr":6442474352,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":7600,"/size":0,"/vaddr":6442458544,"@id":"NtGdiHfontCreate"}
+{"/rva":29968,"/size":0,"/vaddr":6442480912,"@id":"NtGdiSelectBrush"}
+{"/rva":6000,"/size":0,"/vaddr":6442456944,"@id":"NtGdiSetDIBitsToDeviceInternal"}
+{"/rva":43408,"/size":0,"/vaddr":6442494352,"@id":"NtUserInjectTouchpadAction"}
+{"/rva":14928,"/size":32,"/vaddr":6442465872,"@id":"ZwDCompositionSuspendAnimations"}
+{"/rva":24240,"/size":32,"/vaddr":6442475184,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":29040,"/size":32,"/vaddr":6442479984,"@id":"ZwGdiMonoBitmap"}
+{"/rva":32688,"/size":32,"/vaddr":6442483632,"@id":"ZwModerncoreGetResizeDCompositionSynchronizationObject"}
+{"/rva":39280,"/size":32,"/vaddr":6442490224,"@id":"ZwUserGetCursor"}
+{"/rva":40848,"/size":32,"/vaddr":6442491792,"@id":"ZwUserGetPointerDeviceCursors"}
+{"/rva":48112,"/size":32,"/vaddr":6442499056,"@id":"ZwUserSetClassWord"}

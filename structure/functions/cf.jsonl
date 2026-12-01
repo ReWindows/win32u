@@ -1,0 +1,5 @@
+{"@id":"NtDxgkDuplicateHandle","symbol_ids":["NtDxgkDuplicateHandle","ZwDxgkDuplicateHandle"]}
+{"@id":"NtDxgkGetTrackedWorkloadStatistics","symbol_ids":["NtDxgkGetTrackedWorkloadStatistics","ZwDxgkGetTrackedWorkloadStatistics"]}
+{"@id":"NtGdiForceUFIMapping","symbol_ids":["NtGdiForceUFIMapping","ZwGdiForceUFIMapping"]}
+{"@id":"NtUserQueryDisplayConfig","symbol_ids":["NtUserQueryDisplayConfig","ZwUserQueryDisplayConfig"]}
+{"@id":"NtUserSoundSentry","symbol_ids":["NtUserSoundSentry","ZwUserSoundSentry"]}
