@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":32,"@id":"NtUserBroadcastImeShowStatusChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":32,"@id":"NtUserCheckProcessSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23552,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":32,"@id":"NtUserBroadcastImeShowStatusChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35328,"/size":32,"@id":"NtUserCheckProcessSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9472,"/size":32,"@id":"NtUserDestroyCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40928,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37280,"/size":32,"@id":"NtUserDwmGetRemoteSessionOcclusionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":32,"@id":"NtUserGetRawInputDeviceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":32,"@id":"NtUserTranslateAccelerator"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17984,"/size":32,"@id":"NtGdiCreateHatchBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":32,"@id":"NtGdiGetEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28992,"/size":32,"@id":"NtGdiPathToRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48416,"/size":32,"@id":"NtUserSetMenuContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18016,"/size":32,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27264,"/size":32,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29024,"/size":32,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48512,"/size":32,"@id":"NtUserSetMenuContextHelpId"}

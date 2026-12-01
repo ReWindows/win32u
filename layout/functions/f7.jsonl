@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":32,"@id":"NtGdiDdDDIDestroyProtectedSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23104,"/size":32,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":32,"@id":"NtGdiDdDDIDestroyProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23136,"/size":32,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7520,"/size":32,"@id":"NtGdiHfontCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29664,"/size":32,"@id":"NtGdiSelectBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29696,"/size":32,"@id":"NtGdiSelectBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":32,"@id":"NtGdiSetDIBitsToDeviceInternal"}

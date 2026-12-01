@@ -1,9 +1,9 @@
-{"/rva":27968,"/size":0,"/vaddr":6442478912,"@id":"NtGdiGetPublicFontTableChangeCookie"}
-{"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"NtUserGetKeyboardLayout"}
-{"/rva":43904,"/size":0,"/vaddr":6442494848,"@id":"NtUserMenuItemFromPoint"}
-{"/rva":28960,"/size":32,"/vaddr":6442479904,"@id":"ZwGdiPATHOBJ_vGetBounds"}
+{"/rva":28000,"/size":0,"/vaddr":6442478944,"@id":"NtGdiGetPublicFontTableChangeCookie"}
+{"/rva":39840,"/size":0,"/vaddr":6442490784,"@id":"NtUserGetKeyboardLayout"}
+{"/rva":43968,"/size":0,"/vaddr":6442494912,"@id":"NtUserMenuItemFromPoint"}
+{"/rva":28992,"/size":32,"/vaddr":6442479936,"@id":"ZwGdiPATHOBJ_vGetBounds"}
 {"/rva":8160,"/size":32,"/vaddr":6442459104,"@id":"ZwGdiTransformPoints"}
 {"/rva":12256,"/size":32,"/vaddr":6442463200,"@id":"ZwUserDestroyAcceleratorTable"}
-{"/rva":38624,"/size":32,"/vaddr":6442489568,"@id":"ZwUserGetClipboardViewer"}
-{"/rva":40480,"/size":32,"/vaddr":6442491424,"@id":"ZwUserGetPointerInfoList"}
-{"/rva":49888,"/size":32,"/vaddr":6442500832,"@id":"ZwUserSetWindowStationUser"}
+{"/rva":38688,"/size":32,"/vaddr":6442489632,"@id":"ZwUserGetClipboardViewer"}
+{"/rva":40544,"/size":32,"/vaddr":6442491488,"@id":"ZwUserGetPointerInfoList"}
+{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserSetWindowStationUser"}

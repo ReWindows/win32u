@@ -1,9 +1,9 @@
 {"/rva":8000,"/size":0,"/vaddr":6442458944,"@id":"NtGdiCreateBitmap"}
-{"/rva":18752,"/size":0,"/vaddr":6442469696,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/rva":25280,"/size":0,"/vaddr":6442476224,"@id":"NtGdiEngCreateClip"}
+{"/rva":18784,"/size":0,"/vaddr":6442469728,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":25312,"/size":0,"/vaddr":6442476256,"@id":"NtGdiEngCreateClip"}
 {"/rva":12928,"/size":0,"/vaddr":6442463872,"@id":"NtUserEnumDisplaySettings"}
-{"/rva":15424,"/size":32,"/vaddr":6442466368,"@id":"ZwDxgkDisplayMuxSwitchExecute"}
-{"/rva":22880,"/size":32,"/vaddr":6442473824,"@id":"ZwGdiDdDDIReclaimAllocations2"}
-{"/rva":24128,"/size":32,"/vaddr":6442475072,"@id":"ZwGdiDdDDITrimProcessCommitment"}
-{"/rva":44448,"/size":32,"/vaddr":6442495392,"@id":"ZwUserPostKeyboardInputMessage"}
-{"/rva":49056,"/size":32,"/vaddr":6442500000,"@id":"ZwUserSetShellWindowEx"}
+{"/rva":15456,"/size":32,"/vaddr":6442466400,"@id":"ZwDxgkDisplayMuxSwitchExecute"}
+{"/rva":22912,"/size":32,"/vaddr":6442473856,"@id":"ZwGdiDdDDIReclaimAllocations2"}
+{"/rva":24160,"/size":32,"/vaddr":6442475104,"@id":"ZwGdiDdDDITrimProcessCommitment"}
+{"/rva":44512,"/size":32,"/vaddr":6442495456,"@id":"ZwUserPostKeyboardInputMessage"}
+{"/rva":49152,"/size":32,"/vaddr":6442500096,"@id":"ZwUserSetShellWindowEx"}

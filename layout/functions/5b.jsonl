@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14432,"/size":32,"@id":"NtDCompositionGetStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20160,"/size":32,"@id":"NtGdiDdDDIEvict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":32,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":32,"@id":"NtDCompositionGetStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":32,"@id":"NtGdiDdDDIEvict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":32,"@id":"NtGdiRemoveFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9568,"/size":32,"@id":"NtUserOpenWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46560,"/size":32,"@id":"NtUserRemoveInjectionDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46656,"/size":32,"@id":"NtUserReplyMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":32,"@id":"NtUserScheduleDispatchNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":32,"@id":"NtUserSetSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46624,"/size":32,"@id":"NtUserRemoveInjectionDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":32,"@id":"NtUserReplyMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46912,"/size":32,"@id":"NtUserScheduleDispatchNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":32,"@id":"NtUserSetSystemTimer"}

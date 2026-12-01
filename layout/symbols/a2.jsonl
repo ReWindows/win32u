@@ -1,9 +1,9 @@
 {"/rva":8224,"/size":0,"/vaddr":6442459168,"@id":"NtGdiCreateDIBBrush"}
-{"/rva":19520,"/size":0,"/vaddr":6442470464,"@id":"NtGdiDdDDIDDisplayEnum"}
-{"/rva":28000,"/size":0,"/vaddr":6442478944,"@id":"NtGdiGetRealizationInfo"}
-{"/rva":27328,"/size":32,"/vaddr":6442478272,"@id":"ZwGdiGetFontFileInfo"}
-{"/rva":34976,"/size":32,"/vaddr":6442485920,"@id":"ZwUserBuildPropList"}
+{"/rva":19552,"/size":0,"/vaddr":6442470496,"@id":"NtGdiDdDDIDDisplayEnum"}
+{"/rva":28032,"/size":0,"/vaddr":6442478976,"@id":"NtGdiGetRealizationInfo"}
+{"/rva":27360,"/size":32,"/vaddr":6442478304,"@id":"ZwGdiGetFontFileInfo"}
+{"/rva":35008,"/size":32,"/vaddr":6442485952,"@id":"ZwUserBuildPropList"}
 {"/rva":9632,"/size":32,"/vaddr":6442460576,"@id":"ZwUserCloseDesktop"}
-{"/rva":39424,"/size":32,"/vaddr":6442490368,"@id":"ZwUserGetIMEShowStatus"}
+{"/rva":39488,"/size":32,"/vaddr":6442490432,"@id":"ZwUserGetIMEShowStatus"}
 {"/rva":12736,"/size":32,"/vaddr":6442463680,"@id":"ZwUserModifyUserStartupInfoFlags"}
-{"/rva":48992,"/size":32,"/vaddr":6442499936,"@id":"ZwUserSetSharedWindowData"}
+{"/rva":49088,"/size":32,"/vaddr":6442500032,"@id":"ZwUserSetSharedWindowData"}

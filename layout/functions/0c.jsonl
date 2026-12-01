@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":32,"@id":"NtQueryCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":32,"@id":"NtUserDoSoundConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":32,"@id":"NtUserPaintMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33120,"/size":32,"@id":"NtQueryCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36832,"/size":32,"@id":"NtUserDoSoundConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":32,"@id":"NtUserPaintMonitor"}
