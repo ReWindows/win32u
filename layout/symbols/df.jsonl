@@ -1,11 +1,11 @@
 {"/rva":19088,"/size":0,"/vaddr":6442470032,"@id":"NtGdiDdDDICheckMonitorPowerState"}
 {"/rva":27888,"/size":0,"/vaddr":6442478832,"@id":"NtGdiGetKerningPairs"}
 {"/rva":30032,"/size":0,"/vaddr":6442480976,"@id":"NtGdiScaleWindowExtEx"}
-{"/rva":37232,"/size":0,"/vaddr":6442488176,"@id":"NtUserDragObject"}
+{"/rva":37264,"/size":0,"/vaddr":6442488208,"@id":"NtUserDragObject"}
 {"/rva":10192,"/size":0,"/vaddr":6442461136,"@id":"NtUserEnableScrollBar"}
-{"/rva":41648,"/size":0,"/vaddr":6442492592,"@id":"NtUserGetSysMenuOffset"}
-{"/rva":50096,"/size":0,"/vaddr":6442501040,"@id":"NtUserSetWaitForQueueAttach"}
+{"/rva":41712,"/size":0,"/vaddr":6442492656,"@id":"NtUserGetSysMenuOffset"}
+{"/rva":50224,"/size":0,"/vaddr":6442501168,"@id":"NtUserSetWaitForQueueAttach"}
 {"/rva":27664,"/size":32,"/vaddr":6442478608,"@id":"ZwGdiGetFontFileData"}
-{"/rva":38896,"/size":32,"/vaddr":6442489840,"@id":"ZwUserGetClipCursor"}
-{"/rva":40048,"/size":32,"/vaddr":6442490992,"@id":"ZwUserGetInteractiveCtrlSupportedWaveforms"}
-{"/rva":51024,"/size":32,"/vaddr":6442501968,"@id":"ZwUserSoundSentry"}
+{"/rva":38960,"/size":32,"/vaddr":6442489904,"@id":"ZwUserGetClipCursor"}
+{"/rva":40112,"/size":32,"/vaddr":6442491056,"@id":"ZwUserGetInteractiveCtrlSupportedWaveforms"}
+{"/rva":51152,"/size":32,"/vaddr":6442502096,"@id":"ZwUserSoundSentry"}

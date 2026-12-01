@@ -2,7 +2,7 @@
 {"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"NtGdiResetDC"}
 {"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"NtGdiWaitForTextReady"}
 {"/rva":32080,"/size":0,"/vaddr":6442483024,"@id":"NtMITSetInputObservationState"}
-{"/rva":49232,"/size":0,"/vaddr":6442500176,"@id":"NtUserSetObjectInformation"}
+{"/rva":49360,"/size":0,"/vaddr":6442500304,"@id":"NtUserSetObjectInformation"}
 {"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"NtUserTranslateMessage"}
 {"/rva":17296,"/size":32,"/vaddr":6442468240,"@id":"ZwFlipObjectRemovePoolBuffer"}
 {"/rva":18096,"/size":32,"/vaddr":6442469040,"@id":"ZwGdiClearBrushAttributes"}

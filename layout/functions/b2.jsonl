@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":32,"@id":"NtGdiDdDDIPresentRedirected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":32,"@id":"NtGdiEqualRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtGdiSetTextJustification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38736,"/size":32,"@id":"NtUserFunctionalizeDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10160,"/size":32,"@id":"NtUserGetDoubleClickTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41936,"/size":32,"@id":"NtUserGetWinStationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42000,"/size":32,"@id":"NtUserGetWinStationInfo"}

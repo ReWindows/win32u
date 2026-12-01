@@ -4,12 +4,12 @@
 {"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallHwndParam"}
 {"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"NtUserCheckMenuItem"}
-{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"NtUserCsDdeUninitialize"}
+{"/rva":36400,"/size":0,"/vaddr":6442487344,"@id":"NtUserCsDdeUninitialize"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetSuppressedWindowActions"}
-{"/rva":43248,"/size":0,"/vaddr":6442494192,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":43344,"/size":0,"/vaddr":6442494288,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/rva":5200,"/size":0,"/vaddr":6442456144,"@id":"NtUserPostMessage"}
 {"/rva":6320,"/size":32,"/vaddr":6442457264,"@id":"ZwGdiGetDCObject"}
 {"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwMITPostWindowEventMessage"}
 {"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwNotifyPresentToCompositionSurface"}
 {"/rva":6032,"/size":32,"/vaddr":6442456976,"@id":"ZwUserCopyAcceleratorTable"}
-{"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserGetProcessUIContextInformation"}
+{"/rva":41232,"/size":32,"/vaddr":6442492176,"@id":"ZwUserGetProcessUIContextInformation"}

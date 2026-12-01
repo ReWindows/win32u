@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11024,"/size":32,"@id":"NtGdiModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33456,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtUserAttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37040,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":32,"@id":"NtUserVkKeyScanEx"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":32,"@id":"NtGdiDdDDICheckMonitorPowerState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":32,"@id":"NtGdiGetKerningPairs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":32,"@id":"NtGdiScaleWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":32,"@id":"NtUserDragObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":32,"@id":"NtUserDragObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10192,"/size":32,"@id":"NtUserEnableScrollBar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":32,"@id":"NtUserGetSysMenuOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":32,"@id":"NtUserSetWaitForQueueAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":32,"@id":"NtUserGetSysMenuOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":32,"@id":"NtUserSetWaitForQueueAttach"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":32,"@id":"NtDxgkDisableProcessDebugBlobCollection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":32,"@id":"NtGdiDdDDIDestroyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserCreateWindowStationEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40528,"/size":32,"@id":"NtUserGetMouseMovePointsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":32,"@id":"NtUserCreateWindowStationEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40592,"/size":32,"@id":"NtUserGetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7504,"/size":32,"@id":"NtUserMapVirtualKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8144,"/size":32,"@id":"NtUserUnhookWindowsHookEx"}

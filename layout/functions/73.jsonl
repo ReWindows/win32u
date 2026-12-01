@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28464,"/size":32,"@id":"NtGdiGetStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":32,"@id":"NtModerncoreIdleTimerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49584,"/size":32,"@id":"NtUserSetSharedWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50288,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49712,"/size":32,"@id":"NtUserSetSharedWindowData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50416,"/size":32,"@id":"NtUserSetWindowDisplayAffinity"}

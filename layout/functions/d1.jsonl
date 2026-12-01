@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24048,"/size":32,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":32,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34032,"/size":32,"@id":"NtRIMReadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40848,"/size":32,"@id":"NtUserGetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":32,"@id":"NtUserUpdateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":32,"@id":"NtUserGetPointerDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":32,"@id":"NtUserUpdateInstance"}

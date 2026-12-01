@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":32,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32112,"/size":32,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39312,"/size":32,"@id":"NtUserGetDeviceChangeInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":32,"@id":"NtUserSetWindowStationUser"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":32,"@id":"NtUserGetDeviceChangeInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserSetWindowStationUser"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51344,"/size":32,"@id":"NtUserSystemParametersInfoForDpi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11184,"/size":32,"@id":"NtUserTrackMouseEvent"}

@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":32,"@id":"NtGdiCheckBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":32,"@id":"NtUserGetWindowContextHelpId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6864,"/size":32,"@id":"NtUserRemoveProp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49424,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}

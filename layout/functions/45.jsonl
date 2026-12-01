@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22352,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":32,"@id":"NtGdiEngCreateDeviceSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6448,"/size":32,"@id":"NtGdiSelectFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49680,"/size":32,"@id":"NtUserSetShellWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52176,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49808,"/size":32,"@id":"NtUserSetShellWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52304,"/size":32,"@id":"NtUserWaitForRedirectionStartComplete"}

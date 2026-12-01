@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":32,"@id":"NtGdiIntersectClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":32,"@id":"NtGdiSetLinkedUFIs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31536,"/size":32,"@id":"NtMITCoreMsgKOpenConnectionTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41616,"/size":32,"@id":"NtUserGetSharedWindowData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45136,"/size":32,"@id":"NtUserPromotePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"NtUserGetSharedWindowData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserPromotePointer"}

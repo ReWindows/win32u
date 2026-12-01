@@ -4,7 +4,7 @@
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallHwndSafe"}
 {"/rva":35536,"/size":0,"/vaddr":6442486480,"@id":"NtUserCheckWindowThreadDesktop"}
 {"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtUserGetClassName"}
-{"/rva":48336,"/size":0,"/vaddr":6442499280,"@id":"NtUserSetDoubleClickTime"}
+{"/rva":48432,"/size":0,"/vaddr":6442499376,"@id":"NtUserSetDoubleClickTime"}
 {"/rva":12400,"/size":0,"/vaddr":6442463344,"@id":"NtUserSetMenuDefaultItem"}
 {"/rva":16944,"/size":32,"/vaddr":6442467888,"@id":"ZwFlipObjectCreate"}
 {"/rva":19152,"/size":32,"/vaddr":6442470096,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport2"}

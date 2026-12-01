@@ -2,11 +2,11 @@
 {"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":29904,"/size":0,"/vaddr":6442480848,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/rva":32432,"/size":0,"/vaddr":6442483376,"@id":"NtMinInteropCoreMessagingWithInput"}
-{"/rva":36432,"/size":0,"/vaddr":6442487376,"@id":"NtUserDWP_GetEnabledPopupOffset"}
-{"/rva":38864,"/size":0,"/vaddr":6442489808,"@id":"NtUserGetClassIcoCur"}
+{"/rva":36464,"/size":0,"/vaddr":6442487408,"@id":"NtUserDWP_GetEnabledPopupOffset"}
+{"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"NtUserGetClassIcoCur"}
 {"/rva":9008,"/size":0,"/vaddr":6442459952,"@id":"NtUserSetWindowsHookEx"}
-{"/rva":51888,"/size":0,"/vaddr":6442502832,"@id":"NtUserUpdateWindow"}
+{"/rva":52016,"/size":0,"/vaddr":6442502960,"@id":"NtUserUpdateWindow"}
 {"/rva":25488,"/size":32,"/vaddr":6442476432,"@id":"ZwGdiEngBitBlt"}
 {"/rva":32528,"/size":32,"/vaddr":6442483472,"@id":"ZwMinQUpdateWakeMask"}
 {"/rva":33968,"/size":32,"/vaddr":6442484912,"@id":"ZwRIMOnTimerNotification"}
-{"/rva":45808,"/size":32,"/vaddr":6442496752,"@id":"ZwUserRegisterForTooltipDismissNotification"}
+{"/rva":45904,"/size":32,"/vaddr":6442496848,"@id":"ZwUserRegisterForTooltipDismissNotification"}

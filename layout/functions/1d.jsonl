@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":32,"@id":"NtMITPostWindowEventMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35696,"/size":32,"@id":"NtUserClearWindowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41264,"/size":32,"@id":"NtUserGetQueueStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserGetQueueStatus"}

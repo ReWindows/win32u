@@ -5,8 +5,8 @@
 {"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"ZwGdiGetCertificateSizeByHandle"}
 {"/rva":30096,"/size":32,"/vaddr":6442481040,"@id":"ZwGdiSelectClipPath"}
 {"/rva":31280,"/size":32,"/vaddr":6442482224,"@id":"ZwHWCursorUpdatePointer"}
-{"/rva":37520,"/size":32,"/vaddr":6442488464,"@id":"ZwUserDwmGetRemoteSessionOcclusionState"}
-{"/rva":44560,"/size":32,"/vaddr":6442495504,"@id":"ZwUserMsgWaitForMultipleObjectsEx"}
-{"/rva":49712,"/size":32,"/vaddr":6442500656,"@id":"ZwUserSetSysColors"}
+{"/rva":37552,"/size":32,"/vaddr":6442488496,"@id":"ZwUserDwmGetRemoteSessionOcclusionState"}
+{"/rva":44656,"/size":32,"/vaddr":6442495600,"@id":"ZwUserMsgWaitForMultipleObjectsEx"}
+{"/rva":49840,"/size":32,"/vaddr":6442500784,"@id":"ZwUserSetSysColors"}
 {"/rva":9296,"/size":32,"/vaddr":6442460240,"@id":"ZwUserSetWindowFNID"}
-{"/rva":52176,"/size":32,"/vaddr":6442503120,"@id":"ZwUserWaitForRedirectionStartComplete"}
+{"/rva":52304,"/size":32,"/vaddr":6442503248,"@id":"ZwUserWaitForRedirectionStartComplete"}

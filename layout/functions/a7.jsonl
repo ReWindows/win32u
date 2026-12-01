@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29264,"/size":32,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"NtModerncoreRegisterNavigationWindowHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":32,"@id":"NtUserClipCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":32,"@id":"NtUserSetInputServiceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"NtUserSetInputServiceState"}

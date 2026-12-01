@@ -11,7 +11,7 @@
 {"/rva":31440,"/size":32,"/vaddr":6442482384,"@id":"ZwMITAccessibilityTimerNotification"}
 {"/rva":6800,"/size":32,"/vaddr":6442457744,"@id":"ZwUserGetAsyncKeyState"}
 {"/rva":12112,"/size":32,"/vaddr":6442463056,"@id":"ZwUserGetClipboardData"}
-{"/rva":39792,"/size":32,"/vaddr":6442490736,"@id":"ZwUserGetImeHotKey"}
-{"/rva":44336,"/size":32,"/vaddr":6442495280,"@id":"ZwUserMapPointsByVisualIdentifier"}
-{"/rva":50416,"/size":32,"/vaddr":6442501360,"@id":"ZwUserSetWindowShowState"}
-{"/rva":50512,"/size":32,"/vaddr":6442501456,"@id":"ZwUserShellForegroundBoostProcess"}
+{"/rva":39856,"/size":32,"/vaddr":6442490800,"@id":"ZwUserGetImeHotKey"}
+{"/rva":44432,"/size":32,"/vaddr":6442495376,"@id":"ZwUserMapPointsByVisualIdentifier"}
+{"/rva":50544,"/size":32,"/vaddr":6442501488,"@id":"ZwUserSetWindowShowState"}
+{"/rva":50640,"/size":32,"/vaddr":6442501584,"@id":"ZwUserShellForegroundBoostProcess"}

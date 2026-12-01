@@ -10,5 +10,5 @@
 {"/rva":30224,"/size":32,"/vaddr":6442481168,"@id":"ZwGdiSetColorAdjustment"}
 {"/rva":9328,"/size":32,"/vaddr":6442460272,"@id":"ZwGdiSetLayout"}
 {"/rva":5904,"/size":32,"/vaddr":6442456848,"@id":"ZwUserEndDeferWindowPosEx"}
-{"/rva":41264,"/size":32,"/vaddr":6442492208,"@id":"ZwUserGetQueueStatus"}
-{"/rva":43856,"/size":32,"/vaddr":6442494800,"@id":"ZwUserLoadKeyboardLayoutEx"}
+{"/rva":41328,"/size":32,"/vaddr":6442492272,"@id":"ZwUserGetQueueStatus"}
+{"/rva":43952,"/size":32,"/vaddr":6442494896,"@id":"ZwUserLoadKeyboardLayoutEx"}

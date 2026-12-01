@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19504,"/size":32,"@id":"NtGdiDdDDICreateDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30000,"/size":32,"@id":"NtGdiScaleViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":32,"@id":"NtGdiUnloadPrinterDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40080,"/size":32,"@id":"NtUserGetKeyEventInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":32,"@id":"NtUserWaitForInputIdle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":32,"@id":"NtUserGetKeyEventInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52272,"/size":32,"@id":"NtUserWaitForInputIdle"}

@@ -4,6 +4,6 @@
 {"/rva":27696,"/size":32,"/vaddr":6442478640,"@id":"ZwGdiGetFontFileInfo"}
 {"/rva":35216,"/size":32,"/vaddr":6442486160,"@id":"ZwUserBuildPropList"}
 {"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwUserCloseDesktop"}
-{"/rva":39760,"/size":32,"/vaddr":6442490704,"@id":"ZwUserGetIMEShowStatus"}
+{"/rva":39824,"/size":32,"/vaddr":6442490768,"@id":"ZwUserGetIMEShowStatus"}
 {"/rva":12752,"/size":32,"/vaddr":6442463696,"@id":"ZwUserModifyUserStartupInfoFlags"}
-{"/rva":49584,"/size":32,"/vaddr":6442500528,"@id":"ZwUserSetSharedWindowData"}
+{"/rva":49712,"/size":32,"/vaddr":6442500656,"@id":"ZwUserSetSharedWindowData"}

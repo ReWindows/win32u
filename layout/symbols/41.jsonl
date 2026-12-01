@@ -4,12 +4,12 @@
 {"/rva":4669,"/size":12,"/vaddr":6442455613,"@id":"NtTerminateProcess"}
 {"/rva":34576,"/size":0,"/vaddr":6442485520,"@id":"NtTokenManagerOpenSectionAndEvents"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCheckAccessForIntegrityLevel"}
-{"/rva":52048,"/size":0,"/vaddr":6442502992,"@id":"NtUserValidateHandleSecure"}
+{"/rva":52176,"/size":0,"/vaddr":6442503120,"@id":"NtUserValidateHandleSecure"}
 {"/rva":20528,"/size":32,"/vaddr":6442471472,"@id":"ZwGdiDdDDIEvict"}
 {"/rva":7728,"/size":32,"/vaddr":6442458672,"@id":"ZwGdiDrawStream"}
 {"/rva":29104,"/size":32,"/vaddr":6442480048,"@id":"ZwGdiMirrorWindowOrg"}
 {"/rva":29392,"/size":32,"/vaddr":6442480336,"@id":"ZwGdiPathToRegion"}
 {"/rva":11472,"/size":32,"/vaddr":6442462416,"@id":"ZwGdiSetMetaRgn"}
 {"/rva":30896,"/size":32,"/vaddr":6442481840,"@id":"ZwGdiUnloadPrinterDriver"}
-{"/rva":38736,"/size":32,"/vaddr":6442489680,"@id":"ZwUserGetAppImeLevel"}
+{"/rva":38800,"/size":32,"/vaddr":6442489744,"@id":"ZwUserGetAppImeLevel"}
 {"/rva":126984,"/size":0,"/vaddr":6442577928,"@id":"__security_cookie_complement"}
