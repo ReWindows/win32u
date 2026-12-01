@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15568,"/size":32,"@id":"NtDxgkDisableProcessDebugBlobCollection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19920,"/size":32,"@id":"NtGdiDdDDIDestroyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":32,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":32,"@id":"NtUserCreateWindowStationEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":32,"@id":"NtUserGetMouseMovePointsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":32,"@id":"NtGdiDdDDIDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserCreateWindowStationEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40784,"/size":32,"@id":"NtUserGetMouseMovePointsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":32,"@id":"NtUserMapVirtualKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":32,"@id":"NtUserUnhookWindowsHookEx"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23792,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23856,"/size":32,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8976,"/size":32,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserCreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44880,"/size":32,"@id":"NtUserNotifyIMEStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49520,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":32,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":32,"@id":"NtUserCreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44976,"/size":32,"@id":"NtUserNotifyIMEStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45744,"/size":32,"@id":"NtUserReassociateQueueEventCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49616,"/size":32,"@id":"NtUserSetProcessDefaultLayout"}

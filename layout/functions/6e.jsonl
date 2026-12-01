@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":32,"@id":"NtDxgkIsFeatureEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":32,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31696,"/size":32,"@id":"NtMITMinuserWindowDestroyed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":32,"@id":"NtDxgkIsFeatureEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23344,"/size":32,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":32,"@id":"NtMITMinuserWindowDestroyed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7696,"/size":32,"@id":"NtUserDrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44816,"/size":32,"@id":"NtUserNavigateFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49296,"/size":32,"@id":"NtUserSetMenuFlagRtoL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44912,"/size":32,"@id":"NtUserNavigateFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":32,"@id":"NtUserSetMenuFlagRtoL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51312,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}

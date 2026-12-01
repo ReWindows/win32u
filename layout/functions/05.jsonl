@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13392,"/size":32,"@id":"NtCompositionSetDropTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18928,"/size":32,"@id":"NtGdiDdDDICacheHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":32,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35312,"/size":32,"@id":"NtUserBuildPropList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47088,"/size":32,"@id":"NtUserRemoteShadowSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48400,"/size":32,"@id":"NtUserSetDialogPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51440,"/size":32,"@id":"NtUserSwitchToThisWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":32,"@id":"NtUserUnlockWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":32,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":32,"@id":"NtGdiEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":32,"@id":"NtUserBuildPropList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47184,"/size":32,"@id":"NtUserRemoteShadowSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":32,"@id":"NtUserSetDialogPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51536,"/size":32,"@id":"NtUserSwitchToThisWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51888,"/size":32,"@id":"NtUserUnlockWindowStation"}

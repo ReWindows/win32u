@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4224,"/size":16,"@id":"ABI_Get_apfnClientWorkerNtDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15664,"/size":32,"@id":"NtDxgkDisplayMuxSwitchFinish"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":32,"@id":"NtGdiSetMiterLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33456,"/size":32,"@id":"NtRIMAreSiblingDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":32,"@id":"NtRIMQueryDevicePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"NtUserDestroyCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":32,"@id":"NtUserSetForegroundWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"NtRIMAreSiblingDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":32,"@id":"NtRIMQueryDevicePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36848,"/size":32,"@id":"NtUserDestroyCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48784,"/size":32,"@id":"NtUserSetForegroundWindow"}

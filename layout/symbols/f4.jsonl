@@ -1,6 +1,6 @@
 {"/rva":8336,"/size":0,"/vaddr":6442459280,"@id":"NtGdiGetTextMetricsW"}
-{"/rva":28880,"/size":0,"/vaddr":6442479824,"@id":"NtGdiMakeFontDir"}
-{"/rva":31824,"/size":0,"/vaddr":6442482768,"@id":"NtMITPrepareReceiveInputMessage"}
-{"/rva":45808,"/size":0,"/vaddr":6442496752,"@id":"NtUserRegisterCloakedNotification"}
-{"/rva":46384,"/size":0,"/vaddr":6442497328,"@id":"NtUserRegisterSiblingFrostWindow"}
-{"/rva":38288,"/size":32,"/vaddr":6442489232,"@id":"ZwUserEnableWindow"}
+{"/rva":28944,"/size":0,"/vaddr":6442479888,"@id":"NtGdiMakeFontDir"}
+{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtMITPrepareReceiveInputMessage"}
+{"/rva":45904,"/size":0,"/vaddr":6442496848,"@id":"NtUserRegisterCloakedNotification"}
+{"/rva":46480,"/size":0,"/vaddr":6442497424,"@id":"NtUserRegisterSiblingFrostWindow"}
+{"/rva":38384,"/size":32,"/vaddr":6442489328,"@id":"ZwUserEnableWindow"}

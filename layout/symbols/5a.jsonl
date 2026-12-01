@@ -1,10 +1,10 @@
-{"/rva":35760,"/size":0,"/vaddr":6442486704,"@id":"NtUserClearWakeMask"}
-{"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"NtUserMagControl"}
+{"/rva":35824,"/size":0,"/vaddr":6442486768,"@id":"NtUserClearWakeMask"}
+{"/rva":44528,"/size":0,"/vaddr":6442495472,"@id":"NtUserMagControl"}
 {"/rva":15504,"/size":32,"/vaddr":6442466448,"@id":"ZwDxgkDestroyDoorbell"}
-{"/rva":21136,"/size":32,"/vaddr":6442472080,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/rva":21424,"/size":32,"/vaddr":6442472368,"@id":"ZwGdiDdDDIGetYieldPercentage"}
-{"/rva":24848,"/size":32,"/vaddr":6442475792,"@id":"ZwGdiDdDestroyFullscreenSprite"}
+{"/rva":21200,"/size":32,"/vaddr":6442472144,"@id":"ZwGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":21488,"/size":32,"/vaddr":6442472432,"@id":"ZwGdiDdDDIGetYieldPercentage"}
+{"/rva":24912,"/size":32,"/vaddr":6442475856,"@id":"ZwGdiDdDestroyFullscreenSprite"}
 {"/rva":7120,"/size":32,"/vaddr":6442458064,"@id":"ZwGdiGetTextCharsetInfo"}
 {"/rva":7696,"/size":32,"/vaddr":6442458640,"@id":"ZwUserDrawIconEx"}
 {"/rva":12336,"/size":32,"/vaddr":6442463280,"@id":"ZwUserGetGUIThreadInfo"}
-{"/rva":43472,"/size":32,"/vaddr":6442494416,"@id":"ZwUserInternalGetWindowIcon"}
+{"/rva":43568,"/size":32,"/vaddr":6442494512,"@id":"ZwUserInternalGetWindowIcon"}
