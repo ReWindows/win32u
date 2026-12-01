@@ -8,6 +8,6 @@
 {"/rva":32800,"/size":32,"/vaddr":6442483744,"@id":"ZwOpenCompositionSurfaceSectionInfo"}
 {"/rva":35424,"/size":32,"/vaddr":6442486368,"@id":"ZwUserCitSetInfo"}
 {"/rva":5664,"/size":32,"/vaddr":6442456608,"@id":"ZwUserHideCaret"}
-{"/rva":43776,"/size":32,"/vaddr":6442494720,"@id":"ZwUserMNDragLeave"}
+{"/rva":43744,"/size":32,"/vaddr":6442494688,"@id":"ZwUserMNDragLeave"}
 {"/rva":8640,"/size":32,"/vaddr":6442459584,"@id":"ZwUserSendInput"}
 {"/rva":49920,"/size":32,"/vaddr":6442500864,"@id":"ZwUserSetWindowMessageCapability"}

@@ -7,6 +7,6 @@
 {"/rva":26528,"/size":32,"/vaddr":6442477472,"@id":"ZwGdiForceUFIMapping"}
 {"/rva":29344,"/size":32,"/vaddr":6442480288,"@id":"ZwGdiResizePalette"}
 {"/rva":30944,"/size":32,"/vaddr":6442481888,"@id":"ZwInputSpaceRegionFromPoint"}
-{"/rva":41856,"/size":32,"/vaddr":6442492800,"@id":"ZwUserGetWindowProcessHandle"}
-{"/rva":43648,"/size":32,"/vaddr":6442494592,"@id":"ZwUserLockWorkStation"}
-{"/rva":43872,"/size":32,"/vaddr":6442494816,"@id":"ZwUserMagGetContextInformation"}
+{"/rva":41824,"/size":32,"/vaddr":6442492768,"@id":"ZwUserGetWindowProcessHandle"}
+{"/rva":43616,"/size":32,"/vaddr":6442494560,"@id":"ZwUserLockWorkStation"}
+{"/rva":43840,"/size":32,"/vaddr":6442494784,"@id":"ZwUserMagGetContextInformation"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12416,"/size":32,"@id":"NtUserCheckMenuItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":32,"@id":"NtUserCsDdeUninitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42880,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42848,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5152,"/size":32,"@id":"NtUserPostMessage"}

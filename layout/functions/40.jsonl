@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23936,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9824,"/size":32,"@id":"NtGdiSetBrushOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33376,"/size":32,"@id":"NtRIMGetDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44608,"/size":32,"@id":"NtUserPostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":32,"@id":"NtUserPostQuitMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8320,"/size":32,"@id":"NtUserSetParent"}

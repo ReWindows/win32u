@@ -1,6 +1,6 @@
 {"/rva":29600,"/size":0,"/vaddr":6442480544,"@id":"NtGdiScaleValues"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCanBrokerForceForeground"}
-{"/rva":45920,"/size":0,"/vaddr":6442496864,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":45888,"/size":0,"/vaddr":6442496832,"@id":"NtUserRegisterTouchPadCapable"}
 {"/rva":15424,"/size":32,"/vaddr":6442466368,"@id":"ZwDxgkDispMgrOperation"}
 {"/rva":33312,"/size":32,"/vaddr":6442484256,"@id":"ZwRIMGetDevicePreparsedData"}
 {"/rva":33632,"/size":32,"/vaddr":6442484576,"@id":"ZwRIMQueryDevicePath"}

@@ -6,7 +6,7 @@
 {"/rva":34528,"/size":0,"/vaddr":6442485472,"@id":"NtUserAcquireInteractiveControlBackgroundAccess"}
 {"/rva":35296,"/size":0,"/vaddr":6442486240,"@id":"NtUserCheckProcessForClipboardAccess"}
 {"/rva":36896,"/size":0,"/vaddr":6442487840,"@id":"NtUserDoSoundDisconnect"}
-{"/rva":42464,"/size":0,"/vaddr":6442493408,"@id":"NtUserInitialize"}
+{"/rva":42432,"/size":0,"/vaddr":6442493376,"@id":"NtUserInitialize"}
 {"/rva":11744,"/size":0,"/vaddr":6442462688,"@id":"NtUserPaintMenuBar"}
 {"/rva":49504,"/size":0,"/vaddr":6442500448,"@id":"NtUserSetThreadInputBlocked"}
 {"/rva":49728,"/size":0,"/vaddr":6442500672,"@id":"NtUserSetWindowBand"}

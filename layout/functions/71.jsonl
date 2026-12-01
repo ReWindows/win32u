@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34208,"/size":32,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":32,"@id":"NtUserDestroyActivationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":32,"@id":"NtUserDwmValidateWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43456,"/size":32,"@id":"NtUserLoadCursorsAndIcons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44096,"/size":32,"@id":"NtUserMinInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":32,"@id":"NtUserLoadCursorsAndIcons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44064,"/size":32,"@id":"NtUserMinInitialize"}

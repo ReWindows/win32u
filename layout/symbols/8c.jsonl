@@ -2,6 +2,6 @@
 {"/rva":32800,"/size":0,"/vaddr":6442483744,"@id":"NtOpenCompositionSurfaceSectionInfo"}
 {"/rva":34272,"/size":0,"/vaddr":6442485216,"@id":"NtTokenManagerCreateFlipObjectTokenHandle"}
 {"/rva":37376,"/size":0,"/vaddr":6442488320,"@id":"NtUserDwmKernelStartup"}
-{"/rva":43296,"/size":0,"/vaddr":6442494240,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
+{"/rva":43264,"/size":0,"/vaddr":6442494208,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
 {"/rva":5568,"/size":32,"/vaddr":6442456512,"@id":"ZwUserBuildHwndList"}
 {"/rva":6112,"/size":32,"/vaddr":6442457056,"@id":"ZwUserSetScrollInfo"}

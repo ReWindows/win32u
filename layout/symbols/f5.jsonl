@@ -4,11 +4,11 @@
 {"/rva":8608,"/size":0,"/vaddr":6442459552,"@id":"NtGdiStretchDIBitsInternal"}
 {"/rva":31584,"/size":0,"/vaddr":6442482528,"@id":"NtMITPrepareSendInputMessage"}
 {"/rva":32096,"/size":0,"/vaddr":6442483040,"@id":"NtMinQPeekForInput"}
-{"/rva":40384,"/size":0,"/vaddr":6442491328,"@id":"NtUserGetPointerDeviceInputSpace"}
-{"/rva":48000,"/size":0,"/vaddr":6442498944,"@id":"NtUserSetFeatureReportResponse"}
+{"/rva":40352,"/size":0,"/vaddr":6442491296,"@id":"NtUserGetPointerDeviceInputSpace"}
+{"/rva":47968,"/size":0,"/vaddr":6442498912,"@id":"NtUserSetFeatureReportResponse"}
 {"/rva":48704,"/size":0,"/vaddr":6442499648,"@id":"NtUserSetMonitorWorkArea"}
 {"/rva":15232,"/size":32,"/vaddr":6442466176,"@id":"ZwDxgkConnectDoorbell"}
 {"/rva":31168,"/size":32,"/vaddr":6442482112,"@id":"ZwMITCoreMsgKOpenConnectionTo"}
 {"/rva":38208,"/size":32,"/vaddr":6442489152,"@id":"ZwUserEvent"}
-{"/rva":41952,"/size":32,"/vaddr":6442492896,"@id":"ZwUserGetWindowTrackInfoAsync"}
+{"/rva":41920,"/size":32,"/vaddr":6442492864,"@id":"ZwUserGetWindowTrackInfoAsync"}
 {"/rva":51584,"/size":32,"/vaddr":6442502528,"@id":"ZwUserUserHandleGrantAccess"}

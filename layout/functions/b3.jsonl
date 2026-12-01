@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32512,"/size":32,"@id":"NtModerncoreIsResizeLayoutSynchronizationEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":32,"@id":"NtQueryCompositionInputIsImplicit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7232,"/size":32,"@id":"NtUserGetUpdateRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41536,"/size":32,"@id":"NtUserGetUpdatedClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41504,"/size":32,"@id":"NtUserGetUpdatedClipboardFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7488,"/size":32,"@id":"NtUserSetWindowLong"}

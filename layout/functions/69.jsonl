@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23392,"/size":32,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":32,"@id":"NtModerncoreUnregisterNavigationWindowHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32960,"/size":32,"@id":"NtQueryCompositionInputSinkViewId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40576,"/size":32,"@id":"NtUserGetPointerInfoList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42432,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40544,"/size":32,"@id":"NtUserGetPointerInfoList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp2"}

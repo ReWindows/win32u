@@ -1,5 +1,5 @@
 {"/rva":33152,"/size":0,"/vaddr":6442484096,"@id":"NtRIMAddInputObserver"}
-{"/rva":41984,"/size":0,"/vaddr":6442492928,"@id":"NtUserGhostWindowFromHungWindow"}
+{"/rva":41952,"/size":0,"/vaddr":6442492896,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/rva":11072,"/size":0,"/vaddr":6442462016,"@id":"NtUserSetThreadState"}
 {"/rva":22144,"/size":32,"/vaddr":6442473088,"@id":"ZwGdiDdDDIOutputDuplGetMetaData"}
 {"/rva":24224,"/size":32,"/vaddr":6442475168,"@id":"ZwGdiDdDDIUnlock"}

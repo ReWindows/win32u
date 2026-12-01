@@ -4,7 +4,7 @@
 {"/rva":7136,"/size":0,"/vaddr":6442458080,"@id":"NtUserExcludeUpdateRgn"}
 {"/rva":9728,"/size":0,"/vaddr":6442460672,"@id":"NtUserGetAtomName"}
 {"/rva":5664,"/size":0,"/vaddr":6442456608,"@id":"NtUserHideCaret"}
-{"/rva":47200,"/size":0,"/vaddr":6442498144,"@id":"NtUserSetAppImeLevel"}
+{"/rva":47168,"/size":0,"/vaddr":6442498112,"@id":"NtUserSetAppImeLevel"}
 {"/rva":50912,"/size":0,"/vaddr":6442501856,"@id":"NtUserTrackPopupMenuEx"}
 {"/rva":4667,"/size":37,"/vaddr":6442455611,"@id":"RtlUnhandledExceptionFilter"}
 {"/rva":18080,"/size":32,"/vaddr":6442469024,"@id":"ZwGdiCreateOPMProtectedOutput"}
@@ -12,9 +12,9 @@
 {"/rva":32128,"/size":32,"/vaddr":6442483072,"@id":"ZwMinQSuspendInputProcessing"}
 {"/rva":32576,"/size":32,"/vaddr":6442483520,"@id":"ZwModerncoreRegisterEnhancedNavigationWindowHandle"}
 {"/rva":36128,"/size":32,"/vaddr":6442487072,"@id":"ZwUserCreateWindowStationEx"}
-{"/rva":43904,"/size":32,"/vaddr":6442494848,"@id":"ZwUserMagSetContextInformation"}
-{"/rva":47392,"/size":32,"/vaddr":6442498336,"@id":"ZwUserSetCaretBlinkTime"}
-{"/rva":48288,"/size":32,"/vaddr":6442499232,"@id":"ZwUserSetInputServiceState"}
+{"/rva":43872,"/size":32,"/vaddr":6442494816,"@id":"ZwUserMagSetContextInformation"}
+{"/rva":47360,"/size":32,"/vaddr":6442498304,"@id":"ZwUserSetCaretBlinkTime"}
+{"/rva":48256,"/size":32,"/vaddr":6442499200,"@id":"ZwUserSetInputServiceState"}
 {"/rva":48672,"/size":32,"/vaddr":6442499616,"@id":"ZwUserSetModernAppWindow"}
 {"/rva":50976,"/size":32,"/vaddr":6442501920,"@id":"ZwUserTransformRect"}
 {"/rva":53600,"/size":0,"/vaddr":6442504544,"@id":"__imp_RtlVirtualUnwind"}

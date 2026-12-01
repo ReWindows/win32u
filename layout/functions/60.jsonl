@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22816,"/size":32,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":32,"@id":"NtUserChangeDisplaySettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":32,"@id":"NtUserEnableTouchPad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":32,"@id":"NtUserGetCurrentDpiInfoForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38752,"/size":32,"@id":"NtUserGetCurrentDpiInfoForWindow"}

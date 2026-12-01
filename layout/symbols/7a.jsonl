@@ -3,7 +3,7 @@
 {"/rva":28672,"/size":0,"/vaddr":6442479616,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":30816,"/size":0,"/vaddr":6442481760,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":32128,"/size":0,"/vaddr":6442483072,"@id":"NtMinQSuspendInputProcessing"}
-{"/rva":39712,"/size":0,"/vaddr":6442490656,"@id":"NtUserGetInputLocaleInfo"}
+{"/rva":39680,"/size":0,"/vaddr":6442490624,"@id":"NtUserGetInputLocaleInfo"}
 {"/rva":49280,"/size":0,"/vaddr":6442500224,"@id":"NtUserSetSysMenu"}
 {"/rva":50400,"/size":0,"/vaddr":6442501344,"@id":"NtUserShowSystemCursor"}
 {"/rva":17440,"/size":32,"/vaddr":6442468384,"@id":"ZwGdiBRUSHOBJ_pvGetRbrush"}
@@ -14,5 +14,5 @@
 {"/rva":26016,"/size":32,"/vaddr":6442476960,"@id":"ZwGdiEngUnlockSurface"}
 {"/rva":36928,"/size":32,"/vaddr":6442487872,"@id":"ZwUserDoUninitMessagePumpHook"}
 {"/rva":37600,"/size":32,"/vaddr":6442488544,"@id":"ZwUserEnableMouseInPointer"}
-{"/rva":40864,"/size":32,"/vaddr":6442491808,"@id":"ZwUserGetQueueIocp"}
+{"/rva":40832,"/size":32,"/vaddr":6442491776,"@id":"ZwUserGetQueueIocp"}
 {"/rva":53680,"/size":0,"/vaddr":6442504624,"@id":"__guard_xfg_table_dispatch_icall_fptr"}

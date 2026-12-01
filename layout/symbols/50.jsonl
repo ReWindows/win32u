@@ -4,8 +4,8 @@
 {"/rva":32864,"/size":0,"/vaddr":6442483808,"@id":"NtQueryCompositionInputQueueAndTransform"}
 {"/rva":38112,"/size":0,"/vaddr":6442489056,"@id":"NtUserEnterMoveSizeLoop"}
 {"/rva":7712,"/size":0,"/vaddr":6442458656,"@id":"NtUserInternalGetWindowText"}
-{"/rva":44448,"/size":0,"/vaddr":6442495392,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/rva":46752,"/size":0,"/vaddr":6442497696,"@id":"NtUserRemoveVisualIdentifier"}
+{"/rva":44416,"/size":0,"/vaddr":6442495360,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":46720,"/size":0,"/vaddr":6442497664,"@id":"NtUserRemoveVisualIdentifier"}
 {"/rva":50080,"/size":0,"/vaddr":6442501024,"@id":"NtUserShellForegroundBoostProcess"}
 {"/rva":8608,"/size":32,"/vaddr":6442459552,"@id":"ZwGdiStretchDIBitsInternal"}
 {"/rva":35872,"/size":32,"/vaddr":6442486816,"@id":"ZwUserCreateEmptyCursorObject"}

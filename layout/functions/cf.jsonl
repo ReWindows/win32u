@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15584,"/size":32,"@id":"NtDxgkDuplicateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15808,"/size":32,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26528,"/size":32,"@id":"NtGdiForceUFIMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":32,"@id":"NtUserQueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44800,"/size":32,"@id":"NtUserQueryDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50592,"/size":32,"@id":"NtUserSoundSentry"}

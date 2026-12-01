@@ -4,11 +4,11 @@
 {"/rva":29792,"/size":0,"/vaddr":6442480736,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":12224,"/size":0,"/vaddr":6442463168,"@id":"NtUserConvertMemHandle"}
 {"/rva":36320,"/size":0,"/vaddr":6442487264,"@id":"NtUserDeferredDesktopRotation"}
-{"/rva":39456,"/size":0,"/vaddr":6442490400,"@id":"NtUserGetHDevName"}
+{"/rva":39424,"/size":0,"/vaddr":6442490368,"@id":"NtUserGetHDevName"}
 {"/rva":5280,"/size":0,"/vaddr":6442456224,"@id":"NtUserRedrawWindow"}
 {"/rva":9696,"/size":0,"/vaddr":6442460640,"@id":"NtUserSetProcessWindowStation"}
 {"/rva":20032,"/size":32,"/vaddr":6442470976,"@id":"ZwGdiDdDDIDispMgrSourceOperation"}
 {"/rva":24064,"/size":32,"/vaddr":6442475008,"@id":"ZwGdiDdDDISubmitCommandToHwQueue"}
 {"/rva":30784,"/size":32,"/vaddr":6442481728,"@id":"ZwGdiXLATEOBJ_cGetPalette"}
-{"/rva":43232,"/size":32,"/vaddr":6442494176,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
-{"/rva":45280,"/size":32,"/vaddr":6442496224,"@id":"ZwUserRegisterDManipHook"}
+{"/rva":43200,"/size":32,"/vaddr":6442494144,"@id":"ZwUserIsWindowBroadcastingDpiToChildren"}
+{"/rva":45248,"/size":32,"/vaddr":6442496192,"@id":"ZwUserRegisterDManipHook"}
