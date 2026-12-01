@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23792,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49488,"/size":32,"@id":"NtUserSetWatermarkStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49520,"/size":32,"@id":"NtUserSetWatermarkStrings"}

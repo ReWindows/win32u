@@ -3,8 +3,8 @@
 {"/rva":11440,"/size":0,"/vaddr":6442462384,"@id":"NtGdiSetMiterLimit"}
 {"/rva":33136,"/size":0,"/vaddr":6442484080,"@id":"NtRIMAreSiblingDevices"}
 {"/rva":33584,"/size":0,"/vaddr":6442484528,"@id":"NtRIMQueryDevicePath"}
-{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"NtUserDestroyCaret"}
-{"/rva":47888,"/size":0,"/vaddr":6442498832,"@id":"NtUserSetForegroundWindow"}
+{"/rva":36400,"/size":0,"/vaddr":6442487344,"@id":"NtUserDestroyCaret"}
+{"/rva":47920,"/size":0,"/vaddr":6442498864,"@id":"NtUserSetForegroundWindow"}
 {"/rva":11184,"/size":32,"/vaddr":6442462128,"@id":"ZwUserDestroyMenu"}
-{"/rva":46384,"/size":32,"/vaddr":6442497328,"@id":"ZwUserRemoteShadowStop"}
-{"/rva":47920,"/size":32,"/vaddr":6442498864,"@id":"ZwUserSetForegroundWindowForApplication"}
+{"/rva":46416,"/size":32,"/vaddr":6442497360,"@id":"ZwUserRemoteShadowStop"}
+{"/rva":47952,"/size":32,"/vaddr":6442498896,"@id":"ZwUserSetForegroundWindowForApplication"}

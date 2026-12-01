@@ -3,7 +3,6 @@
 {"/rva":33520,"/size":0,"/vaddr":6442484464,"@id":"NtRIMOnPnpNotification"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallNoParam"}
 {"/rva":10352,"/size":0,"/vaddr":6442461296,"@id":"NtUserScrollWindowEx"}
-{"/rva":50448,"/size":0,"/vaddr":6442501392,"@id":"NtUserSuppressWindowActions"}
 {"/rva":13840,"/size":32,"/vaddr":6442464784,"@id":"ZwDCompositionCreateChannel"}
 {"/rva":9520,"/size":32,"/vaddr":6442460464,"@id":"ZwGdiCreateDIBitmapInternal"}
 {"/rva":18192,"/size":32,"/vaddr":6442469136,"@id":"ZwGdiDDCCIGetCapabilitiesString"}
@@ -11,8 +10,8 @@
 {"/rva":26352,"/size":32,"/vaddr":6442477296,"@id":"ZwGdiFONTOBJ_pxoGetXform"}
 {"/rva":29552,"/size":32,"/vaddr":6442480496,"@id":"ZwGdiScaleValues"}
 {"/rva":30576,"/size":32,"/vaddr":6442481520,"@id":"ZwGdiUpdateTransform"}
-{"/rva":45296,"/size":32,"/vaddr":6442496240,"@id":"ZwUserRegisterHotKey"}
-{"/rva":47472,"/size":32,"/vaddr":6442498416,"@id":"ZwUserSetDesktopColorTransform"}
-{"/rva":48368,"/size":32,"/vaddr":6442499312,"@id":"ZwUserSetMenuContextHelpId"}
+{"/rva":45328,"/size":32,"/vaddr":6442496272,"@id":"ZwUserRegisterHotKey"}
+{"/rva":47504,"/size":32,"/vaddr":6442498448,"@id":"ZwUserSetDesktopColorTransform"}
+{"/rva":48400,"/size":32,"/vaddr":6442499344,"@id":"ZwUserSetMenuContextHelpId"}
 {"/rva":5424,"/size":32,"/vaddr":6442456368,"@id":"ZwUserSetTimer"}
 {"/rva":8368,"/size":32,"/vaddr":6442459312,"@id":"ZwUserToUnicodeEx"}

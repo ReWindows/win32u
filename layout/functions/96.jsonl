@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":32,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":32,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":32,"@id":"NtUserCloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":32,"@id":"NtUserGetAutoRotationState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49968,"/size":32,"@id":"NtUserShellHandwritingUndelegateInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":32,"@id":"NtUserGetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":32,"@id":"NtUserShellHandwritingUndelegateInput"}

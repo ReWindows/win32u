@@ -4,8 +4,8 @@
 {"/rva":9168,"/size":0,"/vaddr":6442460112,"@id":"NtUserGetScrollBarInfo"}
 {"/rva":22768,"/size":32,"/vaddr":6442473712,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/rva":33712,"/size":32,"/vaddr":6442484656,"@id":"ZwRIMSetDeadzoneRotation"}
-{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserGetDwmCursorShape"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserGetDwmCursorShape"}
 {"/rva":11024,"/size":32,"/vaddr":6442461968,"@id":"ZwUserGetOpenClipboardWindow"}
-{"/rva":40464,"/size":32,"/vaddr":6442491408,"@id":"ZwUserGetPointerProprietaryId"}
-{"/rva":43152,"/size":32,"/vaddr":6442494096,"@id":"ZwUserKillSystemTimer"}
+{"/rva":40528,"/size":32,"/vaddr":6442491472,"@id":"ZwUserGetPointerProprietaryId"}
+{"/rva":43184,"/size":32,"/vaddr":6442494128,"@id":"ZwUserKillSystemTimer"}
 {"/rva":51184,"/size":32,"/vaddr":6442502128,"@id":"ZwUserUpdateLayeredWindow"}

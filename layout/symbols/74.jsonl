@@ -1,11 +1,11 @@
 {"/rva":23472,"/size":0,"/vaddr":6442474416,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"NtGdiExtCreateRegion"}
 {"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"NtGdiSTROBJ_bEnum"}
-{"/rva":35920,"/size":0,"/vaddr":6442486864,"@id":"NtUserCreatePopupMenu"}
+{"/rva":35952,"/size":0,"/vaddr":6442486896,"@id":"NtUserCreatePopupMenu"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserIsQueueAttached"}
-{"/rva":44112,"/size":0,"/vaddr":6442495056,"@id":"NtUserNotifyIMEStatus"}
-{"/rva":44912,"/size":0,"/vaddr":6442495856,"@id":"NtUserReassociateQueueEventCompletionPacket"}
-{"/rva":48656,"/size":0,"/vaddr":6442499600,"@id":"NtUserSetProcessDefaultLayout"}
+{"/rva":44144,"/size":0,"/vaddr":6442495088,"@id":"NtUserNotifyIMEStatus"}
+{"/rva":44944,"/size":0,"/vaddr":6442495888,"@id":"NtUserReassociateQueueEventCompletionPacket"}
+{"/rva":48688,"/size":0,"/vaddr":6442499632,"@id":"NtUserSetProcessDefaultLayout"}
 {"/rva":28304,"/size":32,"/vaddr":6442479248,"@id":"ZwGdiHLSurfGetInformation"}
 {"/rva":33424,"/size":32,"/vaddr":6442484368,"@id":"ZwRIMGetSourceProcessId"}
-{"/rva":46032,"/size":32,"/vaddr":6442496976,"@id":"ZwUserRemoteConsoleShadowStop"}
+{"/rva":46064,"/size":32,"/vaddr":6442497008,"@id":"ZwUserRemoteConsoleShadowStop"}

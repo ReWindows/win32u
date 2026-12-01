@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":32,"@id":"NtRIMRegisterForInputEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":32,"@id":"NtUserCancelQueueEventCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9616,"/size":32,"@id":"NtUserCloseDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserGetUniformSpaceMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45552,"/size":32,"@id":"NtUserRegisterServicesProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserDeferWindowPosAndBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41360,"/size":32,"@id":"NtUserGetUniformSpaceMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45584,"/size":32,"@id":"NtUserRegisterServicesProcess"}

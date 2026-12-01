@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":32,"@id":"NtGdiMakeObjectUnXferable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":32,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtMinQSuspendInputProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50192,"/size":32,"@id":"NtUserShowSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39600,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49104,"/size":32,"@id":"NtUserSetSysMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50224,"/size":32,"@id":"NtUserShowSystemCursor"}

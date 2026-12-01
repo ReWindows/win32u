@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":32,"@id":"NtGdiStartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6128,"/size":32,"@id":"NtGdiStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":32,"@id":"NtUserAlterWindowStyle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":32,"@id":"NtUserGetCursorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserDwmWindowNotificationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38768,"/size":32,"@id":"NtUserGetCursorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42160,"/size":32,"@id":"NtUserHwndSetRedirectionInfo"}

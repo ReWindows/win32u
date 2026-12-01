@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30928,"/size":32,"@id":"NtIsOneCoreTransformMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32496,"/size":32,"@id":"NtModerncoreProcessConnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":32,"@id":"NtUserCitSetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserDisableImmersiveOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserDisableImmersiveOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":32,"@id":"NtUserGetClipboardSequenceNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46416,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47280,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":32,"@id":"NtUserSetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50256,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50288,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}

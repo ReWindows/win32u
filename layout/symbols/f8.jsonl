@@ -4,7 +4,7 @@
 {"/rva":25936,"/size":0,"/vaddr":6442476880,"@id":"NtGdiEngTransparentBlt"}
 {"/rva":28944,"/size":0,"/vaddr":6442479888,"@id":"NtGdiPATHOBJ_vGetBounds"}
 {"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"NtHWCursorUpdatePointer"}
-{"/rva":42224,"/size":0,"/vaddr":6442493168,"@id":"NtUserInitAnsiOem"}
+{"/rva":42256,"/size":0,"/vaddr":6442493200,"@id":"NtUserInitAnsiOem"}
 {"/rva":6512,"/size":0,"/vaddr":6442457456,"@id":"NtUserShowScrollBar"}
 {"/rva":51632,"/size":0,"/vaddr":6442502576,"@id":"NtUserWakeRITForShutdown"}
 {"/rva":16464,"/size":32,"/vaddr":6442467408,"@id":"ZwFlipObjectConsumerEndProcessPresent"}

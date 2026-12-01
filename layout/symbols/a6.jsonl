@@ -4,11 +4,11 @@
 {"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"NtSetCompositionSurfaceAnalogExclusive"}
 {"/rva":10288,"/size":0,"/vaddr":6442461232,"@id":"NtUserDeleteMenu"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetInternalWindowPos"}
-{"/rva":41936,"/size":0,"/vaddr":6442492880,"@id":"NtUserHardErrorControl"}
+{"/rva":41968,"/size":0,"/vaddr":6442492912,"@id":"NtUserHardErrorControl"}
 {"/rva":6672,"/size":0,"/vaddr":6442457616,"@id":"NtUserSystemParametersInfo"}
 {"/rva":50896,"/size":0,"/vaddr":6442501840,"@id":"NtUserUnloadKeyboardLayout"}
 {"/rva":51664,"/size":0,"/vaddr":6442502608,"@id":"NtUserWindowFromDC"}
 {"/rva":34448,"/size":32,"/vaddr":6442485392,"@id":"ZwUserAcquireIAMKey"}
-{"/rva":38128,"/size":32,"/vaddr":6442489072,"@id":"ZwUserForceEnableNumpadTranslation"}
-{"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserGetProcessDpiAwarenessContext"}
-{"/rva":46224,"/size":32,"/vaddr":6442497168,"@id":"ZwUserRemoteRedrawRectangle"}
+{"/rva":38192,"/size":32,"/vaddr":6442489136,"@id":"ZwUserForceEnableNumpadTranslation"}
+{"/rva":40656,"/size":32,"/vaddr":6442491600,"@id":"ZwUserGetProcessDpiAwarenessContext"}
+{"/rva":46256,"/size":32,"/vaddr":6442497200,"@id":"ZwUserRemoteRedrawRectangle"}

@@ -1,7 +1,7 @@
 {"/rva":26256,"/size":0,"/vaddr":6442477200,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":27568,"/size":0,"/vaddr":6442478512,"@id":"NtGdiGetMiterLimit"}
 {"/rva":6448,"/size":0,"/vaddr":6442457392,"@id":"NtGdiSaveDC"}
-{"/rva":41680,"/size":0,"/vaddr":6442492624,"@id":"NtUserGetWindowMinimizeRect"}
+{"/rva":41712,"/size":0,"/vaddr":6442492656,"@id":"NtUserGetWindowMinimizeRect"}
 {"/rva":50864,"/size":0,"/vaddr":6442501808,"@id":"NtUserUnhookWindowsHook"}
 {"/rva":14288,"/size":32,"/vaddr":6442465232,"@id":"ZwDCompositionGetFrameIdFromBatchId"}
 {"/rva":15600,"/size":32,"/vaddr":6442466544,"@id":"ZwDxgkEnumProcesses"}
@@ -10,4 +10,4 @@
 {"/rva":19248,"/size":32,"/vaddr":6442470192,"@id":"ZwGdiDdDDICreateKeyedMutex"}
 {"/rva":19792,"/size":32,"/vaddr":6442470736,"@id":"ZwGdiDdDDIDestroyOutputDupl"}
 {"/rva":30768,"/size":32,"/vaddr":6442481712,"@id":"ZwGdiXLATEOBJ_hGetColorTransform"}
-{"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"ZwUserCreateInputContext"}
+{"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserCreateInputContext"}

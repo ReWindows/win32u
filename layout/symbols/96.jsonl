@@ -3,9 +3,9 @@
 {"/rva":20944,"/size":0,"/vaddr":6442471888,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
 {"/rva":20976,"/size":0,"/vaddr":6442471920,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
 {"/rva":10736,"/size":0,"/vaddr":6442461680,"@id":"NtUserCloseClipboard"}
-{"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"NtUserGetAutoRotationState"}
-{"/rva":49968,"/size":0,"/vaddr":6442500912,"@id":"NtUserShellHandwritingUndelegateInput"}
+{"/rva":38384,"/size":0,"/vaddr":6442489328,"@id":"NtUserGetAutoRotationState"}
+{"/rva":50000,"/size":0,"/vaddr":6442500944,"@id":"NtUserShellHandwritingUndelegateInput"}
 {"/rva":21360,"/size":32,"/vaddr":6442472304,"@id":"ZwGdiDdDDINetDispGetNextChunkInfo"}
 {"/rva":28880,"/size":32,"/vaddr":6442479824,"@id":"ZwGdiPATHOBJ_vEnumStart"}
-{"/rva":38480,"/size":32,"/vaddr":6442489424,"@id":"ZwUserGetClipboardAccessToken"}
-{"/rva":44848,"/size":32,"/vaddr":6442495792,"@id":"ZwUserRealWaitMessageEx"}
+{"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserGetClipboardAccessToken"}
+{"/rva":44880,"/size":32,"/vaddr":6442495824,"@id":"ZwUserRealWaitMessageEx"}

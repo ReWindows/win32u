@@ -2,4 +2,3 @@
 {"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW","ZwGdiGetStringBitmapW"]}
 {"@id":"NtRIMOnPnpNotification","symbol_ids":["NtRIMOnPnpNotification","ZwRIMOnPnpNotification"]}
 {"@id":"NtUserScrollWindowEx","symbol_ids":["NtUserScrollWindowEx","ZwUserScrollWindowEx"]}
-{"@id":"NtUserSuppressWindowActions","symbol_ids":["NtUserSuppressWindowActions","ZwUserSuppressWindowActions"]}

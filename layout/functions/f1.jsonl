@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":32,"@id":"NtGdiSetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":32,"@id":"NtMITDispatchCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":32,"@id":"NtSetCompositionSurfaceBufferUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36304,"/size":32,"@id":"NtUserDeregisterShellHookWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41360,"/size":32,"@id":"NtUserGetUnpredictedMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserDeregisterShellHookWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":32,"@id":"NtUserGetUnpredictedMessagePos"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51216,"/size":32,"@id":"NtUserUpdatePerUserImmEnabling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4639,"/size":12,"@id":"RtlVirtualUnwind"}
