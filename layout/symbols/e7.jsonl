@@ -1,10 +1,10 @@
-{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"NtDCompositionWaitForCompositorClock"}
-{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"NtGdiGetBitmapDpiScaleValue"}
-{"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtKSTInitialize"}
+{"/rva":15152,"/size":0,"/vaddr":6442466096,"@id":"NtDCompositionWaitForCompositorClock"}
+{"/rva":26800,"/size":0,"/vaddr":6442477744,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":31216,"/size":0,"/vaddr":6442482160,"@id":"NtKSTInitialize"}
 {"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"NtUserInjectPointerInput"}
-{"/rva":48336,"/size":0,"/vaddr":6442499280,"@id":"NtUserSetImeHotKey"}
-{"/rva":17904,"/size":32,"/vaddr":6442468848,"@id":"ZwGdiCheckBitmapBits"}
-{"/rva":19152,"/size":32,"/vaddr":6442470096,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":48304,"/size":0,"/vaddr":6442499248,"@id":"NtUserSetImeHotKey"}
+{"/rva":17872,"/size":32,"/vaddr":6442468816,"@id":"ZwGdiCheckBitmapBits"}
+{"/rva":19120,"/size":32,"/vaddr":6442470064,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/rva":11248,"/size":32,"/vaddr":6442462192,"@id":"ZwGdiGetBitmapBits"}
 {"/rva":35792,"/size":32,"/vaddr":6442486736,"@id":"ZwUserCreateActivationObject"}
-{"/rva":46800,"/size":32,"/vaddr":6442497744,"@id":"ZwUserRemoteThinwireStats"}
+{"/rva":46768,"/size":32,"/vaddr":6442497712,"@id":"ZwUserRemoteThinwireStats"}

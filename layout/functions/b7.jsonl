@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":32,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":32,"@id":"NtGdiMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40912,"/size":32,"@id":"NtUserGetProcessUIContextInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":32,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}

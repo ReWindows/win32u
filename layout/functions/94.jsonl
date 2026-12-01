@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":32,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34352,"/size":32,"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6960,"/size":32,"@id":"NtUserEnumDisplayMonitors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38352,"/size":32,"@id":"NtUserFrostCrashedWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"NtUserGetKeyboardInputThreadId"}

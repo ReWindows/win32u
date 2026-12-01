@@ -1,9 +1,9 @@
-{"/rva":24304,"/size":0,"/vaddr":6442475248,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":30672,"/size":0,"/vaddr":6442481616,"@id":"NtGdiSwapBuffers"}
-{"/rva":34128,"/size":0,"/vaddr":6442485072,"@id":"NtRIMUpdateInputObserverRegistration"}
-{"/rva":20944,"/size":32,"/vaddr":6442471888,"@id":"ZwGdiDdDDIGetPresentHistory"}
-{"/rva":21936,"/size":32,"/vaddr":6442472880,"@id":"ZwGdiDdDDIOpenKeyedMutex"}
-{"/rva":25616,"/size":32,"/vaddr":6442476560,"@id":"ZwGdiEngCreatePalette"}
+{"/rva":24272,"/size":0,"/vaddr":6442475216,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"NtGdiSwapBuffers"}
+{"/rva":34096,"/size":0,"/vaddr":6442485040,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/rva":20912,"/size":32,"/vaddr":6442471856,"@id":"ZwGdiDdDDIGetPresentHistory"}
+{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDdDDIOpenKeyedMutex"}
+{"/rva":25584,"/size":32,"/vaddr":6442476528,"@id":"ZwGdiEngCreatePalette"}
 {"/rva":8880,"/size":32,"/vaddr":6442459824,"@id":"ZwUserFillWindow"}
-{"/rva":124328,"/size":0,"/vaddr":6442575272,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":124368,"/size":0,"/vaddr":6442575312,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":124332,"/size":0,"/vaddr":6442575276,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":124372,"/size":0,"/vaddr":6442575316,"@id":"__NULL_IMPORT_DESCRIPTOR"}
