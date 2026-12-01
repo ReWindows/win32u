@@ -13,5 +13,5 @@
 {"/rva":12096,"/size":32,"/vaddr":6442463040,"@id":"ZwUserGetClipboardData"}
 {"/rva":39520,"/size":32,"/vaddr":6442490464,"@id":"ZwUserGetImeHotKey"}
 {"/rva":43936,"/size":32,"/vaddr":6442494880,"@id":"ZwUserMapPointsByVisualIdentifier"}
-{"/rva":49952,"/size":32,"/vaddr":6442500896,"@id":"ZwUserSetWindowShowState"}
-{"/rva":50048,"/size":32,"/vaddr":6442500992,"@id":"ZwUserShellForegroundBoostProcess"}
+{"/rva":49984,"/size":32,"/vaddr":6442500928,"@id":"ZwUserSetWindowShowState"}
+{"/rva":50080,"/size":32,"/vaddr":6442501024,"@id":"ZwUserShellForegroundBoostProcess"}

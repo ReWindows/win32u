@@ -8,8 +8,8 @@
 {"/rva":36896,"/size":0,"/vaddr":6442487840,"@id":"NtUserDoSoundDisconnect"}
 {"/rva":42432,"/size":0,"/vaddr":6442493376,"@id":"NtUserInitialize"}
 {"/rva":11744,"/size":0,"/vaddr":6442462688,"@id":"NtUserPaintMenuBar"}
-{"/rva":49472,"/size":0,"/vaddr":6442500416,"@id":"NtUserSetThreadInputBlocked"}
-{"/rva":49696,"/size":0,"/vaddr":6442500640,"@id":"NtUserSetWindowBand"}
+{"/rva":49504,"/size":0,"/vaddr":6442500448,"@id":"NtUserSetThreadInputBlocked"}
+{"/rva":49728,"/size":0,"/vaddr":6442500672,"@id":"NtUserSetWindowBand"}
 {"/rva":18304,"/size":32,"/vaddr":6442469248,"@id":"ZwGdiDDCCIGetTimingReport"}
 {"/rva":33184,"/size":32,"/vaddr":6442484128,"@id":"ZwRIMAreSiblingDevices"}
 {"/rva":12032,"/size":32,"/vaddr":6442462976,"@id":"ZwUserEnumDisplayDevices"}

@@ -12,4 +12,4 @@
 {"/rva":41664,"/size":32,"/vaddr":6442492608,"@id":"ZwUserGetWindowCompositionInfo"}
 {"/rva":42048,"/size":32,"/vaddr":6442492992,"@id":"ZwUserHardErrorControl"}
 {"/rva":45888,"/size":32,"/vaddr":6442496832,"@id":"ZwUserRegisterTouchPadCapable"}
-{"/rva":49632,"/size":32,"/vaddr":6442500576,"@id":"ZwUserSetWaitForQueueAttach"}
+{"/rva":49664,"/size":32,"/vaddr":6442500608,"@id":"ZwUserSetWaitForQueueAttach"}

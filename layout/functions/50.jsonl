@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7712,"/size":32,"@id":"NtUserInternalGetWindowText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44416,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46720,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"NtUserShellForegroundBoostProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":32,"@id":"NtUserShellForegroundBoostProcess"}

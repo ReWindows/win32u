@@ -5,12 +5,12 @@
 {"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
 {"/rva":45024,"/size":0,"/vaddr":6442495968,"@id":"NtUserRealizePalette"}
 {"/rva":47232,"/size":0,"/vaddr":6442498176,"@id":"NtUserSetBridgeWindowChild"}
-{"/rva":50848,"/size":0,"/vaddr":6442501792,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
+{"/rva":50880,"/size":0,"/vaddr":6442501824,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
 {"/rva":15488,"/size":32,"/vaddr":6442466432,"@id":"ZwDxgkDisplayMuxSwitchFinish"}
 {"/rva":24800,"/size":32,"/vaddr":6442475744,"@id":"ZwGdiDisableUMPDSandboxing"}
 {"/rva":28704,"/size":32,"/vaddr":6442479648,"@id":"ZwGdiMakeObjectXferable"}
 {"/rva":30720,"/size":32,"/vaddr":6442481664,"@id":"ZwGdiXFORMOBJ_bApplyXform"}
 {"/rva":36896,"/size":32,"/vaddr":6442487840,"@id":"ZwUserDoSoundDisconnect"}
 {"/rva":48320,"/size":32,"/vaddr":6442499264,"@id":"ZwUserSetInteractiveCtrlRotationAngle"}
-{"/rva":50240,"/size":32,"/vaddr":6442501184,"@id":"ZwUserShellSetWindowPos"}
-{"/rva":50592,"/size":32,"/vaddr":6442501536,"@id":"ZwUserStopAndEndInertia"}
+{"/rva":50272,"/size":32,"/vaddr":6442501216,"@id":"ZwUserShellSetWindowPos"}
+{"/rva":50624,"/size":32,"/vaddr":6442501568,"@id":"ZwUserStopAndEndInertia"}

@@ -6,7 +6,7 @@
 {"/rva":48992,"/size":0,"/vaddr":6442499936,"@id":"NtUserSetProcessUIAccessZorder"}
 {"/rva":7360,"/size":0,"/vaddr":6442458304,"@id":"NtUserShowWindow"}
 {"/rva":10272,"/size":0,"/vaddr":6442461216,"@id":"NtUserUnregisterClass"}
-{"/rva":51840,"/size":0,"/vaddr":6442502784,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/rva":51872,"/size":0,"/vaddr":6442502816,"@id":"NtUserWindowFromPhysicalPoint"}
 {"/rva":17312,"/size":32,"/vaddr":6442468256,"@id":"ZwGdiArcInternal"}
 {"/rva":8576,"/size":32,"/vaddr":6442459520,"@id":"ZwGdiGetTextFaceW"}
 {"/rva":31712,"/size":32,"/vaddr":6442482656,"@id":"ZwMITSetInputObservationState"}

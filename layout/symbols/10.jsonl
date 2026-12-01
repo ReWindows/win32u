@@ -6,5 +6,5 @@
 {"/rva":14784,"/size":32,"/vaddr":6442465728,"@id":"ZwDCompositionSetChannelConnectionId"}
 {"/rva":28064,"/size":32,"/vaddr":6442479008,"@id":"ZwGdiGetServerMetaFileBits"}
 {"/rva":46464,"/size":32,"/vaddr":6442497408,"@id":"ZwUserRemoteShadowSetup"}
-{"/rva":49504,"/size":32,"/vaddr":6442500448,"@id":"ZwUserSetThreadLayoutHandles"}
-{"/rva":50784,"/size":32,"/vaddr":6442501728,"@id":"ZwUserTestForInteractiveUser"}
+{"/rva":49536,"/size":32,"/vaddr":6442500480,"@id":"ZwUserSetThreadLayoutHandles"}
+{"/rva":50816,"/size":32,"/vaddr":6442501760,"@id":"ZwUserTestForInteractiveUser"}

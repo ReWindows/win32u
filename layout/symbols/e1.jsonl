@@ -3,8 +3,8 @@
 {"/rva":18240,"/size":0,"/vaddr":6442469184,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":31744,"/size":0,"/vaddr":6442482688,"@id":"NtMITSetKeyboardInputRoutingPolicy"}
 {"/rva":39040,"/size":0,"/vaddr":6442489984,"@id":"NtUserGetDeviceChangeInfo"}
-{"/rva":50016,"/size":0,"/vaddr":6442500960,"@id":"NtUserSetWindowStationUser"}
-{"/rva":50752,"/size":0,"/vaddr":6442501696,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/rva":50048,"/size":0,"/vaddr":6442500992,"@id":"NtUserSetWindowStationUser"}
+{"/rva":50784,"/size":0,"/vaddr":6442501728,"@id":"NtUserSystemParametersInfoForDpi"}
 {"/rva":11136,"/size":0,"/vaddr":6442462080,"@id":"NtUserTrackMouseEvent"}
 {"/rva":13728,"/size":32,"/vaddr":6442464672,"@id":"ZwDCompositionCommitSynchronizationObject"}
 {"/rva":15936,"/size":32,"/vaddr":6442466880,"@id":"ZwDxgkOutputDuplPresentToHwQueue"}
@@ -12,5 +12,5 @@
 {"/rva":38880,"/size":32,"/vaddr":6442489824,"@id":"ZwUserGetCursorPos"}
 {"/rva":41344,"/size":32,"/vaddr":6442492288,"@id":"ZwUserGetTopLevelWindow"}
 {"/rva":44128,"/size":32,"/vaddr":6442495072,"@id":"ZwUserModifyWindowTouchCapability"}
-{"/rva":49280,"/size":32,"/vaddr":6442500224,"@id":"ZwUserSetSystemContentRects"}
+{"/rva":49312,"/size":32,"/vaddr":6442500256,"@id":"ZwUserSetSystemContentRects"}
 {"/rva":53608,"/size":0,"/vaddr":6442504552,"@id":"__imp_RtlUnhandledExceptionFilter"}

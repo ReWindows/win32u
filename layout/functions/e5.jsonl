@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":32,"@id":"NtGdiGetEmbedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30080,"/size":32,"@id":"NtGdiSetPUMPDOBJ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":32,"@id":"NtUserSBGetParms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":32,"@id":"NtUserSetTSFEventState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":32,"@id":"NtUserShowStartGlass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":32,"@id":"NtUserSetTSFEventState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":32,"@id":"NtUserShowStartGlass"}

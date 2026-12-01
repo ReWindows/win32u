@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48992,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7360,"/size":32,"@id":"NtUserShowWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10272,"/size":32,"@id":"NtUserUnregisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51840,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}

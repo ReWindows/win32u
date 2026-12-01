@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18976,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31072,"/size":32,"@id":"NtMITAccessibilityTimerNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8416,"/size":32,"@id":"NtUserGetControlBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":32,"@id":"NtUserSetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":32,"@id":"NtUserSetSysColors"}

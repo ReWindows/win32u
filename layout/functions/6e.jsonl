@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7616,"/size":32,"@id":"NtUserDrawIconEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":32,"@id":"NtUserNavigateFocus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48576,"/size":32,"@id":"NtUserSetMenuFlagRtoL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50496,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50528,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}

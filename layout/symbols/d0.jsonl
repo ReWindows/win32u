@@ -11,4 +11,4 @@
 {"/rva":35168,"/size":32,"/vaddr":6442486112,"@id":"ZwUserChangeWindowMessageFilter"}
 {"/rva":36832,"/size":32,"/vaddr":6442487776,"@id":"ZwUserDoInitMessagePumpHook"}
 {"/rva":45056,"/size":32,"/vaddr":6442496000,"@id":"ZwUserReassociateQueueEventCompletionPacket"}
-{"/rva":50496,"/size":32,"/vaddr":6442501440,"@id":"ZwUserSignalRedirectionStartComplete"}
+{"/rva":50528,"/size":32,"/vaddr":6442501472,"@id":"ZwUserSignalRedirectionStartComplete"}

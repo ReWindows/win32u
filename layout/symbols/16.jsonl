@@ -5,5 +5,5 @@
 {"/rva":29536,"/size":32,"/vaddr":6442480480,"@id":"ZwGdiSTROBJ_vEnumStart"}
 {"/rva":36992,"/size":32,"/vaddr":6442487936,"@id":"ZwUserDragDetect"}
 {"/rva":39808,"/size":32,"/vaddr":6442490752,"@id":"ZwUserGetKeyNameText"}
-{"/rva":50464,"/size":32,"/vaddr":6442501408,"@id":"ZwUserShutdownReasonDestroy"}
-{"/rva":50848,"/size":32,"/vaddr":6442501792,"@id":"ZwUserTraceLoggingSendMixedModeTelemetry"}
+{"/rva":50496,"/size":32,"/vaddr":6442501440,"@id":"ZwUserShutdownReasonDestroy"}
+{"/rva":50880,"/size":32,"/vaddr":6442501824,"@id":"ZwUserTraceLoggingSendMixedModeTelemetry"}

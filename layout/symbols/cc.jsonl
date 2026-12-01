@@ -4,9 +4,9 @@
 {"/rva":9088,"/size":0,"/vaddr":6442460032,"@id":"NtGdiRectangle"}
 {"/rva":34880,"/size":0,"/vaddr":6442485824,"@id":"NtUserBlockInput"}
 {"/rva":11648,"/size":0,"/vaddr":6442462592,"@id":"NtUserCreateLocalMemHandle"}
-{"/rva":49792,"/size":0,"/vaddr":6442500736,"@id":"NtUserSetWindowContextHelpId"}
-{"/rva":49856,"/size":0,"/vaddr":6442500800,"@id":"NtUserSetWindowFeedbackSetting"}
-{"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"NtUserShowOwnedPopups"}
+{"/rva":49824,"/size":0,"/vaddr":6442500768,"@id":"NtUserSetWindowContextHelpId"}
+{"/rva":49888,"/size":0,"/vaddr":6442500832,"@id":"NtUserSetWindowFeedbackSetting"}
+{"/rva":50336,"/size":0,"/vaddr":6442501280,"@id":"NtUserShowOwnedPopups"}
 {"/rva":33984,"/size":32,"/vaddr":6442484928,"@id":"ZwSetCompositionSurfaceDirectFlipState"}
 {"/rva":34432,"/size":32,"/vaddr":6442485376,"@id":"ZwUnBindCompositionSurface"}
 {"/rva":34624,"/size":32,"/vaddr":6442485568,"@id":"ZwUserAllowSetForegroundWindow"}

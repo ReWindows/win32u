@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4619,"/size":12,"@id":"NtTerminateProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34368,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":32,"@id":"NtUserValidateHandleSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":32,"@id":"NtUserValidateHandleSecure"}

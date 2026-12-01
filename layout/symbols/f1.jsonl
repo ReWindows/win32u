@@ -8,7 +8,7 @@
 {"/rva":36416,"/size":0,"/vaddr":6442487360,"@id":"NtUserDeregisterShellHookWindow"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserDirectedYield"}
 {"/rva":41472,"/size":0,"/vaddr":6442492416,"@id":"NtUserGetUnpredictedMessagePos"}
-{"/rva":51360,"/size":0,"/vaddr":6442502304,"@id":"NtUserUpdatePerUserImmEnabling"}
+{"/rva":51392,"/size":0,"/vaddr":6442502336,"@id":"NtUserUpdatePerUserImmEnabling"}
 {"/rva":4655,"/size":12,"/vaddr":6442455599,"@id":"RtlVirtualUnwind"}
 {"/rva":20960,"/size":32,"/vaddr":6442471904,"@id":"ZwGdiDdDDIGetScanLine"}
 {"/rva":26688,"/size":32,"/vaddr":6442477632,"@id":"ZwGdiGetCOPPCompatibleOPMInformation"}

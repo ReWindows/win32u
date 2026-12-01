@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25344,"/size":32,"@id":"NtGdiEngCreateDeviceBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":32,"@id":"NtUserGetDesktopID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46528,"/size":32,"@id":"NtUserRemoteShadowStop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49728,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51520,"/size":32,"@id":"NtUserUpdateWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49760,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":32,"@id":"NtUserUpdateWindows"}

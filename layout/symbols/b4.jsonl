@@ -13,4 +13,4 @@
 {"/rva":38528,"/size":32,"/vaddr":6442489472,"@id":"ZwUserGetCaretPos"}
 {"/rva":7744,"/size":32,"/vaddr":6442458688,"@id":"ZwUserGetWindowDC"}
 {"/rva":43584,"/size":32,"/vaddr":6442494528,"@id":"ZwUserLockWindowStation"}
-{"/rva":49664,"/size":32,"/vaddr":6442500608,"@id":"ZwUserSetWatermarkStrings"}
+{"/rva":49696,"/size":32,"/vaddr":6442500640,"@id":"ZwUserSetWatermarkStrings"}

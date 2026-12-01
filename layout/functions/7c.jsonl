@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35712,"/size":32,"@id":"NtUserConvertToInterceptWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52048,"/size":64,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":64,"@id":"__security_check_cookie"}
