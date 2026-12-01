@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17120,"/size":32,"@id":"NtFlipObjectRemoveContent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29536,"/size":32,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":32,"@id":"NtGdiWaitForTextReady"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31936,"/size":32,"@id":"NtMITSetInputObservationState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49056,"/size":32,"@id":"NtUserSetObjectInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5120,"/size":32,"@id":"NtUserTranslateMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17264,"/size":32,"@id":"NtFlipObjectRemoveContent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29680,"/size":32,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":32,"@id":"NtGdiWaitForTextReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtMITSetInputObservationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49232,"/size":32,"@id":"NtUserSetObjectInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":32,"@id":"NtUserTranslateMessage"}

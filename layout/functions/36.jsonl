@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15136,"/size":32,"@id":"NtDCompositionWaitForChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12768,"/size":32,"@id":"NtUserCountClipboardFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":32,"@id":"NtUserInitializeClientPfnArrays"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":32,"@id":"NtUserQueryInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9952,"/size":32,"@id":"NtUserRegisterClassExWOW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47584,"/size":32,"@id":"NtUserSetCalibrationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15152,"/size":32,"@id":"NtDCompositionWaitForChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":32,"@id":"NtUserCountClipboardFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42864,"/size":32,"@id":"NtUserInitializeClientPfnArrays"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":32,"@id":"NtUserRegisterClassExWOW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47760,"/size":32,"@id":"NtUserSetCalibrationData"}

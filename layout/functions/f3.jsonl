@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14528,"/size":32,"@id":"NtDCompositionNotifySuperWetInkWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22432,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27872,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32256,"/size":32,"@id":"NtMinGetInputTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35968,"/size":32,"@id":"NtUserCreateInputContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42240,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42816,"/size":32,"@id":"NtUserInjectDeviceInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":32,"@id":"NtUserRegisterLogonProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14544,"/size":32,"@id":"NtDCompositionNotifySuperWetInkWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22576,"/size":32,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":32,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":32,"@id":"NtMinGetInputTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36112,"/size":32,"@id":"NtUserCreateInputContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":32,"@id":"NtUserHandleSystemThreadCreationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":32,"@id":"NtUserInjectDeviceInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":32,"@id":"NtUserRegisterLogonProcess"}

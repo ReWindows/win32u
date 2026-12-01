@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19072,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20704,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20960,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40864,"/size":32,"@id":"NtUserGetPointerType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":32,"@id":"NtUserRealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47520,"/size":32,"@id":"NtUserSetBridgeWindowChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":32,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":32,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":32,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21104,"/size":32,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41040,"/size":32,"@id":"NtUserGetPointerType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":32,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45424,"/size":32,"@id":"NtUserRealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":32,"@id":"NtUserSetBridgeWindowChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51312,"/size":32,"@id":"NtUserTraceLoggingSendMixedModeTelemetry"}

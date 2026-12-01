@@ -1,9 +1,9 @@
-{"/rva":17696,"/size":0,"/vaddr":6442468640,"@id":"NtGdiBeginGdiRendering"}
-{"/rva":34016,"/size":0,"/vaddr":6442484960,"@id":"NtRIMSetExtendedDeviceProperty"}
-{"/rva":43104,"/size":0,"/vaddr":6442494048,"@id":"NtUserInternalGetWindowIcon"}
-{"/rva":44992,"/size":0,"/vaddr":6442495936,"@id":"NtUserQueryBSDRWindow"}
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":34160,"/size":0,"/vaddr":6442485104,"@id":"NtRIMSetExtendedDeviceProperty"}
+{"/rva":43280,"/size":0,"/vaddr":6442494224,"@id":"NtUserInternalGetWindowIcon"}
+{"/rva":45168,"/size":0,"/vaddr":6442496112,"@id":"NtUserQueryBSDRWindow"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserRegisterShellPTPListener"}
-{"/rva":13440,"/size":32,"/vaddr":6442464384,"@id":"ZwConfirmCompositionSurfaceIndependentFlipEntry"}
-{"/rva":35424,"/size":32,"/vaddr":6442486368,"@id":"ZwUserChildWindowFromPointEx"}
-{"/rva":44640,"/size":32,"/vaddr":6442495584,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/rva":12480,"/size":32,"/vaddr":6442463424,"@id":"ZwUserUnhookWinEvent"}
+{"/rva":13456,"/size":32,"/vaddr":6442464400,"@id":"ZwConfirmCompositionSurfaceIndependentFlipEntry"}
+{"/rva":35568,"/size":32,"/vaddr":6442486512,"@id":"ZwUserChildWindowFromPointEx"}
+{"/rva":44816,"/size":32,"/vaddr":6442495760,"@id":"ZwUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/rva":12496,"/size":32,"/vaddr":6442463440,"@id":"ZwUserUnhookWinEvent"}

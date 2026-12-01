@@ -1,7 +1,7 @@
-{"/rva":25056,"/size":0,"/vaddr":6442476000,"@id":"NtGdiDrawEscape"}
-{"/rva":29184,"/size":0,"/vaddr":6442480128,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":32800,"/size":0,"/vaddr":6442483744,"@id":"NtModerncoreRegisterEnhancedNavigationWindowHandle"}
-{"/rva":49344,"/size":0,"/vaddr":6442500288,"@id":"NtUserSetProgmanWindow"}
-{"/rva":43456,"/size":32,"/vaddr":6442494400,"@id":"ZwUserIsWindowDisplayChangeSuppressed"}
-{"/rva":43904,"/size":32,"/vaddr":6442494848,"@id":"ZwUserLogicalToPhysicalDpiPointForWindow"}
-{"/rva":5344,"/size":32,"/vaddr":6442456288,"@id":"ZwUserWindowFromPoint"}
+{"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"NtGdiDrawEscape"}
+{"/rva":29328,"/size":0,"/vaddr":6442480272,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":32944,"/size":0,"/vaddr":6442483888,"@id":"NtModerncoreRegisterEnhancedNavigationWindowHandle"}
+{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"NtUserSetProgmanWindow"}
+{"/rva":43632,"/size":32,"/vaddr":6442494576,"@id":"ZwUserIsWindowDisplayChangeSuppressed"}
+{"/rva":44080,"/size":32,"/vaddr":6442495024,"@id":"ZwUserLogicalToPhysicalDpiPointForWindow"}
+{"/rva":5360,"/size":32,"/vaddr":6442456304,"@id":"ZwUserWindowFromPoint"}

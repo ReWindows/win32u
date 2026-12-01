@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14496,"/size":32,"@id":"NtDCompositionGetTargetStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27616,"/size":32,"@id":"NtGdiGetFontUnicodeRanges"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7072,"/size":32,"@id":"NtGdiGetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28704,"/size":32,"@id":"NtGdiInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":32,"@id":"NtGdiSetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":32,"@id":"NtUserBeginLayoutUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":32,"@id":"NtDCompositionGetTargetStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27760,"/size":32,"@id":"NtGdiGetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":32,"@id":"NtGdiGetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":32,"@id":"NtGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtGdiSetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35056,"/size":32,"@id":"NtUserBeginLayoutUpdate"}
