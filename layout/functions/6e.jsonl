@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":32,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31776,"/size":32,"@id":"NtMITMinuserWindowDestroyed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":32,"@id":"NtUserDrawIconEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":32,"@id":"NtUserNavigateFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48608,"/size":32,"@id":"NtUserSetMenuFlagRtoL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50432,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":32,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":32,"@id":"NtMITMinuserWindowDestroyed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8208,"/size":32,"@id":"NtUserDrawIconEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":32,"@id":"NtUserNavigateFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":32,"@id":"NtUserSetMenuFlagRtoL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50448,"/size":32,"@id":"NtUserSignalRedirectionStartComplete"}

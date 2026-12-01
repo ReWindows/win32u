@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17920,"/size":32,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":32,"@id":"NtGdiDdDDICreateSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8384,"/size":32,"@id":"NtGdiGetAndSetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7264,"/size":32,"@id":"NtGdiGetAppClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49344,"/size":32,"@id":"NtUserSetSystemCursor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49920,"/size":32,"@id":"NtUserSetWindowShowState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDICreateSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"NtGdiGetAndSetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":32,"@id":"NtGdiGetAppClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49360,"/size":32,"@id":"NtUserSetSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49936,"/size":32,"@id":"NtUserSetWindowShowState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserThreadMessageQueueAttached"}

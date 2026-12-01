@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15584,"/size":32,"@id":"NtDCompositionTelemetrySetApplicationId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":32,"@id":"NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23648,"/size":32,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42112,"/size":32,"@id":"NtUserGetWindowTrackInfoAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15632,"/size":32,"@id":"NtDCompositionTelemetrySetApplicationId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17616,"/size":32,"@id":"NtGdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":32,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":32,"@id":"NtUserGetWindowTrackInfoAsync"}

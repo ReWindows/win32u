@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14688,"/size":32,"@id":"NtDCompositionGetBatchId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16480,"/size":32,"@id":"NtDxgkResetTrackedWorkloadStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35136,"/size":32,"@id":"NtUserBeginDeferWindowPos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":32,"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":32,"@id":"NtUserGetInputDesktop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":32,"@id":"NtUserSetDpiForWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":32,"@id":"NtUserSetMirrorRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtDCompositionGetBatchId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtDxgkResetTrackedWorkloadStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":32,"@id":"NtUserBeginDeferWindowPos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"NtUserCanCurrentThreadChangeForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38320,"/size":32,"@id":"NtUserEnsureDpiDepSysMetCacheForPlateau"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39792,"/size":32,"@id":"NtUserGetInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47984,"/size":32,"@id":"NtUserSetDpiForWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":32,"@id":"NtUserSetMirrorRendering"}

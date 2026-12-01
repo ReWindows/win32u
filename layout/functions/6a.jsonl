@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6784,"/size":32,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20320,"/size":32,"@id":"NtGdiDdDDIDestroyOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":32,"@id":"NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6832,"/size":32,"@id":"NtGdiCombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":32,"@id":"NtGdiDdDDIDestroyOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":32,"@id":"NtGdiEngComputeGlyphSet"}

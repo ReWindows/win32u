@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22080,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10304,"/size":32,"@id":"NtGdiExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26784,"/size":32,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28992,"/size":32,"@id":"NtGdiMakeInfoDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12608,"/size":32,"@id":"NtUserEmptyClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48128,"/size":32,"@id":"NtUserSetForegroundWindowForApplication"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22128,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10352,"/size":32,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26832,"/size":32,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12656,"/size":32,"@id":"NtUserEmptyClipboard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":32,"@id":"NtUserSetForegroundWindowForApplication"}

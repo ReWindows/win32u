@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11808,"/size":32,"@id":"NtUserConsoleControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5280,"/size":32,"@id":"NtUserGetThreadState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45216,"/size":32,"@id":"NtUserRedrawFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8480,"/size":32,"@id":"NtUserScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":32,"@id":"NtUserConsoleControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5328,"/size":32,"@id":"NtUserGetThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserRedrawFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8528,"/size":32,"@id":"NtUserScrollDC"}
