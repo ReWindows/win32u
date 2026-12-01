@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":32,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32912,"/size":32,"@id":"NtRIMSetExtendedDeviceProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"NtUserQueryBSDRWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42256,"/size":32,"@id":"NtUserRegisterShellPTPListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16784,"/size":32,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32944,"/size":32,"@id":"NtRIMSetExtendedDeviceProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40240,"/size":32,"@id":"NtUserInternalGetWindowIcon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":32,"@id":"NtUserQueryBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42288,"/size":32,"@id":"NtUserRegisterShellPTPListener"}

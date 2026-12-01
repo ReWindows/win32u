@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23472,"/size":32,"@id":"NtGdiDdDDIUnlock2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":32,"@id":"NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtRIMGetDevicePropertiesLockfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34256,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":32,"@id":"NtUserValidateHandleSecure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23504,"/size":32,"@id":"NtGdiDdDDIUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28048,"/size":32,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32624,"/size":32,"@id":"NtRIMGetDevicePropertiesLockfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"NtTokenManagerOpenSectionAndEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34288,"/size":32,"@id":"NtUserCheckAccessForIntegrityLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":32,"@id":"NtUserValidateHandleSecure"}

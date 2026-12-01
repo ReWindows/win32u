@@ -1,10 +1,10 @@
 {"/rva":13360,"/size":0,"/vaddr":6442464304,"@id":"NtDCompositionCommitSynchronizationObject"}
-{"/rva":17808,"/size":0,"/vaddr":6442468752,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/rva":19792,"/size":0,"/vaddr":6442470736,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/rva":26000,"/size":0,"/vaddr":6442476944,"@id":"NtGdiGetCertificateSize"}
+{"/rva":17840,"/size":0,"/vaddr":6442468784,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/rva":26032,"/size":0,"/vaddr":6442476976,"@id":"NtGdiGetCertificateSize"}
 {"/rva":13680,"/size":32,"/vaddr":6442464624,"@id":"ZwDCompositionDestroyConnection"}
-{"/rva":16624,"/size":32,"/vaddr":6442467568,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":29456,"/size":32,"/vaddr":6442480400,"@id":"ZwGdiSetRectRgn"}
+{"/rva":16656,"/size":32,"/vaddr":6442467600,"@id":"ZwGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":29488,"/size":32,"/vaddr":6442480432,"@id":"ZwGdiSetRectRgn"}
 {"/rva":5072,"/size":32,"/vaddr":6442456016,"@id":"ZwUserSelectPalette"}
-{"/rva":44176,"/size":32,"/vaddr":6442495120,"@id":"ZwUserSetObjectInformation"}
-{"/rva":45264,"/size":32,"/vaddr":6442496208,"@id":"ZwUserSwitchDesktop"}
+{"/rva":44208,"/size":32,"/vaddr":6442495152,"@id":"ZwUserSetObjectInformation"}
+{"/rva":45296,"/size":32,"/vaddr":6442496240,"@id":"ZwUserSwitchDesktop"}

@@ -1,8 +1,8 @@
 {"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"NtGdiCreatePatternBrushInternal"}
-{"/rva":21712,"/size":0,"/vaddr":6442472656,"@id":"NtGdiDdDDIQueryAllocationResidency"}
-{"/rva":25392,"/size":0,"/vaddr":6442476336,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":28656,"/size":0,"/vaddr":6442479600,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/rva":34832,"/size":0,"/vaddr":6442485776,"@id":"NtUserCreateWindowGroup"}
-{"/rva":40816,"/size":0,"/vaddr":6442491760,"@id":"NtUserLogicalToPhysicalPoint"}
+{"/rva":21744,"/size":0,"/vaddr":6442472688,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/rva":25424,"/size":0,"/vaddr":6442476368,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":28688,"/size":0,"/vaddr":6442479632,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/rva":34864,"/size":0,"/vaddr":6442485808,"@id":"NtUserCreateWindowGroup"}
+{"/rva":40848,"/size":0,"/vaddr":6442491792,"@id":"NtUserLogicalToPhysicalPoint"}
 {"/rva":6576,"/size":0,"/vaddr":6442457520,"@id":"NtUserSetProp"}
 {"/rva":6384,"/size":32,"/vaddr":6442457328,"@id":"ZwUserRemoveProp"}

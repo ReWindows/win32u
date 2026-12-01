@@ -1,10 +1,10 @@
 {"/rva":12976,"/size":0,"/vaddr":6442463920,"@id":"NtCompositionInputThread"}
 {"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"NtDCompositionCreateChannel"}
-{"/rva":30672,"/size":0,"/vaddr":6442481616,"@id":"NtMITPostThreadEventMessage"}
-{"/rva":34608,"/size":0,"/vaddr":6442485552,"@id":"NtUserCreateActivationGroup"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"NtMITPostThreadEventMessage"}
+{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"NtUserCreateActivationGroup"}
 {"/rva":12592,"/size":0,"/vaddr":6442463536,"@id":"NtUserPaintDesktop"}
 {"/rva":9392,"/size":32,"/vaddr":6442460336,"@id":"ZwGdiCreatePaletteInternal"}
 {"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwUserFindWindowEx"}
 {"/rva":11504,"/size":32,"/vaddr":6442462448,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":6800,"/size":32,"/vaddr":6442457744,"@id":"ZwUserGetUpdateRect"}
-{"/rva":46160,"/size":32,"/vaddr":6442497104,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":46192,"/size":32,"/vaddr":6442497136,"@id":"ZwValidateCompositionSurfaceHandle"}

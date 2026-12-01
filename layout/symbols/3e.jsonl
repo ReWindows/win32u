@@ -1,9 +1,9 @@
 {"/rva":12240,"/size":0,"/vaddr":6442463184,"@id":"NtGdiEndPath"}
 {"/rva":12272,"/size":0,"/vaddr":6442463216,"@id":"NtGdiFillPath"}
 {"/rva":12880,"/size":0,"/vaddr":6442463824,"@id":"NtUserActivateKeyboardLayout"}
-{"/rva":33776,"/size":0,"/vaddr":6442484720,"@id":"NtUserAutoPromoteMouseInPointer"}
-{"/rva":42064,"/size":0,"/vaddr":6442493008,"@id":"NtUserRegisterManipulationThread"}
-{"/rva":42096,"/size":0,"/vaddr":6442493040,"@id":"NtUserRegisterPointerDeviceNotifications"}
-{"/rva":39056,"/size":32,"/vaddr":6442490000,"@id":"ZwUserGetWOWClass"}
-{"/rva":43792,"/size":32,"/vaddr":6442494736,"@id":"ZwUserSetInteractiveControlFocus"}
+{"/rva":33808,"/size":0,"/vaddr":6442484752,"@id":"NtUserAutoPromoteMouseInPointer"}
+{"/rva":42096,"/size":0,"/vaddr":6442493040,"@id":"NtUserRegisterManipulationThread"}
+{"/rva":42128,"/size":0,"/vaddr":6442493072,"@id":"NtUserRegisterPointerDeviceNotifications"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserGetWOWClass"}
+{"/rva":43824,"/size":32,"/vaddr":6442494768,"@id":"ZwUserSetInteractiveControlFocus"}
 {"/rva":4848,"/size":32,"/vaddr":6442455792,"@id":"ZwUserValidateTimerCallback"}
