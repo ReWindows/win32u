@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25856,"/size":32,"@id":"NtGdiEngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7904,"/size":32,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40960,"/size":32,"@id":"NtUserGetProcessUIContextInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":32,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":32,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7920,"/size":32,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41136,"/size":32,"@id":"NtUserGetProcessUIContextInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41520,"/size":32,"@id":"NtUserGetResizeDCompositionSynchronizationObject"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14176,"/size":32,"@id":"NtDCompositionGetChannels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21568,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11008,"/size":32,"@id":"NtGdiModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33120,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":32,"@id":"NtUserAttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36864,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":32,"@id":"NtUserVkKeyScanEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14192,"/size":32,"@id":"NtDCompositionGetChannels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11024,"/size":32,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33264,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtUserAttachThreadInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37008,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":32,"@id":"NtUserVkKeyScanEx"}

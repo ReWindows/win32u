@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12992,"/size":32,"@id":"NtGdiExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26272,"/size":32,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35872,"/size":32,"@id":"NtUserCreateDesktopEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8416,"/size":32,"@id":"NtUserToUnicodeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13008,"/size":32,"@id":"NtGdiExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":32,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":32,"@id":"NtUserCreateDesktopEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"NtUserToUnicodeEx"}
