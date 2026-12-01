@@ -1,1 +1,5 @@
-{"/rva":15312,"/size":32,"/vaddr":6442466256,"@id":"ZwRIMGetDevicePreparsedData"}
+{"/rva":28400,"/size":0,"/vaddr":6442479344,"@id":"NtGdiScaleValues"}
+{"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":39696,"/size":0,"/vaddr":6442490640,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":30960,"/size":32,"/vaddr":6442481904,"@id":"ZwRIMGetDevicePreparsedData"}
+{"/rva":6704,"/size":32,"/vaddr":6442457648,"@id":"ZwUserSBGetParms"}

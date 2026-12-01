@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":32,"@id":"NtMITBindInputTypeToMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14512,"/size":32,"@id":"NtMITWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17328,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19600,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25776,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtMITBindInputTypeToMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":32,"@id":"NtMITWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":32,"@id":"NtUserBuildHimcList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

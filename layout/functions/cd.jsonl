@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40016,"/size":32,"@id":"NtUserReportInertia"}

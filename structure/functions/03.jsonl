@@ -1,1 +1,6 @@
+{"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering","ZwGdiEndGdiRendering"]}
+{"@id":"NtUserEnableMouseInPointer","symbol_ids":["NtUserEnableMouseInPointer","ZwUserEnableMouseInPointer"]}
+{"@id":"NtUserGetClipboardAccessToken","symbol_ids":["NtUserGetClipboardAccessToken","ZwUserGetClipboardAccessToken"]}
+{"@id":"NtUserGetGestureExtArgs","symbol_ids":["NtUserGetGestureExtArgs","ZwUserGetGestureExtArgs"]}
+{"@id":"NtUserGetLayeredWindowAttributes","symbol_ids":["NtUserGetLayeredWindowAttributes","ZwUserGetLayeredWindowAttributes"]}
 {"@id":"NtUserStopAndEndInertia","symbol_ids":["NtUserStopAndEndInertia","ZwUserStopAndEndInertia"]}

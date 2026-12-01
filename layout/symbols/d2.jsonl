@@ -1,4 +1,11 @@
-{"/rva":7056,"/size":0,"/vaddr":6442458000,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
-{"/rva":9136,"/size":0,"/vaddr":6442460080,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
-{"/rva":10896,"/size":0,"/vaddr":6442461840,"@id":"NtGdiDdDDIQueryClockCalibration"}
-{"/rva":14896,"/size":32,"/vaddr":6442465840,"@id":"ZwQueryCompositionInputQueueAndTransform"}
+{"/rva":17360,"/size":0,"/vaddr":6442468304,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/rva":19440,"/size":0,"/vaddr":6442470384,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
+{"/rva":21264,"/size":0,"/vaddr":6442472208,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/rva":7920,"/size":0,"/vaddr":6442458864,"@id":"NtUserCreateWindowEx"}
+{"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserGetOwnerTransformedMonitorRect"}
+{"/rva":37680,"/size":0,"/vaddr":6442488624,"@id":"NtUserInjectTouchInput"}
+{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"NtUserMNDragLeave"}
+{"/rva":42480,"/size":0,"/vaddr":6442493424,"@id":"NtUserTransformRect"}
+{"/rva":30544,"/size":32,"/vaddr":6442481488,"@id":"ZwQueryCompositionInputQueueAndTransform"}
+{"/rva":12464,"/size":32,"/vaddr":6442463408,"@id":"ZwUserCountClipboardFormats"}
+{"/rva":34416,"/size":32,"/vaddr":6442485360,"@id":"ZwUserGetAutoRotationState"}

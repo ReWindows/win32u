@@ -1,1 +1,8 @@
-{"/rva":4880,"/size":32,"/vaddr":6442455824,"@id":"ZwCompositorNotifyExitWindows"}
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"NtGdiGetDCObject"}
+{"/rva":39152,"/size":0,"/vaddr":6442490096,"@id":"NtUserQuerySendMessage"}
+{"/rva":40784,"/size":0,"/vaddr":6442491728,"@id":"NtUserSetFallbackForeground"}
+{"/rva":11024,"/size":0,"/vaddr":6442461968,"@id":"NtUserSetWindowPlacement"}
+{"/rva":15152,"/size":32,"/vaddr":6442466096,"@id":"ZwEnableOneCoreTransformMode"}
+{"/rva":26736,"/size":32,"/vaddr":6442477680,"@id":"ZwGdiGetPhysicalMonitorDescription"}
+{"/rva":9584,"/size":32,"/vaddr":6442460528,"@id":"ZwUserRegisterClassExWOW"}
+{"/rva":5488,"/size":32,"/vaddr":6442456432,"@id":"ZwUserVkKeyScanEx"}

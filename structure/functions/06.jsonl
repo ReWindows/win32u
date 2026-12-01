@@ -1,2 +1,5 @@
 {"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle","symbol_ids":["NtGdiDdDDIOpenProtectedSessionFromNtHandle","ZwGdiDdDDIOpenProtectedSessionFromNtHandle"]}
+{"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau","symbol_ids":["NtGdiEnsureDpiDepDefaultGuiFontForPlateau","ZwGdiEnsureDpiDepDefaultGuiFontForPlateau"]}
+{"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs","symbol_ids":["NtGdiFONTOBJ_pQueryGlyphAttrs","ZwGdiFONTOBJ_pQueryGlyphAttrs"]}
 {"@id":"NtQueryCompositionInputSinkLuid","symbol_ids":["NtQueryCompositionInputSinkLuid","ZwQueryCompositionInputSinkLuid"]}
+{"@id":"NtUserGetClipboardData","symbol_ids":["NtUserGetClipboardData","ZwUserGetClipboardData"]}

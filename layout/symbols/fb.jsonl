@@ -1,5 +1,11 @@
-{"/rva":11984,"/size":0,"/vaddr":6442462928,"@id":"NtGdiDdDDISetQueuedLimit"}
-{"/rva":4368,"/size":0,"/vaddr":6442455312,"@id":"NtGdiGetRegionData"}
-{"/rva":13744,"/size":0,"/vaddr":6442464688,"@id":"NtMITCoreMsgKOpenConnectionTo"}
-{"/rva":7952,"/size":32,"/vaddr":6442458896,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
-{"/rva":12848,"/size":32,"/vaddr":6442463792,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":22352,"/size":0,"/vaddr":6442473296,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/rva":6256,"/size":0,"/vaddr":6442457200,"@id":"NtGdiGetRegionData"}
+{"/rva":27184,"/size":0,"/vaddr":6442478128,"@id":"NtGdiHLSurfGetInformation"}
+{"/rva":5232,"/size":0,"/vaddr":6442456176,"@id":"NtGdiIntersectClipRect"}
+{"/rva":28816,"/size":0,"/vaddr":6442479760,"@id":"NtGdiSetLinkedUFIs"}
+{"/rva":29872,"/size":0,"/vaddr":6442480816,"@id":"NtMITCoreMsgKOpenConnectionTo"}
+{"/rva":38992,"/size":0,"/vaddr":6442489936,"@id":"NtUserPromotePointer"}
+{"/rva":41264,"/size":0,"/vaddr":6442492208,"@id":"NtUserSetMonitorBrightness"}
+{"/rva":18256,"/size":32,"/vaddr":6442469200,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
+{"/rva":23216,"/size":32,"/vaddr":6442474160,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":23472,"/size":32,"/vaddr":6442474416,"@id":"ZwGdiDeleteColorTransform"}

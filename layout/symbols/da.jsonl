@@ -1,4 +1,8 @@
-{"/rva":12496,"/size":0,"/vaddr":6442463440,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"NtRIMUpdateInputObserverRegistration"}
-{"/rva":9168,"/size":32,"/vaddr":6442460112,"@id":"ZwGdiDdDDIGetPresentHistory"}
-{"/rva":10096,"/size":32,"/vaddr":6442461040,"@id":"ZwGdiDdDDIOpenKeyedMutex"}
+{"/rva":22864,"/size":0,"/vaddr":6442473808,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":29296,"/size":0,"/vaddr":6442480240,"@id":"NtGdiSwapBuffers"}
+{"/rva":31408,"/size":0,"/vaddr":6442482352,"@id":"NtRIMUpdateInputObserverRegistration"}
+{"/rva":19472,"/size":32,"/vaddr":6442470416,"@id":"ZwGdiDdDDIGetPresentHistory"}
+{"/rva":20432,"/size":32,"/vaddr":6442471376,"@id":"ZwGdiDdDDIOpenKeyedMutex"}
+{"/rva":24176,"/size":32,"/vaddr":6442475120,"@id":"ZwGdiEngCreatePalette"}
+{"/rva":5456,"/size":32,"/vaddr":6442456400,"@id":"ZwUserCallHwndParamLock"}
+{"/rva":8496,"/size":32,"/vaddr":6442459440,"@id":"ZwUserFillWindow"}

@@ -1,3 +1,9 @@
-{"/rva":9008,"/size":0,"/vaddr":6442459952,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
-{"/rva":9584,"/size":32,"/vaddr":6442460528,"@id":"ZwGdiDdDDIInvalidateCache"}
-{"/rva":17616,"/size":32,"/vaddr":6442468560,"@id":"ZwUserMarkWindowForRawMouse"}
+{"/rva":19312,"/size":0,"/vaddr":6442470256,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/rva":24112,"/size":0,"/vaddr":6442475056,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/rva":34800,"/size":0,"/vaddr":6442485744,"@id":"NtUserGetDesktopID"}
+{"/rva":41776,"/size":0,"/vaddr":6442492720,"@id":"NtUserSetWindowCompositionAttribute"}
+{"/rva":13712,"/size":32,"/vaddr":6442464656,"@id":"ZwDCompositionDuplicateSwapchainHandleToDwm"}
+{"/rva":15792,"/size":32,"/vaddr":6442466736,"@id":"ZwGdiAbortPath"}
+{"/rva":16368,"/size":32,"/vaddr":6442467312,"@id":"ZwGdiCancelDC"}
+{"/rva":19888,"/size":32,"/vaddr":6442470832,"@id":"ZwGdiDdDDIInvalidateCache"}
+{"/rva":41136,"/size":32,"/vaddr":6442492080,"@id":"ZwUserSetMenu"}

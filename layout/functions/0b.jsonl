@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":9200,"/size":32,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33200,"/size":32,"@id":"NtUserDestroyPalmRejectionDelayZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":32,"@id":"NtUserLoadKeyboardLayoutEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":32,"@id":"NtUserSetTimer"}

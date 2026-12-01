@@ -1,2 +1,11 @@
-{"/rva":5776,"/size":0,"/vaddr":6442456720,"@id":"NtDCompositionGetFrameStatistics"}
-{"/rva":18160,"/size":48,"/vaddr":6442469104,"@id":"ZwVisualCaptureBits"}
+{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"NtDCompositionGetFrameStatistics"}
+{"/rva":6480,"/size":0,"/vaddr":6442457424,"@id":"NtGdiDoPalette"}
+{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiSetBrushAttributes"}
+{"/rva":29040,"/size":0,"/vaddr":6442479984,"@id":"NtGdiSetSizeDevice"}
+{"/rva":4240,"/size":0,"/vaddr":6442455184,"@id":"NtUserPeekMessage"}
+{"/rva":41072,"/size":0,"/vaddr":6442492016,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/rva":17168,"/size":32,"/vaddr":6442468112,"@id":"ZwGdiDdCreateFullscreenSprite"}
+{"/rva":33680,"/size":32,"/vaddr":6442484624,"@id":"ZwUserDwmGetRemoteSessionOcclusionEvent"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserRegisterPointerDeviceNotifications"}
+{"/rva":9360,"/size":32,"/vaddr":6442460304,"@id":"ZwUserSetProcessWindowStation"}
+{"/rva":43248,"/size":32,"/vaddr":6442494192,"@id":"ZwVisualCaptureBits"}

@@ -1,2 +1,6 @@
 {"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenSyncObjectNtHandleFromName","ZwGdiDdDDIOpenSyncObjectNtHandleFromName"]}
+{"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal","ZwGdiGetGlyphIndicesWInternal"]}
+{"@id":"NtUserCreateWindowStation","symbol_ids":["NtUserCreateWindowStation","ZwUserCreateWindowStation"]}
+{"@id":"NtUserGetTouchInputInfo","symbol_ids":["NtUserGetTouchInputInfo","ZwUserGetTouchInputInfo"]}
+{"@id":"NtUserMessageCall","symbol_ids":["NtUserMessageCall","ZwUserMessageCall"]}
 {"@id":"NtUserRegisterSessionPort","symbol_ids":["NtUserRegisterSessionPort","ZwUserRegisterSessionPort"]}

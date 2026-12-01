@@ -1,2 +1,5 @@
 {"@id":"NtGdiDdDDICreateAllocation","symbol_ids":["NtGdiDdDDICreateAllocation","ZwGdiDdDDICreateAllocation"]}
+{"@id":"NtGdiDeleteClientObj","symbol_ids":["NtGdiDeleteClientObj","ZwGdiDeleteClientObj"]}
+{"@id":"NtGdiFONTOBJ_pifi","symbol_ids":["NtGdiFONTOBJ_pifi","ZwGdiFONTOBJ_pifi"]}
+{"@id":"NtUserGetClassInfoEx","symbol_ids":["NtUserGetClassInfoEx","ZwUserGetClassInfoEx"]}
 {"@id":"NtVisualCaptureBits","symbol_ids":["NtVisualCaptureBits","ZwVisualCaptureBits"]}

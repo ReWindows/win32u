@@ -1,2 +1,4 @@
+{"@id":"NtGdiBitBlt","symbol_ids":["NtGdiBitBlt","ZwGdiBitBlt"]}
 {"@id":"NtGdiDdDDIReleaseKeyedMutex2","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex2","ZwGdiDdDDIReleaseKeyedMutex2"]}
 {"@id":"NtUserGetPointerDevice","symbol_ids":["NtUserGetPointerDevice","ZwUserGetPointerDevice"]}
+{"@id":"NtUserWaitForMsgAndEvent","symbol_ids":["NtUserWaitForMsgAndEvent","ZwUserWaitForMsgAndEvent"]}

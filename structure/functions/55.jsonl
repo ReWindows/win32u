@@ -1,2 +1,6 @@
 {"@id":"NtDCompositionTelemetryAnimationScenarioBegin","symbol_ids":["NtDCompositionTelemetryAnimationScenarioBegin","ZwDCompositionTelemetryAnimationScenarioBegin"]}
+{"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend","ZwGdiAlphaBlend"]}
 {"@id":"NtGdiDdDDIShareObjects","symbol_ids":["NtGdiDdDDIShareObjects","ZwGdiDdDDIShareObjects"]}
+{"@id":"NtGdiEnableEudc","symbol_ids":["NtGdiEnableEudc","ZwGdiEnableEudc"]}
+{"@id":"NtUserGetRegisteredRawInputDevices","symbol_ids":["NtUserGetRegisteredRawInputDevices","ZwUserGetRegisteredRawInputDevices"]}
+{"@id":"NtUserInheritWindowMonitor","symbol_ids":["NtUserInheritWindowMonitor","ZwUserInheritWindowMonitor"]}

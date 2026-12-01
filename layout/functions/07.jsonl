@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":32,"@id":"NtUserDelegateCapturePointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21648,"/size":32,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25360,"/size":32,"@id":"NtGdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":32,"@id":"NtGdiPolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29424,"/size":32,"@id":"NtGdiUnmapMemFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":32,"@id":"NtUserDelegateCapturePointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10256,"/size":32,"@id":"NtUserGetClipboardOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"NtUserMinMaximize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6544,"/size":32,"@id":"NtUserSetCapture"}

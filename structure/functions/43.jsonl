@@ -1,2 +1,6 @@
+{"@id":"NtDxgkVailPromoteCompositionSurface","symbol_ids":["NtDxgkVailPromoteCompositionSurface","ZwDxgkVailPromoteCompositionSurface"]}
+{"@id":"NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["NtGdiDDCCIGetCapabilitiesStringLength","ZwGdiDDCCIGetCapabilitiesStringLength"]}
 {"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport2","ZwGdiDdDDICheckMultiPlaneOverlaySupport2"]}
+{"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits","ZwGdiGetBitmapBits"]}
 {"@id":"NtRIMEnableMonitorMappingForDevice","symbol_ids":["NtRIMEnableMonitorMappingForDevice","ZwRIMEnableMonitorMappingForDevice"]}
+{"@id":"NtUserWOWCleanup","symbol_ids":["NtUserWOWCleanup","ZwUserWOWCleanup"]}

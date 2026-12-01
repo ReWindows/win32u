@@ -1,2 +1,7 @@
+{"@id":"NtTokenManagerCreateFlipObjectReturnTokenHandle","symbol_ids":["NtTokenManagerCreateFlipObjectReturnTokenHandle","ZwTokenManagerCreateFlipObjectReturnTokenHandle"]}
 {"@id":"NtUserEnumDisplayMonitors","symbol_ids":["NtUserEnumDisplayMonitors","ZwUserEnumDisplayMonitors"]}
+{"@id":"NtUserFrostCrashedWindow","symbol_ids":["NtUserFrostCrashedWindow","ZwUserFrostCrashedWindow"]}
 {"@id":"NtUserGetPointerDeviceProperties","symbol_ids":["NtUserGetPointerDeviceProperties","ZwUserGetPointerDeviceProperties"]}
+{"@id":"NtUserInvalidateRect","symbol_ids":["NtUserInvalidateRect","ZwUserInvalidateRect"]}
+{"@id":"NtUserLogicalToPerMonitorDPIPhysicalPoint","symbol_ids":["NtUserLogicalToPerMonitorDPIPhysicalPoint","ZwUserLogicalToPerMonitorDPIPhysicalPoint"]}
+{"@id":"NtUserSetWindowRgn","symbol_ids":["NtUserSetWindowRgn","ZwUserSetWindowRgn"]}

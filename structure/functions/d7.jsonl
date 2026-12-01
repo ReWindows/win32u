@@ -1,3 +1,5 @@
+{"@id":"NtGdiBRUSHOBJ_pvGetRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvGetRbrush","ZwGdiBRUSHOBJ_pvGetRbrush"]}
 {"@id":"NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName","symbol_ids":["NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName","ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"]}
-{"@id":"NtGdiDdDDISetDeviceLostSupport","symbol_ids":["NtGdiDdDDISetDeviceLostSupport","ZwGdiDdDDISetDeviceLostSupport"]}
+{"@id":"NtGdiResizePalette","symbol_ids":["NtGdiResizePalette","ZwGdiResizePalette"]}
+{"@id":"NtMITSetInputDelegationMode","symbol_ids":["NtMITSetInputDelegationMode","ZwMITSetInputDelegationMode"]}
 {"@id":"NtRIMGetDevicePreparsedDataLockfree","symbol_ids":["NtRIMGetDevicePreparsedDataLockfree","ZwRIMGetDevicePreparsedDataLockfree"]}

@@ -1,3 +1,5 @@
+{"@id":"NtGdiDdCreateFullscreenSprite","symbol_ids":["NtGdiDdCreateFullscreenSprite","ZwGdiDdCreateFullscreenSprite"]}
 {"@id":"NtGdiDdDDIAddSurfaceToSwapChain","symbol_ids":["NtGdiDdDDIAddSurfaceToSwapChain","ZwGdiDdDDIAddSurfaceToSwapChain"]}
 {"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent","symbol_ids":["NtGdiDdDDIGetDWMVerticalBlankEvent","ZwGdiDdDDIGetDWMVerticalBlankEvent"]}
+{"@id":"NtUserSetActiveWindow","symbol_ids":["NtUserSetActiveWindow","ZwUserSetActiveWindow"]}
 {"@id":"NtUserSetDisplayConfig","symbol_ids":["NtUserSetDisplayConfig","ZwUserSetDisplayConfig"]}

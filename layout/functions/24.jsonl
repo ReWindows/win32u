@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14000,"/size":32,"@id":"NtMITInjectLegacyISMTouchFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":32,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":32,"@id":"NtGdiEndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23888,"/size":32,"@id":"NtGdiEngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":32,"@id":"NtGdiPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":32,"@id":"NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtUserAutoRotateScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"NtUserGetIconSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}

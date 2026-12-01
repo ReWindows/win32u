@@ -1,2 +1,5 @@
+{"@id":"NtGdiGetFontUnicodeRanges","symbol_ids":["NtGdiGetFontUnicodeRanges","ZwGdiGetFontUnicodeRanges"]}
+{"@id":"NtGdiGetTextCharsetInfo","symbol_ids":["NtGdiGetTextCharsetInfo","ZwGdiGetTextCharsetInfo"]}
 {"@id":"NtGdiInit","symbol_ids":["NtGdiInit","ZwGdiInit"]}
+{"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse","ZwGdiSetSystemPaletteUse"]}
 {"@id":"NtUserBeginLayoutUpdate","symbol_ids":["NtUserBeginLayoutUpdate","ZwUserBeginLayoutUpdate"]}

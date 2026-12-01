@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7600,"/size":32,"@id":"NtGdiDdDDICreateDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15984,"/size":32,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":32,"@id":"NtGdiConvertMetafileRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17904,"/size":32,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28432,"/size":32,"@id":"NtGdiScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"NtGdiUnloadPrinterDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtTokenManagerConfirmOutstandingAnalogToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43056,"/size":32,"@id":"NtUserWaitForInputIdle"}

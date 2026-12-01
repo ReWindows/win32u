@@ -1,1 +1,7 @@
 {"@id":"NtGdiDdDDILock","symbol_ids":["NtGdiDdDDILock","ZwGdiDdDDILock"]}
+{"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo","ZwGdiGetPerBandInfo"]}
+{"@id":"NtUserFlashWindowEx","symbol_ids":["NtUserFlashWindowEx","ZwUserFlashWindowEx"]}
+{"@id":"NtUserGetPriorityClipboardFormat","symbol_ids":["NtUserGetPriorityClipboardFormat","ZwUserGetPriorityClipboardFormat"]}
+{"@id":"NtUserHidePointerContactVisualization","symbol_ids":["NtUserHidePointerContactVisualization","ZwUserHidePointerContactVisualization"]}
+{"@id":"NtUserImpersonateDdeClientWindow","symbol_ids":["NtUserImpersonateDdeClientWindow","ZwUserImpersonateDdeClientWindow"]}
+{"@id":"NtUserSendInteractiveControlHapticsReport","symbol_ids":["NtUserSendInteractiveControlHapticsReport","ZwUserSendInteractiveControlHapticsReport"]}

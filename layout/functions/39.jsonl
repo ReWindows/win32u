@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtSetCompositionSurfaceStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17968,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":32,"@id":"NtDCompositionSetChildRootVisual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":32,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19472,"/size":32,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22256,"/size":32,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":32,"@id":"NtSetCompositionSurfaceStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6448,"/size":32,"@id":"NtUserRemoveProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41360,"/size":32,"@id":"NtUserSetProcessDpiAwarenessContext"}

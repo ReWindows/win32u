@@ -1,2 +1,5 @@
-{"/rva":17680,"/size":0,"/vaddr":6442468624,"@id":"NtUserQueryDisplayConfig"}
-{"/rva":4464,"/size":32,"/vaddr":6442455408,"@id":"ZwUserEnumDisplayMonitors"}
+{"/rva":25296,"/size":0,"/vaddr":6442476240,"@id":"NtGdiForceUFIMapping"}
+{"/rva":39056,"/size":0,"/vaddr":6442490000,"@id":"NtUserQueryDisplayConfig"}
+{"/rva":42256,"/size":0,"/vaddr":6442493200,"@id":"NtUserSoundSentry"}
+{"/rva":6576,"/size":32,"/vaddr":6442457520,"@id":"ZwUserEnumDisplayMonitors"}
+{"/rva":42768,"/size":32,"/vaddr":6442493712,"@id":"ZwUserUpdateInstance"}

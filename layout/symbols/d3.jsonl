@@ -1,3 +1,8 @@
-{"/rva":8016,"/size":0,"/vaddr":6442458960,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":18768,"/size":0,"/vaddr":6442469712,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"NtUserEnableIAMAccess"}
+{"/rva":36240,"/size":0,"/vaddr":6442487184,"@id":"NtUserGetRawInputData"}
+{"/rva":37328,"/size":0,"/vaddr":6442488272,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"NtUserShowCaret"}
+{"/rva":35312,"/size":32,"/vaddr":6442486256,"@id":"ZwUserGetInteractiveControlInfo"}
+{"/rva":35600,"/size":32,"/vaddr":6442486544,"@id":"ZwUserGetMonitorBrightness"}

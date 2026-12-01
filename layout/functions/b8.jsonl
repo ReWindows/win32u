@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15568,"/size":32,"@id":"NtRIMOnTimerNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17936,"/size":32,"@id":"NtUserSetPrecisionTouchPadConfiguration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":32,"@id":"NtRIMOnTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":32,"@id":"NtUserGetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":32,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":32,"@id":"NtUserSetPrecisionTouchPadConfiguration"}

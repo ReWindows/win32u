@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6416,"/size":32,"@id":"NtDCompositionUpdatePointerCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12272,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17424,"/size":32,"@id":"NtUserInjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14704,"/size":32,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":32,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31888,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37520,"/size":32,"@id":"NtUserInjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10224,"/size":32,"@id":"NtUserInvalidateRgn"}

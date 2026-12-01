@@ -1,2 +1,3 @@
 {"@id":"NtGdiCreateOPMProtectedOutput","symbol_ids":["NtGdiCreateOPMProtectedOutput","ZwGdiCreateOPMProtectedOutput"]}
 {"@id":"NtGdiDdDDIUnlock","symbol_ids":["NtGdiDdDDIUnlock","ZwGdiDdDDIUnlock"]}
+{"@id":"NtUserModifyUserStartupInfoFlags","symbol_ids":["NtUserModifyUserStartupInfoFlags","ZwUserModifyUserStartupInfoFlags"]}

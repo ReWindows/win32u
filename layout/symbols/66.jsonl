@@ -1,5 +1,8 @@
-{"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"NtGdiDdDDIEscape"}
-{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtGdiGetOPMRandomNumber"}
-{"/rva":15856,"/size":0,"/vaddr":6442466800,"@id":"NtSetCompositionSurfaceDirectFlipState"}
-{"/rva":17232,"/size":0,"/vaddr":6442468176,"@id":"NtUserHandleDelegatedInput"}
-{"/rva":17744,"/size":32,"/vaddr":6442468688,"@id":"ZwUserRegisterPointerInputTarget"}
+{"/rva":18896,"/size":0,"/vaddr":6442469840,"@id":"NtGdiDdDDIEscape"}
+{"/rva":26608,"/size":0,"/vaddr":6442477552,"@id":"NtGdiGetOPMRandomNumber"}
+{"/rva":31504,"/size":0,"/vaddr":6442482448,"@id":"NtSetCompositionSurfaceDirectFlipState"}
+{"/rva":5264,"/size":0,"/vaddr":6442456208,"@id":"NtUserCallHwndLock"}
+{"/rva":36944,"/size":0,"/vaddr":6442487888,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":23760,"/size":32,"/vaddr":6442474704,"@id":"ZwGdiEndDoc"}
+{"/rva":6352,"/size":32,"/vaddr":6442457296,"@id":"ZwGdiGetAppClipBox"}
+{"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserRegisterPointerInputTarget"}

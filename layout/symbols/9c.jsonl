@@ -1,4 +1,10 @@
-{"/rva":13104,"/size":0,"/vaddr":6442464048,"@id":"NtGdiGetCertificate"}
-{"/rva":7792,"/size":32,"/vaddr":6442458736,"@id":"ZwGdiDdDDICreateOutputDupl"}
-{"/rva":13136,"/size":32,"/vaddr":6442464080,"@id":"ZwGdiGetCertificateByHandle"}
-{"/rva":17040,"/size":32,"/vaddr":6442467984,"@id":"ZwUserGetPointerInputTransform"}
+{"/rva":25520,"/size":0,"/vaddr":6442476464,"@id":"NtGdiGetCertificate"}
+{"/rva":27056,"/size":0,"/vaddr":6442478000,"@id":"NtGdiGetTextExtentExW"}
+{"/rva":18096,"/size":32,"/vaddr":6442469040,"@id":"ZwGdiDdDDICreateOutputDupl"}
+{"/rva":25552,"/size":32,"/vaddr":6442476496,"@id":"ZwGdiGetCertificateByHandle"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwGdiGetOutlineTextMetricsInternalW"}
+{"/rva":28624,"/size":32,"/vaddr":6442479568,"@id":"ZwGdiSetBrushAttributes"}
+{"/rva":4944,"/size":32,"/vaddr":6442455888,"@id":"ZwUserBeginPaint"}
+{"/rva":34832,"/size":32,"/vaddr":6442485776,"@id":"ZwUserGetDisplayAutoRotationPreferences"}
+{"/rva":35984,"/size":32,"/vaddr":6442486928,"@id":"ZwUserGetPointerInputTransform"}
+{"/rva":38256,"/size":32,"/vaddr":6442489200,"@id":"ZwUserLogicalToPerMonitorDPIPhysicalPoint"}

@@ -1,2 +1,4 @@
 {"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid","symbol_ids":["NtGdiDdDDIGetSharedResourceAdapterLuid","ZwGdiDdDDIGetSharedResourceAdapterLuid"]}
 {"@id":"NtGdiDdDDIWaitForSynchronizationObject","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObject","ZwGdiDdDDIWaitForSynchronizationObject"]}
+{"@id":"NtUserChangeWindowMessageFilterEx","symbol_ids":["NtUserChangeWindowMessageFilterEx","ZwUserChangeWindowMessageFilterEx"]}
+{"@id":"NtUserDestroyInputContext","symbol_ids":["NtUserDestroyInputContext","ZwUserDestroyInputContext"]}

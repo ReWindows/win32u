@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":32,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19312,"/size":32,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":32,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":32,"@id":"NtUserGetDesktopID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":32,"@id":"NtUserSetWindowCompositionAttribute"}

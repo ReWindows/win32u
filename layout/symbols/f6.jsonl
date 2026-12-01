@@ -1,5 +1,10 @@
-{"/rva":8816,"/size":0,"/vaddr":6442459760,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
-{"/rva":9520,"/size":0,"/vaddr":6442460464,"@id":"NtGdiDdDDIGetYieldPercentage"}
-{"/rva":5776,"/size":32,"/vaddr":6442456720,"@id":"ZwDCompositionGetFrameStatistics"}
-{"/rva":9712,"/size":32,"/vaddr":6442460656,"@id":"ZwGdiDdDDIMapGpuVirtualAddress"}
-{"/rva":15696,"/size":32,"/vaddr":6442466640,"@id":"ZwRIMSetTestModeStatus"}
+{"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"NtGdiComputeXformCoefficients"}
+{"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":19824,"/size":0,"/vaddr":6442470768,"@id":"NtGdiDdDDIGetYieldPercentage"}
+{"/rva":13968,"/size":32,"/vaddr":6442464912,"@id":"ZwDCompositionGetFrameStatistics"}
+{"/rva":20016,"/size":32,"/vaddr":6442470960,"@id":"ZwGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":23440,"/size":32,"/vaddr":6442474384,"@id":"ZwGdiDdQueryVisRgnUniqueness"}
+{"/rva":31344,"/size":32,"/vaddr":6442482288,"@id":"ZwRIMSetTestModeStatus"}
+{"/rva":32144,"/size":32,"/vaddr":6442483088,"@id":"ZwUserBlockInput"}
+{"/rva":33296,"/size":32,"/vaddr":6442484240,"@id":"ZwUserDisableThreadIme"}
+{"/rva":36816,"/size":32,"/vaddr":6442487760,"@id":"ZwUserGetWindowMinimizeRect"}

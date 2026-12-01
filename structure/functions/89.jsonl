@@ -1,2 +1,4 @@
 {"@id":"NtGdiDdDDIPollDisplayChildren","symbol_ids":["NtGdiDdDDIPollDisplayChildren","ZwGdiDdDDIPollDisplayChildren"]}
 {"@id":"NtGdiDdDDISetFSEBlock","symbol_ids":["NtGdiDdDDISetFSEBlock","ZwGdiDdDDISetFSEBlock"]}
+{"@id":"NtUserLogicalToPhysicalDpiPointForWindow","symbol_ids":["NtUserLogicalToPhysicalDpiPointForWindow","ZwUserLogicalToPhysicalDpiPointForWindow"]}
+{"@id":"NtUserSetCoreWindowPartner","symbol_ids":["NtUserSetCoreWindowPartner","ZwUserSetCoreWindowPartner"]}

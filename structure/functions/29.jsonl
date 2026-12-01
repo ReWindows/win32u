@@ -1,2 +1,8 @@
 {"@id":"NtGdiDdDDICreateOutputDupl","symbol_ids":["NtGdiDdDDICreateOutputDupl","ZwGdiDdDDICreateOutputDupl"]}
+{"@id":"NtGdiGetServerMetaFileBits","symbol_ids":["NtGdiGetServerMetaFileBits","ZwGdiGetServerMetaFileBits"]}
 {"@id":"NtGdiRectInRegion","symbol_ids":["NtGdiRectInRegion","ZwGdiRectInRegion"]}
+{"@id":"NtGdiStartPage","symbol_ids":["NtGdiStartPage","ZwGdiStartPage"]}
+{"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt","ZwGdiStretchBlt"]}
+{"@id":"NtUserAlterWindowStyle","symbol_ids":["NtUserAlterWindowStyle","ZwUserAlterWindowStyle"]}
+{"@id":"NtUserGetCursorInfo","symbol_ids":["NtUserGetCursorInfo","ZwUserGetCursorInfo"]}
+{"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}

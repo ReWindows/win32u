@@ -1,0 +1,4 @@
+{"@id":"NtGdiFONTOBJ_pfdg","symbol_ids":["NtGdiFONTOBJ_pfdg","ZwGdiFONTOBJ_pfdg"]}
+{"@id":"NtGdiGetMiterLimit","symbol_ids":["NtGdiGetMiterLimit","ZwGdiGetMiterLimit"]}
+{"@id":"NtGdiSaveDC","symbol_ids":["NtGdiSaveDC","ZwGdiSaveDC"]}
+{"@id":"NtUserGetWindowMinimizeRect","symbol_ids":["NtUserGetWindowMinimizeRect","ZwUserGetWindowMinimizeRect"]}

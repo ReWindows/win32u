@@ -1,1 +1,3 @@
-{"/rva":15184,"/size":0,"/vaddr":6442466128,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":11120,"/size":0,"/vaddr":6442462064,"@id":"NtGdiSetMiterLimit"}
+{"/rva":30832,"/size":0,"/vaddr":6442481776,"@id":"NtRIMAreSiblingDevices"}
+{"/rva":10864,"/size":32,"/vaddr":6442461808,"@id":"ZwUserDestroyMenu"}

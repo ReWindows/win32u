@@ -1,3 +1,8 @@
-{"/rva":8080,"/size":0,"/vaddr":6442459024,"@id":"NtGdiDdDDIDestroyContext"}
-{"/rva":12464,"/size":0,"/vaddr":6442463408,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
-{"/rva":14224,"/size":32,"/vaddr":6442465168,"@id":"ZwMITPrepareSendInputMessage"}
+{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"NtGdiDdDDIDestroyContext"}
+{"/rva":22832,"/size":0,"/vaddr":6442473776,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
+{"/rva":35632,"/size":0,"/vaddr":6442486576,"@id":"NtUserGetMouseMovePointsEx"}
+{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"NtUserMapVirtualKeyEx"}
+{"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"NtUserUnhookWindowsHookEx"}
+{"/rva":16752,"/size":32,"/vaddr":6442467696,"@id":"ZwGdiCreateHatchBrushInternal"}
+{"/rva":33936,"/size":32,"/vaddr":6442484880,"@id":"ZwUserEnableMouseInputForCursorSuppression"}
+{"/rva":40624,"/size":32,"/vaddr":6442491568,"@id":"ZwUserSetDialogControlDpiChangeBehavior"}

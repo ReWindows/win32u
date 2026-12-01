@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtGdiDdDDIPinDirectFlipResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10672,"/size":32,"@id":"NtGdiDdDDIPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14736,"/size":32,"@id":"NtNotifyPresentToCompositionSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtUserRegisterPointerInputTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":32,"@id":"NtGdiDdDDIPinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":32,"@id":"NtGdiDdDDIPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30384,"/size":32,"@id":"NtNotifyPresentToCompositionSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":32,"@id":"NtUserRegisterPointerInputTarget"}

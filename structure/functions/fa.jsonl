@@ -1,3 +1,6 @@
 {"@id":"NtCreateCompositionInputSink","symbol_ids":["NtCreateCompositionInputSink","ZwCreateCompositionInputSink"]}
 {"@id":"NtGdiDdDDIEnumAdapters","symbol_ids":["NtGdiDdDDIEnumAdapters","ZwGdiDdDDIEnumAdapters"]}
 {"@id":"NtGdiGetRgnBox","symbol_ids":["NtGdiGetRgnBox","ZwGdiGetRgnBox"]}
+{"@id":"NtUserCopyAcceleratorTable","symbol_ids":["NtUserCopyAcceleratorTable","ZwUserCopyAcceleratorTable"]}
+{"@id":"NtUserRequestMoveSizeOperation","symbol_ids":["NtUserRequestMoveSizeOperation","ZwUserRequestMoveSizeOperation"]}
+{"@id":"NtUserSetWindowFNID","symbol_ids":["NtUserSetWindowFNID","ZwUserSetWindowFNID"]}

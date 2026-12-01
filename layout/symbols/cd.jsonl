@@ -1,1 +1,9 @@
-{"/rva":9360,"/size":32,"/vaddr":6442460304,"@id":"ZwGdiDdDDIGetRuntimeData"}
+{"/rva":16656,"/size":0,"/vaddr":6442467600,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":28304,"/size":0,"/vaddr":6442479248,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/rva":40016,"/size":0,"/vaddr":6442490960,"@id":"NtUserReportInertia"}
+{"/rva":19664,"/size":32,"/vaddr":6442470608,"@id":"ZwGdiDdDDIGetRuntimeData"}
+{"/rva":27440,"/size":32,"/vaddr":6442478384,"@id":"ZwGdiMakeInfoDC"}
+{"/rva":31984,"/size":32,"/vaddr":6442482928,"@id":"ZwUserAddClipboardFormatListener"}
+{"/rva":5264,"/size":32,"/vaddr":6442456208,"@id":"ZwUserCallHwndLock"}
+{"/rva":38832,"/size":32,"/vaddr":6442489776,"@id":"ZwUserPhysicalToLogicalDpiPointForWindow"}

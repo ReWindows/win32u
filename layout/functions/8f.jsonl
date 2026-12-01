@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15312,"/size":32,"@id":"NtFlipObjectConsumerBeginProcessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":32,"@id":"NtUserGetWindowDisplayAffinity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38704,"/size":32,"@id":"NtUserOpenInputDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42448,"/size":32,"@id":"NtUserTransformPoint"}

@@ -1,4 +1,10 @@
-{"/rva":4848,"/size":0,"/vaddr":6442455792,"@id":"NtCompositionSetDropTarget"}
-{"/rva":7088,"/size":0,"/vaddr":6442458032,"@id":"NtGdiDdDDICacheHybridQueryValue"}
-{"/rva":9936,"/size":32,"/vaddr":6442460880,"@id":"ZwGdiDdDDINetDispStopSessions"}
-{"/rva":13328,"/size":32,"/vaddr":6442464272,"@id":"ZwGdiGetEntry"}
+{"/rva":13072,"/size":0,"/vaddr":6442464016,"@id":"NtCompositionSetDropTarget"}
+{"/rva":17392,"/size":0,"/vaddr":6442468336,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"NtGdiEnumFonts"}
+{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"NtUserBuildPropList"}
+{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"NtUserUnlockWindowStation"}
+{"/rva":20240,"/size":32,"/vaddr":6442471184,"@id":"ZwGdiDdDDINetDispStopSessions"}
+{"/rva":12336,"/size":32,"/vaddr":6442463280,"@id":"ZwGdiFillPath"}
+{"/rva":26096,"/size":32,"/vaddr":6442477040,"@id":"ZwGdiGetEntry"}
+{"/rva":37072,"/size":32,"/vaddr":6442488016,"@id":"ZwUserHungWindowFromGhostWindow"}
+{"/rva":40400,"/size":32,"/vaddr":6442491344,"@id":"ZwUserSetChildWindowNoActivate"}

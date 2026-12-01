@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11344,"/size":32,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"NtUserGetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":32,"@id":"NtGdiBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":32,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35760,"/size":32,"@id":"NtUserGetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43088,"/size":32,"@id":"NtUserWaitForMsgAndEvent"}

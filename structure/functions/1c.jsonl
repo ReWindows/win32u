@@ -1,1 +1,7 @@
+{"@id":"NtGdiAddInitialFonts","symbol_ids":["NtGdiAddInitialFonts","ZwGdiAddInitialFonts"]}
 {"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp","ZwGdiDeleteObjectApp"]}
+{"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette","ZwGdiEngCreatePalette"]}
+{"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn","ZwGdiFrameRgn"]}
+{"@id":"NtUserEnableMouseInputForCursorSuppression","symbol_ids":["NtUserEnableMouseInputForCursorSuppression","ZwUserEnableMouseInputForCursorSuppression"]}
+{"@id":"NtUserGetClipboardFormatName","symbol_ids":["NtUserGetClipboardFormatName","ZwUserGetClipboardFormatName"]}
+{"@id":"NtUserGetCursor","symbol_ids":["NtUserGetCursor","ZwUserGetCursor"]}

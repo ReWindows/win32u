@@ -1,1 +1,12 @@
-{"/rva":13936,"/size":0,"/vaddr":6442464880,"@id":"NtMITGetCursorUpdateHandle"}
+{"/rva":23696,"/size":0,"/vaddr":6442474640,"@id":"NtGdiEllipse"}
+{"/rva":30064,"/size":0,"/vaddr":6442481008,"@id":"NtMITGetCursorUpdateHandle"}
+{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"NtUserDefSetText"}
+{"/rva":36848,"/size":0,"/vaddr":6442487792,"@id":"NtUserGetWindowProcessHandle"}
+{"/rva":39504,"/size":0,"/vaddr":6442490448,"@id":"NtUserRegisterRawInputDevices"}
+{"/rva":40208,"/size":0,"/vaddr":6442491152,"@id":"NtUserSetActiveProcessForMonitor"}
+{"/rva":40336,"/size":0,"/vaddr":6442491280,"@id":"NtUserSetBrokeredForeground"}
+{"/rva":16240,"/size":32,"/vaddr":6442467184,"@id":"ZwGdiBeginGdiRendering"}
+{"/rva":27888,"/size":32,"/vaddr":6442478832,"@id":"ZwGdiPolyDraw"}
+{"/rva":32880,"/size":32,"/vaddr":6442483824,"@id":"ZwUserCreatePalmRejectionDelayZone"}
+{"/rva":37296,"/size":32,"/vaddr":6442488240,"@id":"ZwUserInitializeClientPfnArrays"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserQuerySendMessage"}

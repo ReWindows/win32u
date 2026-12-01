@@ -1,2 +1,3 @@
 {"@id":"NtCompositionInputThread","symbol_ids":["NtCompositionInputThread","ZwCompositionInputThread"]}
 {"@id":"NtDCompositionCreateChannel","symbol_ids":["NtDCompositionCreateChannel","ZwDCompositionCreateChannel"]}
+{"@id":"NtUserPaintDesktop","symbol_ids":["NtUserPaintDesktop","ZwUserPaintDesktop"]}

@@ -1,0 +1,12 @@
+{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtGdiCancelDC"}
+{"/rva":27632,"/size":0,"/vaddr":6442478576,"@id":"NtGdiOffsetClipRgn"}
+{"/rva":34992,"/size":0,"/vaddr":6442485936,"@id":"NtUserGetGestureConfig"}
+{"/rva":35152,"/size":0,"/vaddr":6442486096,"@id":"NtUserGetHimetricScaleFactorFromPixelLocation"}
+{"/rva":37040,"/size":0,"/vaddr":6442487984,"@id":"NtUserHiliteMenuItem"}
+{"/rva":39376,"/size":0,"/vaddr":6442490320,"@id":"NtUserRegisterHotKey"}
+{"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionRegisterVirtualDesktopVisual"}
+{"/rva":6960,"/size":32,"/vaddr":6442457904,"@id":"ZwGdiCreatePen"}
+{"/rva":27248,"/size":32,"/vaddr":6442478192,"@id":"ZwGdiHT_Get8BPPFormatPalette"}
+{"/rva":7056,"/size":32,"/vaddr":6442458000,"@id":"ZwGdiPatBlt"}
+{"/rva":28592,"/size":32,"/vaddr":6442479536,"@id":"ZwGdiSetBitmapAttributes"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserProcessInkFeedbackCommand"}

@@ -1,6 +1,9 @@
-{"/rva":12048,"/size":0,"/vaddr":6442462992,"@id":"NtGdiDdDDISetStereoEnabled"}
-{"/rva":15504,"/size":0,"/vaddr":6442466448,"@id":"NtRIMObserveNextInput"}
-{"/rva":16720,"/size":0,"/vaddr":6442467664,"@id":"NtUserGetDisplayConfigBufferSizes"}
-{"/rva":12528,"/size":32,"/vaddr":6442463472,"@id":"ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
-{"/rva":15120,"/size":32,"/vaddr":6442466064,"@id":"ZwQueryCompositionSurfaceStatistics"}
-{"/rva":16464,"/size":32,"/vaddr":6442467408,"@id":"ZwUserDestroyDCompositionHwndTarget"}
+{"/rva":22416,"/size":0,"/vaddr":6442473360,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/rva":31152,"/size":0,"/vaddr":6442482096,"@id":"NtRIMObserveNextInput"}
+{"/rva":34032,"/size":0,"/vaddr":6442484976,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
+{"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/rva":16688,"/size":32,"/vaddr":6442467632,"@id":"ZwGdiCreateColorTransform"}
+{"/rva":22896,"/size":32,"/vaddr":6442473840,"@id":"ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/rva":30768,"/size":32,"/vaddr":6442481712,"@id":"ZwQueryCompositionSurfaceStatistics"}
+{"/rva":33136,"/size":32,"/vaddr":6442484080,"@id":"ZwUserDestroyDCompositionHwndTarget"}
+{"/rva":10960,"/size":32,"/vaddr":6442461904,"@id":"ZwUserSetActiveWindow"}

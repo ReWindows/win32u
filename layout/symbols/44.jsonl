@@ -1,2 +1,10 @@
-{"/rva":9264,"/size":0,"/vaddr":6442460208,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
-{"/rva":16560,"/size":0,"/vaddr":6442467504,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":12880,"/size":0,"/vaddr":6442463824,"@id":"NtGdiCreateColorSpace"}
+{"/rva":19568,"/size":0,"/vaddr":6442470512,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/rva":10160,"/size":0,"/vaddr":6442461104,"@id":"NtGdiGetNearestPaletteIndex"}
+{"/rva":9552,"/size":0,"/vaddr":6442460496,"@id":"NtGdiSetPixel"}
+{"/rva":33744,"/size":0,"/vaddr":6442484688,"@id":"NtUserDwmKernelShutdown"}
+{"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"NtUserGetListBoxInfo"}
+{"/rva":26448,"/size":32,"/vaddr":6442477392,"@id":"ZwGdiGetLinkedUFIs"}
+{"/rva":7600,"/size":32,"/vaddr":6442458544,"@id":"ZwUserGetObjectInformation"}
+{"/rva":42224,"/size":32,"/vaddr":6442493168,"@id":"ZwUserSlicerControl"}

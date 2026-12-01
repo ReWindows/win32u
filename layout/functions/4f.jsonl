@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6576,"/size":32,"@id":"NtDWMSetInputSystemOutputConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14864,"/size":32,"@id":"NtDWMSetInputSystemOutputConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":32,"@id":"NtUserGetKeyboardLayoutList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserSetImeOwnerWindow"}

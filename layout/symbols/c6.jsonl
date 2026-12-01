@@ -1,3 +1,9 @@
-{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/rva":4816,"/size":32,"/vaddr":6442455760,"@id":"ZwCompositionInputThread"}
-{"/rva":5040,"/size":32,"/vaddr":6442455984,"@id":"ZwCreateImplicitCompositionInputSink"}
+{"/rva":16624,"/size":0,"/vaddr":6442467568,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":9040,"/size":0,"/vaddr":6442459984,"@id":"NtGdiCreateDIBSection"}
+{"/rva":7760,"/size":0,"/vaddr":6442458704,"@id":"NtGdiGetNearestColor"}
+{"/rva":32752,"/size":0,"/vaddr":6442483696,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/rva":43024,"/size":0,"/vaddr":6442493968,"@id":"NtUserWaitAvailableMessageEx"}
+{"/rva":13040,"/size":32,"/vaddr":6442463984,"@id":"ZwCompositionInputThread"}
+{"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwCreateImplicitCompositionInputSink"}
+{"/rva":25040,"/size":32,"/vaddr":6442475984,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/rva":36208,"/size":32,"/vaddr":6442487152,"@id":"ZwUserGetRawInputBuffer"}

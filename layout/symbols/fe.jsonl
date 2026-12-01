@@ -1,2 +1,12 @@
-{"/rva":11728,"/size":0,"/vaddr":6442462672,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/rva":14736,"/size":32,"/vaddr":6442465680,"@id":"ZwNotifyPresentToCompositionSurface"}
+{"/rva":15248,"/size":0,"/vaddr":6442466192,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/rva":22064,"/size":0,"/vaddr":6442473008,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":9168,"/size":0,"/vaddr":6442460112,"@id":"NtUserCallHwndParam"}
+{"/rva":12080,"/size":0,"/vaddr":6442463024,"@id":"NtUserCheckMenuItem"}
+{"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/rva":4688,"/size":0,"/vaddr":6442455632,"@id":"NtUserPostMessage"}
+{"/rva":5904,"/size":32,"/vaddr":6442456848,"@id":"ZwGdiGetDCObject"}
+{"/rva":30384,"/size":32,"/vaddr":6442481328,"@id":"ZwNotifyPresentToCompositionSurface"}
+{"/rva":12368,"/size":32,"/vaddr":6442463312,"@id":"ZwUserCallHwnd"}
+{"/rva":5616,"/size":32,"/vaddr":6442456560,"@id":"ZwUserCopyAcceleratorTable"}
+{"/rva":36144,"/size":32,"/vaddr":6442487088,"@id":"ZwUserGetProcessUIContextInformation"}

@@ -1,3 +1,8 @@
-{"/rva":13360,"/size":0,"/vaddr":6442464304,"@id":"NtGdiGetGammaRampCapability"}
-{"/rva":9616,"/size":32,"/vaddr":6442460560,"@id":"ZwGdiDdDDILock"}
-{"/rva":16880,"/size":32,"/vaddr":6442467824,"@id":"ZwUserGetPointerDeviceProperties"}
+{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"NtGdiDrawStream"}
+{"/rva":26288,"/size":0,"/vaddr":6442477232,"@id":"NtGdiGetGammaRampCapability"}
+{"/rva":27248,"/size":0,"/vaddr":6442478192,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":33840,"/size":0,"/vaddr":6442484784,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/rva":19920,"/size":32,"/vaddr":6442470864,"@id":"ZwGdiDdDDILock"}
+{"/rva":26800,"/size":32,"/vaddr":6442477744,"@id":"ZwGdiGetProcessSessionFonts"}
+{"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"ZwUserGetPointerDeviceProperties"}
+{"/rva":40496,"/size":32,"/vaddr":6442491440,"@id":"ZwUserSetCoreWindowPartner"}

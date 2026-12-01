@@ -1,1 +1,4 @@
-{"@id":"NtGdiDdDDIGetProcessDeviceLostSupport","symbol_ids":["NtGdiDdDDIGetProcessDeviceLostSupport","ZwGdiDdDDIGetProcessDeviceLostSupport"]}
+{"@id":"NtFlipObjectConsumerAdjustUsageReference","symbol_ids":["NtFlipObjectConsumerAdjustUsageReference","ZwFlipObjectConsumerAdjustUsageReference"]}
+{"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode","ZwGdiSetIcmMode"]}
+{"@id":"NtUserGetTitleBarInfo","symbol_ids":["NtUserGetTitleBarInfo","ZwUserGetTitleBarInfo"]}
+{"@id":"NtUserRemoveMenu","symbol_ids":["NtUserRemoveMenu","ZwUserRemoveMenu"]}

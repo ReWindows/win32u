@@ -1,1 +1,4 @@
 {"@id":"NtFlipObjectCreate","symbol_ids":["NtFlipObjectCreate","ZwFlipObjectCreate"]}
+{"@id":"NtGdiGetFontData","symbol_ids":["NtGdiGetFontData","ZwGdiGetFontData"]}
+{"@id":"NtUserGetOpenClipboardWindow","symbol_ids":["NtUserGetOpenClipboardWindow","ZwUserGetOpenClipboardWindow"]}
+{"@id":"NtUserSetClassLongPtr","symbol_ids":["NtUserSetClassLongPtr","ZwUserSetClassLongPtr"]}

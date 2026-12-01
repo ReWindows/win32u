@@ -1,1 +1,6 @@
 {"@id":"NtDCompositionSetChannelCallbackId","symbol_ids":["NtDCompositionSetChannelCallbackId","ZwDCompositionSetChannelCallbackId"]}
+{"@id":"NtDxgkVailConnect","symbol_ids":["NtDxgkVailConnect","ZwDxgkVailConnect"]}
+{"@id":"NtGdiMakeObjectUnXferable","symbol_ids":["NtGdiMakeObjectUnXferable","ZwGdiMakeObjectUnXferable"]}
+{"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform","ZwGdiXLATEOBJ_hGetColorTransform"]}
+{"@id":"NtUserGetInputLocaleInfo","symbol_ids":["NtUserGetInputLocaleInfo","ZwUserGetInputLocaleInfo"]}
+{"@id":"NtUserShowSystemCursor","symbol_ids":["NtUserShowSystemCursor","ZwUserShowSystemCursor"]}

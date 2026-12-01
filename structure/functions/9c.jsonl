@@ -1,1 +1,2 @@
 {"@id":"NtGdiGetCertificate","symbol_ids":["NtGdiGetCertificate","ZwGdiGetCertificate"]}
+{"@id":"NtGdiGetTextExtentExW","symbol_ids":["NtGdiGetTextExtentExW","ZwGdiGetTextExtentExW"]}

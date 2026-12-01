@@ -1,3 +1,9 @@
-{"/rva":9232,"/size":0,"/vaddr":6442460176,"@id":"NtGdiDdDDIGetProcessDeviceLostSupport"}
-{"/rva":4784,"/size":32,"/vaddr":6442455728,"@id":"ZwBindCompositionSurface"}
-{"/rva":11408,"/size":32,"/vaddr":6442462352,"@id":"ZwGdiDdDDIReleaseSwapChain"}
+{"/rva":15280,"/size":0,"/vaddr":6442466224,"@id":"NtFlipObjectConsumerAdjustUsageReference"}
+{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"NtGdiSetIcmMode"}
+{"/rva":8688,"/size":0,"/vaddr":6442459632,"@id":"NtUserGetTitleBarInfo"}
+{"/rva":11792,"/size":0,"/vaddr":6442462736,"@id":"NtUserRemoveMenu"}
+{"/rva":12976,"/size":32,"/vaddr":6442463920,"@id":"ZwBindCompositionSurface"}
+{"/rva":21776,"/size":32,"/vaddr":6442472720,"@id":"ZwGdiDdDDIReleaseSwapChain"}
+{"/rva":6224,"/size":32,"/vaddr":6442457168,"@id":"ZwGdiGetDCDword"}
+{"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"ZwGdiGradientFill"}
+{"/rva":11632,"/size":32,"/vaddr":6442462576,"@id":"ZwGdiQueryFontAssocInfo"}

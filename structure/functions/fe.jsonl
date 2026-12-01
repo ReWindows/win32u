@@ -1,1 +1,7 @@
+{"@id":"NtFlipObjectConsumerAcquirePresent","symbol_ids":["NtFlipObjectConsumerAcquirePresent","ZwFlipObjectConsumerAcquirePresent"]}
 {"@id":"NtGdiDdDDISetDodIndirectSwapchain","symbol_ids":["NtGdiDdDDISetDodIndirectSwapchain","ZwGdiDdDDISetDodIndirectSwapchain"]}
+{"@id":"NtGdiXLATEOBJ_iXlate","symbol_ids":["NtGdiXLATEOBJ_iXlate","ZwGdiXLATEOBJ_iXlate"]}
+{"@id":"NtUserCallHwndParam","symbol_ids":["NtUserCallHwndParam","ZwUserCallHwndParam"]}
+{"@id":"NtUserCheckMenuItem","symbol_ids":["NtUserCheckMenuItem","ZwUserCheckMenuItem"]}
+{"@id":"NtUserInteractiveControlQueryUsage","symbol_ids":["NtUserInteractiveControlQueryUsage","ZwUserInteractiveControlQueryUsage"]}
+{"@id":"NtUserPostMessage","symbol_ids":["NtUserPostMessage","ZwUserPostMessage"]}

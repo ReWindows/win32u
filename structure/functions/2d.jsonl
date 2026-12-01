@@ -3,4 +3,5 @@
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo","ZwGdiGetCurrentDpiInfo"]}
 {"@id":"NtMITBindInputTypeToMonitors","symbol_ids":["NtMITBindInputTypeToMonitors","ZwMITBindInputTypeToMonitors"]}
 {"@id":"NtMITWaitForMultipleObjectsEx","symbol_ids":["NtMITWaitForMultipleObjectsEx","ZwMITWaitForMultipleObjectsEx"]}
+{"@id":"NtUserBuildHimcList","symbol_ids":["NtUserBuildHimcList","ZwUserBuildHimcList"]}
 {"@id":"NtUserInitializePointerDeviceInjection","symbol_ids":["NtUserInitializePointerDeviceInjection","ZwUserInitializePointerDeviceInjection"]}

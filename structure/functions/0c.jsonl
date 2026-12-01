@@ -1,1 +1,3 @@
 {"@id":"NtQueryCompositionSurfaceStatistics","symbol_ids":["NtQueryCompositionSurfaceStatistics","ZwQueryCompositionSurfaceStatistics"]}
+{"@id":"NtUserDoSoundConnect","symbol_ids":["NtUserDoSoundConnect","ZwUserDoSoundConnect"]}
+{"@id":"NtUserPaintMonitor","symbol_ids":["NtUserPaintMonitor","ZwUserPaintMonitor"]}

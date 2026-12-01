@@ -1,1 +1,9 @@
-{"/rva":7984,"/size":0,"/vaddr":6442458928,"@id":"NtGdiDdDDIDDisplayEnum"}
+{"/rva":7856,"/size":0,"/vaddr":6442458800,"@id":"NtGdiCreateDIBBrush"}
+{"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"NtGdiDdDDIDDisplayEnum"}
+{"/rva":26864,"/size":0,"/vaddr":6442477808,"@id":"NtGdiGetRealizationInfo"}
+{"/rva":34704,"/size":0,"/vaddr":6442485648,"@id":"NtUserGetCursorDims"}
+{"/rva":26192,"/size":32,"/vaddr":6442477136,"@id":"ZwGdiGetFontFileInfo"}
+{"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwUserBuildPropList"}
+{"/rva":9296,"/size":32,"/vaddr":6442460240,"@id":"ZwUserCloseDesktop"}
+{"/rva":12432,"/size":32,"/vaddr":6442463376,"@id":"ZwUserModifyUserStartupInfoFlags"}
+{"/rva":4144,"/size":32,"/vaddr":6442455088,"@id":"ZwUserYieldTask"}

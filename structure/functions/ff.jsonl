@@ -1,1 +1,6 @@
+{"@id":"NtFlipObjectConsumerEndProcessPresent","symbol_ids":["NtFlipObjectConsumerEndProcessPresent","ZwFlipObjectConsumerEndProcessPresent"]}
+{"@id":"NtFlipObjectQueryEndpointConnected","symbol_ids":["NtFlipObjectQueryEndpointConnected","ZwFlipObjectQueryEndpointConnected"]}
 {"@id":"NtGdiDdDDIDestroyAllocation2","symbol_ids":["NtGdiDdDDIDestroyAllocation2","ZwGdiDdDDIDestroyAllocation2"]}
+{"@id":"NtUserSendInput","symbol_ids":["NtUserSendInput","ZwUserSendInput"]}
+{"@id":"NtUserSetFocus","symbol_ids":["NtUserSetFocus","ZwUserSetFocus"]}
+{"@id":"NtUserSetTargetForResourceBrokering","symbol_ids":["NtUserSetTargetForResourceBrokering","ZwUserSetTargetForResourceBrokering"]}

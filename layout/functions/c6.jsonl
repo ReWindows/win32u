@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16368,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9040,"/size":32,"@id":"NtGdiCreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":32,"@id":"NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32752,"/size":32,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":32,"@id":"NtUserWaitAvailableMessageEx"}

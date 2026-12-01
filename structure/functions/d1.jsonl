@@ -1,3 +1,5 @@
 {"@id":"NtGdiDdDDISetVidPnSourceHwProtection","symbol_ids":["NtGdiDdDDISetVidPnSourceHwProtection","ZwGdiDdDDISetVidPnSourceHwProtection"]}
+{"@id":"NtGdiPATHOBJ_bEnum","symbol_ids":["NtGdiPATHOBJ_bEnum","ZwGdiPATHOBJ_bEnum"]}
 {"@id":"NtRIMReadInput","symbol_ids":["NtRIMReadInput","ZwRIMReadInput"]}
 {"@id":"NtUserGetPointerDevices","symbol_ids":["NtUserGetPointerDevices","ZwUserGetPointerDevices"]}
+{"@id":"NtUserUpdateInstance","symbol_ids":["NtUserUpdateInstance","ZwUserUpdateInstance"]}

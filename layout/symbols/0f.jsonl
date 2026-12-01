@@ -1,6 +1,10 @@
-{"/rva":6128,"/size":0,"/vaddr":6442457072,"@id":"NtDCompositionSubmitDWMBatch"}
-{"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"NtGdiDdDDISubmitCommand"}
-{"/rva":16464,"/size":0,"/vaddr":6442467408,"@id":"NtUserDestroyDCompositionHwndTarget"}
-{"/rva":6512,"/size":32,"/vaddr":6442457456,"@id":"ZwDWMCommitInputSystemOutputConfig"}
-{"/rva":12336,"/size":32,"/vaddr":6442463280,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
-{"/rva":16432,"/size":32,"/vaddr":6442467376,"@id":"ZwUserDelegateInput"}
+{"/rva":14384,"/size":0,"/vaddr":6442465328,"@id":"NtDCompositionSubmitDWMBatch"}
+{"/rva":22800,"/size":0,"/vaddr":6442473744,"@id":"NtGdiDdDDISubmitCommand"}
+{"/rva":6224,"/size":0,"/vaddr":6442457168,"@id":"NtGdiGetDCDword"}
+{"/rva":9744,"/size":0,"/vaddr":6442460688,"@id":"NtUserCloseWindowStation"}
+{"/rva":33136,"/size":0,"/vaddr":6442484080,"@id":"NtUserDestroyDCompositionHwndTarget"}
+{"/rva":14800,"/size":32,"/vaddr":6442465744,"@id":"ZwDWMCommitInputSystemOutputConfig"}
+{"/rva":22704,"/size":32,"/vaddr":6442473648,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":23568,"/size":32,"/vaddr":6442474512,"@id":"ZwGdiDestroyPhysicalMonitor"}
+{"/rva":33072,"/size":32,"/vaddr":6442484016,"@id":"ZwUserDelegateInput"}
+{"/rva":39888,"/size":32,"/vaddr":6442490832,"@id":"ZwUserRemoteRedrawScreen"}

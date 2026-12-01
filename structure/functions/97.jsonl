@@ -1,2 +1,4 @@
 {"@id":"NtDCompositionGetDeletedResources","symbol_ids":["NtDCompositionGetDeletedResources","ZwDCompositionGetDeletedResources"]}
 {"@id":"NtGdiDdDDIQueryResourceInfo","symbol_ids":["NtGdiDdDDIQueryResourceInfo","ZwGdiDdDDIQueryResourceInfo"]}
+{"@id":"NtUserIsMouseInputEnabled","symbol_ids":["NtUserIsMouseInputEnabled","ZwUserIsMouseInputEnabled"]}
+{"@id":"NtUserUpdateWindowTrackingInfo","symbol_ids":["NtUserUpdateWindowTrackingInfo","ZwUserUpdateWindowTrackingInfo"]}

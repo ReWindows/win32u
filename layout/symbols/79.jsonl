@@ -1,5 +1,8 @@
-{"/rva":13968,"/size":0,"/vaddr":6442464912,"@id":"NtMITInitMinuserThread"}
-{"/rva":10832,"/size":32,"/vaddr":6442461776,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
-{"/rva":11664,"/size":32,"/vaddr":6442462608,"@id":"ZwGdiDdDDISetDisplayMode"}
-{"/rva":12208,"/size":32,"/vaddr":6442463152,"@id":"ZwGdiDdDDIShareObjects"}
-{"/rva":14640,"/size":32,"/vaddr":6442465584,"@id":"ZwModerncoreRegisterNavigationWindowHandle"}
+{"/rva":27536,"/size":0,"/vaddr":6442478480,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":21200,"/size":32,"/vaddr":6442472144,"@id":"ZwGdiDdDDIQueryAdapterInfo"}
+{"/rva":22000,"/size":32,"/vaddr":6442472944,"@id":"ZwGdiDdDDISetDisplayMode"}
+{"/rva":22576,"/size":32,"/vaddr":6442473520,"@id":"ZwGdiDdDDIShareObjects"}
+{"/rva":25904,"/size":32,"/vaddr":6442476848,"@id":"ZwGdiGetDeviceGammaRamp"}
+{"/rva":5808,"/size":32,"/vaddr":6442456752,"@id":"ZwUserCreateCaret"}
+{"/rva":36432,"/size":32,"/vaddr":6442487376,"@id":"ZwUserGetSystemDpiForProcess"}
+{"/rva":4240,"/size":32,"/vaddr":6442455184,"@id":"ZwUserPeekMessage"}

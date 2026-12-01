@@ -1,2 +1,9 @@
-{"/rva":5360,"/size":0,"/vaddr":6442456304,"@id":"NtDCompositionCreateDwmChannel"}
-{"/rva":17008,"/size":32,"/vaddr":6442467952,"@id":"ZwUserGetPointerInfoList"}
+{"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"NtDCompositionCreateDwmChannel"}
+{"/rva":26832,"/size":0,"/vaddr":6442477776,"@id":"NtGdiGetPublicFontTableChangeCookie"}
+{"/rva":38512,"/size":0,"/vaddr":6442489456,"@id":"NtUserMenuItemFromPoint"}
+{"/rva":27792,"/size":32,"/vaddr":6442478736,"@id":"ZwGdiPATHOBJ_vGetBounds"}
+{"/rva":7792,"/size":32,"/vaddr":6442458736,"@id":"ZwGdiTransformPoints"}
+{"/rva":11920,"/size":32,"/vaddr":6442462864,"@id":"ZwUserDestroyAcceleratorTable"}
+{"/rva":34576,"/size":32,"/vaddr":6442485520,"@id":"ZwUserGetClipboardViewer"}
+{"/rva":35952,"/size":32,"/vaddr":6442486896,"@id":"ZwUserGetPointerInfoList"}
+{"/rva":42000,"/size":32,"/vaddr":6442492944,"@id":"ZwUserSetWindowStationUser"}

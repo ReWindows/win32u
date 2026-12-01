@@ -1,0 +1,13 @@
+{"/rva":6608,"/size":0,"/vaddr":6442457552,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/rva":27376,"/size":0,"/vaddr":6442478320,"@id":"NtGdiInitSpool"}
+{"/rva":12752,"/size":0,"/vaddr":6442463696,"@id":"NtGdiSetFontEnumeration"}
+{"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/rva":4304,"/size":0,"/vaddr":6442455248,"@id":"NtUserGetKeyState"}
+{"/rva":7280,"/size":0,"/vaddr":6442458224,"@id":"NtUserGetSystemMenu"}
+{"/rva":42672,"/size":0,"/vaddr":6442493616,"@id":"NtUserUnregisterUserApiHook"}
+{"/rva":4912,"/size":0,"/vaddr":6442455856,"@id":"NtUserValidateTimerCallback"}
+{"/rva":16016,"/size":32,"/vaddr":6442466960,"@id":"ZwGdiAnyLinkedFonts"}
+{"/rva":10640,"/size":32,"/vaddr":6442461584,"@id":"ZwGdiModifyWorldTransform"}
+{"/rva":28240,"/size":32,"/vaddr":6442479184,"@id":"ZwGdiSTROBJ_bEnumPositionsOnly"}
+{"/rva":40272,"/size":32,"/vaddr":6442491216,"@id":"ZwUserSetAutoRotation"}
+{"/rva":43024,"/size":32,"/vaddr":6442493968,"@id":"ZwUserWaitAvailableMessageEx"}

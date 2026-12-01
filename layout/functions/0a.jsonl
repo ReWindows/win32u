@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15024,"/size":32,"@id":"NtQueryCompositionSurfaceBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15024,"/size":32,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":32,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30672,"/size":32,"@id":"NtQueryCompositionSurfaceBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12784,"/size":32,"@id":"NtUserChangeClipboardChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12816,"/size":32,"@id":"NtUserSetClipboardViewer"}
