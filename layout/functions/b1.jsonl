@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":32,"@id":"NtDxgkCheckSinglePlaneForMultiPlaneOverlaySupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":32,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":32,"@id":"NtGdiEngDeletePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41776,"/size":32,"@id":"NtUserGetWindowCompositionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserRegisterEdgy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47856,"/size":32,"@id":"NtUserSetDialogControlDpiChangeBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15296,"/size":32,"@id":"NtDxgkCheckSinglePlaneForMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20512,"/size":32,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25696,"/size":32,"@id":"NtGdiEngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41856,"/size":32,"@id":"NtUserGetWindowCompositionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45536,"/size":32,"@id":"NtUserRegisterEdgy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47968,"/size":32,"@id":"NtUserSetDialogControlDpiChangeBehavior"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33808,"/size":32,"@id":"NtRIMOnTimerNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12272,"/size":32,"@id":"NtUserGetGUIThreadInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45328,"/size":32,"@id":"NtUserRegisterBSDRWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":32,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33824,"/size":32,"@id":"NtRIMOnTimerNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12288,"/size":32,"@id":"NtUserGetGUIThreadInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45408,"/size":32,"@id":"NtUserRegisterBSDRWindow"}

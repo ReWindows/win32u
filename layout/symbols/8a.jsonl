@@ -1,8 +1,8 @@
-{"/rva":31504,"/size":0,"/vaddr":6442482448,"@id":"NtMITEnableMouseIntercept"}
+{"/rva":31520,"/size":0,"/vaddr":6442482464,"@id":"NtMITEnableMouseIntercept"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserCallOneParam"}
-{"/rva":11920,"/size":0,"/vaddr":6442462864,"@id":"NtUserGetCaretBlinkTime"}
-{"/rva":39088,"/size":0,"/vaddr":6442490032,"@id":"NtUserGetDisplayAutoRotationPreferences"}
-{"/rva":39280,"/size":0,"/vaddr":6442490224,"@id":"NtUserGetExtendedPointerDeviceProperty"}
-{"/rva":13488,"/size":32,"/vaddr":6442464432,"@id":"ZwCreateCompositionSurfaceHandle"}
-{"/rva":32016,"/size":32,"/vaddr":6442482960,"@id":"ZwMITSetLastInputRecipient"}
-{"/rva":32112,"/size":32,"/vaddr":6442483056,"@id":"ZwMITSynthesizeTouchInput"}
+{"/rva":11936,"/size":0,"/vaddr":6442462880,"@id":"NtUserGetCaretBlinkTime"}
+{"/rva":39168,"/size":0,"/vaddr":6442490112,"@id":"NtUserGetDisplayAutoRotationPreferences"}
+{"/rva":39360,"/size":0,"/vaddr":6442490304,"@id":"NtUserGetExtendedPointerDeviceProperty"}
+{"/rva":13504,"/size":32,"/vaddr":6442464448,"@id":"ZwCreateCompositionSurfaceHandle"}
+{"/rva":32032,"/size":32,"/vaddr":6442482976,"@id":"ZwMITSetLastInputRecipient"}
+{"/rva":32128,"/size":32,"/vaddr":6442483072,"@id":"ZwMITSynthesizeTouchInput"}

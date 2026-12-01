@@ -1,8 +1,8 @@
-{"/rva":9392,"/size":0,"/vaddr":6442460336,"@id":"NtGdiExcludeClipRect"}
-{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"NtUserEnableNonClientDpiScaling"}
-{"/rva":39536,"/size":0,"/vaddr":6442490480,"@id":"NtUserGetImeHotKey"}
-{"/rva":46544,"/size":0,"/vaddr":6442497488,"@id":"NtUserRemoteRedrawRectangle"}
-{"/rva":47088,"/size":0,"/vaddr":6442498032,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
-{"/rva":10448,"/size":0,"/vaddr":6442461392,"@id":"NtUserSetClassLong"}
-{"/rva":48336,"/size":0,"/vaddr":6442499280,"@id":"NtUserSetImeInfoEx"}
-{"/rva":7408,"/size":32,"/vaddr":6442458352,"@id":"ZwUserGetKeyboardLayoutList"}
+{"/rva":9408,"/size":0,"/vaddr":6442460352,"@id":"NtGdiExcludeClipRect"}
+{"/rva":37792,"/size":0,"/vaddr":6442488736,"@id":"NtUserEnableNonClientDpiScaling"}
+{"/rva":39616,"/size":0,"/vaddr":6442490560,"@id":"NtUserGetImeHotKey"}
+{"/rva":46624,"/size":0,"/vaddr":6442497568,"@id":"NtUserRemoteRedrawRectangle"}
+{"/rva":47200,"/size":0,"/vaddr":6442498144,"@id":"NtUserScaleSystemMetricForDPIWithoutCache"}
+{"/rva":10464,"/size":0,"/vaddr":6442461408,"@id":"NtUserSetClassLong"}
+{"/rva":48448,"/size":0,"/vaddr":6442499392,"@id":"NtUserSetImeInfoEx"}
+{"/rva":7424,"/size":32,"/vaddr":6442458368,"@id":"ZwUserGetKeyboardLayoutList"}
