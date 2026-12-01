@@ -8,5 +8,5 @@
 {"/rva":37152,"/size":32,"/vaddr":6442488096,"@id":"ZwUserDrawCaption"}
 {"/rva":12928,"/size":32,"/vaddr":6442463872,"@id":"ZwUserEnumDisplaySettings"}
 {"/rva":7456,"/size":32,"/vaddr":6442458400,"@id":"ZwUserMapVirtualKeyEx"}
-{"/rva":46848,"/size":32,"/vaddr":6442497792,"@id":"ZwUserResetDblClk"}
+{"/rva":46816,"/size":32,"/vaddr":6442497760,"@id":"ZwUserResetDblClk"}
 {"/rva":50144,"/size":32,"/vaddr":6442501088,"@id":"ZwUserShellHandwritingHandleDelegatedInput"}

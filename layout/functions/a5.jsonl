@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32224,"/size":32,"@id":"NtModerncoreCreateDCompositionHwndTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33504,"/size":32,"@id":"NtRIMObserveNextInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37856,"/size":32,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39168,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":32,"@id":"NtUserKillSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39136,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43296,"/size":32,"@id":"NtUserKillSystemTimer"}

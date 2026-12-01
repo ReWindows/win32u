@@ -1,9 +1,9 @@
 {"/rva":23072,"/size":0,"/vaddr":6442474016,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/rva":23904,"/size":0,"/vaddr":6442474848,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":37760,"/size":0,"/vaddr":6442488704,"@id":"NtUserEnableResizeLayoutSynchronization"}
-{"/rva":41440,"/size":0,"/vaddr":6442492384,"@id":"NtUserGetTouchValidationStatus"}
+{"/rva":41408,"/size":0,"/vaddr":6442492352,"@id":"NtUserGetTouchValidationStatus"}
 {"/rva":4112,"/size":0,"/vaddr":6442455056,"@id":"NtUserInitTask"}
-{"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"NtUserLW_LoadFonts"}
+{"/rva":43328,"/size":0,"/vaddr":6442494272,"@id":"NtUserLW_LoadFonts"}
 {"/rva":23296,"/size":32,"/vaddr":6442474240,"@id":"ZwGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":24448,"/size":32,"/vaddr":6442475392,"@id":"ZwGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":25440,"/size":32,"/vaddr":6442476384,"@id":"ZwGdiEngDeleteClip"}

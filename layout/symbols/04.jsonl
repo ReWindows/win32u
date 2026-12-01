@@ -4,7 +4,7 @@
 {"/rva":48544,"/size":0,"/vaddr":6442499488,"@id":"NtUserSetMenuContextHelpId"}
 {"/rva":18208,"/size":32,"/vaddr":6442469152,"@id":"ZwGdiCreateSessionMappedDIBSection"}
 {"/rva":27616,"/size":32,"/vaddr":6442478560,"@id":"ZwGdiGetMiterLimit"}
-{"/rva":40288,"/size":32,"/vaddr":6442491232,"@id":"ZwUserGetPointerCursorId"}
+{"/rva":40256,"/size":32,"/vaddr":6442491200,"@id":"ZwUserGetPointerCursorId"}
 {"/rva":5536,"/size":32,"/vaddr":6442456480,"@id":"ZwUserKillTimer"}
-{"/rva":45984,"/size":32,"/vaddr":6442496928,"@id":"ZwUserRegisterUserApiHook"}
-{"/rva":46272,"/size":32,"/vaddr":6442497216,"@id":"ZwUserRemoteNotify"}
+{"/rva":45952,"/size":32,"/vaddr":6442496896,"@id":"ZwUserRegisterUserApiHook"}
+{"/rva":46240,"/size":32,"/vaddr":6442497184,"@id":"ZwUserRemoteNotify"}

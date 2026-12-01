@@ -12,5 +12,5 @@
 {"/rva":11424,"/size":32,"/vaddr":6442462368,"@id":"ZwGdiSetMetaRgn"}
 {"/rva":30528,"/size":32,"/vaddr":6442481472,"@id":"ZwGdiUnloadPrinterDriver"}
 {"/rva":34304,"/size":32,"/vaddr":6442485248,"@id":"ZwTokenManagerGetAnalogExclusiveSurfaceUpdates"}
-{"/rva":38464,"/size":32,"/vaddr":6442489408,"@id":"ZwUserGetAppImeLevel"}
+{"/rva":38432,"/size":32,"/vaddr":6442489376,"@id":"ZwUserGetAppImeLevel"}
 {"/rva":126984,"/size":0,"/vaddr":6442577928,"@id":"__security_cookie_complement"}

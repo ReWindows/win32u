@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17984,"/size":32,"@id":"NtGdiCreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21184,"/size":32,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8160,"/size":32,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":32,"@id":"NtUserGetDpiForMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":32,"@id":"NtUserGetDpiForMonitor"}

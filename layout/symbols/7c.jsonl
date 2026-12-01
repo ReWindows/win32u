@@ -4,7 +4,7 @@
 {"/rva":33536,"/size":0,"/vaddr":6442484480,"@id":"NtRIMOnAsyncPnpWorkNotification"}
 {"/rva":34016,"/size":0,"/vaddr":6442484960,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":35712,"/size":0,"/vaddr":6442486656,"@id":"NtUserConvertToInterceptWindow"}
-{"/rva":45888,"/size":0,"/vaddr":6442496832,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/rva":45856,"/size":0,"/vaddr":6442496800,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/rva":48736,"/size":0,"/vaddr":6442499680,"@id":"NtUserSetMouseInputRateLimitingTimer"}
 {"/rva":25376,"/size":32,"/vaddr":6442476320,"@id":"ZwGdiEngCreateDeviceSurface"}
 {"/rva":25664,"/size":32,"/vaddr":6442476608,"@id":"ZwGdiEngLineTo"}

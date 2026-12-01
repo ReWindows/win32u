@@ -13,4 +13,4 @@
 {"/rva":28032,"/size":32,"/vaddr":6442478976,"@id":"ZwGdiGetRealizationInfo"}
 {"/rva":36288,"/size":32,"/vaddr":6442487232,"@id":"ZwUserDeferWindowPosAndBand"}
 {"/rva":36768,"/size":32,"/vaddr":6442487712,"@id":"ZwUserDisplayConfigGetDeviceInfo"}
-{"/rva":44384,"/size":32,"/vaddr":6442495328,"@id":"ZwUserOpenThreadDesktop"}
+{"/rva":44352,"/size":32,"/vaddr":6442495296,"@id":"ZwUserOpenThreadDesktop"}

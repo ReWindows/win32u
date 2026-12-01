@@ -6,4 +6,4 @@
 {"/rva":34656,"/size":32,"/vaddr":6442485600,"@id":"ZwUserApplyWindowAction"}
 {"/rva":34784,"/size":32,"/vaddr":6442485728,"@id":"ZwUserAutoRotateScreen"}
 {"/rva":36480,"/size":32,"/vaddr":6442487424,"@id":"ZwUserDestroyCaret"}
-{"/rva":45056,"/size":32,"/vaddr":6442496000,"@id":"ZwUserRealizePalette"}
+{"/rva":45024,"/size":32,"/vaddr":6442495968,"@id":"ZwUserRealizePalette"}

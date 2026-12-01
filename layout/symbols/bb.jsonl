@@ -1,7 +1,7 @@
 {"/rva":19680,"/size":0,"/vaddr":6442470624,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":20288,"/size":0,"/vaddr":6442471232,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/rva":38688,"/size":0,"/vaddr":6442489632,"@id":"NtUserGetClipboardMetadata"}
-{"/rva":46176,"/size":0,"/vaddr":6442497120,"@id":"NtUserRemoteConnectState"}
+{"/rva":38656,"/size":0,"/vaddr":6442489600,"@id":"NtUserGetClipboardMetadata"}
+{"/rva":46144,"/size":0,"/vaddr":6442497088,"@id":"NtUserRemoteConnectState"}
 {"/rva":48768,"/size":0,"/vaddr":6442499712,"@id":"NtUserSetMsgBox"}
 {"/rva":50304,"/size":0,"/vaddr":6442501248,"@id":"NtUserShowCursor"}
 {"/rva":7200,"/size":32,"/vaddr":6442458144,"@id":"ZwGdiExtGetObjectW"}

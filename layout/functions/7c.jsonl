@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33536,"/size":32,"@id":"NtRIMOnAsyncPnpWorkNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35712,"/size":32,"@id":"NtUserConvertToInterceptWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45888,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":32,"@id":"NtUserSetMouseInputRateLimitingTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52080,"/size":64,"@id":"__security_check_cookie"}

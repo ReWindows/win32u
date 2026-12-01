@@ -12,6 +12,6 @@
 {"/rva":34624,"/size":32,"/vaddr":6442485568,"@id":"ZwUserAllowSetForegroundWindow"}
 {"/rva":36352,"/size":32,"/vaddr":6442487296,"@id":"ZwUserDelegateCapturePointers"}
 {"/rva":37888,"/size":32,"/vaddr":6442488832,"@id":"ZwUserEnableTouchPad"}
-{"/rva":41216,"/size":32,"/vaddr":6442492160,"@id":"ZwUserGetSendMessageReceiver"}
-{"/rva":42112,"/size":32,"/vaddr":6442493056,"@id":"ZwUserHideCursorNoCapture"}
-{"/rva":48448,"/size":32,"/vaddr":6442499392,"@id":"ZwUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}
+{"/rva":41184,"/size":32,"/vaddr":6442492128,"@id":"ZwUserGetSendMessageReceiver"}
+{"/rva":42080,"/size":32,"/vaddr":6442493024,"@id":"ZwUserHideCursorNoCapture"}
+{"/rva":48416,"/size":32,"/vaddr":6442499360,"@id":"ZwUserSetMagnificationDesktopMagnifierOffsetsDWMUpdated"}

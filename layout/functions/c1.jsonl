@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12224,"/size":32,"@id":"NtUserConvertMemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36320,"/size":32,"@id":"NtUserDeferredDesktopRotation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":32,"@id":"NtUserGetHDevName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39424,"/size":32,"@id":"NtUserGetHDevName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5280,"/size":32,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":32,"@id":"NtUserSetProcessWindowStation"}

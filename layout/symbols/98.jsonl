@@ -7,7 +7,7 @@
 {"/rva":17600,"/size":32,"/vaddr":6442468544,"@id":"ZwGdiCLIPOBJ_ppoGetPath"}
 {"/rva":8896,"/size":32,"/vaddr":6442459840,"@id":"ZwGdiExtCreateRegion"}
 {"/rva":31200,"/size":32,"/vaddr":6442482144,"@id":"ZwMITDeactivateInputProcessing"}
-{"/rva":43072,"/size":32,"/vaddr":6442494016,"@id":"ZwUserIsMouseInputEnabled"}
-{"/rva":43840,"/size":32,"/vaddr":6442494784,"@id":"ZwUserMagControl"}
+{"/rva":43040,"/size":32,"/vaddr":6442493984,"@id":"ZwUserIsMouseInputEnabled"}
+{"/rva":43808,"/size":32,"/vaddr":6442494752,"@id":"ZwUserMagControl"}
 {"/rva":10784,"/size":32,"/vaddr":6442461728,"@id":"ZwUserOpenClipboard"}
 {"/rva":48832,"/size":32,"/vaddr":6442499776,"@id":"ZwUserSetProcessDefaultLayout"}

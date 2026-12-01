@@ -8,5 +8,5 @@
 {"/rva":6976,"/size":32,"/vaddr":6442457920,"@id":"ZwGdiCreateCompatibleBitmap"}
 {"/rva":22688,"/size":32,"/vaddr":6442473632,"@id":"ZwGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName"}
 {"/rva":12064,"/size":32,"/vaddr":6442463008,"@id":"ZwUserEmptyClipboard"}
-{"/rva":45344,"/size":32,"/vaddr":6442496288,"@id":"ZwUserRegisterErrorReportingDialog"}
-{"/rva":45728,"/size":32,"/vaddr":6442496672,"@id":"ZwUserRegisterSessionPort"}
+{"/rva":45312,"/size":32,"/vaddr":6442496256,"@id":"ZwUserRegisterErrorReportingDialog"}
+{"/rva":45696,"/size":32,"/vaddr":6442496640,"@id":"ZwUserRegisterSessionPort"}

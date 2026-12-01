@@ -7,9 +7,9 @@
 {"/rva":34208,"/size":0,"/vaddr":6442485152,"@id":"NtTokenManagerCreateCompositionTokenHandle"}
 {"/rva":36448,"/size":0,"/vaddr":6442487392,"@id":"NtUserDestroyActivationObject"}
 {"/rva":37440,"/size":0,"/vaddr":6442488384,"@id":"NtUserDwmValidateWindow"}
-{"/rva":43456,"/size":0,"/vaddr":6442494400,"@id":"NtUserLoadCursorsAndIcons"}
-{"/rva":44096,"/size":0,"/vaddr":6442495040,"@id":"NtUserMinInitialize"}
+{"/rva":43424,"/size":0,"/vaddr":6442494368,"@id":"NtUserLoadCursorsAndIcons"}
+{"/rva":44064,"/size":0,"/vaddr":6442495008,"@id":"NtUserMinInitialize"}
 {"/rva":12320,"/size":32,"/vaddr":6442463264,"@id":"ZwGdiCloseFigure"}
 {"/rva":29056,"/size":32,"/vaddr":6442480000,"@id":"ZwGdiPlgBlt"}
 {"/rva":36256,"/size":32,"/vaddr":6442487200,"@id":"ZwUserDeferWindowDpiChanges"}
-{"/rva":47072,"/size":32,"/vaddr":6442498016,"@id":"ZwUserSetActivationFilter"}
+{"/rva":47040,"/size":32,"/vaddr":6442497984,"@id":"ZwUserSetActivationFilter"}

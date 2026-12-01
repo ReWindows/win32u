@@ -4,14 +4,14 @@
 {"/rva":30560,"/size":0,"/vaddr":6442481504,"@id":"NtGdiUnmapMemFont"}
 {"/rva":36352,"/size":0,"/vaddr":6442487296,"@id":"NtUserDelegateCapturePointers"}
 {"/rva":10592,"/size":0,"/vaddr":6442461536,"@id":"NtUserGetClipboardOwner"}
-{"/rva":44128,"/size":0,"/vaddr":6442495072,"@id":"NtUserMinMaximize"}
+{"/rva":44096,"/size":0,"/vaddr":6442495040,"@id":"NtUserMinMaximize"}
 {"/rva":6912,"/size":0,"/vaddr":6442457856,"@id":"NtUserSetCapture"}
 {"/rva":16192,"/size":32,"/vaddr":6442467136,"@id":"ZwDxgkUpdateTrackedWorkload"}
 {"/rva":21568,"/size":32,"/vaddr":6442472512,"@id":"ZwGdiDdDDIOfferAllocations"}
 {"/rva":29248,"/size":32,"/vaddr":6442480192,"@id":"ZwGdiRemoveFontResourceW"}
 {"/rva":34272,"/size":32,"/vaddr":6442485216,"@id":"ZwTokenManagerCreateFlipObjectTokenHandle"}
 {"/rva":8832,"/size":32,"/vaddr":6442459776,"@id":"ZwUserGetIconSize"}
-{"/rva":40064,"/size":32,"/vaddr":6442491008,"@id":"ZwUserGetMenuItemRect"}
+{"/rva":40032,"/size":32,"/vaddr":6442490976,"@id":"ZwUserGetMenuItemRect"}
 {"/rva":9120,"/size":32,"/vaddr":6442460064,"@id":"ZwUserSetThreadDesktop"}
 {"/rva":50912,"/size":32,"/vaddr":6442501856,"@id":"ZwUserTrackPopupMenuEx"}
 {"/rva":51104,"/size":32,"/vaddr":6442502048,"@id":"ZwUserUnlockWindowStation"}

@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31872,"/size":32,"@id":"NtMITSynthesizeMouseInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34432,"/size":32,"@id":"NtUnBindCompositionSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":32,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43392,"/size":32,"@id":"NtUserLayoutCompleted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":32,"@id":"NtUserLayoutCompleted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12512,"/size":32,"@id":"NtUserLockWindowUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48896,"/size":32,"@id":"NtUserSetProcessInteractionFlags"}

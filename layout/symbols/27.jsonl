@@ -1,6 +1,6 @@
 {"/rva":14976,"/size":0,"/vaddr":6442465920,"@id":"NtDCompositionTelemetrySetApplicationId"}
 {"/rva":17120,"/size":0,"/vaddr":6442468064,"@id":"NtGdiAddFontResourceW"}
 {"/rva":23200,"/size":0,"/vaddr":6442474144,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
-{"/rva":41952,"/size":0,"/vaddr":6442492896,"@id":"NtUserGetWindowTrackInfoAsync"}
+{"/rva":41920,"/size":0,"/vaddr":6442492864,"@id":"NtUserGetWindowTrackInfoAsync"}
 {"/rva":27680,"/size":32,"/vaddr":6442478624,"@id":"ZwGdiGetNumberOfPhysicalMonitors"}
-{"/rva":45216,"/size":32,"/vaddr":6442496160,"@id":"ZwUserRegisterBSDRWindow"}
+{"/rva":45184,"/size":32,"/vaddr":6442496128,"@id":"ZwUserRegisterBSDRWindow"}

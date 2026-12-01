@@ -3,7 +3,7 @@
 {"/rva":26176,"/size":0,"/vaddr":6442477120,"@id":"NtGdiExtFloodFill"}
 {"/rva":27584,"/size":0,"/vaddr":6442478528,"@id":"NtGdiGetLinkedUFIs"}
 {"/rva":31456,"/size":0,"/vaddr":6442482400,"@id":"NtMITPostMouseInputMessage"}
-{"/rva":40768,"/size":0,"/vaddr":6442491712,"@id":"NtUserGetProcessDpiAwarenessContext"}
+{"/rva":40736,"/size":0,"/vaddr":6442491680,"@id":"NtUserGetProcessDpiAwarenessContext"}
 {"/rva":17024,"/size":32,"/vaddr":6442467968,"@id":"ZwGdiAbortDoc"}
 {"/rva":9376,"/size":32,"/vaddr":6442460320,"@id":"ZwGdiExcludeClipRect"}
 {"/rva":26880,"/size":32,"/vaddr":6442477824,"@id":"ZwGdiGetCharacterPlacementW"}

@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27328,"/size":32,"@id":"NtGdiGetFontFileData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":32,"@id":"NtGdiSetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41792,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42400,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50496,"/size":32,"@id":"NtUserShutdownReasonDestroy"}

@@ -9,4 +9,4 @@
 {"/rva":27200,"/size":32,"/vaddr":6442478144,"@id":"ZwGdiGetEmbUFI"}
 {"/rva":28160,"/size":32,"/vaddr":6442479104,"@id":"ZwGdiGetStringBitmapW"}
 {"/rva":30752,"/size":32,"/vaddr":6442481696,"@id":"ZwGdiXFORMOBJ_iGetXform"}
-{"/rva":39904,"/size":32,"/vaddr":6442490848,"@id":"ZwUserGetKeyboardLayoutName"}
+{"/rva":39872,"/size":32,"/vaddr":6442490816,"@id":"ZwUserGetKeyboardLayoutName"}
