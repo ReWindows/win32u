@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15344,"/size":32,"@id":"NtDxgkCheckEngineAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":32,"@id":"NtUserConfirmResizeCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":32,"@id":"NtUserGetMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4681,"/size":12,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15376,"/size":32,"@id":"NtDxgkCheckEngineAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36048,"/size":32,"@id":"NtUserConfirmResizeCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":32,"@id":"NtUserGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4713,"/size":12,"@id":"RtlCaptureContext"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15856,"/size":32,"@id":"NtDxgkDuplicateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":32,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26992,"/size":32,"@id":"NtGdiForceUFIMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":32,"@id":"NtUserQueryDisplayConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"NtDxgkDuplicateHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16176,"/size":32,"@id":"NtDxgkGetTrackedWorkloadStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":32,"@id":"NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserQueryDisplayConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":32,"@id":"NtUserSoundSentry"}
