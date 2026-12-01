@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":32,"@id":"NtDxgkDestroyTrackedWorkload"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":32,"@id":"NtGdiEndGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":32,"@id":"NtUserEnableMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":32,"@id":"NtUserGetClipboardAccessToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39504,"/size":32,"@id":"NtUserGetGestureExtArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40144,"/size":32,"@id":"NtUserGetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45488,"/size":32,"@id":"NtUserRegisterForTooltipDismissNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50544,"/size":32,"@id":"NtUserStopAndEndInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":32,"@id":"NtDxgkDestroyTrackedWorkload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":32,"@id":"NtGdiEndGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37904,"/size":32,"@id":"NtUserEnableMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38864,"/size":32,"@id":"NtUserGetClipboardAccessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39536,"/size":32,"@id":"NtUserGetGestureExtArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40176,"/size":32,"@id":"NtUserGetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45520,"/size":32,"@id":"NtUserRegisterForTooltipDismissNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50576,"/size":32,"@id":"NtUserStopAndEndInertia"}

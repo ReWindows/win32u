@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":32,"@id":"NtDCompositionBoostCompositorClock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15184,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":32,"@id":"NtDxgkDestroyDoorbell"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16624,"/size":32,"@id":"NtDxgkSubmitPresentToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22704,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14256,"/size":32,"@id":"NtDCompositionBoostCompositorClock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":32,"@id":"NtDCompositionReferenceSharedResourceOnDwmChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":32,"@id":"NtDxgkDestroyDoorbell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22736,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23312,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10640,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}

@@ -1,7 +1,7 @@
-{"/rva":14704,"/size":0,"/vaddr":6442465648,"@id":"NtDCompositionEnableMMCSS"}
-{"/rva":18096,"/size":0,"/vaddr":6442469040,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/rva":12912,"/size":0,"/vaddr":6442463856,"@id":"NtGdiCloseFigure"}
-{"/rva":34480,"/size":0,"/vaddr":6442485424,"@id":"NtSetCursorInputSpace"}
-{"/rva":44656,"/size":32,"/vaddr":6442495600,"@id":"ZwUserPhysicalToLogicalPoint"}
-{"/rva":48176,"/size":32,"/vaddr":6442499120,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
-{"/rva":51504,"/size":32,"/vaddr":6442502448,"@id":"ZwUserUserPowerCalloutWorker"}
+{"/rva":14736,"/size":0,"/vaddr":6442465680,"@id":"NtDCompositionEnableMMCSS"}
+{"/rva":18128,"/size":0,"/vaddr":6442469072,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":12944,"/size":0,"/vaddr":6442463888,"@id":"NtGdiCloseFigure"}
+{"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"NtSetCursorInputSpace"}
+{"/rva":44688,"/size":32,"/vaddr":6442495632,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":48208,"/size":32,"/vaddr":6442499152,"@id":"ZwUserSetFullscreenMagnifierOffsetsDWMUpdated"}
+{"/rva":51536,"/size":32,"/vaddr":6442502480,"@id":"ZwUserUserPowerCalloutWorker"}

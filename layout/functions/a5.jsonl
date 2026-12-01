@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24144,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32624,"/size":32,"@id":"NtModerncoreCreateDCompositionHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33904,"/size":32,"@id":"NtRIMObserveNextInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":32,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43472,"/size":32,"@id":"NtUserKillSystemTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24176,"/size":32,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":32,"@id":"NtModerncoreCreateDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":32,"@id":"NtRIMObserveNextInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38160,"/size":32,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39376,"/size":32,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":32,"@id":"NtUserKillSystemTimer"}

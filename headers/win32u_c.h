@@ -43,6 +43,7 @@ extern "C" {
 // Export: NtUserSetCursorContents (ABI unverified)
 // Export: NtUserRegisterUserHungAppHandlers (ABI unverified)
 // Export: NtUserCanBrokerForceForeground (ABI unverified)
+// Export: ABI_Get_tooltipStrings (ABI unverified)
 // Export: NtUserGetThreadState (ABI unverified)
 // Export: ZwUserGetThreadState (ABI unverified)
 // Export: NtUserPeekMessage (ABI unverified)

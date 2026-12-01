@@ -1,6 +1,6 @@
-{"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":34512,"/size":0,"/vaddr":6442485456,"@id":"NtSetPointerDeviceInputSpace"}
-{"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"NtUserDwmLockScreenUpdates"}
-{"/rva":38064,"/size":0,"/vaddr":6442489008,"@id":"NtUserEnableSessionForMMCSS"}
-{"/rva":15920,"/size":32,"/vaddr":6442466864,"@id":"ZwDxgkCreateDoorbell"}
-{"/rva":23952,"/size":32,"/vaddr":6442474896,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}
+{"/rva":13520,"/size":0,"/vaddr":6442464464,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"NtSetPointerDeviceInputSpace"}
+{"/rva":37744,"/size":0,"/vaddr":6442488688,"@id":"NtUserDwmLockScreenUpdates"}
+{"/rva":38096,"/size":0,"/vaddr":6442489040,"@id":"NtUserEnableSessionForMMCSS"}
+{"/rva":15952,"/size":32,"/vaddr":6442466896,"@id":"ZwDxgkCreateDoorbell"}
+{"/rva":23984,"/size":32,"/vaddr":6442474928,"@id":"ZwGdiDdDDISetMonitorColorSpaceTransform"}

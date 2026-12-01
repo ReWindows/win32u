@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":32,"@id":"NtFlipObjectDisconnectEndpoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":32,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6448,"/size":32,"@id":"NtUserEndDeferWindowPosEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":32,"@id":"NtUserNotifyOverlayWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49104,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7952,"/size":32,"@id":"NtUserShowWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10864,"/size":32,"@id":"NtUserUnregisterClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51760,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":32,"@id":"NtFlipObjectDisconnectEndpoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":32,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6480,"/size":32,"@id":"NtUserEndDeferWindowPosEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44496,"/size":32,"@id":"NtUserNotifyOverlayWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49136,"/size":32,"@id":"NtUserSetProcessUIAccessZorder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":32,"@id":"NtUserShowWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":32,"@id":"NtUserUnregisterClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51792,"/size":32,"@id":"NtUserWindowFromPhysicalPoint"}
