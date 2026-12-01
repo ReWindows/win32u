@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16688,"/size":32,"@id":"NtFlipObjectConsumerEndProcessPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16976,"/size":32,"@id":"NtFlipObjectQueryEndpointConnected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16752,"/size":32,"@id":"NtFlipObjectConsumerEndProcessPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17040,"/size":32,"@id":"NtFlipObjectQueryEndpointConnected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":32,"@id":"NtGdiDdDDIDestroyAllocation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8688,"/size":32,"@id":"NtUserSendInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7216,"/size":32,"@id":"NtUserSetFocus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50064,"/size":32,"@id":"NtUserSetTargetForResourceBrokering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50128,"/size":32,"@id":"NtUserSetTargetForResourceBrokering"}

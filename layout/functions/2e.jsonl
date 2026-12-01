@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15504,"/size":32,"@id":"NtDxgkDispMgrOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15888,"/size":32,"@id":"NtDxgkGetProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15568,"/size":32,"@id":"NtDxgkDispMgrOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":32,"@id":"NtDxgkGetProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11984,"/size":32,"@id":"NtGdiQueryFontAssocInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":32,"@id":"NtUserDoUninitMessagePumpHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42672,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46960,"/size":32,"@id":"NtUserRemoteShadowCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50544,"/size":32,"@id":"NtUserSetWindowMessageCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":32,"@id":"NtUserDoUninitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserHwndQueryRedirectionInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":32,"@id":"NtUserRemoteShadowCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50608,"/size":32,"@id":"NtUserSetWindowMessageCapability"}

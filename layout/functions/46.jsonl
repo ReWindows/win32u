@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":32,"@id":"NtDCompositionBoostCompositorClock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":32,"@id":"NtDxgkDestroyDoorbell"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":32,"@id":"NtDxgkSubmitPresentToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22384,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15472,"/size":32,"@id":"NtDxgkDestroyDoorbell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":32,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22448,"/size":32,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23024,"/size":32,"@id":"NtGdiDdDDIQueryStatistics"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10064,"/size":32,"@id":"NtGdiGetOutlineTextMetricsInternalW"}

@@ -1,6 +1,6 @@
-{"/rva":22544,"/size":0,"/vaddr":6442473488,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/rva":31568,"/size":0,"/vaddr":6442482512,"@id":"NtMITMinuserSetInputTransformOffset"}
-{"/rva":43440,"/size":0,"/vaddr":6442494384,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
-{"/rva":51344,"/size":0,"/vaddr":6442502288,"@id":"NtUserSwitchDesktop"}
-{"/rva":22544,"/size":32,"/vaddr":6442473488,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/rva":28080,"/size":32,"/vaddr":6442479024,"@id":"ZwGdiGetPhysicalMonitorFromTarget"}
+{"/rva":22608,"/size":0,"/vaddr":6442473552,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":31632,"/size":0,"/vaddr":6442482576,"@id":"NtMITMinuserSetInputTransformOffset"}
+{"/rva":43504,"/size":0,"/vaddr":6442494448,"@id":"NtUserIsChildWindowDpiMessageEnabled"}
+{"/rva":51408,"/size":0,"/vaddr":6442502352,"@id":"NtUserSwitchDesktop"}
+{"/rva":22608,"/size":32,"/vaddr":6442473552,"@id":"ZwGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":28144,"/size":32,"/vaddr":6442479088,"@id":"ZwGdiGetPhysicalMonitorFromTarget"}

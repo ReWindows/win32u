@@ -8,5 +8,4 @@
 {"@id":"NtUserDwmWindowNotificationsEnabled","symbol_ids":["NtUserDwmWindowNotificationsEnabled","ZwUserDwmWindowNotificationsEnabled"]}
 {"@id":"NtUserGetCursorInfo","symbol_ids":["NtUserGetCursorInfo","ZwUserGetCursorInfo"]}
 {"@id":"NtUserGetLatestInputMessageData","symbol_ids":["NtUserGetLatestInputMessageData","ZwUserGetLatestInputMessageData"]}
-{"@id":"NtUserGrantJobUIRestrictionException","symbol_ids":["NtUserGrantJobUIRestrictionException","ZwUserGrantJobUIRestrictionException"]}
 {"@id":"NtUserHwndSetRedirectionInfo","symbol_ids":["NtUserHwndSetRedirectionInfo","ZwUserHwndSetRedirectionInfo"]}
