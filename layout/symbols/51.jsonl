@@ -3,7 +3,7 @@
 {"/rva":34848,"/size":0,"/vaddr":6442485792,"@id":"NtUserAcquireIAMKey"}
 {"/rva":4256,"/size":0,"/vaddr":6442455200,"@id":"NtUserCallHwndOpt"}
 {"/rva":40576,"/size":0,"/vaddr":6442491520,"@id":"NtUserGetPointerDeviceRects"}
-{"/rva":51104,"/size":0,"/vaddr":6442502048,"@id":"NtUserUpdatePerUserSystemParameters"}
+{"/rva":51136,"/size":0,"/vaddr":6442502080,"@id":"NtUserUpdatePerUserSystemParameters"}
 {"/rva":24320,"/size":32,"/vaddr":6442475264,"@id":"ZwGdiDdDDISharedPrimaryUnLockNotification"}
 {"/rva":24480,"/size":32,"/vaddr":6442475424,"@id":"ZwGdiDdDDISubmitCommand"}
 {"/rva":8416,"/size":32,"/vaddr":6442459360,"@id":"ZwGdiMaskBlt"}

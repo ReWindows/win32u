@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29216,"/size":32,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34016,"/size":32,"@id":"NtRIMReadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40608,"/size":32,"@id":"NtUserGetPointerDevices"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51008,"/size":32,"@id":"NtUserUpdateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":32,"@id":"NtUserUpdateInstance"}

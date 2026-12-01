@@ -5,6 +5,6 @@
 {"/rva":39424,"/size":0,"/vaddr":6442490368,"@id":"NtUserGetGestureExtArgs"}
 {"/rva":40064,"/size":0,"/vaddr":6442491008,"@id":"NtUserGetLayeredWindowAttributes"}
 {"/rva":45408,"/size":0,"/vaddr":6442496352,"@id":"NtUserRegisterForTooltipDismissNotification"}
-{"/rva":50336,"/size":0,"/vaddr":6442501280,"@id":"NtUserStopAndEndInertia"}
+{"/rva":50368,"/size":0,"/vaddr":6442501312,"@id":"NtUserStopAndEndInertia"}
 {"/rva":13344,"/size":32,"/vaddr":6442464288,"@id":"ZwGdiAddFontMemResourceEx"}
 {"/rva":35616,"/size":32,"/vaddr":6442486560,"@id":"ZwUserCheckProcessForClipboardAccess"}

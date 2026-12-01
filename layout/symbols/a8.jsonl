@@ -1,4 +1,4 @@
-{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"NtUserTestForInteractiveUser"}
+{"/rva":50528,"/size":0,"/vaddr":6442501472,"@id":"NtUserTestForInteractiveUser"}
 {"/rva":22400,"/size":32,"/vaddr":6442473344,"@id":"ZwGdiDdDDIOpenSwapChain"}
 {"/rva":24736,"/size":32,"/vaddr":6442475680,"@id":"ZwGdiDdDDIUpdateAllocationProperty"}
 {"/rva":9632,"/size":32,"/vaddr":6442460576,"@id":"ZwGdiRectangle"}

@@ -13,6 +13,6 @@
 {"/rva":9376,"/size":32,"/vaddr":6442460320,"@id":"ZwUserGetIconSize"}
 {"/rva":40160,"/size":32,"/vaddr":6442491104,"@id":"ZwUserGetMenuItemRect"}
 {"/rva":9664,"/size":32,"/vaddr":6442460608,"@id":"ZwUserSetThreadDesktop"}
-{"/rva":50592,"/size":32,"/vaddr":6442501536,"@id":"ZwUserTrackPopupMenuEx"}
-{"/rva":50784,"/size":32,"/vaddr":6442501728,"@id":"ZwUserUnlockWindowStation"}
-{"/rva":51360,"/size":32,"/vaddr":6442502304,"@id":"ZwUserValidateRgn"}
+{"/rva":50624,"/size":32,"/vaddr":6442501568,"@id":"ZwUserTrackPopupMenuEx"}
+{"/rva":50816,"/size":32,"/vaddr":6442501760,"@id":"ZwUserUnlockWindowStation"}
+{"/rva":51392,"/size":32,"/vaddr":6442502336,"@id":"ZwUserValidateRgn"}

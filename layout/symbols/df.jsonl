@@ -8,4 +8,4 @@
 {"/rva":27744,"/size":32,"/vaddr":6442478688,"@id":"ZwGdiGetFontFileData"}
 {"/rva":38720,"/size":32,"/vaddr":6442489664,"@id":"ZwUserGetClipCursor"}
 {"/rva":39872,"/size":32,"/vaddr":6442490816,"@id":"ZwUserGetInteractiveCtrlSupportedWaveforms"}
-{"/rva":50304,"/size":32,"/vaddr":6442501248,"@id":"ZwUserSoundSentry"}
+{"/rva":50336,"/size":32,"/vaddr":6442501280,"@id":"ZwUserSoundSentry"}

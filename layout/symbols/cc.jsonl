@@ -6,7 +6,7 @@
 {"/rva":12192,"/size":0,"/vaddr":6442463136,"@id":"NtUserCreateLocalMemHandle"}
 {"/rva":49728,"/size":0,"/vaddr":6442500672,"@id":"NtUserSetWindowContextHelpId"}
 {"/rva":49792,"/size":0,"/vaddr":6442500736,"@id":"NtUserSetWindowFeedbackSetting"}
-{"/rva":50048,"/size":0,"/vaddr":6442500992,"@id":"NtUserShowOwnedPopups"}
+{"/rva":50080,"/size":0,"/vaddr":6442501024,"@id":"NtUserShowOwnedPopups"}
 {"/rva":34336,"/size":32,"/vaddr":6442485280,"@id":"ZwSetCompositionSurfaceDirectFlipState"}
 {"/rva":34784,"/size":32,"/vaddr":6442485728,"@id":"ZwUnBindCompositionSurface"}
 {"/rva":34976,"/size":32,"/vaddr":6442485920,"@id":"ZwUserAllowSetForegroundWindow"}

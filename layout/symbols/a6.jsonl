@@ -6,8 +6,8 @@
 {"/rva":39904,"/size":0,"/vaddr":6442490848,"@id":"NtUserGetInternalWindowPos"}
 {"/rva":42176,"/size":0,"/vaddr":6442493120,"@id":"NtUserHardErrorControl"}
 {"/rva":7232,"/size":0,"/vaddr":6442458176,"@id":"NtUserSystemParametersInfo"}
-{"/rva":50752,"/size":0,"/vaddr":6442501696,"@id":"NtUserUnloadKeyboardLayout"}
-{"/rva":51520,"/size":0,"/vaddr":6442502464,"@id":"NtUserWindowFromDC"}
+{"/rva":50784,"/size":0,"/vaddr":6442501728,"@id":"NtUserUnloadKeyboardLayout"}
+{"/rva":51552,"/size":0,"/vaddr":6442502496,"@id":"NtUserWindowFromDC"}
 {"/rva":34848,"/size":32,"/vaddr":6442485792,"@id":"ZwUserAcquireIAMKey"}
 {"/rva":38368,"/size":32,"/vaddr":6442489312,"@id":"ZwUserForceEnableNumpadTranslation"}
 {"/rva":40896,"/size":32,"/vaddr":6442491840,"@id":"ZwUserGetProcessDpiAwarenessContext"}

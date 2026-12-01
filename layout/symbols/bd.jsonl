@@ -4,7 +4,7 @@
 {"/rva":33664,"/size":0,"/vaddr":6442484608,"@id":"NtRIMGetDevicePreparsedData"}
 {"/rva":12800,"/size":0,"/vaddr":6442463744,"@id":"NtUserDestroyAcceleratorTable"}
 {"/rva":13088,"/size":0,"/vaddr":6442464032,"@id":"NtUserSetSystemMenu"}
-{"/rva":50976,"/size":0,"/vaddr":6442501920,"@id":"NtUserUpdateInputContext"}
+{"/rva":51008,"/size":0,"/vaddr":6442501952,"@id":"NtUserUpdateInputContext"}
 {"/rva":18784,"/size":32,"/vaddr":6442469728,"@id":"ZwGdiDDCCIGetVCPFeature"}
 {"/rva":19456,"/size":32,"/vaddr":6442470400,"@id":"ZwGdiDdDDIConfigureSharedResource"}
 {"/rva":19648,"/size":32,"/vaddr":6442470592,"@id":"ZwGdiDdDDICreateDevice"}

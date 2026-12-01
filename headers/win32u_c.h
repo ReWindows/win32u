@@ -2836,6 +2836,8 @@ extern "C" {
 // Export: ZwUserSetWindowStationUser (ABI unverified)
 // Export: NtUserShellMigrateWindow (ABI unverified)
 // Export: ZwUserShellMigrateWindow (ABI unverified)
+// Export: NtUserShellRegisterHotKey (ABI unverified)
+// Export: ZwUserShellRegisterHotKey (ABI unverified)
 // Export: NtUserShellSetWindowPos (ABI unverified)
 // Export: ZwUserShellSetWindowPos (ABI unverified)
 // Export: NtUserShowCursor (ABI unverified)

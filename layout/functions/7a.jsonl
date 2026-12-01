@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32480,"/size":32,"@id":"NtMinQSuspendInputProcessing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39776,"/size":32,"@id":"NtUserGetInputLocaleInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49216,"/size":32,"@id":"NtUserSetSysMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":32,"@id":"NtUserShowSystemCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":32,"@id":"NtUserShowSystemCursor"}

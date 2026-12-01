@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":32,"@id":"NtUserGetClipboardMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":32,"@id":"NtUserRemoteConnectState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":32,"@id":"NtUserSetMsgBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":32,"@id":"NtUserShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50048,"/size":32,"@id":"NtUserShowCursor"}

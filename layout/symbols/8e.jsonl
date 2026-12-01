@@ -7,4 +7,4 @@
 {"/rva":11584,"/size":32,"/vaddr":6442462528,"@id":"ZwUserGetOpenClipboardWindow"}
 {"/rva":40736,"/size":32,"/vaddr":6442491680,"@id":"ZwUserGetPointerProprietaryId"}
 {"/rva":43392,"/size":32,"/vaddr":6442494336,"@id":"ZwUserKillSystemTimer"}
-{"/rva":51040,"/size":32,"/vaddr":6442501984,"@id":"ZwUserUpdateLayeredWindow"}
+{"/rva":51072,"/size":32,"/vaddr":6442502016,"@id":"ZwUserUpdateLayeredWindow"}

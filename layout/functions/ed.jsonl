@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11936,"/size":32,"@id":"NtUserGetControlColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":32,"@id":"NtUserRegisterGhostWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46048,"/size":32,"@id":"NtUserReleaseCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":48,"@id":"NtUserSetWindowLongPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51744,"/size":48,"@id":"NtUserSetWindowLongPtr"}
