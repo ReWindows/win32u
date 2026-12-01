@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8240,"/size":32,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28496,"/size":32,"@id":"NtGdiGetStringBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":32,"@id":"NtRIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":32,"@id":"NtUserConvertPrimaryPointerToMouseDrag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28560,"/size":32,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtRIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35952,"/size":32,"@id":"NtUserConvertPrimaryPointerToMouseDrag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10416,"/size":32,"@id":"NtUserScrollWindowEx"}

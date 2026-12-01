@@ -1,9 +1,9 @@
-{"/rva":25168,"/size":0,"/vaddr":6442476112,"@id":"NtGdiDoBanding"}
-{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"NtGdiHLSurfSetInformation"}
-{"/rva":32176,"/size":0,"/vaddr":6442483120,"@id":"NtMITSetLastInputRecipient"}
-{"/rva":26800,"/size":32,"/vaddr":6442477744,"@id":"ZwGdiFlattenPath"}
-{"/rva":30256,"/size":32,"/vaddr":6442481200,"@id":"ZwGdiSetColorSpace"}
-{"/rva":33712,"/size":32,"/vaddr":6442484656,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
-{"/rva":33936,"/size":32,"/vaddr":6442484880,"@id":"ZwRIMOnPnpNotification"}
+{"/rva":25232,"/size":0,"/vaddr":6442476176,"@id":"NtGdiDoBanding"}
+{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"NtMITSetLastInputRecipient"}
+{"/rva":26864,"/size":32,"/vaddr":6442477808,"@id":"ZwGdiFlattenPath"}
+{"/rva":30320,"/size":32,"/vaddr":6442481264,"@id":"ZwGdiSetColorSpace"}
+{"/rva":33776,"/size":32,"/vaddr":6442484720,"@id":"ZwRIMGetDevicePreparsedDataLockfree"}
+{"/rva":34000,"/size":32,"/vaddr":6442484944,"@id":"ZwRIMOnPnpNotification"}
 {"/rva":7984,"/size":32,"/vaddr":6442458928,"@id":"ZwUserScrollDC"}
-{"/rva":51344,"/size":32,"/vaddr":6442502288,"@id":"ZwUserSystemParametersInfoForDpi"}
+{"/rva":51440,"/size":32,"/vaddr":6442502384,"@id":"ZwUserSystemParametersInfoForDpi"}

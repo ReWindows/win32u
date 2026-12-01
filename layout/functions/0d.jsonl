@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13808,"/size":32,"@id":"NtDCompositionCreateAndBindSharedSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15856,"/size":32,"@id":"NtDxgkEnumAdapters3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26992,"/size":32,"@id":"NtGdiGetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27696,"/size":32,"@id":"NtGdiGetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtDxgkEnumAdapters3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27056,"/size":32,"@id":"NtGdiGetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27760,"/size":32,"@id":"NtGdiGetFontFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6928,"/size":32,"@id":"NtGdiPolyPolyDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6608,"/size":32,"@id":"NtUserFindExistingCursorIcon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38960,"/size":32,"@id":"NtUserGetClipCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":32,"@id":"NtUserGetClipCursor"}

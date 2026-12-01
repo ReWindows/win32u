@@ -1,9 +1,9 @@
-{"/rva":29936,"/size":0,"/vaddr":6442480880,"@id":"NtGdiScaleRgn"}
+{"/rva":30000,"/size":0,"/vaddr":6442480944,"@id":"NtGdiScaleRgn"}
 {"/rva":14768,"/size":32,"/vaddr":6442465712,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
-{"/rva":20560,"/size":32,"/vaddr":6442471504,"@id":"ZwGdiDdDDIExtractBundleObject"}
-{"/rva":21616,"/size":32,"/vaddr":6442472560,"@id":"ZwGdiDdDDILock2"}
+{"/rva":20624,"/size":32,"/vaddr":6442471568,"@id":"ZwGdiDdDDIExtractBundleObject"}
+{"/rva":21680,"/size":32,"/vaddr":6442472624,"@id":"ZwGdiDdDDILock2"}
 {"/rva":7952,"/size":32,"/vaddr":6442458896,"@id":"ZwGdiGetWidthTable"}
 {"/rva":8112,"/size":32,"/vaddr":6442459056,"@id":"ZwGdiPolyPatBlt"}
-{"/rva":34416,"/size":32,"/vaddr":6442485360,"@id":"ZwSetPointerDeviceInputSpace"}
-{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
-{"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserGetProcessDefaultLayout"}
+{"/rva":34480,"/size":32,"/vaddr":6442485424,"@id":"ZwSetPointerDeviceInputSpace"}
+{"/rva":39504,"/size":32,"/vaddr":6442490448,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}
+{"/rva":41232,"/size":32,"/vaddr":6442492176,"@id":"ZwUserGetProcessDefaultLayout"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":32,"@id":"NtGdiSelectPen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":32,"@id":"NtUserCreatePalmRejectionDelayZone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserDrawCaption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserGetPointerFrameTimes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":32,"@id":"NtUserPrepareForLogoff"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46352,"/size":32,"@id":"NtUserRegisterTasklist"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30192,"/size":32,"@id":"NtGdiSelectPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":32,"@id":"NtUserCreatePalmRejectionDelayZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37456,"/size":32,"@id":"NtUserDrawCaption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserGetPointerFrameTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45200,"/size":32,"@id":"NtUserPrepareForLogoff"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":32,"@id":"NtUserRegisterTasklist"}
