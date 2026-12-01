@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14800,"/size":32,"@id":"NtDCompositionSendDwmLpcMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31184,"/size":32,"@id":"NtGdiWidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43344,"/size":32,"@id":"NtUserInjectMouseInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14832,"/size":32,"@id":"NtDCompositionSendDwmLpcMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":32,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":32,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":32,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":32,"@id":"NtUserHungWindowFromGhostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43376,"/size":32,"@id":"NtUserInjectMouseInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":32,"@id":"NtUserSetForegroundRedirectionForActivationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":32,"@id":"NtUserUnregisterHotKey"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7376,"/size":32,"@id":"NtGdiCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":32,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6256,"/size":32,"@id":"NtGdiRectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"NtQueryCompositionSurfaceFrameRate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":32,"@id":"NtUserEnableShellWindowManagementBehavior"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47152,"/size":32,"@id":"NtUserRemoteShadowStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7408,"/size":32,"@id":"NtGdiCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21904,"/size":32,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":32,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6288,"/size":32,"@id":"NtGdiRectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":32,"@id":"NtQueryCompositionSurfaceFrameRate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38256,"/size":32,"@id":"NtUserEnableShellWindowManagementBehavior"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47184,"/size":32,"@id":"NtUserRemoteShadowStart"}

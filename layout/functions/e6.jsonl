@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15984,"/size":32,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9072,"/size":32,"@id":"NtGdiUnrealizeObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33776,"/size":32,"@id":"NtRIMFreeInputBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11664,"/size":32,"@id":"NtUserRealInternalGetMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":32,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9104,"/size":32,"@id":"NtGdiUnrealizeObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33808,"/size":32,"@id":"NtRIMFreeInputBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":32,"@id":"NtUserRealInternalGetMessage"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8240,"/size":32,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28624,"/size":32,"@id":"NtGdiGetStringBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34064,"/size":32,"@id":"NtRIMOnPnpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":32,"@id":"NtUserConvertPrimaryPointerToMouseDrag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10416,"/size":32,"@id":"NtUserScrollWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":32,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":32,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":32,"@id":"NtRIMOnPnpNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":32,"@id":"NtUserConvertPrimaryPointerToMouseDrag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":32,"@id":"NtUserScrollWindowEx"}

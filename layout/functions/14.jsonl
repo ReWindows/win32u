@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":32,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33968,"/size":32,"@id":"NtRIMGetSourceProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47568,"/size":32,"@id":"NtUserRestoreWindowDpiChanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21104,"/size":32,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":32,"@id":"NtRIMGetSourceProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47600,"/size":32,"@id":"NtUserRestoreWindowDpiChanges"}

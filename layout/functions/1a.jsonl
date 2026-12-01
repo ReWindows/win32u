@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12624,"/size":32,"@id":"NtGdiBeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23728,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24304,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11920,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":32,"@id":"NtUserRegisterCoreMessagingEndPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12656,"/size":32,"@id":"NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":32,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":32,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":32,"@id":"NtUserGetCursorFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":32,"@id":"NtUserRegisterCoreMessagingEndPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50384,"/size":32,"@id":"NtUserSetWatermarkStrings"}
