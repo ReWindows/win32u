@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":32,"@id":"NtFlipObjectSetMaximumBackchannelQueueDepth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28720,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":32,"@id":"NtModerncoreCreateGDIHwndTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42608,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserReportInertia"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16272,"/size":32,"@id":"NtFlipObjectSetMaximumBackchannelQueueDepth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17200,"/size":32,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28752,"/size":32,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31504,"/size":32,"@id":"NtModerncoreCreateGDIHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":32,"@id":"NtUserRemoveClipboardFormatListener"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42736,"/size":32,"@id":"NtUserReportInertia"}

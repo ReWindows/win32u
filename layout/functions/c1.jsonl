@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16784,"/size":32,"@id":"NtGdiCLIPOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24240,"/size":32,"@id":"NtGdiEndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":32,"@id":"NtGdiEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11824,"/size":32,"@id":"NtUserConvertMemHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":32,"@id":"NtUserGetHDevName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":32,"@id":"NtUserGetHDevName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":32,"@id":"NtUserRedrawWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":32,"@id":"NtUserSetProcessWindowStation"}

@@ -1,7 +1,7 @@
-{"/rva":22736,"/size":0,"/vaddr":6442473680,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":22768,"/size":0,"/vaddr":6442473712,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtGdiExtCreateRegion"}
-{"/rva":28624,"/size":0,"/vaddr":6442479568,"@id":"NtGdiSTROBJ_bEnum"}
-{"/rva":41264,"/size":0,"/vaddr":6442492208,"@id":"NtUserNotifyIMEStatus"}
-{"/rva":27600,"/size":32,"/vaddr":6442478544,"@id":"ZwGdiHLSurfGetInformation"}
-{"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"ZwRIMGetSourceProcessId"}
+{"/rva":28656,"/size":0,"/vaddr":6442479600,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":41296,"/size":0,"/vaddr":6442492240,"@id":"NtUserNotifyIMEStatus"}
+{"/rva":27632,"/size":32,"/vaddr":6442478576,"@id":"ZwGdiHLSurfGetInformation"}
+{"/rva":32688,"/size":32,"/vaddr":6442483632,"@id":"ZwRIMGetSourceProcessId"}
 {"/rva":5488,"/size":32,"/vaddr":6442456432,"@id":"ZwUserCallTwoParam"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21168,"/size":32,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21200,"/size":32,"@id":"NtGdiDdDDIOpenSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9456,"/size":32,"@id":"NtUserBuildNameList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4816,"/size":32,"@id":"NtUserCallMsgFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":32,"@id":"NtUserExcludeUpdateRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9328,"/size":32,"@id":"NtUserGetAtomName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":32,"@id":"NtUserHideCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42960,"/size":32,"@id":"NtUserSetAppImeLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45360,"/size":32,"@id":"NtUserTrackPopupMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42992,"/size":32,"@id":"NtUserSetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45392,"/size":32,"@id":"NtUserTrackPopupMenuEx"}

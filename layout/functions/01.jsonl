@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13872,"/size":32,"@id":"NtDCompositionGetChannels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20752,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20784,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":32,"@id":"NtGdiModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32304,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11280,"/size":32,"@id":"NtUserAttachThreadInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":32,"@id":"NtUserVkKeyScanEx"}
