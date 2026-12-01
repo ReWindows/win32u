@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21728,"/size":32,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25024,"/size":32,"@id":"NtGdiEndDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25152,"/size":32,"@id":"NtGdiEngAssociateSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":32,"@id":"NtGdiPolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29312,"/size":32,"@id":"NtGdiRemoveMergeFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":32,"@id":"NtUserAutoRotateScreen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21696,"/size":32,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24992,"/size":32,"@id":"NtGdiEndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25120,"/size":32,"@id":"NtGdiEngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29088,"/size":32,"@id":"NtGdiPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":32,"@id":"NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34784,"/size":32,"@id":"NtUserAutoRotateScreen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8832,"/size":32,"@id":"NtUserGetIconSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40096,"/size":32,"@id":"NtUserGetMessagePos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":32,"@id":"NtUserGetInteractiveControlDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":32,"@id":"NtUserGetMessagePos"}

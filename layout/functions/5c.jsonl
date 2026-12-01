@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23072,"/size":32,"@id":"NtGdiDdDDIReleaseSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23392,"/size":32,"@id":"NtGdiDdDDISetGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29920,"/size":32,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":32,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23360,"/size":32,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29888,"/size":32,"@id":"NtGdiSetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5408,"/size":32,"@id":"NtUserBeginPaint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":32,"@id":"NtUserClearForeground"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":32,"@id":"NtUserInjectGesture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35424,"/size":32,"@id":"NtUserClearForeground"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42624,"/size":32,"@id":"NtUserInjectGesture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7552,"/size":32,"@id":"NtUserMoveWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45504,"/size":32,"@id":"NtUserRegisterLPK"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46624,"/size":32,"@id":"NtUserRemoteThinwireStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45472,"/size":32,"@id":"NtUserRegisterLPK"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46592,"/size":32,"@id":"NtUserRemoteThinwireStats"}

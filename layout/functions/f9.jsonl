@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17856,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28000,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21984,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27968,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":32,"@id":"NtGdiSetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":32,"@id":"NtUserSuppressWindowDisplayChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52224,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":32,"@id":"NtUserSuppressWindowDisplayChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52192,"/size":6,"@id":"_guard_xfg_dispatch_icall_nop"}

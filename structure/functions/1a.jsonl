@@ -2,4 +2,5 @@
 {"@id":"NtGdiDdDDISetDisplayMode","symbol_ids":["NtGdiDdDDISetDisplayMode","ZwGdiDdDDISetDisplayMode"]}
 {"@id":"NtGdiDdDDISharedPrimaryLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryLockNotification","ZwGdiDdDDISharedPrimaryLockNotification"]}
 {"@id":"NtUserGetCursorFrameInfo","symbol_ids":["NtUserGetCursorFrameInfo","ZwUserGetCursorFrameInfo"]}
+{"@id":"NtUserRegisterCoreMessagingEndPoint","symbol_ids":["NtUserRegisterCoreMessagingEndPoint","ZwUserRegisterCoreMessagingEndPoint"]}
 {"@id":"NtUserSetWatermarkStrings","symbol_ids":["NtUserSetWatermarkStrings","ZwUserSetWatermarkStrings"]}
