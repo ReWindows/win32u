@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":32,"@id":"NtDCompositionSetMaterialProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtGdiAddRemoteMMInstanceToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30032,"/size":32,"@id":"NtIsOneCoreTransformMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"NtUserDisableImmersiveOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14480,"/size":32,"@id":"NtDCompositionSetMaterialProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":32,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30064,"/size":32,"@id":"NtIsOneCoreTransformMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33744,"/size":32,"@id":"NtUserDisableImmersiveOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6960,"/size":32,"@id":"NtUserGetClipboardSequenceNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40464,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40976,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40496,"/size":32,"@id":"NtUserRemoteStopScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41008,"/size":32,"@id":"NtUserSetChildWindowNoActivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11248,"/size":32,"@id":"NtUserSetWindowWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42672,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserShutdownBlockReasonQuery"}

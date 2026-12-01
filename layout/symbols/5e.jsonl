@@ -1,5 +1,5 @@
 {"/rva":13840,"/size":0,"/vaddr":6442464784,"@id":"NtDCompositionGetBatchId"}
-{"/rva":41808,"/size":0,"/vaddr":6442492752,"@id":"NtUserSetMirrorRendering"}
-{"/rva":27344,"/size":32,"/vaddr":6442478288,"@id":"ZwGdiGetTextExtentExW"}
-{"/rva":31696,"/size":32,"/vaddr":6442482640,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
-{"/rva":38864,"/size":32,"/vaddr":6442489808,"@id":"ZwUserLogicalToPhysicalPoint"}
+{"/rva":41840,"/size":0,"/vaddr":6442492784,"@id":"NtUserSetMirrorRendering"}
+{"/rva":27376,"/size":32,"/vaddr":6442478320,"@id":"ZwGdiGetTextExtentExW"}
+{"/rva":31728,"/size":32,"/vaddr":6442482672,"@id":"ZwSetCompositionSurfaceAnalogExclusive"}
+{"/rva":38896,"/size":32,"/vaddr":6442489840,"@id":"ZwUserLogicalToPhysicalPoint"}

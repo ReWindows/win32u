@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17104,"/size":32,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":32,"@id":"NtGdiDdDDIAbandonSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":32,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":32,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17488,"/size":32,"@id":"NtGdiDdDDIAbandonSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":32,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":32,"@id":"NtUserCloseClipboard"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34928,"/size":32,"@id":"NtUserGetAutoRotationState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":32,"@id":"NtUserGetAutoRotationState"}

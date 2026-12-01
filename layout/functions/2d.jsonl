@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":32,"@id":"NtDCompositionGetMaterialProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30576,"/size":32,"@id":"NtMITWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":32,"@id":"NtUserBuildHimcList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":32,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":32,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":32,"@id":"NtMITWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtUserBuildHimcList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":32,"@id":"NtUserInitializePointerDeviceInjection"}

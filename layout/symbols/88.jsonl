@@ -1,8 +1,8 @@
-{"/rva":24304,"/size":0,"/vaddr":6442475248,"@id":"NtGdiEngCopyBits"}
-{"/rva":28816,"/size":0,"/vaddr":6442479760,"@id":"NtGdiSelectClipPath"}
-{"/rva":36208,"/size":0,"/vaddr":6442487152,"@id":"NtUserGetPhysicalDeviceRect"}
-{"/rva":36976,"/size":0,"/vaddr":6442487920,"@id":"NtUserGetSystemDpiForProcess"}
-{"/rva":39280,"/size":0,"/vaddr":6442490224,"@id":"NtUserOpenThreadDesktop"}
+{"/rva":24336,"/size":0,"/vaddr":6442475280,"@id":"NtGdiEngCopyBits"}
+{"/rva":28848,"/size":0,"/vaddr":6442479792,"@id":"NtGdiSelectClipPath"}
+{"/rva":36240,"/size":0,"/vaddr":6442487184,"@id":"NtUserGetPhysicalDeviceRect"}
+{"/rva":37008,"/size":0,"/vaddr":6442487952,"@id":"NtUserGetSystemDpiForProcess"}
+{"/rva":39312,"/size":0,"/vaddr":6442490256,"@id":"NtUserOpenThreadDesktop"}
 {"/rva":13968,"/size":32,"/vaddr":6442464912,"@id":"ZwDCompositionGetFrameLegacyTokens"}
-{"/rva":37040,"/size":32,"/vaddr":6442487984,"@id":"ZwUserGetTouchInputInfo"}
+{"/rva":37072,"/size":32,"/vaddr":6442488016,"@id":"ZwUserGetTouchInputInfo"}
 {"/rva":8656,"/size":32,"/vaddr":6442459600,"@id":"ZwUserNotifyProcessCreate"}

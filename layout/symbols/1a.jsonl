@@ -1,9 +1,9 @@
 {"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"NtGdiBeginPath"}
-{"/rva":22288,"/size":0,"/vaddr":6442473232,"@id":"NtGdiDdDDISetDisplayMode"}
-{"/rva":22896,"/size":0,"/vaddr":6442473840,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/rva":22320,"/size":0,"/vaddr":6442473264,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/rva":22928,"/size":0,"/vaddr":6442473872,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":11568,"/size":0,"/vaddr":6442462512,"@id":"NtUserGetCursorFrameInfo"}
 {"/rva":4176,"/size":0,"/vaddr":6442455120,"@id":"NtUserYieldTask"}
-{"/rva":21616,"/size":32,"/vaddr":6442472560,"@id":"ZwGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":21648,"/size":32,"/vaddr":6442472592,"@id":"ZwGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":8176,"/size":32,"/vaddr":6442459120,"@id":"ZwGdiOffsetRgn"}
-{"/rva":43856,"/size":48,"/vaddr":6442494800,"@id":"ZwUserSetWindowLongPtr"}
+{"/rva":43888,"/size":48,"/vaddr":6442494832,"@id":"ZwUserSetWindowLongPtr"}
 {"/rva":7024,"/size":32,"/vaddr":6442457968,"@id":"ZwUserShowWindow"}

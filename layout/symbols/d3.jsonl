@@ -1,7 +1,7 @@
-{"/rva":18576,"/size":0,"/vaddr":6442469520,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":19024,"/size":0,"/vaddr":6442469968,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/rva":34352,"/size":0,"/vaddr":6442485296,"@id":"NtUserEnableIAMAccess"}
-{"/rva":36752,"/size":0,"/vaddr":6442487696,"@id":"NtUserGetRawInputData"}
-{"/rva":37872,"/size":0,"/vaddr":6442488816,"@id":"NtUserInitializeGenericHidInjection"}
+{"/rva":18608,"/size":0,"/vaddr":6442469552,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":34384,"/size":0,"/vaddr":6442485328,"@id":"NtUserEnableIAMAccess"}
+{"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"NtUserGetRawInputData"}
+{"/rva":37904,"/size":0,"/vaddr":6442488848,"@id":"NtUserInitializeGenericHidInjection"}
 {"/rva":5424,"/size":0,"/vaddr":6442456368,"@id":"NtUserShowCaret"}
-{"/rva":35824,"/size":32,"/vaddr":6442486768,"@id":"ZwUserGetInteractiveControlInfo"}
+{"/rva":35856,"/size":32,"/vaddr":6442486800,"@id":"ZwUserGetInteractiveControlInfo"}

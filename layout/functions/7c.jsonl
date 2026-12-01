@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19056,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27056,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19024,"/size":32,"@id":"NtGdiDdDDIDispMgrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":32,"@id":"NtGdiDdDDIDispMgrTargetOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":32,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":32,"@id":"NtSetCompositionSurfaceIndependentFlipInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40240,"/size":32,"@id":"NtUserRegisterTouchHitTestingWindow"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":32,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21008,"/size":32,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27120,"/size":32,"@id":"NtGdiGetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":32,"@id":"NtGdiSetMetaRgn"}

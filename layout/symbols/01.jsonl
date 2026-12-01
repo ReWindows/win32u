@@ -1,7 +1,7 @@
 {"/rva":13872,"/size":0,"/vaddr":6442464816,"@id":"NtDCompositionGetChannels"}
-{"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":20528,"/size":0,"/vaddr":6442471472,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":10672,"/size":0,"/vaddr":6442461616,"@id":"NtGdiModifyWorldTransform"}
-{"/rva":30992,"/size":0,"/vaddr":6442481936,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/rva":31024,"/size":0,"/vaddr":6442481968,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/rva":11376,"/size":0,"/vaddr":6442462320,"@id":"NtUserAttachThreadInput"}
 {"/rva":5520,"/size":0,"/vaddr":6442456464,"@id":"NtUserVkKeyScanEx"}
 {"/rva":12688,"/size":32,"/vaddr":6442463632,"@id":"ZwUserPaintDesktop"}

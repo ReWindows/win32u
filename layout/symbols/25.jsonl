@@ -1,5 +1,5 @@
 {"/rva":13808,"/size":0,"/vaddr":6442464752,"@id":"NtDCompositionEnableMMCSS"}
-{"/rva":16592,"/size":0,"/vaddr":6442467536,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":16624,"/size":0,"/vaddr":6442467568,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/rva":12016,"/size":0,"/vaddr":6442462960,"@id":"NtGdiCloseFigure"}
-{"/rva":31856,"/size":0,"/vaddr":6442482800,"@id":"NtSetCursorInputSpace"}
-{"/rva":39408,"/size":32,"/vaddr":6442490352,"@id":"ZwUserPhysicalToLogicalPoint"}
+{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtSetCursorInputSpace"}
+{"/rva":39440,"/size":32,"/vaddr":6442490384,"@id":"ZwUserPhysicalToLogicalPoint"}

@@ -1,8 +1,8 @@
-{"/rva":22800,"/size":0,"/vaddr":6442473744,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":23536,"/size":0,"/vaddr":6442474480,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":22832,"/size":0,"/vaddr":6442473776,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":23568,"/size":0,"/vaddr":6442474512,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":10544,"/size":0,"/vaddr":6442461488,"@id":"NtUserEnableMenuItem"}
 {"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtUserGetScrollBarInfo"}
-{"/rva":37328,"/size":0,"/vaddr":6442488272,"@id":"NtUserGetWindowGroupId"}
-{"/rva":21840,"/size":32,"/vaddr":6442472784,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":37360,"/size":0,"/vaddr":6442488304,"@id":"NtUserGetWindowGroupId"}
+{"/rva":21872,"/size":32,"/vaddr":6442472816,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/rva":10736,"/size":32,"/vaddr":6442461680,"@id":"ZwUserGetOpenClipboardWindow"}
-{"/rva":43344,"/size":32,"/vaddr":6442494288,"@id":"ZwUserUpdateLayeredWindow"}
+{"/rva":43376,"/size":32,"/vaddr":6442494320,"@id":"ZwUserUpdateLayeredWindow"}

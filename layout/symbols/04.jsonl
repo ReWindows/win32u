@@ -1,9 +1,9 @@
-{"/rva":17008,"/size":0,"/vaddr":6442467952,"@id":"NtGdiCreateHatchBrushInternal"}
-{"/rva":26384,"/size":0,"/vaddr":6442477328,"@id":"NtGdiGetEntry"}
-{"/rva":28112,"/size":0,"/vaddr":6442479056,"@id":"NtGdiPathToRegion"}
-{"/rva":41744,"/size":0,"/vaddr":6442492688,"@id":"NtUserSetMenuContextHelpId"}
-{"/rva":17200,"/size":32,"/vaddr":6442468144,"@id":"ZwGdiCreateSessionMappedDIBSection"}
-{"/rva":26768,"/size":32,"/vaddr":6442477712,"@id":"ZwGdiGetMiterLimit"}
-{"/rva":36240,"/size":32,"/vaddr":6442487184,"@id":"ZwUserGetPointerCursorId"}
+{"/rva":17040,"/size":0,"/vaddr":6442467984,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"NtGdiGetEntry"}
+{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"NtGdiPathToRegion"}
+{"/rva":41776,"/size":0,"/vaddr":6442492720,"@id":"NtUserSetMenuContextHelpId"}
+{"/rva":17232,"/size":32,"/vaddr":6442468176,"@id":"ZwGdiCreateSessionMappedDIBSection"}
+{"/rva":26800,"/size":32,"/vaddr":6442477744,"@id":"ZwGdiGetMiterLimit"}
+{"/rva":36272,"/size":32,"/vaddr":6442487216,"@id":"ZwUserGetPointerCursorId"}
 {"/rva":5104,"/size":32,"/vaddr":6442456048,"@id":"ZwUserKillTimer"}
-{"/rva":40272,"/size":32,"/vaddr":6442491216,"@id":"ZwUserRegisterUserApiHook"}
+{"/rva":40304,"/size":32,"/vaddr":6442491248,"@id":"ZwUserRegisterUserApiHook"}
