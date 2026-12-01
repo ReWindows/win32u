@@ -1,4 +1,2 @@
 {"@id":"NtGdiDdDDIDestroyHwQueue","symbol_ids":["NtGdiDdDDIDestroyHwQueue","ZwGdiDdDDIDestroyHwQueue"]}
 {"@id":"NtGdiDdDDIWaitForVerticalBlankEvent","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent","ZwGdiDdDDIWaitForVerticalBlankEvent"]}
-{"@id":"NtGdiSTROBJ_vEnumStart","symbol_ids":["NtGdiSTROBJ_vEnumStart","ZwGdiSTROBJ_vEnumStart"]}
-{"@id":"NtUserSetWindowsHookEx","symbol_ids":["NtUserSetWindowsHookEx","ZwUserSetWindowsHookEx"]}

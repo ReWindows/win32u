@@ -1,9 +1,5 @@
-{"/rva":15440,"/size":0,"/vaddr":6442466384,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/rva":17488,"/size":0,"/vaddr":6442468432,"@id":"NtGdiDdDDICreateSynchronizationObject"}
-{"/rva":7472,"/size":0,"/vaddr":6442458416,"@id":"NtGdiGetAndSetDCDword"}
-{"/rva":6352,"/size":0,"/vaddr":6442457296,"@id":"NtGdiGetAppClipBox"}
-{"/rva":39984,"/size":0,"/vaddr":6442490928,"@id":"NtUserSetSystemCursor"}
-{"/rva":40368,"/size":0,"/vaddr":6442491312,"@id":"NtUserSetWindowShowState"}
-{"/rva":19440,"/size":32,"/vaddr":6442470384,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/rva":10000,"/size":32,"/vaddr":6442460944,"@id":"ZwGdiRectInRegion"}
-{"/rva":28048,"/size":32,"/vaddr":6442478992,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":4912,"/size":0,"/vaddr":6442455856,"@id":"NtCompositorNotifyForegroundChanged"}
+{"/rva":7952,"/size":0,"/vaddr":6442458896,"@id":"NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":9904,"/size":32,"/vaddr":6442460848,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":4624,"/size":32,"/vaddr":6442455568,"@id":"ZwGdiRectInRegion"}
+{"/rva":13520,"/size":32,"/vaddr":6442464464,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}

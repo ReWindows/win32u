@@ -1,9 +1,5 @@
-{"/rva":14608,"/size":0,"/vaddr":6442465552,"@id":"NtDCompositionUpdatePointerCapture"}
-{"/rva":21808,"/size":0,"/vaddr":6442472752,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
-{"/rva":23600,"/size":0,"/vaddr":6442474544,"@id":"NtGdiEngLineTo"}
-{"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"NtUpdateInputSinkTransforms"}
-{"/rva":36144,"/size":0,"/vaddr":6442487088,"@id":"NtUserInjectGenericHidInput"}
-{"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"NtUserInvalidateRgn"}
-{"/rva":15696,"/size":32,"/vaddr":6442466640,"@id":"ZwGdiClearBitmapAttributes"}
-{"/rva":5968,"/size":32,"/vaddr":6442456912,"@id":"ZwUserRegisterWindowMessage"}
-{"/rva":39792,"/size":32,"/vaddr":6442490736,"@id":"ZwUserSetProcessDpiAwarenessContext"}
+{"/rva":6416,"/size":0,"/vaddr":6442457360,"@id":"NtDCompositionUpdatePointerCapture"}
+{"/rva":12272,"/size":0,"/vaddr":6442463216,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"NtUpdateInputSinkTransforms"}
+{"/rva":17424,"/size":0,"/vaddr":6442468368,"@id":"NtUserInjectGenericHidInput"}
+{"/rva":17968,"/size":32,"/vaddr":6442468912,"@id":"ZwUserSetProcessDpiAwarenessContext"}

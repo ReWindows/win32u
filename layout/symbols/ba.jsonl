@@ -1,6 +1,2 @@
-{"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"NtGdiDdDDICreateDevice"}
-{"/rva":7664,"/size":0,"/vaddr":6442458608,"@id":"NtUserFindWindowEx"}
-{"/rva":10992,"/size":0,"/vaddr":6442461936,"@id":"NtUserSetInformationThread"}
-{"/rva":24432,"/size":32,"/vaddr":6442475376,"@id":"ZwGdiFontIsLinked"}
-{"/rva":26544,"/size":32,"/vaddr":6442477488,"@id":"ZwGdiInitSpool"}
-{"/rva":40208,"/size":32,"/vaddr":6442491152,"@id":"ZwUserSetWindowCompositionAttribute"}
+{"/rva":4944,"/size":0,"/vaddr":6442455888,"@id":"NtCompositorUpdateLastInputTime"}
+{"/rva":7632,"/size":0,"/vaddr":6442458576,"@id":"NtGdiDdDDICreateDevice"}

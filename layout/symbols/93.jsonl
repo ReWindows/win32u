@@ -1,7 +1,3 @@
-{"/rva":19760,"/size":0,"/vaddr":6442470704,"@id":"NtGdiDdDDIOpenResource"}
-{"/rva":10576,"/size":0,"/vaddr":6442461520,"@id":"NtGdiFillRgn"}
-{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"NtUserBitBltSysBmp"}
-{"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"NtUserGetDManipHookInitFunction"}
-{"/rva":7376,"/size":0,"/vaddr":6442458320,"@id":"NtUserGetWindowDC"}
-{"/rva":13968,"/size":32,"/vaddr":6442464912,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
-{"/rva":28944,"/size":32,"/vaddr":6442479888,"@id":"ZwMITBindInputTypeToMonitors"}
+{"/rva":10224,"/size":0,"/vaddr":6442461168,"@id":"NtGdiDdDDIOpenResource"}
+{"/rva":5840,"/size":32,"/vaddr":6442456784,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
+{"/rva":13680,"/size":32,"/vaddr":6442464624,"@id":"ZwMITBindInputTypeToMonitors"}

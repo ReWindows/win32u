@@ -1,3 +1,0 @@
-{"@id":"NtUserGetAncestor","symbol_ids":["NtUserGetAncestor","ZwUserGetAncestor"]}
-{"@id":"NtUserOpenDesktop","symbol_ids":["NtUserOpenDesktop","ZwUserOpenDesktop"]}
-{"@id":"NtUserRegisterWindowMessage","symbol_ids":["NtUserRegisterWindowMessage","ZwUserRegisterWindowMessage"]}

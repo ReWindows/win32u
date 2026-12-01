@@ -1,8 +1,3 @@
-{"/rva":5680,"/size":0,"/vaddr":6442456624,"@id":"NtGdiExtSelectClipRgn"}
-{"/rva":24432,"/size":0,"/vaddr":6442475376,"@id":"NtGdiFontIsLinked"}
-{"/rva":33872,"/size":0,"/vaddr":6442484816,"@id":"NtUserGetGuiResources"}
-{"/rva":34704,"/size":0,"/vaddr":6442485648,"@id":"NtUserGetPointerInputTransform"}
-{"/rva":35056,"/size":0,"/vaddr":6442486000,"@id":"NtUserGetRawPointerDeviceData"}
-{"/rva":29104,"/size":32,"/vaddr":6442480048,"@id":"ZwMITDisableMouseIntercept"}
-{"/rva":32080,"/size":32,"/vaddr":6442483024,"@id":"ZwUserDisableImmersiveOwner"}
-{"/rva":6736,"/size":32,"/vaddr":6442457680,"@id":"ZwUserGetIconInfo"}
+{"/rva":17040,"/size":0,"/vaddr":6442467984,"@id":"NtUserGetPointerInputTransform"}
+{"/rva":17168,"/size":0,"/vaddr":6442468112,"@id":"NtUserGetRawPointerDeviceData"}
+{"/rva":13840,"/size":32,"/vaddr":6442464784,"@id":"ZwMITDisableMouseIntercept"}

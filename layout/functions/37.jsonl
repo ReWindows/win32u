@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13168,"/size":32,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19952,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20016,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25072,"/size":32,"@id":"NtGdiGetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":32,"@id":"NtUserGetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35024,"/size":32,"@id":"NtUserGetRawInputDeviceList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38384,"/size":32,"@id":"NtUserRemoteConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5072,"/size":32,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10416,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}

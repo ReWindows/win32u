@@ -1,4 +1,4 @@
 {"@id":"NtDCompositionReleaseAllResources","symbol_ids":["NtDCompositionReleaseAllResources","ZwDCompositionReleaseAllResources"]}
 {"@id":"NtGdiFlush","symbol_ids":["NtGdiFlush","ZwGdiFlush"]}
-{"@id":"NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["NtGdiPATHOBJ_bEnumClipLines","ZwGdiPATHOBJ_bEnumClipLines"]}
+{"@id":"NtModerncoreRegisterNavigationWindowHandle","symbol_ids":["NtModerncoreRegisterNavigationWindowHandle","ZwModerncoreRegisterNavigationWindowHandle"]}
 {"@id":"NtUserClipCursor","symbol_ids":["NtUserClipCursor","ZwUserClipCursor"]}

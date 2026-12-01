@@ -1,9 +1,3 @@
-{"/rva":15856,"/size":0,"/vaddr":6442466800,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/rva":9040,"/size":0,"/vaddr":6442459984,"@id":"NtGdiCreateDIBSection"}
-{"/rva":7760,"/size":0,"/vaddr":6442458704,"@id":"NtGdiGetNearestColor"}
-{"/rva":31728,"/size":0,"/vaddr":6442482672,"@id":"NtUserCreateDCompositionHwndTarget"}
-{"/rva":41424,"/size":0,"/vaddr":6442492368,"@id":"NtUserWaitAvailableMessageEx"}
-{"/rva":13008,"/size":32,"/vaddr":6442463952,"@id":"ZwCompositionInputThread"}
-{"/rva":13136,"/size":32,"/vaddr":6442464080,"@id":"ZwCreateImplicitCompositionInputSink"}
-{"/rva":24208,"/size":32,"/vaddr":6442475152,"@id":"ZwGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":34928,"/size":32,"/vaddr":6442485872,"@id":"ZwUserGetRawInputBuffer"}
+{"/rva":16368,"/size":0,"/vaddr":6442467312,"@id":"NtUserCreateDCompositionHwndTarget"}
+{"/rva":4816,"/size":32,"/vaddr":6442455760,"@id":"ZwCompositionInputThread"}
+{"/rva":5040,"/size":32,"/vaddr":6442455984,"@id":"ZwCreateImplicitCompositionInputSink"}

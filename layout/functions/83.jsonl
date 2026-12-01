@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15696,"/size":32,"@id":"NtGdiClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":32,"@id":"NtGdiCreateColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8048,"/size":32,"@id":"NtUserGetControlBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":32,"@id":"NtUserSetSysColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7408,"/size":32,"@id":"NtGdiDdDDICloseAdapter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":32,"@id":"NtUserSetSysColors"}

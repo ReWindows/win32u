@@ -1,5 +1,2 @@
 {"@id":"NtDCompositionEnableDDASupport","symbol_ids":["NtDCompositionEnableDDASupport","ZwDCompositionEnableDDASupport"]}
-{"@id":"NtGdiCreateHatchBrushInternal","symbol_ids":["NtGdiCreateHatchBrushInternal","ZwGdiCreateHatchBrushInternal"]}
 {"@id":"NtGdiGetEntry","symbol_ids":["NtGdiGetEntry","ZwGdiGetEntry"]}
-{"@id":"NtGdiPathToRegion","symbol_ids":["NtGdiPathToRegion","ZwGdiPathToRegion"]}
-{"@id":"NtUserSetMenuContextHelpId","symbol_ids":["NtUserSetMenuContextHelpId","ZwUserSetMenuContextHelpId"]}

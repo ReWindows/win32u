@@ -1,8 +1,2 @@
-{"/rva":9616,"/size":0,"/vaddr":6442460560,"@id":"NtGdiCreatePatternBrushInternal"}
-{"/rva":20400,"/size":0,"/vaddr":6442471344,"@id":"NtGdiDdDDIQueryAllocationResidency"}
-{"/rva":24144,"/size":0,"/vaddr":6442475088,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":27408,"/size":0,"/vaddr":6442478352,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/rva":30544,"/size":0,"/vaddr":6442481488,"@id":"NtSetCompositionSurfaceHDRMetaData"}
-{"/rva":36912,"/size":0,"/vaddr":6442487856,"@id":"NtUserLogicalToPhysicalPoint"}
-{"/rva":6640,"/size":0,"/vaddr":6442457584,"@id":"NtUserSetProp"}
-{"/rva":6448,"/size":32,"/vaddr":6442457392,"@id":"ZwUserRemoveProp"}
+{"/rva":10864,"/size":0,"/vaddr":6442461808,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/rva":15888,"/size":0,"/vaddr":6442466832,"@id":"NtSetCompositionSurfaceHDRMetaData"}

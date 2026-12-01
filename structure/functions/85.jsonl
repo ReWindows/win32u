@@ -1,2 +1,2 @@
-{"@id":"NtUserIsTouchWindow","symbol_ids":["NtUserIsTouchWindow","ZwUserIsTouchWindow"]}
-{"@id":"NtUserSetKeyboardState","symbol_ids":["NtUserSetKeyboardState","ZwUserSetKeyboardState"]}
+{"@id":"NtCompositorNotifyExitWindows","symbol_ids":["NtCompositorNotifyExitWindows","ZwCompositorNotifyExitWindows"]}
+{"@id":"NtMITEnableBaseWindowInputDelivery","symbol_ids":["NtMITEnableBaseWindowInputDelivery","ZwMITEnableBaseWindowInputDelivery"]}

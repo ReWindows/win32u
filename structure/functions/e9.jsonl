@@ -1,6 +1,2 @@
-{"@id":"NtGdiConvertMetafileRect","symbol_ids":["NtGdiConvertMetafileRect","ZwGdiConvertMetafileRect"]}
 {"@id":"NtGdiDdDDICreateDCFromMemory","symbol_ids":["NtGdiDdDDICreateDCFromMemory","ZwGdiDdDDICreateDCFromMemory"]}
-{"@id":"NtGdiScaleViewportExtEx","symbol_ids":["NtGdiScaleViewportExtEx","ZwGdiScaleViewportExtEx"]}
-{"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver","ZwGdiUnloadPrinterDriver"]}
 {"@id":"NtTokenManagerConfirmOutstandingAnalogToken","symbol_ids":["NtTokenManagerConfirmOutstandingAnalogToken","ZwTokenManagerConfirmOutstandingAnalogToken"]}
-{"@id":"NtUserWaitForInputIdle","symbol_ids":["NtUserWaitForInputIdle","ZwUserWaitForInputIdle"]}

@@ -1,8 +1,0 @@
-{"@id":"NtGdiCreateCompatibleBitmap","symbol_ids":["NtGdiCreateCompatibleBitmap","ZwGdiCreateCompatibleBitmap"]}
-{"@id":"NtGdiInitSpool","symbol_ids":["NtGdiInitSpool","ZwGdiInitSpool"]}
-{"@id":"NtGdiSetFontEnumeration","symbol_ids":["NtGdiSetFontEnumeration","ZwGdiSetFontEnumeration"]}
-{"@id":"NtGdiUMPDEngFreeUserMem","symbol_ids":["NtGdiUMPDEngFreeUserMem","ZwGdiUMPDEngFreeUserMem"]}
-{"@id":"NtUserGetKeyState","symbol_ids":["NtUserGetKeyState","ZwUserGetKeyState"]}
-{"@id":"NtUserGetSystemMenu","symbol_ids":["NtUserGetSystemMenu","ZwUserGetSystemMenu"]}
-{"@id":"NtUserUnregisterUserApiHook","symbol_ids":["NtUserUnregisterUserApiHook","ZwUserUnregisterUserApiHook"]}
-{"@id":"NtUserValidateTimerCallback","symbol_ids":["NtUserValidateTimerCallback","ZwUserValidateTimerCallback"]}

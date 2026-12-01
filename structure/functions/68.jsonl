@@ -1,6 +1,4 @@
 {"@id":"NtDCompositionUpdatePointerCapture","symbol_ids":["NtDCompositionUpdatePointerCapture","ZwDCompositionUpdatePointerCapture"]}
 {"@id":"NtGdiDdDDISharedPrimaryUnLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryUnLockNotification","ZwGdiDdDDISharedPrimaryUnLockNotification"]}
-{"@id":"NtGdiEngLineTo","symbol_ids":["NtGdiEngLineTo","ZwGdiEngLineTo"]}
 {"@id":"NtUpdateInputSinkTransforms","symbol_ids":["NtUpdateInputSinkTransforms","ZwUpdateInputSinkTransforms"]}
 {"@id":"NtUserInjectGenericHidInput","symbol_ids":["NtUserInjectGenericHidInput","ZwUserInjectGenericHidInput"]}
-{"@id":"NtUserInvalidateRgn","symbol_ids":["NtUserInvalidateRgn","ZwUserInvalidateRgn"]}

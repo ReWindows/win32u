@@ -1,9 +1,4 @@
-{"/rva":17456,"/size":0,"/vaddr":6442468400,"@id":"NtGdiDdDDICreateSwapChain"}
-{"/rva":19888,"/size":0,"/vaddr":6442470832,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
-{"/rva":23312,"/size":0,"/vaddr":6442474256,"@id":"NtGdiEngCreateDeviceSurface"}
-{"/rva":6032,"/size":0,"/vaddr":6442456976,"@id":"NtGdiSelectFont"}
-{"/rva":39920,"/size":0,"/vaddr":6442490864,"@id":"NtUserSetShellWindowEx"}
-{"/rva":41520,"/size":0,"/vaddr":6442492464,"@id":"NtUserWaitForRedirectionStartComplete"}
-{"/rva":17040,"/size":32,"/vaddr":6442467984,"@id":"ZwGdiDdDDICreateBundleObject"}
-{"/rva":24752,"/size":32,"/vaddr":6442475696,"@id":"ZwGdiGetCertificateSize"}
-{"/rva":40496,"/size":32,"/vaddr":6442491440,"@id":"ZwUserShutdownBlockReasonCreate"}
+{"/rva":7920,"/size":0,"/vaddr":6442458864,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/rva":10352,"/size":0,"/vaddr":6442461296,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":7504,"/size":32,"/vaddr":6442458448,"@id":"ZwGdiDdDDICreateBundleObject"}
+{"/rva":13168,"/size":32,"/vaddr":6442464112,"@id":"ZwGdiGetCertificateSize"}

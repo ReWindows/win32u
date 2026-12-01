@@ -1,9 +1,3 @@
-{"/rva":15792,"/size":0,"/vaddr":6442466736,"@id":"NtGdiConfigureOPMProtectedOutput"}
-{"/rva":19856,"/size":0,"/vaddr":6442470800,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/rva":25968,"/size":0,"/vaddr":6442476912,"@id":"NtGdiGetProcessSessionFonts"}
-{"/rva":11088,"/size":0,"/vaddr":6442462032,"@id":"NtGdiSetMetaRgn"}
-{"/rva":16144,"/size":32,"/vaddr":6442467088,"@id":"ZwGdiCreateServerMetaFile"}
-{"/rva":25040,"/size":32,"/vaddr":6442475984,"@id":"ZwGdiGetDeviceCapsAll"}
-{"/rva":8848,"/size":32,"/vaddr":6442459792,"@id":"ZwGdiGetTextExtent"}
-{"/rva":35024,"/size":32,"/vaddr":6442485968,"@id":"ZwUserGetRawInputDeviceList"}
-{"/rva":11664,"/size":32,"/vaddr":6442462608,"@id":"ZwUserProcessConnect"}
+{"/rva":6800,"/size":0,"/vaddr":6442457744,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/rva":10320,"/size":0,"/vaddr":6442461264,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/rva":13296,"/size":32,"/vaddr":6442464240,"@id":"ZwGdiGetDeviceCapsAll"}

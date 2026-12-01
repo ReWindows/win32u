@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36592,"/size":32,"@id":"NtUserIsTouchWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11440,"/size":32,"@id":"NtUserSetKeyboardState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4880,"/size":32,"@id":"NtCompositorNotifyExitWindows"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13872,"/size":32,"@id":"NtMITEnableBaseWindowInputDelivery"}

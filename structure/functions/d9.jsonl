@@ -1,3 +1,2 @@
 {"@id":"NtFlipObjectOpen","symbol_ids":["NtFlipObjectOpen","ZwFlipObjectOpen"]}
 {"@id":"NtGdiDdDDIOpenKeyedMutex","symbol_ids":["NtGdiDdDDIOpenKeyedMutex","ZwGdiDdDDIOpenKeyedMutex"]}
-{"@id":"NtUserSetScrollInfo","symbol_ids":["NtUserSetScrollInfo","ZwUserSetScrollInfo"]}

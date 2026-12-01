@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20368,"/size":32,"@id":"NtGdiDdDDIQueryAdapterInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22672,"/size":32,"@id":"NtGdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25904,"/size":32,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":32,"@id":"NtUserDispatchMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6384,"/size":32,"@id":"NtUserGetAsyncKeyState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10832,"/size":32,"@id":"NtGdiDdDDIQueryAdapterInfo"}

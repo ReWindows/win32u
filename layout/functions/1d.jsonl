@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":32,"@id":"NtGdiDrawStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":32,"@id":"NtGdiGetGammaRampCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":32,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":32,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13360,"/size":32,"@id":"NtGdiGetGammaRampCapability"}

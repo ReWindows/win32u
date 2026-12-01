@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16304,"/size":32,"@id":"NtGdiDDCCIGetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23408,"/size":32,"@id":"NtGdiEngDeletePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24784,"/size":32,"@id":"NtGdiGetCertificateSizeByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25008,"/size":32,"@id":"NtGdiGetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":32,"@id":"NtGdiGetWidthTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4560,"/size":32,"@id":"NtGdiSelectBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28048,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33168,"/size":32,"@id":"NtUserGetAppImeLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtUserGetWindowPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13200,"/size":32,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13264,"/size":32,"@id":"NtGdiGetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}

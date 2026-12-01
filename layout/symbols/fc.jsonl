@@ -1,7 +1,3 @@
-{"/rva":14512,"/size":0,"/vaddr":6442465456,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
-{"/rva":18224,"/size":0,"/vaddr":6442469168,"@id":"NtGdiDdDDIFlipOverlay"}
-{"/rva":34928,"/size":0,"/vaddr":6442485872,"@id":"NtUserGetRawInputBuffer"}
-{"/rva":37040,"/size":0,"/vaddr":6442487984,"@id":"NtUserMagGetContextInformation"}
-{"/rva":19984,"/size":32,"/vaddr":6442470928,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}
-{"/rva":33584,"/size":32,"/vaddr":6442484528,"@id":"ZwUserGetDesktopID"}
-{"/rva":36592,"/size":32,"/vaddr":6442487536,"@id":"ZwUserIsTouchWindow"}
+{"/rva":6320,"/size":0,"/vaddr":6442457264,"@id":"NtDCompositionTelemetryTouchInteractionBegin"}
+{"/rva":8688,"/size":0,"/vaddr":6442459632,"@id":"NtGdiDdDDIFlipOverlay"}
+{"/rva":10448,"/size":32,"/vaddr":6442461392,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}

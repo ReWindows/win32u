@@ -1,3 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10928,"/size":32,"@id":"NtUserConsoleControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":32,"@id":"NtUserGetThreadState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":32,"@id":"NtUserScrollDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":32,"@id":"NtUserGetThreadState"}

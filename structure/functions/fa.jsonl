@@ -1,5 +1,3 @@
 {"@id":"NtCreateCompositionInputSink","symbol_ids":["NtCreateCompositionInputSink","ZwCreateCompositionInputSink"]}
 {"@id":"NtGdiDdDDIEnumAdapters","symbol_ids":["NtGdiDdDDIEnumAdapters","ZwGdiDdDDIEnumAdapters"]}
 {"@id":"NtGdiGetRgnBox","symbol_ids":["NtGdiGetRgnBox","ZwGdiGetRgnBox"]}
-{"@id":"NtUserCopyAcceleratorTable","symbol_ids":["NtUserCopyAcceleratorTable","ZwUserCopyAcceleratorTable"]}
-{"@id":"NtUserSetWindowFNID","symbol_ids":["NtUserSetWindowFNID","ZwUserSetWindowFNID"]}

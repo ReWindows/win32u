@@ -1,10 +1,7 @@
-{"/rva":14288,"/size":0,"/vaddr":6442465232,"@id":"NtDCompositionSetDebugCounter"}
-{"/rva":16816,"/size":0,"/vaddr":6442467760,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
-{"/rva":5456,"/size":0,"/vaddr":6442456400,"@id":"NtUserCallHwndParamLock"}
-{"/rva":15536,"/size":32,"/vaddr":6442466480,"@id":"ZwGdiCLIPOBJ_cEnumStart"}
-{"/rva":8336,"/size":32,"/vaddr":6442459280,"@id":"ZwGdiCreateRectRgn"}
-{"/rva":20560,"/size":32,"/vaddr":6442471504,"@id":"ZwGdiDdDDIQueryProtectedSessionStatus"}
-{"/rva":21456,"/size":32,"/vaddr":6442472400,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityBand"}
-{"/rva":25872,"/size":32,"/vaddr":6442476816,"@id":"ZwGdiGetPerBandInfo"}
-{"/rva":29424,"/size":32,"/vaddr":6442480368,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
-{"/rva":41736,"/size":0,"/vaddr":6442492680,"@id":"gDispatchTableValues"}
+{"/rva":6096,"/size":0,"/vaddr":6442457040,"@id":"NtDCompositionSetDebugCounter"}
+{"/rva":7280,"/size":0,"/vaddr":6442458224,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":4560,"/size":32,"/vaddr":6442455504,"@id":"ZwGdiCreateRectRgn"}
+{"/rva":11024,"/size":32,"/vaddr":6442461968,"@id":"ZwGdiDdDDIQueryProtectedSessionStatus"}
+{"/rva":11920,"/size":32,"/vaddr":6442462864,"@id":"ZwGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/rva":14768,"/size":32,"/vaddr":6442465712,"@id":"ZwOpenCompositionSurfaceDirtyRegion"}
+{"/rva":18184,"/size":0,"/vaddr":6442469128,"@id":"gDispatchTableValues"}

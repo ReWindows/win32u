@@ -1,5 +1,1 @@
-{"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"NtGdiCreateMetafileDC"}
-{"/rva":23504,"/size":0,"/vaddr":6442474448,"@id":"NtGdiEngEraseSurface"}
-{"/rva":31888,"/size":0,"/vaddr":6442482832,"@id":"NtUserCtxDisplayIOCtl"}
-{"/rva":32240,"/size":32,"/vaddr":6442483184,"@id":"ZwUserDisplayConfigSetDeviceInfo"}
-{"/rva":38320,"/size":32,"/vaddr":6442489264,"@id":"ZwUserReleaseDC"}
+{"/rva":16528,"/size":32,"/vaddr":6442467472,"@id":"ZwUserDisplayConfigSetDeviceInfo"}

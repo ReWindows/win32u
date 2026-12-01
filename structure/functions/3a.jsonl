@@ -1,3 +1,2 @@
-{"@id":"NtGdiSetBoundsRect","symbol_ids":["NtGdiSetBoundsRect","ZwGdiSetBoundsRect"]}
-{"@id":"NtUserDragDetect","symbol_ids":["NtUserDragDetect","ZwUserDragDetect"]}
+{"@id":"NtMITProcessDelegateCapturedPointers","symbol_ids":["NtMITProcessDelegateCapturedPointers","ZwMITProcessDelegateCapturedPointers"]}
 {"@id":"NtUserGetDC","symbol_ids":["NtUserGetDC","ZwUserGetDC"]}

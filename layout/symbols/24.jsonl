@@ -1,9 +1,3 @@
-{"/rva":22928,"/size":0,"/vaddr":6442473872,"@id":"NtGdiEndDoc"}
-{"/rva":23056,"/size":0,"/vaddr":6442474000,"@id":"NtGdiEngAssociateSurface"}
-{"/rva":27056,"/size":0,"/vaddr":6442478000,"@id":"NtGdiPolyDraw"}
-{"/rva":27248,"/size":0,"/vaddr":6442478192,"@id":"NtGdiRemoveMergeFont"}
-{"/rva":31056,"/size":0,"/vaddr":6442482000,"@id":"NtUserAutoRotateScreen"}
-{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"NtUserGetIconSize"}
-{"/rva":34064,"/size":0,"/vaddr":6442485008,"@id":"NtUserGetInteractiveControlDeviceInfo"}
-{"/rva":17392,"/size":32,"/vaddr":6442468336,"@id":"ZwGdiDdDDICreatePagingQueue"}
-{"/rva":17744,"/size":32,"/vaddr":6442468688,"@id":"ZwGdiDdDDIDestroyHwQueue"}
+{"/rva":14000,"/size":0,"/vaddr":6442464944,"@id":"NtMITInjectLegacyISMTouchFrame"}
+{"/rva":7856,"/size":32,"/vaddr":6442458800,"@id":"ZwGdiDdDDICreatePagingQueue"}
+{"/rva":8208,"/size":32,"/vaddr":6442459152,"@id":"ZwGdiDdDDIDestroyHwQueue"}

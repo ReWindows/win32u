@@ -1,6 +1,1 @@
 {"@id":"NtDCompositionGetFrameStatistics","symbol_ids":["NtDCompositionGetFrameStatistics","ZwDCompositionGetFrameStatistics"]}
-{"@id":"NtGdiDoPalette","symbol_ids":["NtGdiDoPalette","ZwGdiDoPalette"]}
-{"@id":"NtGdiSetBrushAttributes","symbol_ids":["NtGdiSetBrushAttributes","ZwGdiSetBrushAttributes"]}
-{"@id":"NtGdiSetSizeDevice","symbol_ids":["NtGdiSetSizeDevice","ZwGdiSetSizeDevice"]}
-{"@id":"NtUserPeekMessage","symbol_ids":["NtUserPeekMessage","ZwUserPeekMessage"]}
-{"@id":"NtUserSetLayeredWindowAttributes","symbol_ids":["NtUserSetLayeredWindowAttributes","ZwUserSetLayeredWindowAttributes"]}

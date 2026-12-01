@@ -1,5 +1,1 @@
-{"@id":"NtGdiCreateBitmapFromDxSurface","symbol_ids":["NtGdiCreateBitmapFromDxSurface","ZwGdiCreateBitmapFromDxSurface"]}
-{"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection","ZwGdiCreateDIBSection"]}
-{"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor","ZwGdiGetNearestColor"]}
 {"@id":"NtUserCreateDCompositionHwndTarget","symbol_ids":["NtUserCreateDCompositionHwndTarget","ZwUserCreateDCompositionHwndTarget"]}
-{"@id":"NtUserWaitAvailableMessageEx","symbol_ids":["NtUserWaitAvailableMessageEx","ZwUserWaitAvailableMessageEx"]}

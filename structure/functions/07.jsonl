@@ -1,8 +1,2 @@
 {"@id":"NtGdiDdDDIReclaimAllocations2","symbol_ids":["NtGdiDdDDIReclaimAllocations2","ZwGdiDdDDIReclaimAllocations2"]}
-{"@id":"NtGdiFullscreenControl","symbol_ids":["NtGdiFullscreenControl","ZwGdiFullscreenControl"]}
-{"@id":"NtGdiPolyTextOutW","symbol_ids":["NtGdiPolyTextOutW","ZwGdiPolyTextOutW"]}
-{"@id":"NtGdiUnmapMemFont","symbol_ids":["NtGdiUnmapMemFont","ZwGdiUnmapMemFont"]}
 {"@id":"NtUserDelegateCapturePointers","symbol_ids":["NtUserDelegateCapturePointers","ZwUserDelegateCapturePointers"]}
-{"@id":"NtUserGetClipboardOwner","symbol_ids":["NtUserGetClipboardOwner","ZwUserGetClipboardOwner"]}
-{"@id":"NtUserMinMaximize","symbol_ids":["NtUserMinMaximize","ZwUserMinMaximize"]}
-{"@id":"NtUserSetCapture","symbol_ids":["NtUserSetCapture","ZwUserSetCapture"]}

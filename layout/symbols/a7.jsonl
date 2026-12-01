@@ -1,8 +1,6 @@
-{"/rva":14096,"/size":0,"/vaddr":6442465040,"@id":"NtDCompositionReleaseAllResources"}
-{"/rva":4784,"/size":0,"/vaddr":6442455728,"@id":"NtGdiFlush"}
-{"/rva":26864,"/size":0,"/vaddr":6442477808,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"NtUserClipCursor"}
-{"/rva":14320,"/size":32,"/vaddr":6442465264,"@id":"ZwDCompositionSubmitDWMBatch"}
-{"/rva":21680,"/size":32,"/vaddr":6442472624,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}
-{"/rva":11312,"/size":32,"/vaddr":6442462256,"@id":"ZwUserCreateLocalMemHandle"}
-{"/rva":4688,"/size":32,"/vaddr":6442455632,"@id":"ZwUserPostMessage"}
+{"/rva":5936,"/size":0,"/vaddr":6442456880,"@id":"NtDCompositionReleaseAllResources"}
+{"/rva":4240,"/size":0,"/vaddr":6442455184,"@id":"NtGdiFlush"}
+{"/rva":14640,"/size":0,"/vaddr":6442465584,"@id":"NtModerncoreRegisterNavigationWindowHandle"}
+{"/rva":16336,"/size":0,"/vaddr":6442467280,"@id":"NtUserClipCursor"}
+{"/rva":6128,"/size":32,"/vaddr":6442457072,"@id":"ZwDCompositionSubmitDWMBatch"}
+{"/rva":12144,"/size":32,"/vaddr":6442463088,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}

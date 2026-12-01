@@ -1,7 +1,4 @@
-{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
-{"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"NtOpenCompositionSurfaceSectionInfo"}
-{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
-{"/rva":32624,"/size":0,"/vaddr":6442483568,"@id":"NtUserDwmKernelStartup"}
-{"/rva":36656,"/size":0,"/vaddr":6442487600,"@id":"NtUserIsWindowGDIScaledDpiMessageEnabled"}
-{"/rva":5104,"/size":32,"/vaddr":6442456048,"@id":"ZwUserBuildHwndList"}
-{"/rva":5744,"/size":32,"/vaddr":6442456688,"@id":"ZwUserSetScrollInfo"}
+{"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtGdiDdDDIGetContextInProcessSchedulingPriority"}
+{"/rva":14800,"/size":0,"/vaddr":6442465744,"@id":"NtOpenCompositionSurfaceSectionInfo"}
+{"/rva":14832,"/size":0,"/vaddr":6442465776,"@id":"NtOpenCompositionSurfaceSwapChainHandleInfo"}
+{"/rva":16592,"/size":0,"/vaddr":6442467536,"@id":"NtUserDwmKernelStartup"}

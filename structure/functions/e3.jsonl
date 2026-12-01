@@ -1,7 +1,1 @@
-{"@id":"NtGdiAddRemoteMMInstanceToDC","symbol_ids":["NtGdiAddRemoteMMInstanceToDC","ZwGdiAddRemoteMMInstanceToDC"]}
-{"@id":"NtUserDisableImmersiveOwner","symbol_ids":["NtUserDisableImmersiveOwner","ZwUserDisableImmersiveOwner"]}
-{"@id":"NtUserGetClipboardSequenceNumber","symbol_ids":["NtUserGetClipboardSequenceNumber","ZwUserGetClipboardSequenceNumber"]}
-{"@id":"NtUserRemoteStopScreenUpdates","symbol_ids":["NtUserRemoteStopScreenUpdates","ZwUserRemoteStopScreenUpdates"]}
-{"@id":"NtUserSetChildWindowNoActivate","symbol_ids":["NtUserSetChildWindowNoActivate","ZwUserSetChildWindowNoActivate"]}
-{"@id":"NtUserSetWindowWord","symbol_ids":["NtUserSetWindowWord","ZwUserSetWindowWord"]}
-{"@id":"NtUserShutdownBlockReasonQuery","symbol_ids":["NtUserShutdownBlockReasonQuery","ZwUserShutdownBlockReasonQuery"]}
+{"@id":"NtModerncoreProcessConnect","symbol_ids":["NtModerncoreProcessConnect","ZwModerncoreProcessConnect"]}

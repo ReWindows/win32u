@@ -1,8 +1,5 @@
 {"@id":"NtDesktopCaptureBits","symbol_ids":["NtDesktopCaptureBits","ZwDesktopCaptureBits"]}
 {"@id":"NtGdiDdDDICreateBundleObject","symbol_ids":["NtGdiDdDDICreateBundleObject","ZwGdiDdDDICreateBundleObject"]}
-{"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink","ZwGdiEudcLoadUnloadLink"]}
-{"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap","ZwGdiGetColorSpaceforBitmap"]}
-{"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage","ZwGdiGetSpoolMessage"]}
 {"@id":"NtMITDeactivateInputProcessing","symbol_ids":["NtMITDeactivateInputProcessing","ZwMITDeactivateInputProcessing"]}
 {"@id":"NtTokenManagerCreateCompositionTokenHandle","symbol_ids":["NtTokenManagerCreateCompositionTokenHandle","ZwTokenManagerCreateCompositionTokenHandle"]}
-{"@id":"NtUserDwmValidateWindow","symbol_ids":["NtUserDwmValidateWindow","ZwUserDwmValidateWindow"]}
+{"@id":"NtUserMinInitialize","symbol_ids":["NtUserMinInitialize","ZwUserMinInitialize"]}

@@ -1,7 +1,5 @@
-{"/rva":14672,"/size":0,"/vaddr":6442465616,"@id":"NtDWMBindCursorToOutputConfig"}
-{"/rva":22640,"/size":0,"/vaddr":6442473584,"@id":"NtGdiDeleteColorTransform"}
-{"/rva":13744,"/size":32,"/vaddr":6442464688,"@id":"ZwDCompositionEnableMMCSS"}
-{"/rva":16752,"/size":32,"/vaddr":6442467696,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/rva":18736,"/size":32,"/vaddr":6442469680,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
-{"/rva":28144,"/size":32,"/vaddr":6442479088,"@id":"ZwGdiSetPrivateDeviceGammaRamp"}
-{"/rva":6928,"/size":32,"/vaddr":6442457872,"@id":"ZwUserGetClipboardSequenceNumber"}
+{"/rva":6480,"/size":0,"/vaddr":6442457424,"@id":"NtDWMBindCursorToOutputConfig"}
+{"/rva":5616,"/size":32,"/vaddr":6442456560,"@id":"ZwDCompositionEnableMMCSS"}
+{"/rva":7216,"/size":32,"/vaddr":6442458160,"@id":"ZwGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":9200,"/size":32,"/vaddr":6442460144,"@id":"ZwGdiDdDDIGetPresentQueueEvent"}
+{"/rva":13552,"/size":32,"/vaddr":6442464496,"@id":"ZwGdiSetPrivateDeviceGammaRamp"}

@@ -1,6 +1,2 @@
 {"@id":"NtDCompositionCreateAndBindSharedSection","symbol_ids":["NtDCompositionCreateAndBindSharedSection","ZwDCompositionCreateAndBindSharedSection"]}
-{"@id":"NtGdiGetBoundsRect","symbol_ids":["NtGdiGetBoundsRect","ZwGdiGetBoundsRect"]}
-{"@id":"NtGdiGetFontFileInfo","symbol_ids":["NtGdiGetFontFileInfo","ZwGdiGetFontFileInfo"]}
 {"@id":"NtGdiPolyPolyDraw","symbol_ids":["NtGdiPolyPolyDraw","ZwGdiPolyPolyDraw"]}
-{"@id":"NtUserFindExistingCursorIcon","symbol_ids":["NtUserFindExistingCursorIcon","ZwUserFindExistingCursorIcon"]}
-{"@id":"NtUserGetClipCursor","symbol_ids":["NtUserGetClipCursor","ZwUserGetClipCursor"]}
