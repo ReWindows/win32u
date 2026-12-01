@@ -1,10 +1,10 @@
 {"/rva":14576,"/size":0,"/vaddr":6442465520,"@id":"NtDCompositionCreateSynchronizationObject"}
-{"/rva":16496,"/size":0,"/vaddr":6442467440,"@id":"NtDxgkPinResources"}
-{"/rva":17488,"/size":0,"/vaddr":6442468432,"@id":"NtFlipObjectRemovePoolBuffer"}
-{"/rva":18288,"/size":0,"/vaddr":6442469232,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":23120,"/size":0,"/vaddr":6442474064,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"NtDxgkPinResources"}
+{"/rva":17520,"/size":0,"/vaddr":6442468464,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":23152,"/size":0,"/vaddr":6442474096,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":4448,"/size":48,"/vaddr":6442455392,"@id":"NtRIMRegisterForInput"}
-{"/rva":39856,"/size":0,"/vaddr":6442490800,"@id":"NtUserGetInputEvent"}
-{"/rva":50224,"/size":0,"/vaddr":6442501168,"@id":"NtUserShellSetWindowPos"}
-{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwMITMinuserWindowDestroyed"}
+{"/rva":39888,"/size":0,"/vaddr":6442490832,"@id":"NtUserGetInputEvent"}
+{"/rva":50256,"/size":0,"/vaddr":6442501200,"@id":"NtUserShellSetWindowPos"}
+{"/rva":31888,"/size":32,"/vaddr":6442482832,"@id":"ZwMITMinuserWindowDestroyed"}
 {"/rva":13744,"/size":32,"/vaddr":6442464688,"@id":"ZwUserSetClipboardViewer"}

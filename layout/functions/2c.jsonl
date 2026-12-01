@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14384,"/size":32,"@id":"NtDCompositionConnectPipe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":32,"@id":"NtGdiEngCheckAbort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30736,"/size":32,"@id":"NtGdiStartDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44112,"/size":32,"@id":"NtUserMapDesktopObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47728,"/size":32,"@id":"NtUserSetDesktopColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":32,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22672,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":32,"@id":"NtGdiEngCheckAbort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":32,"@id":"NtGdiStartDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39056,"/size":32,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":32,"@id":"NtUserMapDesktopObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47760,"/size":32,"@id":"NtUserSetDesktopColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49072,"/size":32,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":32,"@id":"NtUserUnhookWinEvent"}

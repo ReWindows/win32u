@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19728,"/size":32,"@id":"NtGdiDdDDICreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19760,"/size":32,"@id":"NtGdiDdDDICreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8656,"/size":32,"@id":"NtUserFindWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":32,"@id":"NtUserRegisterSystemThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46000,"/size":32,"@id":"NtUserRegisterSystemThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11952,"/size":32,"@id":"NtUserSetInformationThread"}

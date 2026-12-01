@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8880,"/size":32,"@id":"NtGdiGetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29040,"/size":32,"@id":"NtGdiMakeFontDir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31984,"/size":32,"@id":"NtMITPrepareReceiveInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":32,"@id":"NtUserRegisterSiblingFrostWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29072,"/size":32,"@id":"NtGdiMakeFontDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":32,"@id":"NtMITPrepareReceiveInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45968,"/size":32,"@id":"NtUserRegisterSiblingFrostWindow"}

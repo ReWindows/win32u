@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":32,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19888,"/size":32,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20528,"/size":32,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11792,"/size":32,"@id":"NtGdiGetTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10672,"/size":32,"@id":"NtGdiSetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8976,"/size":32,"@id":"NtUserGetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":32,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51280,"/size":32,"@id":"NtUserUpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47280,"/size":32,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51312,"/size":32,"@id":"NtUserUpdateLayeredWindow"}

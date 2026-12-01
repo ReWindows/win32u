@@ -670,6 +670,8 @@ extern "C" {
 // Export: ZwDCompositionReleaseAllResources (ABI unverified)
 // Export: NtDCompositionRemoveCrossDeviceVisualChild (ABI unverified)
 // Export: ZwDCompositionRemoveCrossDeviceVisualChild (ABI unverified)
+// Export: NtDCompositionSendDwmLpcMessage (ABI unverified)
+// Export: ZwDCompositionSendDwmLpcMessage (ABI unverified)
 // Export: NtDCompositionSetBlurredWallpaperSurface (ABI unverified)
 // Export: ZwDCompositionSetBlurredWallpaperSurface (ABI unverified)
 // Export: NtDCompositionSetChannelCommitCompletionEvent (ABI unverified)

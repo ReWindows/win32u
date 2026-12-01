@@ -1,9 +1,9 @@
-{"/rva":24208,"/size":0,"/vaddr":6442475152,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
-{"/rva":28304,"/size":0,"/vaddr":6442479248,"@id":"NtGdiGetPath"}
+{"/rva":24240,"/size":0,"/vaddr":6442475184,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/rva":28336,"/size":0,"/vaddr":6442479280,"@id":"NtGdiGetPath"}
 {"/rva":15056,"/size":32,"/vaddr":6442466000,"@id":"ZwDCompositionGetMaterialProperty"}
-{"/rva":20912,"/size":32,"/vaddr":6442471856,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":20944,"/size":32,"/vaddr":6442471888,"@id":"ZwGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":13712,"/size":32,"/vaddr":6442464656,"@id":"ZwUserChangeClipboardChain"}
-{"/rva":46640,"/size":32,"/vaddr":6442497584,"@id":"ZwUserRemoteShadowStart"}
-{"/rva":47952,"/size":32,"/vaddr":6442498896,"@id":"ZwUserSetDisplayMapping"}
-{"/rva":51440,"/size":32,"/vaddr":6442502384,"@id":"ZwUserUpdateWindowTrackingInfo"}
+{"/rva":46672,"/size":32,"/vaddr":6442497616,"@id":"ZwUserRemoteShadowStart"}
+{"/rva":47984,"/size":32,"/vaddr":6442498928,"@id":"ZwUserSetDisplayMapping"}
+{"/rva":51472,"/size":32,"/vaddr":6442502416,"@id":"ZwUserUpdateWindowTrackingInfo"}
 {"/rva":53664,"/size":0,"/vaddr":6442504608,"@id":"__guard_xfg_check_icall_fptr"}
