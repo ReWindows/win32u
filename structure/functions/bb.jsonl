@@ -1,5 +1,6 @@
 {"@id":"NtGdiDdDDIDestroyDCFromMemory","symbol_ids":["NtGdiDdDDIDestroyDCFromMemory","ZwGdiDdDDIDestroyDCFromMemory"]}
 {"@id":"NtGdiDdDDIFlushHeapTransitions","symbol_ids":["NtGdiDdDDIFlushHeapTransitions","ZwGdiDdDDIFlushHeapTransitions"]}
+{"@id":"NtUserGetClipboardMetadata","symbol_ids":["NtUserGetClipboardMetadata","ZwUserGetClipboardMetadata"]}
 {"@id":"NtUserRemoteConnectState","symbol_ids":["NtUserRemoteConnectState","ZwUserRemoteConnectState"]}
 {"@id":"NtUserSetMsgBox","symbol_ids":["NtUserSetMsgBox","ZwUserSetMsgBox"]}
 {"@id":"NtUserShowCursor","symbol_ids":["NtUserShowCursor","ZwUserShowCursor"]}

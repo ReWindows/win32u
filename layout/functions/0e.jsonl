@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20800,"/size":32,"@id":"NtGdiDdDDIGetOverlayState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21088,"/size":32,"@id":"NtGdiDdDDIGetScanLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":32,"@id":"NtGdiGetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":32,"@id":"NtGdiGetDCforBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":32,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39328,"/size":32,"@id":"NtUserGetImeInfoEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41920,"/size":32,"@id":"NtUserHideCursorNoCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":32,"@id":"NtUserLinkDpiCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":32,"@id":"NtGdiDdDDIGetOverlayState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21408,"/size":32,"@id":"NtGdiDdDDIGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27424,"/size":32,"@id":"NtGdiGetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9984,"/size":32,"@id":"NtGdiGetDCforBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28576,"/size":32,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39648,"/size":32,"@id":"NtUserGetImeInfoEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42208,"/size":32,"@id":"NtUserHideCursorNoCapture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43488,"/size":32,"@id":"NtUserLinkDpiCursor"}

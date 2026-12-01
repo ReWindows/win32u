@@ -1,3 +1,4 @@
+{"@id":"NtDxgkCreateNativeFence","symbol_ids":["NtDxgkCreateNativeFence","ZwDxgkCreateNativeFence"]}
 {"@id":"NtGdiDdDDIQueryAdapterInfo","symbol_ids":["NtGdiDdDDIQueryAdapterInfo","ZwGdiDdDDIQueryAdapterInfo"]}
 {"@id":"NtGdiDescribePixelFormat","symbol_ids":["NtGdiDescribePixelFormat","ZwGdiDescribePixelFormat"]}
 {"@id":"NtGdiGetPhysicalMonitorDescription","symbol_ids":["NtGdiGetPhysicalMonitorDescription","ZwGdiGetPhysicalMonitorDescription"]}

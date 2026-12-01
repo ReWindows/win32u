@@ -1,4 +1,3 @@
-{"@id":"NtDCompositionTelemetryTouchInteractionUpdate","symbol_ids":["NtDCompositionTelemetryTouchInteractionUpdate","ZwDCompositionTelemetryTouchInteractionUpdate"]}
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt","ZwGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt","ZwGdiMaskBlt"]}
 {"@id":"NtUserGetProcessUIContextInformation","symbol_ids":["NtUserGetProcessUIContextInformation","ZwUserGetProcessUIContextInformation"]}

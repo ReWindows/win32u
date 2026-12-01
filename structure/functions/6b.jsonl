@@ -1,3 +1,4 @@
+{"@id":"NtDxgkOpenNativeFenceFromNtHandle","symbol_ids":["NtDxgkOpenNativeFenceFromNtHandle","ZwDxgkOpenNativeFenceFromNtHandle"]}
 {"@id":"NtGdiDdDDIUpdateOverlay","symbol_ids":["NtGdiDdDDIUpdateOverlay","ZwGdiDdDDIUpdateOverlay"]}
 {"@id":"NtGdiEngBitBlt","symbol_ids":["NtGdiEngBitBlt","ZwGdiEngBitBlt"]}
 {"@id":"NtGdiGetOPMInformation","symbol_ids":["NtGdiGetOPMInformation","ZwGdiGetOPMInformation"]}

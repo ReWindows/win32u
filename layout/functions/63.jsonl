@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24352,"/size":32,"@id":"NtGdiDdDDIUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39264,"/size":32,"@id":"NtUserGetIMEShowStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12992,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51168,"/size":32,"@id":"NtUserWOWModuleUnload"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":32,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24672,"/size":32,"@id":"NtGdiDdDDIUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":32,"@id":"NtUserGetIMEShowStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13280,"/size":32,"@id":"NtUserModifyUserStartupInfoFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4640,"/size":48,"@id":"NtUserWOWModuleUnload"}

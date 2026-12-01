@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22016,"/size":32,"@id":"NtGdiDdDDIOpenResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11168,"/size":32,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10912,"/size":32,"@id":"NtUserBitBltSysBmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35744,"/size":32,"@id":"NtUserCreateActivationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38752,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8000,"/size":32,"@id":"NtUserGetWindowDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22336,"/size":32,"@id":"NtGdiDdDDIOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11456,"/size":32,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11200,"/size":32,"@id":"NtUserBitBltSysBmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":32,"@id":"NtUserCreateActivationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39072,"/size":32,"@id":"NtUserGetDManipHookInitFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":32,"@id":"NtUserGetWindowDC"}

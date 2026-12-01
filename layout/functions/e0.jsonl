@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13600,"/size":32,"@id":"NtCompositionInputThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14080,"/size":32,"@id":"NtDCompositionCreateChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31488,"/size":32,"@id":"NtMITPostThreadEventMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13216,"/size":32,"@id":"NtUserPaintDesktop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13888,"/size":32,"@id":"NtCompositionInputThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14368,"/size":32,"@id":"NtDCompositionCreateChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31840,"/size":32,"@id":"NtMITPostThreadEventMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13504,"/size":32,"@id":"NtUserPaintDesktop"}

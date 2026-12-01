@@ -1,4 +1,3 @@
-{"@id":"NtDCompositionTelemetryAnimationScenarioReference","symbol_ids":["NtDCompositionTelemetryAnimationScenarioReference","ZwDCompositionTelemetryAnimationScenarioReference"]}
 {"@id":"NtGdiExcludeClipRect","symbol_ids":["NtGdiExcludeClipRect","ZwGdiExcludeClipRect"]}
 {"@id":"NtUserEnableNonClientDpiScaling","symbol_ids":["NtUserEnableNonClientDpiScaling","ZwUserEnableNonClientDpiScaling"]}
 {"@id":"NtUserGetImeHotKey","symbol_ids":["NtUserGetImeHotKey","ZwUserGetImeHotKey"]}

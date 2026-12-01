@@ -1,4 +1,5 @@
 {"@id":"NtDCompositionGetFrameStatistics","symbol_ids":["NtDCompositionGetFrameStatistics","ZwDCompositionGetFrameStatistics"]}
+{"@id":"NtDxgkCreateDoorbell","symbol_ids":["NtDxgkCreateDoorbell","ZwDxgkCreateDoorbell"]}
 {"@id":"NtGdiDoPalette","symbol_ids":["NtGdiDoPalette","ZwGdiDoPalette"]}
 {"@id":"NtGdiSetBrushAttributes","symbol_ids":["NtGdiSetBrushAttributes","ZwGdiSetBrushAttributes"]}
 {"@id":"NtGdiSetSizeDevice","symbol_ids":["NtGdiSetSizeDevice","ZwGdiSetSizeDevice"]}

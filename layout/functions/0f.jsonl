@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15200,"/size":32,"@id":"NtDCompositionSubmitDWMBatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":32,"@id":"NtGdiDdDDISubmitCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6848,"/size":32,"@id":"NtGdiGetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":32,"@id":"NtUserCloseWindowStation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15488,"/size":32,"@id":"NtDCompositionSubmitDWMBatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24480,"/size":32,"@id":"NtGdiDdDDISubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7136,"/size":32,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10624,"/size":32,"@id":"NtUserCloseWindowStation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":32,"@id":"NtUserDestroyDCompositionHwndTarget"}

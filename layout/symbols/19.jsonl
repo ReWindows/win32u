@@ -1,7 +1,7 @@
-{"/rva":21568,"/size":32,"/vaddr":6442472512,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/rva":12960,"/size":32,"/vaddr":6442463904,"@id":"ZwUserDdeInitialize"}
-{"/rva":42400,"/size":32,"/vaddr":6442493344,"@id":"ZwUserInitializeInputDeviceInjection"}
-{"/rva":42688,"/size":32,"/vaddr":6442493632,"@id":"ZwUserInjectPointerInput"}
-{"/rva":42848,"/size":32,"/vaddr":6442493792,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
-{"/rva":45760,"/size":32,"/vaddr":6442496704,"@id":"ZwUserReleaseCapture"}
-{"/rva":47456,"/size":32,"/vaddr":6442498400,"@id":"ZwUserSetDialogPointer"}
+{"/rva":21888,"/size":32,"/vaddr":6442472832,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":13248,"/size":32,"/vaddr":6442464192,"@id":"ZwUserDdeInitialize"}
+{"/rva":42656,"/size":32,"/vaddr":6442493600,"@id":"ZwUserInitializeInputDeviceInjection"}
+{"/rva":42944,"/size":32,"/vaddr":6442493888,"@id":"ZwUserInjectPointerInput"}
+{"/rva":43104,"/size":32,"/vaddr":6442494048,"@id":"ZwUserIsChildWindowDpiMessageEnabled"}
+{"/rva":46048,"/size":32,"/vaddr":6442496992,"@id":"ZwUserReleaseCapture"}
+{"/rva":47712,"/size":32,"/vaddr":6442498656,"@id":"ZwUserSetDialogPointer"}

@@ -1,7 +1,7 @@
-{"/rva":26784,"/size":0,"/vaddr":6442477728,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
-{"/rva":28512,"/size":0,"/vaddr":6442479456,"@id":"NtGdiHT_Get8BPPMaskPalette"}
-{"/rva":8032,"/size":0,"/vaddr":6442458976,"@id":"NtGdiInvertRgn"}
-{"/rva":7840,"/size":0,"/vaddr":6442458784,"@id":"NtUserPostThreadMessage"}
-{"/rva":28352,"/size":32,"/vaddr":6442479296,"@id":"ZwGdiGetUFIPathname"}
-{"/rva":41344,"/size":32,"/vaddr":6442492288,"@id":"ZwUserGetUpdatedClipboardFormats"}
-{"/rva":46688,"/size":32,"/vaddr":6442497632,"@id":"ZwUserScheduleDispatchNotification"}
+{"/rva":27104,"/size":0,"/vaddr":6442478048,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":28832,"/size":0,"/vaddr":6442479776,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/rva":8320,"/size":0,"/vaddr":6442459264,"@id":"NtGdiInvertRgn"}
+{"/rva":8128,"/size":0,"/vaddr":6442459072,"@id":"NtUserPostThreadMessage"}
+{"/rva":28672,"/size":32,"/vaddr":6442479616,"@id":"ZwGdiGetUFIPathname"}
+{"/rva":41632,"/size":32,"/vaddr":6442492576,"@id":"ZwUserGetUpdatedClipboardFormats"}
+{"/rva":46976,"/size":32,"/vaddr":6442497920,"@id":"ZwUserScheduleDispatchNotification"}

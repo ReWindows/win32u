@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7104,"/size":32,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":32,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30208,"/size":32,"@id":"NtGdiSetSizeDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":32,"@id":"NtUserPeekMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48128,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50112,"/size":32,"@id":"NtUserSwapMouseButton"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14912,"/size":32,"@id":"NtDCompositionGetFrameStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":32,"@id":"NtDxgkCreateDoorbell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":32,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":32,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":32,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":32,"@id":"NtUserPeekMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48384,"/size":32,"@id":"NtUserSetLayeredWindowAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50368,"/size":32,"@id":"NtUserSwapMouseButton"}

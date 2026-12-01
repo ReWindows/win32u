@@ -1,2 +1,3 @@
-{"/rva":31616,"/size":32,"/vaddr":6442482560,"@id":"ZwMITProcessDelegateCapturedPointers"}
-{"/rva":33088,"/size":32,"/vaddr":6442484032,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}
+{"/rva":15840,"/size":0,"/vaddr":6442466784,"@id":"NtDxgkConnectDoorbell"}
+{"/rva":31968,"/size":32,"/vaddr":6442482912,"@id":"ZwMITProcessDelegateCapturedPointers"}
+{"/rva":33440,"/size":32,"/vaddr":6442484384,"@id":"ZwQueryCompositionSurfaceRenderingRealization"}

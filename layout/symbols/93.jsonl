@@ -1,8 +1,8 @@
-{"/rva":22016,"/size":0,"/vaddr":6442472960,"@id":"NtGdiDdDDIOpenResource"}
-{"/rva":11168,"/size":0,"/vaddr":6442462112,"@id":"NtGdiFillRgn"}
-{"/rva":10912,"/size":0,"/vaddr":6442461856,"@id":"NtUserBitBltSysBmp"}
-{"/rva":35744,"/size":0,"/vaddr":6442486688,"@id":"NtUserCreateActivationObject"}
-{"/rva":38752,"/size":0,"/vaddr":6442489696,"@id":"NtUserGetDManipHookInitFunction"}
-{"/rva":8000,"/size":0,"/vaddr":6442458944,"@id":"NtUserGetWindowDC"}
-{"/rva":14816,"/size":32,"/vaddr":6442465760,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
-{"/rva":40160,"/size":32,"/vaddr":6442491104,"@id":"ZwUserGetPointerDeviceInputSpace"}
+{"/rva":22336,"/size":0,"/vaddr":6442473280,"@id":"NtGdiDdDDIOpenResource"}
+{"/rva":11456,"/size":0,"/vaddr":6442462400,"@id":"NtGdiFillRgn"}
+{"/rva":11200,"/size":0,"/vaddr":6442462144,"@id":"NtUserBitBltSysBmp"}
+{"/rva":36064,"/size":0,"/vaddr":6442487008,"@id":"NtUserCreateActivationObject"}
+{"/rva":39072,"/size":0,"/vaddr":6442490016,"@id":"NtUserGetDManipHookInitFunction"}
+{"/rva":8288,"/size":0,"/vaddr":6442459232,"@id":"NtUserGetWindowDC"}
+{"/rva":15104,"/size":32,"/vaddr":6442466048,"@id":"ZwDCompositionProcessChannelBatchBuffer"}
+{"/rva":40480,"/size":32,"/vaddr":6442491424,"@id":"ZwUserGetPointerDeviceInputSpace"}
