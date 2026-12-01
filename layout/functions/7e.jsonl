@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4464,"/size":32,"@id":"NtGdiBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20880,"/size":32,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtUserGetPointerDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41488,"/size":32,"@id":"NtUserWaitForMsgAndEvent"}

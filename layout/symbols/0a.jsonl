@@ -1,0 +1,8 @@
+{"/rva":28016,"/size":0,"/vaddr":6442478960,"@id":"NtGdiSetMagicColors"}
+{"/rva":29680,"/size":0,"/vaddr":6442480624,"@id":"NtQueryCompositionSurfaceBinding"}
+{"/rva":12784,"/size":0,"/vaddr":6442463728,"@id":"NtUserChangeClipboardChain"}
+{"/rva":12816,"/size":0,"/vaddr":6442463760,"@id":"NtUserSetClipboardViewer"}
+{"/rva":14640,"/size":32,"/vaddr":6442465584,"@id":"ZwDCompositionWaitForChannel"}
+{"/rva":24688,"/size":32,"/vaddr":6442475632,"@id":"ZwGdiGetCertificate"}
+{"/rva":8368,"/size":32,"/vaddr":6442459312,"@id":"ZwGdiGetDIBitsInternal"}
+{"/rva":11536,"/size":32,"/vaddr":6442462480,"@id":"ZwUserGetCursorFrameInfo"}

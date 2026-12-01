@@ -1,0 +1,17 @@
+{"/rva":7824,"/size":0,"/vaddr":6442458768,"@id":"NtGdiGetDCPoint"}
+{"/rva":26160,"/size":0,"/vaddr":6442477104,"@id":"NtGdiGetStringBitmapW"}
+{"/rva":30192,"/size":0,"/vaddr":6442481136,"@id":"NtRIMOnPnpNotification"}
+{"/rva":4368,"/size":0,"/vaddr":6442455312,"@id":"NtUserCallNoParam"}
+{"/rva":10032,"/size":0,"/vaddr":6442460976,"@id":"NtUserScrollWindowEx"}
+{"/rva":13392,"/size":32,"/vaddr":6442464336,"@id":"ZwDCompositionCreateChannel"}
+{"/rva":9200,"/size":32,"/vaddr":6442460144,"@id":"ZwGdiCreateDIBitmapInternal"}
+{"/rva":16208,"/size":32,"/vaddr":6442467152,"@id":"ZwGdiDDCCIGetCapabilitiesString"}
+{"/rva":21104,"/size":32,"/vaddr":6442472048,"@id":"ZwGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/rva":24336,"/size":32,"/vaddr":6442475280,"@id":"ZwGdiFONTOBJ_pxoGetXform"}
+{"/rva":27568,"/size":32,"/vaddr":6442478512,"@id":"ZwGdiScaleValues"}
+{"/rva":28656,"/size":32,"/vaddr":6442479600,"@id":"ZwGdiUpdateTransform"}
+{"/rva":37936,"/size":32,"/vaddr":6442488880,"@id":"ZwUserRegisterHotKey"}
+{"/rva":39088,"/size":32,"/vaddr":6442490032,"@id":"ZwUserSetDesktopColorTransform"}
+{"/rva":39632,"/size":32,"/vaddr":6442490576,"@id":"ZwUserSetMenuContextHelpId"}
+{"/rva":4976,"/size":32,"/vaddr":6442455920,"@id":"ZwUserSetTimer"}
+{"/rva":8016,"/size":32,"/vaddr":6442458960,"@id":"ZwUserToUnicodeEx"}

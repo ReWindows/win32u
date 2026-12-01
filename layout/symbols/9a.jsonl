@@ -1,0 +1,9 @@
+{"/rva":17424,"/size":0,"/vaddr":6442468368,"@id":"NtGdiDdDDICreateProtectedSession"}
+{"/rva":17712,"/size":0,"/vaddr":6442468656,"@id":"NtGdiDdDDIDestroyHwContext"}
+{"/rva":21904,"/size":0,"/vaddr":6442472848,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":31248,"/size":0,"/vaddr":6442482192,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/rva":6736,"/size":0,"/vaddr":6442457680,"@id":"NtUserGetIconInfo"}
+{"/rva":41040,"/size":0,"/vaddr":6442491984,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":41616,"/size":0,"/vaddr":6442492560,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/rva":18672,"/size":32,"/vaddr":6442469616,"@id":"ZwGdiDdDDIGetPostCompositionCaps"}
+{"/rva":32656,"/size":32,"/vaddr":6442483600,"@id":"ZwUserDwmValidateWindow"}

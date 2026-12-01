@@ -1,0 +1,9 @@
+{"/rva":13552,"/size":0,"/vaddr":6442464496,"@id":"NtDCompositionDestroyChannel"}
+{"/rva":5584,"/size":0,"/vaddr":6442456528,"@id":"NtGdiGetRandomRgn"}
+{"/rva":36848,"/size":0,"/vaddr":6442487792,"@id":"NtUserLockWorkStation"}
+{"/rva":8976,"/size":0,"/vaddr":6442459920,"@id":"NtUserThunkedMenuItemInfo"}
+{"/rva":13296,"/size":32,"/vaddr":6442464240,"@id":"ZwDCompositionConfirmFrame"}
+{"/rva":9840,"/size":32,"/vaddr":6442460784,"@id":"ZwGdiCreateSolidBrush"}
+{"/rva":18544,"/size":32,"/vaddr":6442469488,"@id":"ZwGdiDdDDIGetMemoryBudgetTarget"}
+{"/rva":19536,"/size":32,"/vaddr":6442470480,"@id":"ZwGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":27984,"/size":32,"/vaddr":6442478928,"@id":"ZwGdiSetLinkedUFIs"}

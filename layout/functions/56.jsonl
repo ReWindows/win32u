@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10192,"/size":32,"@id":"NtGdiGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":32,"@id":"NtMITSetInputCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34448,"/size":32,"@id":"NtUserGetPointerCursorId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":2,"@id":"_guard_dispatch_icall_nop"}

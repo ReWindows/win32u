@@ -1,0 +1,8 @@
+{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"NtGdiDrawStream"}
+{"/rva":25456,"/size":0,"/vaddr":6442476400,"@id":"NtGdiGetGammaRampCapability"}
+{"/rva":26416,"/size":0,"/vaddr":6442477360,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/rva":32688,"/size":0,"/vaddr":6442483632,"@id":"NtUserEnableChildWindowDpiMessage"}
+{"/rva":19152,"/size":32,"/vaddr":6442470096,"@id":"ZwGdiDdDDILock"}
+{"/rva":25968,"/size":32,"/vaddr":6442476912,"@id":"ZwGdiGetProcessSessionFonts"}
+{"/rva":34544,"/size":32,"/vaddr":6442485488,"@id":"ZwUserGetPointerDeviceProperties"}
+{"/rva":38992,"/size":32,"/vaddr":6442489936,"@id":"ZwUserSetCoreWindowPartner"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16400,"/size":32,"@id":"NtGdiDdCreateFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16560,"/size":32,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18448,"/size":32,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":32,"@id":"NtUserSetActiveWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":32,"@id":"NtUserSetDisplayConfig"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13264,"/size":32,"@id":"NtDCompositionCommitSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":32,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":32,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":32,"@id":"NtGdiGetCertificateSize"}

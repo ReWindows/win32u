@@ -1,0 +1,4 @@
+{"/rva":13744,"/size":0,"/vaddr":6442464688,"@id":"NtDCompositionEnableMMCSS"}
+{"/rva":15568,"/size":0,"/vaddr":6442466512,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":11984,"/size":0,"/vaddr":6442462928,"@id":"NtGdiCloseFigure"}
+{"/rva":37424,"/size":32,"/vaddr":6442488368,"@id":"ZwUserPhysicalToLogicalPoint"}

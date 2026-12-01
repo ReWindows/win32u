@@ -1,0 +1,11 @@
+{"/rva":26736,"/size":0,"/vaddr":6442477680,"@id":"NtGdiMonoBitmap"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"NtMITSynthesizeMouseInput"}
+{"/rva":30832,"/size":0,"/vaddr":6442481776,"@id":"NtUnBindCompositionSurface"}
+{"/rva":32912,"/size":0,"/vaddr":6442483856,"@id":"NtUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":36688,"/size":0,"/vaddr":6442487632,"@id":"NtUserLayoutCompleted"}
+{"/rva":12176,"/size":0,"/vaddr":6442463120,"@id":"NtUserLockWindowUpdate"}
+{"/rva":39824,"/size":0,"/vaddr":6442490768,"@id":"NtUserSetProcessInteractionFlags"}
+{"/rva":20688,"/size":32,"/vaddr":6442471632,"@id":"ZwGdiDdDDIQueryStatistics"}
+{"/rva":6064,"/size":32,"/vaddr":6442457008,"@id":"ZwGdiRestoreDC"}
+{"/rva":29328,"/size":32,"/vaddr":6442480272,"@id":"ZwMITUpdateInputGlobals"}
+{"/rva":40592,"/size":32,"/vaddr":6442491536,"@id":"ZwUserSignalRedirectionStartComplete"}

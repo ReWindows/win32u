@@ -1,0 +1,9 @@
+{"/rva":13424,"/size":0,"/vaddr":6442464368,"@id":"NtDCompositionCreateConnection"}
+{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"NtGdiSetBitmapDimension"}
+{"/rva":9136,"/size":0,"/vaddr":6442460080,"@id":"NtUserDestroyWindow"}
+{"/rva":39440,"/size":0,"/vaddr":6442490384,"@id":"NtUserSetInteractiveControlFocus"}
+{"/rva":19728,"/size":32,"/vaddr":6442470672,"@id":"ZwGdiDdDDIOpenProtectedSessionFromNtHandle"}
+{"/rva":19856,"/size":32,"/vaddr":6442470800,"@id":"ZwGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/rva":28624,"/size":32,"/vaddr":6442479568,"@id":"ZwGdiUpdateColors"}
+{"/rva":31856,"/size":32,"/vaddr":6442482800,"@id":"ZwUserCreateWindowStation"}
+{"/rva":39280,"/size":32,"/vaddr":6442490224,"@id":"ZwUserSetFeatureReportResponse"}

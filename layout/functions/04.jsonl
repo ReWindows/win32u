@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13712,"/size":32,"@id":"NtDCompositionEnableDDASupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15984,"/size":32,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25264,"/size":32,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26992,"/size":32,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":32,"@id":"NtUserSetMenuContextHelpId"}

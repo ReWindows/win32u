@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16976,"/size":32,"@id":"NtGdiDdDDIConfigureSharedResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23216,"/size":32,"@id":"NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26480,"/size":32,"@id":"NtGdiIcmBrushInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":32,"@id":"NtUserQueryWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}

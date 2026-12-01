@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14096,"/size":32,"@id":"NtDCompositionReleaseAllResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":32,"@id":"NtGdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26864,"/size":32,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":32,"@id":"NtUserClipCursor"}

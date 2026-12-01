@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":32,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19408,"/size":32,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24048,"/size":32,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36496,"/size":32,"@id":"NtUserIsNonClientDpiScalingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":32,"@id":"NtUserProcessInkFeedbackCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12848,"/size":32,"@id":"NtUserShowWindowAsync"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14544,"/size":32,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21072,"/size":32,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":32,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":32,"@id":"NtGdiPtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":32,"@id":"NtGdiSetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28112,"/size":32,"@id":"NtGdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30480,"/size":32,"@id":"NtSetCompositionSurfaceBufferUsage"}

@@ -1,0 +1,9 @@
+{"/rva":13072,"/size":0,"/vaddr":6442464016,"@id":"NtCreateCompositionInputSink"}
+{"/rva":18064,"/size":0,"/vaddr":6442469008,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/rva":7440,"/size":0,"/vaddr":6442458384,"@id":"NtGdiGetRgnBox"}
+{"/rva":5616,"/size":0,"/vaddr":6442456560,"@id":"NtUserCopyAcceleratorTable"}
+{"/rva":8880,"/size":0,"/vaddr":6442459824,"@id":"NtUserSetWindowFNID"}
+{"/rva":23664,"/size":32,"/vaddr":6442474608,"@id":"ZwGdiEngMarkBandingSurface"}
+{"/rva":4496,"/size":32,"/vaddr":6442455440,"@id":"ZwGdiGetCharSet"}
+{"/rva":7920,"/size":32,"/vaddr":6442458864,"@id":"ZwUserCreateWindowEx"}
+{"/rva":39152,"/size":32,"/vaddr":6442490096,"@id":"ZwUserSetDisplayAutoRotationPreferences"}

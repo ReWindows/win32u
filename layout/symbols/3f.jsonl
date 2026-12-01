@@ -1,0 +1,12 @@
+{"/rva":16848,"/size":0,"/vaddr":6442467792,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/rva":18480,"/size":0,"/vaddr":6442469424,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/rva":18736,"/size":0,"/vaddr":6442469680,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/rva":34736,"/size":0,"/vaddr":6442485680,"@id":"NtUserGetPointerType"}
+{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"NtUserIsResizeLayoutSynchronizationEnabled"}
+{"/rva":13616,"/size":32,"/vaddr":6442464560,"@id":"ZwDCompositionDiscardFrame"}
+{"/rva":26672,"/size":32,"/vaddr":6442477616,"@id":"ZwGdiMakeObjectXferable"}
+{"/rva":28720,"/size":32,"/vaddr":6442479664,"@id":"ZwGdiXFORMOBJ_bApplyXform"}
+{"/rva":28976,"/size":32,"/vaddr":6442479920,"@id":"ZwMITCoreMsgKGetConnectionHandle"}
+{"/rva":32304,"/size":32,"/vaddr":6442483248,"@id":"ZwUserDoSoundDisconnect"}
+{"/rva":39472,"/size":32,"/vaddr":6442490416,"@id":"ZwUserSetInteractiveCtrlRotationAngle"}
+{"/rva":40688,"/size":32,"/vaddr":6442491632,"@id":"ZwUserStopAndEndInertia"}

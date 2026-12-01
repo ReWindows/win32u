@@ -1,0 +1,8 @@
+{"/rva":14096,"/size":0,"/vaddr":6442465040,"@id":"NtDCompositionReleaseAllResources"}
+{"/rva":4784,"/size":0,"/vaddr":6442455728,"@id":"NtGdiFlush"}
+{"/rva":26864,"/size":0,"/vaddr":6442477808,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":31600,"/size":0,"/vaddr":6442482544,"@id":"NtUserClipCursor"}
+{"/rva":14320,"/size":32,"/vaddr":6442465264,"@id":"ZwDCompositionSubmitDWMBatch"}
+{"/rva":21680,"/size":32,"/vaddr":6442472624,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}
+{"/rva":11312,"/size":32,"/vaddr":6442462256,"@id":"ZwUserCreateLocalMemHandle"}
+{"/rva":4688,"/size":32,"/vaddr":6442455632,"@id":"ZwUserPostMessage"}

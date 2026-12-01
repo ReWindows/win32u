@@ -1,0 +1,5 @@
+{"/rva":14960,"/size":0,"/vaddr":6442465904,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/rva":15728,"/size":0,"/vaddr":6442466672,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":20496,"/size":0,"/vaddr":6442471440,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/rva":30288,"/size":0,"/vaddr":6442481232,"@id":"NtRIMRegisterForInput"}
+{"/rva":12816,"/size":32,"/vaddr":6442463760,"@id":"ZwUserSetClipboardViewer"}

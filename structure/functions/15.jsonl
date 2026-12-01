@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionRegisterVirtualDesktopVisual","symbol_ids":["NtDCompositionRegisterVirtualDesktopVisual","ZwDCompositionRegisterVirtualDesktopVisual"]}
+{"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI","ZwGdiGetEmbUFI"]}
+{"@id":"NtGdiGetRasterizerCaps","symbol_ids":["NtGdiGetRasterizerCaps","ZwGdiGetRasterizerCaps"]}
+{"@id":"NtUserCompositionInputSinkLuidFromPoint","symbol_ids":["NtUserCompositionInputSinkLuidFromPoint","ZwUserCompositionInputSinkLuidFromPoint"]}
+{"@id":"NtUserGetWOWClass","symbol_ids":["NtUserGetWOWClass","ZwUserGetWOWClass"]}
+{"@id":"NtUserMagSetContextInformation","symbol_ids":["NtUserMagSetContextInformation","ZwUserMagSetContextInformation"]}

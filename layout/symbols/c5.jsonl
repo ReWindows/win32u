@@ -1,0 +1,10 @@
+{"/rva":8496,"/size":0,"/vaddr":6442459440,"@id":"NtUserFillWindow"}
+{"/rva":35344,"/size":0,"/vaddr":6442486288,"@id":"NtUserGetWindowCompositionAttribute"}
+{"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"NtUserGetWindowRgnEx"}
+{"/rva":36784,"/size":0,"/vaddr":6442487728,"@id":"NtUserLockCursor"}
+{"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"NtUserSetClassWord"}
+{"/rva":19216,"/size":32,"/vaddr":6442470160,"@id":"ZwGdiDdDDIMakeResident"}
+{"/rva":19376,"/size":32,"/vaddr":6442470320,"@id":"ZwGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/rva":24144,"/size":32,"/vaddr":6442475088,"@id":"ZwGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":10928,"/size":32,"/vaddr":6442461872,"@id":"ZwUserConsoleControl"}
+{"/rva":38544,"/size":32,"/vaddr":6442489488,"@id":"ZwUserRemoveInjectionDevice"}

@@ -1,0 +1,3 @@
+{"@id":"NtGdiDdDDIOpenAdapterFromLuid","symbol_ids":["NtGdiDdDDIOpenAdapterFromLuid","ZwGdiDdDDIOpenAdapterFromLuid"]}
+{"@id":"NtGdiGetStats","symbol_ids":["NtGdiGetStats","ZwGdiGetStats"]}
+{"@id":"NtUserSetWindowDisplayAffinity","symbol_ids":["NtUserSetWindowDisplayAffinity","ZwUserSetWindowDisplayAffinity"]}

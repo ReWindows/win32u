@@ -1,0 +1,8 @@
+{"/rva":18160,"/size":0,"/vaddr":6442469104,"@id":"NtGdiDdDDIEvict"}
+{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":9232,"/size":0,"/vaddr":6442460176,"@id":"NtUserOpenWindowStation"}
+{"/rva":38544,"/size":0,"/vaddr":6442489488,"@id":"NtUserRemoveInjectionDevice"}
+{"/rva":40016,"/size":0,"/vaddr":6442490960,"@id":"NtUserSetSystemTimer"}
+{"/rva":16496,"/size":32,"/vaddr":6442467440,"@id":"ZwGdiDdDDIAcquireKeyedMutex2"}
+{"/rva":5232,"/size":32,"/vaddr":6442456176,"@id":"ZwGdiIntersectClipRect"}
+{"/rva":34320,"/size":32,"/vaddr":6442485264,"@id":"ZwUserGetMenuIndex"}

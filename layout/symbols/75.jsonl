@@ -1,0 +1,9 @@
+{"/rva":9904,"/size":0,"/vaddr":6442460848,"@id":"NtGdiCreateClientObj"}
+{"/rva":23792,"/size":0,"/vaddr":6442474736,"@id":"NtGdiEngStretchBltROP"}
+{"/rva":34192,"/size":0,"/vaddr":6442485136,"@id":"NtUserGetKeyNameText"}
+{"/rva":22768,"/size":32,"/vaddr":6442473712,"@id":"ZwGdiDoBanding"}
+{"/rva":24560,"/size":32,"/vaddr":6442475504,"@id":"ZwGdiGetAppliedDeviceGammaRamp"}
+{"/rva":26800,"/size":32,"/vaddr":6442477744,"@id":"ZwGdiOffsetClipRgn"}
+{"/rva":30576,"/size":32,"/vaddr":6442481520,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
+{"/rva":11344,"/size":32,"/vaddr":6442462288,"@id":"ZwUserAttachThreadInput"}
+{"/rva":7344,"/size":32,"/vaddr":6442458288,"@id":"ZwUserInternalGetWindowText"}

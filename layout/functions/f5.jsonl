@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":14992,"/size":32,"@id":"NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6896,"/size":32,"@id":"NtGdiCreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":32,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8240,"/size":32,"@id":"NtGdiStretchDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":32,"@id":"NtUserGetPointerFrameArrivalTimes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":32,"@id":"NtUserSetFeatureReportResponse"}

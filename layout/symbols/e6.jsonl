@@ -1,0 +1,5 @@
+{"/rva":8656,"/size":0,"/vaddr":6442459600,"@id":"NtGdiUnrealizeObject"}
+{"/rva":29936,"/size":0,"/vaddr":6442480880,"@id":"NtRIMFreeInputBuffer"}
+{"/rva":11280,"/size":0,"/vaddr":6442462224,"@id":"NtUserRealInternalGetMessage"}
+{"/rva":18768,"/size":32,"/vaddr":6442469712,"@id":"ZwGdiDdDDIGetProcessDeviceLostSupport"}
+{"/rva":34960,"/size":32,"/vaddr":6442485904,"@id":"ZwUserGetRawInputData"}

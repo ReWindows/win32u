@@ -1,0 +1,6 @@
+{"@id":"NtDCompositionSetChildRootVisual","symbol_ids":["NtDCompositionSetChildRootVisual","ZwDCompositionSetChildRootVisual"]}
+{"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits","ZwGdiCheckBitmapBits"]}
+{"@id":"NtGdiDdDDIGetPresentHistory","symbol_ids":["NtGdiDdDDIGetPresentHistory","ZwGdiDdDDIGetPresentHistory"]}
+{"@id":"NtSetCompositionSurfaceStatistics","symbol_ids":["NtSetCompositionSurfaceStatistics","ZwSetCompositionSurfaceStatistics"]}
+{"@id":"NtUserRemoveProp","symbol_ids":["NtUserRemoveProp","ZwUserRemoveProp"]}
+{"@id":"NtUserSetProcessDpiAwarenessContext","symbol_ids":["NtUserSetProcessDpiAwarenessContext","ZwUserSetProcessDpiAwarenessContext"]}

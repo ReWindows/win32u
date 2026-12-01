@@ -1,0 +1,7 @@
+{"/rva":24592,"/size":0,"/vaddr":6442475536,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"NtUserInjectPointerInput"}
+{"/rva":39344,"/size":0,"/vaddr":6442490288,"@id":"NtUserSetImeHotKey"}
+{"/rva":15664,"/size":32,"/vaddr":6442466608,"@id":"ZwGdiCheckBitmapBits"}
+{"/rva":16912,"/size":32,"/vaddr":6442467856,"@id":"ZwGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":10896,"/size":32,"/vaddr":6442461840,"@id":"ZwGdiGetBitmapBits"}
+{"/rva":39760,"/size":32,"/vaddr":6442490704,"@id":"ZwUserSetPrecisionTouchPadConfiguration"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":32,"@id":"NtDCompositionCommitChannel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7344,"/size":32,"@id":"NtUserInternalGetWindowText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}

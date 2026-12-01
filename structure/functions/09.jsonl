@@ -1,0 +1,5 @@
+{"@id":"NtDCompositionConfirmFrame","symbol_ids":["NtDCompositionConfirmFrame","ZwDCompositionConfirmFrame"]}
+{"@id":"NtRIMRemoveInputObserver","symbol_ids":["NtRIMRemoveInputObserver","ZwRIMRemoveInputObserver"]}
+{"@id":"NtUserAssociateInputContext","symbol_ids":["NtUserAssociateInputContext","ZwUserAssociateInputContext"]}
+{"@id":"NtUserDiscardPointerFrameMessages","symbol_ids":["NtUserDiscardPointerFrameMessages","ZwUserDiscardPointerFrameMessages"]}
+{"@id":"NtUserWaitMessage","symbol_ids":["NtUserWaitMessage","ZwUserWaitMessage"]}

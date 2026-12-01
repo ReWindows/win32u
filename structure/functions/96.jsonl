@@ -1,0 +1,6 @@
+{"@id":"NtGdiCreateOPMProtectedOutputs","symbol_ids":["NtGdiCreateOPMProtectedOutputs","ZwGdiCreateOPMProtectedOutputs"]}
+{"@id":"NtGdiDdDDIAbandonSwapChain","symbol_ids":["NtGdiDdDDIAbandonSwapChain","ZwGdiDdDDIAbandonSwapChain"]}
+{"@id":"NtGdiDdDDIGetSetSwapChainMetadata","symbol_ids":["NtGdiDdDDIGetSetSwapChainMetadata","ZwGdiDdDDIGetSetSwapChainMetadata"]}
+{"@id":"NtGdiDdDDIGetSharedPrimaryHandle","symbol_ids":["NtGdiDdDDIGetSharedPrimaryHandle","ZwGdiDdDDIGetSharedPrimaryHandle"]}
+{"@id":"NtUserCloseClipboard","symbol_ids":["NtUserCloseClipboard","ZwUserCloseClipboard"]}
+{"@id":"NtUserGetAutoRotationState","symbol_ids":["NtUserGetAutoRotationState","ZwUserGetAutoRotationState"]}

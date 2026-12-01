@@ -1,0 +1,7 @@
+{"/rva":16048,"/size":0,"/vaddr":6442466992,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/rva":22160,"/size":0,"/vaddr":6442473104,"@id":"NtGdiDdDDIUnlock"}
+{"/rva":12432,"/size":0,"/vaddr":6442463376,"@id":"NtUserModifyUserStartupInfoFlags"}
+{"/rva":14032,"/size":32,"/vaddr":6442464976,"@id":"ZwDCompositionRegisterThumbnailVisual"}
+{"/rva":11376,"/size":32,"/vaddr":6442462320,"@id":"ZwGdiCreateHalftonePalette"}
+{"/rva":29584,"/size":32,"/vaddr":6442480528,"@id":"ZwQueryCompositionInputSink"}
+{"/rva":36080,"/size":32,"/vaddr":6442487024,"@id":"ZwUserInitializeTouchInjection"}

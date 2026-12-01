@@ -1,0 +1,13 @@
+{"/rva":14544,"/size":0,"/vaddr":6442465488,"@id":"NtDCompositionTelemetryTouchInteractionEnd"}
+{"/rva":21072,"/size":0,"/vaddr":6442472016,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/rva":23824,"/size":0,"/vaddr":6442474768,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/rva":27152,"/size":0,"/vaddr":6442478096,"@id":"NtGdiPtVisible"}
+{"/rva":8912,"/size":0,"/vaddr":6442459856,"@id":"NtGdiSetLayout"}
+{"/rva":28112,"/size":0,"/vaddr":6442479056,"@id":"NtGdiSetPixelFormat"}
+{"/rva":30480,"/size":0,"/vaddr":6442481424,"@id":"NtSetCompositionSurfaceBufferUsage"}
+{"/rva":18928,"/size":32,"/vaddr":6442469872,"@id":"ZwGdiDdDDIGetScanLine"}
+{"/rva":24656,"/size":32,"/vaddr":6442475600,"@id":"ZwGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":30608,"/size":32,"/vaddr":6442481552,"@id":"ZwSetCompositionSurfaceStatistics"}
+{"/rva":8944,"/size":32,"/vaddr":6442459888,"@id":"ZwUserCalcMenuBar"}
+{"/rva":36560,"/size":32,"/vaddr":6442487504,"@id":"ZwUserIsTopLevelWindow"}
+{"/rva":39376,"/size":32,"/vaddr":6442490320,"@id":"ZwUserSetImeInfoEx"}

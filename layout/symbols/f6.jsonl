@@ -1,0 +1,10 @@
+{"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"NtGdiComputeXformCoefficients"}
+{"/rva":18352,"/size":0,"/vaddr":6442469296,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
+{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"NtGdiDdDDIGetYieldPercentage"}
+{"/rva":13904,"/size":32,"/vaddr":6442464848,"@id":"ZwDCompositionGetFrameStatistics"}
+{"/rva":19248,"/size":32,"/vaddr":6442470192,"@id":"ZwGdiDdDDIMapGpuVirtualAddress"}
+{"/rva":22608,"/size":32,"/vaddr":6442473552,"@id":"ZwGdiDdQueryVisRgnUniqueness"}
+{"/rva":30352,"/size":32,"/vaddr":6442481296,"@id":"ZwRIMSetTestModeStatus"}
+{"/rva":31120,"/size":32,"/vaddr":6442482064,"@id":"ZwUserBlockInput"}
+{"/rva":32144,"/size":32,"/vaddr":6442483088,"@id":"ZwUserDisableThreadIme"}
+{"/rva":35472,"/size":32,"/vaddr":6442486416,"@id":"ZwUserGetWindowMinimizeRect"}

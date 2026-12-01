@@ -1,0 +1,10 @@
+{"/rva":17904,"/size":0,"/vaddr":6442468848,"@id":"NtGdiDdDDIDestroyProtectedSession"}
+{"/rva":21040,"/size":0,"/vaddr":6442471984,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":7152,"/size":0,"/vaddr":6442458096,"@id":"NtGdiHfontCreate"}
+{"/rva":27664,"/size":0,"/vaddr":6442478608,"@id":"NtGdiSelectBrush"}
+{"/rva":5520,"/size":0,"/vaddr":6442456464,"@id":"NtGdiSetDIBitsToDeviceInternal"}
+{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":26736,"/size":32,"/vaddr":6442477680,"@id":"ZwGdiMonoBitmap"}
+{"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"ZwUserGetCursor"}
+{"/rva":34512,"/size":32,"/vaddr":6442485456,"@id":"ZwUserGetPointerDeviceCursors"}
+{"/rva":38928,"/size":32,"/vaddr":6442489872,"@id":"ZwUserSetClassWord"}

@@ -1,0 +1,10 @@
+{"/rva":15376,"/size":0,"/vaddr":6442466320,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":16208,"/size":0,"/vaddr":6442467152,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":21232,"/size":0,"/vaddr":6442472176,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"NtUserSetWindowStationUser"}
+{"/rva":40752,"/size":0,"/vaddr":6442491696,"@id":"NtUserSystemParametersInfoForDpi"}
+{"/rva":10800,"/size":0,"/vaddr":6442461744,"@id":"NtUserTrackMouseEvent"}
+{"/rva":13264,"/size":32,"/vaddr":6442464208,"@id":"ZwDCompositionCommitSynchronizationObject"}
+{"/rva":5328,"/size":32,"/vaddr":6442456272,"@id":"ZwGdiDeleteObjectApp"}
+{"/rva":35152,"/size":32,"/vaddr":6442486096,"@id":"ZwUserGetTopLevelWindow"}
+{"/rva":37168,"/size":32,"/vaddr":6442488112,"@id":"ZwUserModifyWindowTouchCapability"}

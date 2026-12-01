@@ -1,0 +1,10 @@
+{"/rva":24688,"/size":0,"/vaddr":6442475632,"@id":"NtGdiGetCertificate"}
+{"/rva":26224,"/size":0,"/vaddr":6442477168,"@id":"NtGdiGetTextExtentExW"}
+{"/rva":17328,"/size":32,"/vaddr":6442468272,"@id":"ZwGdiDdDDICreateOutputDupl"}
+{"/rva":24720,"/size":32,"/vaddr":6442475664,"@id":"ZwGdiGetCertificateByHandle"}
+{"/rva":9680,"/size":32,"/vaddr":6442460624,"@id":"ZwGdiGetOutlineTextMetricsInternalW"}
+{"/rva":27792,"/size":32,"/vaddr":6442478736,"@id":"ZwGdiSetBrushAttributes"}
+{"/rva":4944,"/size":32,"/vaddr":6442455888,"@id":"ZwUserBeginPaint"}
+{"/rva":33616,"/size":32,"/vaddr":6442484560,"@id":"ZwUserGetDisplayAutoRotationPreferences"}
+{"/rva":34704,"/size":32,"/vaddr":6442485648,"@id":"ZwUserGetPointerInputTransform"}
+{"/rva":36880,"/size":32,"/vaddr":6442487824,"@id":"ZwUserLogicalToPerMonitorDPIPhysicalPoint"}

@@ -1,0 +1,12 @@
+{"/rva":18640,"/size":0,"/vaddr":6442469584,"@id":"NtGdiDdDDIGetOverlayState"}
+{"/rva":18928,"/size":0,"/vaddr":6442469872,"@id":"NtGdiDdDDIGetScanLine"}
+{"/rva":24976,"/size":0,"/vaddr":6442475920,"@id":"NtGdiGetDCDpiScaleValue"}
+{"/rva":9072,"/size":0,"/vaddr":6442460016,"@id":"NtGdiGetDCforBitmap"}
+{"/rva":26192,"/size":0,"/vaddr":6442477136,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":34000,"/size":0,"/vaddr":6442484944,"@id":"NtUserGetImeInfoEx"}
+{"/rva":36720,"/size":0,"/vaddr":6442487664,"@id":"NtUserLinkDpiCursor"}
+{"/rva":16880,"/size":32,"/vaddr":6442467824,"@id":"ZwGdiDdDDICheckSharedResourceAccess"}
+{"/rva":20336,"/size":32,"/vaddr":6442471280,"@id":"ZwGdiDdDDIPresentRedirected"}
+{"/rva":11600,"/size":32,"/vaddr":6442462544,"@id":"ZwUserGetCaretBlinkTime"}
+{"/rva":37872,"/size":32,"/vaddr":6442488816,"@id":"ZwUserRegisterEdgy"}
+{"/rva":10032,"/size":32,"/vaddr":6442460976,"@id":"ZwUserScrollWindowEx"}

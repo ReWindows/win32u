@@ -1,0 +1,8 @@
+{"/rva":18128,"/size":0,"/vaddr":6442469072,"@id":"NtGdiDdDDIEscape"}
+{"/rva":25776,"/size":0,"/vaddr":6442476720,"@id":"NtGdiGetOPMRandomNumber"}
+{"/rva":30512,"/size":0,"/vaddr":6442481456,"@id":"NtSetCompositionSurfaceDirectFlipState"}
+{"/rva":5264,"/size":0,"/vaddr":6442456208,"@id":"NtUserCallHwndLock"}
+{"/rva":35568,"/size":0,"/vaddr":6442486512,"@id":"NtUserHandleDelegatedInput"}
+{"/rva":22928,"/size":32,"/vaddr":6442473872,"@id":"ZwGdiEndDoc"}
+{"/rva":6352,"/size":32,"/vaddr":6442457296,"@id":"ZwGdiGetAppClipBox"}
+{"/rva":38032,"/size":32,"/vaddr":6442488976,"@id":"ZwUserRegisterPointerInputTarget"}

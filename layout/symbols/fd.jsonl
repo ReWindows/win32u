@@ -1,0 +1,7 @@
+{"/rva":27536,"/size":0,"/vaddr":6442478480,"@id":"NtGdiScaleRgn"}
+{"/rva":14128,"/size":32,"/vaddr":6442465072,"@id":"ZwDCompositionRemoveCrossDeviceVisualChild"}
+{"/rva":18192,"/size":32,"/vaddr":6442469136,"@id":"ZwGdiDdDDIExtractBundleObject"}
+{"/rva":19184,"/size":32,"/vaddr":6442470128,"@id":"ZwGdiDdDDILock2"}
+{"/rva":7536,"/size":32,"/vaddr":6442458480,"@id":"ZwGdiGetWidthTable"}
+{"/rva":7696,"/size":32,"/vaddr":6442458640,"@id":"ZwGdiPolyPatBlt"}
+{"/rva":33648,"/size":32,"/vaddr":6442484592,"@id":"ZwUserGetDisplayAutoRotationPreferencesByProcessId"}

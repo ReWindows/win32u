@@ -1,0 +1,4 @@
+{"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityBand","ZwGdiDdDDISetProcessSchedulingPriorityBand"]}
+{"@id":"NtGdiExtCreateRegion","symbol_ids":["NtGdiExtCreateRegion","ZwGdiExtCreateRegion"]}
+{"@id":"NtGdiSTROBJ_bEnum","symbol_ids":["NtGdiSTROBJ_bEnum","ZwGdiSTROBJ_bEnum"]}
+{"@id":"NtUserNotifyIMEStatus","symbol_ids":["NtUserNotifyIMEStatus","ZwUserNotifyIMEStatus"]}

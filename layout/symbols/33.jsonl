@@ -1,0 +1,6 @@
+{"/rva":17744,"/size":0,"/vaddr":6442468688,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/rva":22480,"/size":0,"/vaddr":6442473424,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":27504,"/size":0,"/vaddr":6442478448,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"NtUserSetWindowsHookEx"}
+{"/rva":23088,"/size":32,"/vaddr":6442474032,"@id":"ZwGdiEngBitBlt"}
+{"/rva":30224,"/size":32,"/vaddr":6442481168,"@id":"ZwRIMOnTimerNotification"}
