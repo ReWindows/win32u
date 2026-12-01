@@ -3,6 +3,7 @@
 {"@id":"NtGdiPolyTextOutW","symbol_ids":["NtGdiPolyTextOutW","ZwGdiPolyTextOutW"]}
 {"@id":"NtGdiUnmapMemFont","symbol_ids":["NtGdiUnmapMemFont","ZwGdiUnmapMemFont"]}
 {"@id":"NtUserDelegateCapturePointers","symbol_ids":["NtUserDelegateCapturePointers","ZwUserDelegateCapturePointers"]}
+{"@id":"NtUserDoMenuOperation","symbol_ids":["NtUserDoMenuOperation","ZwUserDoMenuOperation"]}
 {"@id":"NtUserGetClipboardOwner","symbol_ids":["NtUserGetClipboardOwner","ZwUserGetClipboardOwner"]}
 {"@id":"NtUserMinMaximize","symbol_ids":["NtUserMinMaximize","ZwUserMinMaximize"]}
 {"@id":"NtUserSetCapture","symbol_ids":["NtUserSetCapture","ZwUserSetCapture"]}

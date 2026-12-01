@@ -1,9 +1,9 @@
 {"/rva":15312,"/size":0,"/vaddr":6442466256,"@id":"NtDxgkCancelPresents"}
-{"/rva":21456,"/size":0,"/vaddr":6442472400,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/rva":24816,"/size":0,"/vaddr":6442475760,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
-{"/rva":35472,"/size":0,"/vaddr":6442486416,"@id":"NtUserChangeWindowMessageFilterEx"}
-{"/rva":36848,"/size":0,"/vaddr":6442487792,"@id":"NtUserDestroyInputContext"}
+{"/rva":21520,"/size":0,"/vaddr":6442472464,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/rva":24880,"/size":0,"/vaddr":6442475824,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/rva":35536,"/size":0,"/vaddr":6442486480,"@id":"NtUserChangeWindowMessageFilterEx"}
+{"/rva":36912,"/size":0,"/vaddr":6442487856,"@id":"NtUserDestroyInputContext"}
 {"/rva":13328,"/size":32,"/vaddr":6442464272,"@id":"ZwCloseCompositionInputSink"}
 {"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiCombineTransform"}
-{"/rva":42224,"/size":32,"/vaddr":6442493168,"@id":"ZwUserGetWindowDisplayAffinity"}
-{"/rva":46736,"/size":32,"/vaddr":6442497680,"@id":"ZwUserRemoteConnect"}
+{"/rva":42320,"/size":32,"/vaddr":6442493264,"@id":"ZwUserGetWindowDisplayAffinity"}
+{"/rva":46768,"/size":32,"/vaddr":6442497712,"@id":"ZwUserRemoteConnect"}

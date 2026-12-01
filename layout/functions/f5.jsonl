@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17424,"/size":32,"@id":"NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16016,"/size":32,"@id":"NtDxgkGetContextQos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17488,"/size":32,"@id":"NtGdiAbortDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":32,"@id":"NtGdiCreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":32,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19152,"/size":32,"@id":"NtGdiDdDDIChangeVideoMemoryReservation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8656,"/size":32,"@id":"NtGdiStretchDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":32,"@id":"NtMITPrepareSendInputMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":32,"@id":"NtMinQPeekForInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40848,"/size":32,"@id":"NtUserGetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48592,"/size":32,"@id":"NtUserSetFeatureReportResponse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49392,"/size":32,"@id":"NtUserSetMonitorWorkArea"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":32,"@id":"NtMITPrepareSendInputMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":32,"@id":"NtMinQPeekForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserGetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48624,"/size":32,"@id":"NtUserSetFeatureReportResponse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49424,"/size":32,"@id":"NtUserSetMonitorWorkArea"}

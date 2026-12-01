@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14224,"/size":32,"@id":"NtDCompositionGetChannels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21936,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22000,"/size":32,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11024,"/size":32,"@id":"NtGdiModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":32,"@id":"NtQueryCompositionSurfaceRenderingRealization"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11728,"/size":32,"@id":"NtUserAttachThreadInput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37200,"/size":32,"@id":"NtUserDoInitMessagePumpHook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5936,"/size":32,"@id":"NtUserVkKeyScanEx"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":32,"@id":"NtGdiArcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22224,"/size":32,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17776,"/size":32,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":32,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24400,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9872,"/size":32,"@id":"NtGdiSetBrushOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33808,"/size":32,"@id":"NtRIMGetDeviceProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":32,"@id":"NtUserPostQuitMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33872,"/size":32,"@id":"NtRIMGetDeviceProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45232,"/size":32,"@id":"NtUserPostQuitMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8368,"/size":32,"@id":"NtUserSetParent"}

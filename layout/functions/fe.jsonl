@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16176,"/size":32,"@id":"NtDxgkMapProcessDebugBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23696,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":32,"@id":"NtDxgkMapProcessDebugBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16880,"/size":32,"@id":"NtFlipObjectConsumerAcquirePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23760,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31376,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":32,"@id":"NtUserCsDdeUninitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43408,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"NtUserCsDdeUninitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43472,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5200,"/size":32,"@id":"NtUserPostMessage"}

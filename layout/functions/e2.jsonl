@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12912,"/size":32,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtSetPointerDeviceInputSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":32,"@id":"NtUserDwmLockScreenUpdates"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38096,"/size":32,"@id":"NtUserEnableSessionForMMCSS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34544,"/size":32,"@id":"NtSetPointerDeviceInputSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":32,"@id":"NtUserDwmLockScreenUpdates"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38192,"/size":32,"@id":"NtUserEnableSessionForMMCSS"}

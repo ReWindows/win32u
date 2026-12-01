@@ -1,7 +1,7 @@
-{"/rva":19440,"/size":0,"/vaddr":6442470384,"@id":"NtGdiDdDDICreateAllocation"}
+{"/rva":19504,"/size":0,"/vaddr":6442470448,"@id":"NtGdiDdDDICreateAllocation"}
 {"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtGdiDeleteClientObj"}
-{"/rva":26736,"/size":0,"/vaddr":6442477680,"@id":"NtGdiFONTOBJ_pifi"}
+{"/rva":26800,"/size":0,"/vaddr":6442477744,"@id":"NtGdiFONTOBJ_pifi"}
 {"/rva":10256,"/size":0,"/vaddr":6442461200,"@id":"NtUserGetClassInfoEx"}
-{"/rva":52592,"/size":0,"/vaddr":6442503536,"@id":"NtVisualCaptureBits"}
-{"/rva":17232,"/size":32,"/vaddr":6442468176,"@id":"ZwFlipObjectQueryLostEvent"}
-{"/rva":37520,"/size":32,"/vaddr":6442488464,"@id":"ZwUserDrawMenuBar"}
+{"/rva":52624,"/size":0,"/vaddr":6442503568,"@id":"NtVisualCaptureBits"}
+{"/rva":17296,"/size":32,"/vaddr":6442468240,"@id":"ZwFlipObjectQueryLostEvent"}
+{"/rva":37616,"/size":32,"/vaddr":6442488560,"@id":"ZwUserDrawMenuBar"}

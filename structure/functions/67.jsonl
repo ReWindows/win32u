@@ -1,4 +1,5 @@
 {"@id":"NtCreateImplicitCompositionInputSink","symbol_ids":["NtCreateImplicitCompositionInputSink","ZwCreateImplicitCompositionInputSink"]}
+{"@id":"NtDxgkSetContextQosOverride","symbol_ids":["NtDxgkSetContextQosOverride","ZwDxgkSetContextQosOverride"]}
 {"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace","ZwGdiDeleteColorSpace"]}
 {"@id":"NtUserGetQueueStatusReadonly","symbol_ids":["NtUserGetQueueStatusReadonly","ZwUserGetQueueStatusReadonly"]}
 {"@id":"NtUserResolveDesktopForWOW","symbol_ids":["NtUserResolveDesktopForWOW","ZwUserResolveDesktopForWOW"]}
