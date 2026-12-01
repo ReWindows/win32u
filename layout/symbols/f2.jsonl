@@ -1,4 +1,4 @@
 {"/rva":5712,"/size":0,"/vaddr":6442456656,"@id":"NtUserIsClipboardFormatAvailable"}
-{"/rva":27280,"/size":32,"/vaddr":6442478224,"@id":"ZwGdiSetPixelFormat"}
+{"/rva":28112,"/size":32,"/vaddr":6442479056,"@id":"ZwGdiSetPixelFormat"}
 {"/rva":11152,"/size":32,"/vaddr":6442462096,"@id":"ZwGdiSetVirtualResolution"}
-{"/rva":36080,"/size":32,"/vaddr":6442487024,"@id":"ZwUserMinMaximize"}
+{"/rva":37136,"/size":32,"/vaddr":6442488080,"@id":"ZwUserMinMaximize"}

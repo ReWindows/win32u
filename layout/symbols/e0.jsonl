@@ -5,4 +5,4 @@
 {"/rva":7664,"/size":32,"/vaddr":6442458608,"@id":"ZwUserFindWindowEx"}
 {"/rva":11568,"/size":32,"/vaddr":6442462512,"@id":"ZwUserGetAltTabInfo"}
 {"/rva":6864,"/size":32,"/vaddr":6442457808,"@id":"ZwUserGetUpdateRect"}
-{"/rva":40272,"/size":32,"/vaddr":6442491216,"@id":"ZwValidateCompositionSurfaceHandle"}
+{"/rva":41616,"/size":32,"/vaddr":6442492560,"@id":"ZwValidateCompositionSurfaceHandle"}

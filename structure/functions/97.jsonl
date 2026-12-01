@@ -2,4 +2,3 @@
 {"@id":"NtGdiDdDDIQueryResourceInfo","symbol_ids":["NtGdiDdDDIQueryResourceInfo","ZwGdiDdDDIQueryResourceInfo"]}
 {"@id":"NtUserIsMouseInputEnabled","symbol_ids":["NtUserIsMouseInputEnabled","ZwUserIsMouseInputEnabled"]}
 {"@id":"NtUserUpdateWindowTrackingInfo","symbol_ids":["NtUserUpdateWindowTrackingInfo","ZwUserUpdateWindowTrackingInfo"]}
-{"@id":"__guard_ss_verify_sp_default","symbol_ids":["__guard_ss_verify_sp_default"]}

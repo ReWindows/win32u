@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":32,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28848,"/size":32,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":32,"@id":"NtUserCallHwndParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12080,"/size":32,"@id":"NtUserCheckMenuItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"NtUserInteractiveControlQueryUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4688,"/size":32,"@id":"NtUserPostMessage"}

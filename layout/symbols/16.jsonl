@@ -1,8 +1,7 @@
-{"/rva":20912,"/size":0,"/vaddr":6442471856,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
-{"/rva":23088,"/size":0,"/vaddr":6442474032,"@id":"NtGdiEngTextOut"}
-{"/rva":17872,"/size":32,"/vaddr":6442468816,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":26320,"/size":32,"/vaddr":6442477264,"@id":"ZwGdiPtVisible"}
-{"/rva":26672,"/size":32,"/vaddr":6442477616,"@id":"ZwGdiSTROBJ_vEnumStart"}
-{"/rva":31408,"/size":32,"/vaddr":6442482352,"@id":"ZwUserDragDetect"}
-{"/rva":33136,"/size":32,"/vaddr":6442484080,"@id":"ZwUserGetKeyNameText"}
-{"/rva":39312,"/size":32,"/vaddr":6442490256,"@id":"ZwUserShutdownReasonDestroy"}
+{"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiEngTextOut"}
+{"/rva":18416,"/size":32,"/vaddr":6442469360,"@id":"ZwGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":27152,"/size":32,"/vaddr":6442478096,"@id":"ZwGdiPtVisible"}
+{"/rva":27504,"/size":32,"/vaddr":6442478448,"@id":"ZwGdiSTROBJ_vEnumStart"}
+{"/rva":32336,"/size":32,"/vaddr":6442483280,"@id":"ZwUserDragDetect"}
+{"/rva":34192,"/size":32,"/vaddr":6442485136,"@id":"ZwUserGetKeyNameText"}
+{"/rva":40560,"/size":32,"/vaddr":6442491504,"@id":"ZwUserShutdownReasonDestroy"}

@@ -1,4 +1,5 @@
 {"@id":"NtGdiDdDDIDestroyAllocation","symbol_ids":["NtGdiDdDDIDestroyAllocation","ZwGdiDdDDIDestroyAllocation"]}
+{"@id":"NtGdiDdDDIDispMgrSourceOperation","symbol_ids":["NtGdiDdDDIDispMgrSourceOperation","ZwGdiDdDDIDispMgrSourceOperation"]}
 {"@id":"NtUserEnableIAMAccess","symbol_ids":["NtUserEnableIAMAccess","ZwUserEnableIAMAccess"]}
 {"@id":"NtUserGetRawInputData","symbol_ids":["NtUserGetRawInputData","ZwUserGetRawInputData"]}
 {"@id":"NtUserInitializeGenericHidInjection","symbol_ids":["NtUserInitializeGenericHidInjection","ZwUserInitializeGenericHidInjection"]}

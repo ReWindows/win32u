@@ -1,4 +1,5 @@
 {"@id":"NtDCompositionRetireFrame","symbol_ids":["NtDCompositionRetireFrame","ZwDCompositionRetireFrame"]}
+{"@id":"NtFlipObjectAddPoolBuffer","symbol_ids":["NtFlipObjectAddPoolBuffer","ZwFlipObjectAddPoolBuffer"]}
 {"@id":"NtGdiDdDDIRender","symbol_ids":["NtGdiDdDDIRender","ZwGdiDdDDIRender"]}
 {"@id":"NtTokenManagerGetAnalogExclusiveSurfaceUpdates","symbol_ids":["NtTokenManagerGetAnalogExclusiveSurfaceUpdates","ZwTokenManagerGetAnalogExclusiveSurfaceUpdates"]}
 {"@id":"NtUserSendEventMessage","symbol_ids":["NtUserSendEventMessage","ZwUserSendEventMessage"]}

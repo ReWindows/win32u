@@ -1,3 +1,4 @@
+{"@id":"NtGdiDdDDIDestroyProtectedSession","symbol_ids":["NtGdiDdDDIDestroyProtectedSession","ZwGdiDdDDIDestroyProtectedSession"]}
 {"@id":"NtGdiDdDDIReserveGpuVirtualAddress","symbol_ids":["NtGdiDdDDIReserveGpuVirtualAddress","ZwGdiDdDDIReserveGpuVirtualAddress"]}
 {"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate","ZwGdiHfontCreate"]}
 {"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush","ZwGdiSelectBrush"]}

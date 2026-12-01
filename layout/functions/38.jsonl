@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15472,"/size":32,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29392,"/size":32,"@id":"NtRIMRegisterForInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":32,"@id":"NtFlipObjectRemovePoolBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":32,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20496,"/size":32,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30288,"/size":32,"@id":"NtRIMRegisterForInput"}

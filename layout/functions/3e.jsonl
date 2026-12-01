@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12304,"/size":32,"@id":"NtGdiEndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12336,"/size":32,"@id":"NtGdiFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":32,"@id":"NtUserActivateKeyboardLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":32,"@id":"NtUserAutoPromoteMouseInPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":32,"@id":"NtUserRegisterManipulationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":32,"@id":"NtUserRegisterPointerDeviceNotifications"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":32,"@id":"NtUserAutoPromoteMouseInPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37968,"/size":32,"@id":"NtUserRegisterManipulationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":32,"@id":"NtUserRegisterPointerDeviceNotifications"}

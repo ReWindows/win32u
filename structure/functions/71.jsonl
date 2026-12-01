@@ -1,4 +1,5 @@
 {"@id":"NtDesktopCaptureBits","symbol_ids":["NtDesktopCaptureBits","ZwDesktopCaptureBits"]}
+{"@id":"NtGdiDdDDICreateBundleObject","symbol_ids":["NtGdiDdDDICreateBundleObject","ZwGdiDdDDICreateBundleObject"]}
 {"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink","ZwGdiEudcLoadUnloadLink"]}
 {"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap","ZwGdiGetColorSpaceforBitmap"]}
 {"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage","ZwGdiGetSpoolMessage"]}

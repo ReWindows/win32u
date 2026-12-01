@@ -1,10 +1,10 @@
-{"/rva":16016,"/size":0,"/vaddr":6442466960,"@id":"NtGdiDDCCIGetTimingReport"}
-{"/rva":17776,"/size":0,"/vaddr":6442468720,"@id":"NtGdiDdDDIGetAllocationPriority"}
-{"/rva":23120,"/size":0,"/vaddr":6442474064,"@id":"NtGdiEngTransparentBlt"}
-{"/rva":26128,"/size":0,"/vaddr":6442477072,"@id":"NtGdiPATHOBJ_vGetBounds"}
-{"/rva":28048,"/size":0,"/vaddr":6442478992,"@id":"NtHWCursorUpdatePointer"}
+{"/rva":16272,"/size":0,"/vaddr":6442467216,"@id":"NtGdiDDCCIGetTimingReport"}
+{"/rva":18320,"/size":0,"/vaddr":6442469264,"@id":"NtGdiDdDDIGetAllocationPriority"}
+{"/rva":23920,"/size":0,"/vaddr":6442474864,"@id":"NtGdiEngTransparentBlt"}
+{"/rva":26960,"/size":0,"/vaddr":6442477904,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/rva":28880,"/size":0,"/vaddr":6442479824,"@id":"NtHWCursorUpdatePointer"}
 {"/rva":6160,"/size":0,"/vaddr":6442457104,"@id":"NtUserShowScrollBar"}
-{"/rva":19344,"/size":32,"/vaddr":6442470288,"@id":"ZwGdiDdDDIOpenSynchronizationObject"}
+{"/rva":19952,"/size":32,"/vaddr":6442470896,"@id":"ZwGdiDdDDIOpenSynchronizationObject"}
 {"/rva":12688,"/size":32,"/vaddr":6442463632,"@id":"ZwGdiExtEscape"}
 {"/rva":10352,"/size":32,"/vaddr":6442461296,"@id":"ZwGdiGetCharWidthInfo"}
 {"/rva":6416,"/size":32,"/vaddr":6442457360,"@id":"ZwUserGetCPD"}

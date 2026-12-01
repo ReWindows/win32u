@@ -1,3 +1,4 @@
+{"@id":"NtGdiDdDDICreateProtectedSession","symbol_ids":["NtGdiDdDDICreateProtectedSession","ZwGdiDdDDICreateProtectedSession"]}
 {"@id":"NtGdiDdDDIDestroyHwContext","symbol_ids":["NtGdiDdDDIDestroyHwContext","ZwGdiDdDDIDestroyHwContext"]}
 {"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromGpu","ZwGdiDdDDISignalSynchronizationObjectFromGpu"]}
 {"@id":"NtUserCalculatePopupWindowPosition","symbol_ids":["NtUserCalculatePopupWindowPosition","ZwUserCalculatePopupWindowPosition"]}

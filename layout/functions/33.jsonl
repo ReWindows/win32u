@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26672,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":32,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22480,"/size":32,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27504,"/size":32,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":32,"@id":"NtUserSetWindowsHookEx"}

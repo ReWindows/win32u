@@ -1,2 +1,3 @@
 {"@id":"NtGdiDdDDIInvalidateCache","symbol_ids":["NtGdiDdDDIInvalidateCache","ZwGdiDdDDIInvalidateCache"]}
 {"@id":"NtUserGetForegroundWindow","symbol_ids":["NtUserGetForegroundWindow","ZwUserGetForegroundWindow"]}
+{"@id":"NtUserSetCursorPos","symbol_ids":["NtUserSetCursorPos","ZwUserSetCursorPos"]}

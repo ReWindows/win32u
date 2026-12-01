@@ -1,5 +1,5 @@
-{"/rva":23632,"/size":0,"/vaddr":6442474576,"@id":"NtGdiForceUFIMapping"}
-{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"NtUserQueryDisplayConfig"}
-{"/rva":39408,"/size":0,"/vaddr":6442490352,"@id":"NtUserSoundSentry"}
+{"/rva":24464,"/size":0,"/vaddr":6442475408,"@id":"NtGdiForceUFIMapping"}
+{"/rva":37616,"/size":0,"/vaddr":6442488560,"@id":"NtUserQueryDisplayConfig"}
+{"/rva":40656,"/size":0,"/vaddr":6442491600,"@id":"NtUserSoundSentry"}
 {"/rva":6576,"/size":32,"/vaddr":6442457520,"@id":"ZwUserEnumDisplayMonitors"}
-{"/rva":39888,"/size":32,"/vaddr":6442490832,"@id":"ZwUserUpdateInstance"}
+{"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"ZwUserUpdateInstance"}

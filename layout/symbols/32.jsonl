@@ -1,5 +1,6 @@
-{"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"NtUserConfirmResizeCommit"}
+{"/rva":31696,"/size":0,"/vaddr":6442482640,"@id":"NtUserConfirmResizeCommit"}
 {"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"NtUserGetMessage"}
-{"/rva":22672,"/size":32,"/vaddr":6442473616,"@id":"ZwGdiEngDeleteSurface"}
-{"/rva":35920,"/size":32,"/vaddr":6442486864,"@id":"ZwUserMNDragOver"}
+{"/rva":23472,"/size":32,"/vaddr":6442474416,"@id":"ZwGdiEngDeleteSurface"}
+{"/rva":36976,"/size":32,"/vaddr":6442487920,"@id":"ZwUserMNDragOver"}
 {"/rva":12848,"/size":32,"/vaddr":6442463792,"@id":"ZwUserShowWindowAsync"}
+{"/rva":41392,"/size":32,"/vaddr":6442492336,"@id":"ZwUserWOWCleanup"}

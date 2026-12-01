@@ -1,5 +1,5 @@
-{"/rva":26736,"/size":0,"/vaddr":6442477680,"@id":"NtGdiScaleValues"}
-{"/rva":30416,"/size":0,"/vaddr":6442481360,"@id":"NtUserCanBrokerForceForeground"}
-{"/rva":37168,"/size":0,"/vaddr":6442488112,"@id":"NtUserRegisterTouchPadCapable"}
-{"/rva":29072,"/size":32,"/vaddr":6442480016,"@id":"ZwRIMGetDevicePreparsedData"}
+{"/rva":27568,"/size":0,"/vaddr":6442478512,"@id":"NtGdiScaleValues"}
+{"/rva":31312,"/size":0,"/vaddr":6442482256,"@id":"NtUserCanBrokerForceForeground"}
+{"/rva":38256,"/size":0,"/vaddr":6442489200,"@id":"NtUserRegisterTouchPadCapable"}
+{"/rva":29968,"/size":32,"/vaddr":6442480912,"@id":"ZwRIMGetDevicePreparsedData"}
 {"/rva":6704,"/size":32,"/vaddr":6442457648,"@id":"ZwUserSBGetParms"}

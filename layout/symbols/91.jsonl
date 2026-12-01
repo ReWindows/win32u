@@ -1,6 +1,6 @@
-{"/rva":27312,"/size":0,"/vaddr":6442478256,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
-{"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"NtUserIsTopLevelWindow"}
-{"/rva":15824,"/size":32,"/vaddr":6442466768,"@id":"ZwGdiCreateOPMProtectedOutputs"}
-{"/rva":21904,"/size":32,"/vaddr":6442472848,"@id":"ZwGdiDestroyOPMProtectedOutput"}
+{"/rva":28144,"/size":0,"/vaddr":6442479088,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
+{"/rva":36560,"/size":0,"/vaddr":6442487504,"@id":"NtUserIsTopLevelWindow"}
+{"/rva":16080,"/size":32,"/vaddr":6442467024,"@id":"ZwGdiCreateOPMProtectedOutputs"}
+{"/rva":22704,"/size":32,"/vaddr":6442473648,"@id":"ZwGdiDestroyOPMProtectedOutput"}
 {"/rva":11856,"/size":32,"/vaddr":6442462800,"@id":"ZwGdiGetBitmapDimension"}
-{"/rva":34064,"/size":32,"/vaddr":6442485008,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}
+{"/rva":35120,"/size":32,"/vaddr":6442486064,"@id":"ZwUserGetResizeDCompositionSynchronizationObject"}

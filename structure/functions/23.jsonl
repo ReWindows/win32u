@@ -3,4 +3,3 @@
 {"@id":"NtUserGetTopLevelWindow","symbol_ids":["NtUserGetTopLevelWindow","ZwUserGetTopLevelWindow"]}
 {"@id":"NtUserPhysicalToLogicalPoint","symbol_ids":["NtUserPhysicalToLogicalPoint","ZwUserPhysicalToLogicalPoint"]}
 {"@id":"NtUserSetClipboardData","symbol_ids":["NtUserSetClipboardData","ZwUserSetClipboardData"]}
-{"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}

@@ -1,9 +1,9 @@
-{"/rva":20016,"/size":0,"/vaddr":6442470960,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
-{"/rva":30448,"/size":0,"/vaddr":6442481392,"@id":"NtUserChangeDisplaySettings"}
-{"/rva":31952,"/size":0,"/vaddr":6442482896,"@id":"NtUserEnableTouchPad"}
+{"/rva":20720,"/size":0,"/vaddr":6442471664,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":31344,"/size":0,"/vaddr":6442482288,"@id":"NtUserChangeDisplaySettings"}
+{"/rva":32880,"/size":0,"/vaddr":6442483824,"@id":"NtUserEnableTouchPad"}
 {"/rva":14544,"/size":32,"/vaddr":6442465488,"@id":"ZwDCompositionTelemetryTouchInteractionEnd"}
-{"/rva":17968,"/size":32,"/vaddr":6442468912,"@id":"ZwGdiDdDDIGetDisplayModeList"}
+{"/rva":18512,"/size":32,"/vaddr":6442469456,"@id":"ZwGdiDdDDIGetDisplayModeList"}
 {"/rva":6480,"/size":32,"/vaddr":6442457424,"@id":"ZwGdiDoPalette"}
-{"/rva":28752,"/size":32,"/vaddr":6442479696,"@id":"ZwQueryCompositionInputSinkLuid"}
-{"/rva":31984,"/size":32,"/vaddr":6442482928,"@id":"ZwUserEnableWindowGDIScaledDpiMessage"}
+{"/rva":29616,"/size":32,"/vaddr":6442480560,"@id":"ZwQueryCompositionInputSinkLuid"}
+{"/rva":32912,"/size":32,"/vaddr":6442483856,"@id":"ZwUserEnableWindowGDIScaledDpiMessage"}
 {"/rva":8400,"/size":32,"/vaddr":6442459344,"@id":"ZwUserGetUpdateRgn"}

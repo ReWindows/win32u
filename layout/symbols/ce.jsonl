@@ -1,9 +1,9 @@
 {"/rva":8848,"/size":0,"/vaddr":6442459792,"@id":"NtGdiGetTextExtent"}
-{"/rva":28080,"/size":0,"/vaddr":6442479024,"@id":"NtMITActivateInputProcessing"}
-{"/rva":32048,"/size":0,"/vaddr":6442482992,"@id":"NtUserEndMenu"}
+{"/rva":28912,"/size":0,"/vaddr":6442479856,"@id":"NtMITActivateInputProcessing"}
+{"/rva":32976,"/size":0,"/vaddr":6442483920,"@id":"NtUserEndMenu"}
 {"/rva":5040,"/size":0,"/vaddr":6442455984,"@id":"NtUserSetCursor"}
-{"/rva":20944,"/size":32,"/vaddr":6442471888,"@id":"ZwGdiDdDDISetYieldPercentage"}
-{"/rva":24368,"/size":32,"/vaddr":6442475312,"@id":"ZwGdiGetEmbUFI"}
-{"/rva":25328,"/size":32,"/vaddr":6442476272,"@id":"ZwGdiGetStringBitmapW"}
-{"/rva":27920,"/size":32,"/vaddr":6442478864,"@id":"ZwGdiXFORMOBJ_iGetXform"}
-{"/rva":33168,"/size":32,"/vaddr":6442484112,"@id":"ZwUserGetKeyboardLayoutName"}
+{"/rva":21712,"/size":32,"/vaddr":6442472656,"@id":"ZwGdiDdDDISetYieldPercentage"}
+{"/rva":25200,"/size":32,"/vaddr":6442476144,"@id":"ZwGdiGetEmbUFI"}
+{"/rva":26160,"/size":32,"/vaddr":6442477104,"@id":"ZwGdiGetStringBitmapW"}
+{"/rva":28752,"/size":32,"/vaddr":6442479696,"@id":"ZwGdiXFORMOBJ_iGetXform"}
+{"/rva":34224,"/size":32,"/vaddr":6442485168,"@id":"ZwUserGetKeyboardLayoutName"}

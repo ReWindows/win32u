@@ -1,4 +1,4 @@
-{"/rva":22000,"/size":0,"/vaddr":6442472944,"@id":"NtGdiDrawEscape"}
-{"/rva":26096,"/size":0,"/vaddr":6442477040,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
-{"/rva":28208,"/size":32,"/vaddr":6442479152,"@id":"ZwMITCoreMsgKSend"}
+{"/rva":22800,"/size":0,"/vaddr":6442473744,"@id":"NtGdiDrawEscape"}
+{"/rva":26928,"/size":0,"/vaddr":6442477872,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/rva":29040,"/size":32,"/vaddr":6442479984,"@id":"ZwMITCoreMsgKSend"}
 {"/rva":4848,"/size":32,"/vaddr":6442455792,"@id":"ZwUserWindowFromPoint"}

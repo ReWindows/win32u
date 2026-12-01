@@ -1,7 +1,7 @@
 {"/rva":7632,"/size":0,"/vaddr":6442458576,"@id":"NtGdiCreateBitmap"}
-{"/rva":16464,"/size":0,"/vaddr":6442467408,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/rva":22448,"/size":0,"/vaddr":6442473392,"@id":"NtGdiEngCreateClip"}
+{"/rva":16752,"/size":0,"/vaddr":6442467696,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":23248,"/size":0,"/vaddr":6442474192,"@id":"NtGdiEngCreateClip"}
 {"/rva":12624,"/size":0,"/vaddr":6442463568,"@id":"NtUserEnumDisplaySettings"}
-{"/rva":20112,"/size":32,"/vaddr":6442471056,"@id":"ZwGdiDdDDIReclaimAllocations2"}
-{"/rva":21328,"/size":32,"/vaddr":6442472272,"@id":"ZwGdiDdDDITrimProcessCommitment"}
-{"/rva":38736,"/size":32,"/vaddr":6442489680,"@id":"ZwUserSetShellWindowEx"}
+{"/rva":20816,"/size":32,"/vaddr":6442471760,"@id":"ZwGdiDdDDIReclaimAllocations2"}
+{"/rva":22096,"/size":32,"/vaddr":6442473040,"@id":"ZwGdiDdDDITrimProcessCommitment"}
+{"/rva":39920,"/size":32,"/vaddr":6442490864,"@id":"ZwUserSetShellWindowEx"}

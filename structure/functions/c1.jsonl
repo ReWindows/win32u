@@ -2,5 +2,6 @@
 {"@id":"NtGdiEndPage","symbol_ids":["NtGdiEndPage","ZwGdiEndPage"]}
 {"@id":"NtGdiSetBitmapAttributes","symbol_ids":["NtGdiSetBitmapAttributes","ZwGdiSetBitmapAttributes"]}
 {"@id":"NtUserConvertMemHandle","symbol_ids":["NtUserConvertMemHandle","ZwUserConvertMemHandle"]}
+{"@id":"NtUserGetHDevName","symbol_ids":["NtUserGetHDevName","ZwUserGetHDevName"]}
 {"@id":"NtUserRedrawWindow","symbol_ids":["NtUserRedrawWindow","ZwUserRedrawWindow"]}
 {"@id":"NtUserSetProcessWindowStation","symbol_ids":["NtUserSetProcessWindowStation","ZwUserSetProcessWindowStation"]}

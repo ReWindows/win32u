@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28944,"/size":32,"@id":"NtRIMAddInputObserver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34480,"/size":32,"@id":"NtUserGhostWindowFromHungWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":32,"@id":"NtRIMAddInputObserver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":32,"@id":"NtUserGhostWindowFromHungWindow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10736,"/size":32,"@id":"NtUserSetThreadState"}

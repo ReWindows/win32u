@@ -1,3 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7856,"/size":32,"@id":"NtGdiCreateDIBBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":32,"@id":"NtGdiGetRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32496,"/size":32,"@id":"NtUserGetCursorDims"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":32,"@id":"NtGdiDdDDIDDisplayEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":32,"@id":"NtGdiGetRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33488,"/size":32,"@id":"NtUserGetCursorDims"}
