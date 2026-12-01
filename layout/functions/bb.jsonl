@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20080,"/size":32,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":32,"@id":"NtUserGetClipboardMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"NtUserRemoteConnectState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49424,"/size":32,"@id":"NtUserSetMsgBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":32,"@id":"NtUserShowCursor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20144,"/size":32,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20752,"/size":32,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":32,"@id":"NtUserGetClipboardMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":32,"@id":"NtUserRemoteConnectState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49456,"/size":32,"@id":"NtUserSetMsgBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50992,"/size":32,"@id":"NtUserShowCursor"}

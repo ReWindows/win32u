@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14768,"/size":32,"@id":"NtDCompositionRemoveCrossDeviceVisualChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":32,"@id":"NtGdiGetFontFileData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":32,"@id":"NtGdiSetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37072,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42256,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42896,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51152,"/size":32,"@id":"NtUserShutdownReasonDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":32,"@id":"NtUserDisplayConfigGetDeviceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42352,"/size":32,"@id":"NtUserGetWindowFeedbackSetting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42960,"/size":32,"@id":"NtUserInitThreadCoreMessagingIocp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51184,"/size":32,"@id":"NtUserShutdownReasonDestroy"}

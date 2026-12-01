@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21648,"/size":32,"@id":"NtGdiDdDDILock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28240,"/size":32,"@id":"NtGdiGetPerBandInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserFlashWindowEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":32,"@id":"NtUserGetPriorityClipboardFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42640,"/size":32,"@id":"NtUserHidePointerContactVisualization"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42800,"/size":32,"@id":"NtUserImpersonateDdeClientWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43472,"/size":32,"@id":"NtUserInternalToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47664,"/size":32,"@id":"NtUserSendInteractiveControlHapticsReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":32,"@id":"NtGdiDdDDILock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28304,"/size":32,"@id":"NtGdiGetPerBandInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38768,"/size":32,"@id":"NtUserFlashWindowEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":32,"@id":"NtUserGetPriorityClipboardFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42704,"/size":32,"@id":"NtUserHidePointerContactVisualization"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42864,"/size":32,"@id":"NtUserImpersonateDdeClientWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43536,"/size":32,"@id":"NtUserInternalToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":32,"@id":"NtUserSendInteractiveControlHapticsReport"}

@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15344,"/size":32,"@id":"NtDxgkCheckEngineAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":32,"@id":"NtUserConfirmResizeCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35984,"/size":32,"@id":"NtUserConfirmResizeCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":32,"@id":"NtUserGetMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4681,"/size":12,"@id":"RtlCaptureContext"}

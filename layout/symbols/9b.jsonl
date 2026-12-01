@@ -1,10 +1,10 @@
-{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
-{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":17936,"/size":0,"/vaddr":6442468880,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/rva":19984,"/size":0,"/vaddr":6442470928,"@id":"NtGdiDdDDICreateSynchronizationObject"}
 {"/rva":7888,"/size":0,"/vaddr":6442458832,"@id":"NtGdiGetAndSetDCDword"}
 {"/rva":6768,"/size":0,"/vaddr":6442457712,"@id":"NtGdiGetAppClipBox"}
-{"/rva":50000,"/size":0,"/vaddr":6442500944,"@id":"NtUserSetSystemCursor"}
-{"/rva":50640,"/size":0,"/vaddr":6442501584,"@id":"NtUserSetWindowShowState"}
-{"/rva":51504,"/size":0,"/vaddr":6442502448,"@id":"NtUserThreadMessageQueueAttached"}
-{"/rva":21936,"/size":32,"/vaddr":6442472880,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"NtUserSetSystemCursor"}
+{"/rva":50672,"/size":0,"/vaddr":6442501616,"@id":"NtUserSetWindowShowState"}
+{"/rva":51536,"/size":0,"/vaddr":6442502480,"@id":"NtUserThreadMessageQueueAttached"}
+{"/rva":22000,"/size":32,"/vaddr":6442472944,"@id":"ZwGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":10384,"/size":32,"/vaddr":6442461328,"@id":"ZwGdiRectInRegion"}
-{"/rva":30480,"/size":32,"/vaddr":6442481424,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":30544,"/size":32,"/vaddr":6442481488,"@id":"ZwGdiSetOPMSigningKeyAndSequenceNumbers"}

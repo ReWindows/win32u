@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":32,"@id":"NtDCompositionUpdatePointerCapture"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24272,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":32,"@id":"NtGdiEngLineTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34736,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":32,"@id":"NtUserGetRequiredCursorSizes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43184,"/size":32,"@id":"NtUserInjectGenericHidInput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":32,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26128,"/size":32,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":32,"@id":"NtUpdateInputSinkTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41744,"/size":32,"@id":"NtUserGetRequiredCursorSizes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":32,"@id":"NtUserInjectGenericHidInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":32,"@id":"NtUserInvalidateRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52528,"/size":32,"@id":"NtUserZapActiveAndFocus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52560,"/size":32,"@id":"NtUserZapActiveAndFocus"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13680,"/size":32,"@id":"NtDCompositionCommitChannel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17232,"/size":32,"@id":"NtFlipObjectQueryLostEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":32,"@id":"NtModerncoreSetNavigationServiceSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33296,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"NtUserEnterMoveSizeLoop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17296,"/size":32,"@id":"NtFlipObjectQueryLostEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":32,"@id":"NtModerncoreSetNavigationServiceSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33360,"/size":32,"@id":"NtQueryCompositionInputQueueAndTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38672,"/size":32,"@id":"NtUserEnterMoveSizeLoop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":32,"@id":"NtUserInternalGetWindowText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47344,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":32,"@id":"NtUserShellForegroundBoostProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":32,"@id":"NtUserPerMonitorDPIPhysicalToLogicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47376,"/size":32,"@id":"NtUserRemoveVisualIdentifier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50768,"/size":32,"@id":"NtUserShellForegroundBoostProcess"}

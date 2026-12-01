@@ -1,9 +1,9 @@
-{"/rva":19856,"/size":0,"/vaddr":6442470800,"@id":"NtGdiDdDDICreateProtectedSession"}
-{"/rva":20144,"/size":0,"/vaddr":6442471088,"@id":"NtGdiDdDDIDestroyHwContext"}
-{"/rva":24368,"/size":0,"/vaddr":6442475312,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
-{"/rva":35312,"/size":0,"/vaddr":6442486256,"@id":"NtUserCalculatePopupWindowPosition"}
+{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"NtGdiDdDDICreateProtectedSession"}
+{"/rva":20208,"/size":0,"/vaddr":6442471152,"@id":"NtGdiDdDDIDestroyHwContext"}
+{"/rva":24432,"/size":0,"/vaddr":6442475376,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/rva":35376,"/size":0,"/vaddr":6442486320,"@id":"NtUserCalculatePopupWindowPosition"}
 {"/rva":7152,"/size":0,"/vaddr":6442458096,"@id":"NtUserGetIconInfo"}
-{"/rva":51824,"/size":0,"/vaddr":6442502768,"@id":"NtUserUnregisterSessionPort"}
-{"/rva":52560,"/size":0,"/vaddr":6442503504,"@id":"NtValidateCompositionSurfaceHandle"}
-{"/rva":21104,"/size":32,"/vaddr":6442472048,"@id":"ZwGdiDdDDIGetPostCompositionCaps"}
-{"/rva":37744,"/size":32,"/vaddr":6442488688,"@id":"ZwUserDwmValidateWindow"}
+{"/rva":51856,"/size":0,"/vaddr":6442502800,"@id":"NtUserUnregisterSessionPort"}
+{"/rva":52592,"/size":0,"/vaddr":6442503536,"@id":"NtValidateCompositionSurfaceHandle"}
+{"/rva":21168,"/size":32,"/vaddr":6442472112,"@id":"ZwGdiDdDDIGetPostCompositionCaps"}
+{"/rva":37840,"/size":32,"/vaddr":6442488784,"@id":"ZwUserDwmValidateWindow"}

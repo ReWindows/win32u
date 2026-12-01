@@ -1,9 +1,9 @@
 {"/rva":14928,"/size":0,"/vaddr":6442465872,"@id":"NtDCompositionSetChildRootVisual"}
-{"/rva":18096,"/size":0,"/vaddr":6442469040,"@id":"NtGdiCheckBitmapBits"}
-{"/rva":21136,"/size":0,"/vaddr":6442472080,"@id":"NtGdiDdDDIGetPresentHistory"}
-{"/rva":23888,"/size":0,"/vaddr":6442474832,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
-{"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"NtUserGetWindowContextHelpId"}
+{"/rva":18160,"/size":0,"/vaddr":6442469104,"@id":"NtGdiCheckBitmapBits"}
+{"/rva":21200,"/size":0,"/vaddr":6442472144,"@id":"NtGdiDdDDIGetPresentHistory"}
+{"/rva":23952,"/size":0,"/vaddr":6442474896,"@id":"NtGdiDdDDISetProcessDeviceRemovalSupport"}
+{"/rva":42288,"/size":0,"/vaddr":6442493232,"@id":"NtUserGetWindowContextHelpId"}
 {"/rva":6864,"/size":0,"/vaddr":6442457808,"@id":"NtUserRemoveProp"}
-{"/rva":49520,"/size":0,"/vaddr":6442500464,"@id":"NtUserSetProcessDpiAwarenessContext"}
-{"/rva":20912,"/size":32,"/vaddr":6442471856,"@id":"ZwGdiDdDDIGetDeviceState"}
-{"/rva":44656,"/size":32,"/vaddr":6442495600,"@id":"ZwUserMinInitialize"}
+{"/rva":49552,"/size":0,"/vaddr":6442500496,"@id":"NtUserSetProcessDpiAwarenessContext"}
+{"/rva":20976,"/size":32,"/vaddr":6442471920,"@id":"ZwGdiDdDDIGetDeviceState"}
+{"/rva":44720,"/size":32,"/vaddr":6442495664,"@id":"ZwUserMinInitialize"}
