@@ -1,10 +1,10 @@
 {"/rva":10784,"/size":0,"/vaddr":6442461728,"@id":"NtGdiCreateClientObj"}
 {"/rva":26272,"/size":0,"/vaddr":6442477216,"@id":"NtGdiEngStretchBltROP"}
 {"/rva":31488,"/size":0,"/vaddr":6442482432,"@id":"NtMITConfigureVirtualTouchpad"}
-{"/rva":39968,"/size":0,"/vaddr":6442490912,"@id":"NtUserGetKeyNameText"}
+{"/rva":40000,"/size":0,"/vaddr":6442490944,"@id":"NtUserGetKeyNameText"}
 {"/rva":25248,"/size":32,"/vaddr":6442476192,"@id":"ZwGdiDoBanding"}
 {"/rva":29184,"/size":32,"/vaddr":6442480128,"@id":"ZwGdiOffsetClipRgn"}
 {"/rva":34368,"/size":32,"/vaddr":6442485312,"@id":"ZwSetCompositionSurfaceIndependentFlipInfo"}
 {"/rva":12224,"/size":32,"/vaddr":6442463168,"@id":"ZwUserAttachThreadInput"}
 {"/rva":8256,"/size":32,"/vaddr":6442459200,"@id":"ZwUserInternalGetWindowText"}
-{"/rva":45216,"/size":32,"/vaddr":6442496160,"@id":"ZwUserRedrawFrameAndHook"}
+{"/rva":45248,"/size":32,"/vaddr":6442496192,"@id":"ZwUserRedrawFrameAndHook"}

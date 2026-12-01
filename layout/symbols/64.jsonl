@@ -11,6 +11,6 @@
 {"/rva":31424,"/size":32,"/vaddr":6442482368,"@id":"ZwMITAccessibilityTimerNotification"}
 {"/rva":7296,"/size":32,"/vaddr":6442458240,"@id":"ZwUserGetAsyncKeyState"}
 {"/rva":12640,"/size":32,"/vaddr":6442463584,"@id":"ZwUserGetClipboardData"}
-{"/rva":39648,"/size":32,"/vaddr":6442490592,"@id":"ZwUserGetImeHotKey"}
-{"/rva":44064,"/size":32,"/vaddr":6442495008,"@id":"ZwUserMapPointsByVisualIdentifier"}
-{"/rva":49888,"/size":32,"/vaddr":6442500832,"@id":"ZwUserSetWindowShowState"}
+{"/rva":39680,"/size":32,"/vaddr":6442490624,"@id":"ZwUserGetImeHotKey"}
+{"/rva":44096,"/size":32,"/vaddr":6442495040,"@id":"ZwUserMapPointsByVisualIdentifier"}
+{"/rva":49920,"/size":32,"/vaddr":6442500864,"@id":"ZwUserSetWindowShowState"}

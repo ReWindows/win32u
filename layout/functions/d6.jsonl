@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8448,"/size":32,"@id":"NtGdiGetWidthTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5568,"/size":32,"@id":"NtGdiSelectBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30400,"/size":32,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38560,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38592,"/size":32,"@id":"NtUserGetAppImeLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38592,"/size":32,"@id":"NtUserGetActiveProcessesDpis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38624,"/size":32,"@id":"NtUserGetAppImeLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11488,"/size":32,"@id":"NtUserGetWindowPlacement"}

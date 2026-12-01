@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31968,"/size":32,"@id":"NtMITProcessDelegateCapturedPointers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37280,"/size":32,"@id":"NtUserDragDetect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5536,"/size":32,"@id":"NtUserGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39168,"/size":32,"@id":"NtUserGetDesktopVisualTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39200,"/size":32,"@id":"NtUserGetDesktopVisualTransform"}

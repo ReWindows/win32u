@@ -4,5 +4,5 @@
 {"/rva":13472,"/size":0,"/vaddr":6442464416,"@id":"NtUserEnumDisplaySettings"}
 {"/rva":23360,"/size":32,"/vaddr":6442474304,"@id":"ZwGdiDdDDIReclaimAllocations2"}
 {"/rva":24608,"/size":32,"/vaddr":6442475552,"@id":"ZwGdiDdDDITrimProcessCommitment"}
-{"/rva":44672,"/size":32,"/vaddr":6442495616,"@id":"ZwUserPostKeyboardInputMessage"}
-{"/rva":49184,"/size":32,"/vaddr":6442500128,"@id":"ZwUserSetShellWindowEx"}
+{"/rva":44704,"/size":32,"/vaddr":6442495648,"@id":"ZwUserPostKeyboardInputMessage"}
+{"/rva":49216,"/size":32,"/vaddr":6442500160,"@id":"ZwUserSetShellWindowEx"}

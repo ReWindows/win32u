@@ -2,12 +2,12 @@
 {"/rva":32576,"/size":0,"/vaddr":6442483520,"@id":"NtModerncoreCreateDCompositionHwndTarget"}
 {"/rva":33856,"/size":0,"/vaddr":6442484800,"@id":"NtRIMObserveNextInput"}
 {"/rva":38080,"/size":0,"/vaddr":6442489024,"@id":"NtUserEnableSoftwareCursorForScreenCapture"}
-{"/rva":39296,"/size":0,"/vaddr":6442490240,"@id":"NtUserGetDisplayConfigBufferSizes"}
-{"/rva":43424,"/size":0,"/vaddr":6442494368,"@id":"NtUserKillSystemTimer"}
+{"/rva":39328,"/size":0,"/vaddr":6442490272,"@id":"NtUserGetDisplayConfigBufferSizes"}
+{"/rva":43456,"/size":0,"/vaddr":6442494400,"@id":"NtUserKillSystemTimer"}
 {"/rva":18400,"/size":32,"/vaddr":6442469344,"@id":"ZwGdiCreateColorTransform"}
 {"/rva":24576,"/size":32,"/vaddr":6442475520,"@id":"ZwGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
 {"/rva":33472,"/size":32,"/vaddr":6442484416,"@id":"ZwQueryCompositionSurfaceStatistics"}
 {"/rva":36800,"/size":32,"/vaddr":6442487744,"@id":"ZwUserDestroyDCompositionHwndTarget"}
-{"/rva":41440,"/size":32,"/vaddr":6442492384,"@id":"ZwUserGetSystemContentRects"}
-{"/rva":42176,"/size":32,"/vaddr":6442493120,"@id":"ZwUserHandleSystemThreadCreationFailure"}
+{"/rva":41472,"/size":32,"/vaddr":6442492416,"@id":"ZwUserGetSystemContentRects"}
+{"/rva":42208,"/size":32,"/vaddr":6442493152,"@id":"ZwUserHandleSystemThreadCreationFailure"}
 {"/rva":11840,"/size":32,"/vaddr":6442462784,"@id":"ZwUserSetActiveWindow"}

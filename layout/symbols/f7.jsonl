@@ -7,6 +7,6 @@
 {"/rva":24416,"/size":32,"/vaddr":6442475360,"@id":"ZwGdiDdDDISignalSynchronizationObjectFromGpu"}
 {"/rva":29120,"/size":32,"/vaddr":6442480064,"@id":"ZwGdiMonoBitmap"}
 {"/rva":32768,"/size":32,"/vaddr":6442483712,"@id":"ZwModerncoreGetResizeDCompositionSynchronizationObject"}
-{"/rva":38976,"/size":32,"/vaddr":6442489920,"@id":"ZwUserGetCursor"}
-{"/rva":40480,"/size":32,"/vaddr":6442491424,"@id":"ZwUserGetPointerDeviceCursors"}
-{"/rva":47488,"/size":32,"/vaddr":6442498432,"@id":"ZwUserSetClassWord"}
+{"/rva":39008,"/size":32,"/vaddr":6442489952,"@id":"ZwUserGetCursor"}
+{"/rva":40512,"/size":32,"/vaddr":6442491456,"@id":"ZwUserGetPointerDeviceCursors"}
+{"/rva":47520,"/size":32,"/vaddr":6442498464,"@id":"ZwUserSetClassWord"}

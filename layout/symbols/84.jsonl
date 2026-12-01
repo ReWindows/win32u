@@ -1,7 +1,7 @@
 {"/rva":23296,"/size":0,"/vaddr":6442474240,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
 {"/rva":4208,"/size":48,"/vaddr":6442455152,"@id":"NtUserCallTwoParam"}
 {"/rva":36000,"/size":0,"/vaddr":6442486944,"@id":"NtUserConfigureActivationObject"}
-{"/rva":49280,"/size":0,"/vaddr":6442500224,"@id":"NtUserSetSystemContentRects"}
+{"/rva":49312,"/size":0,"/vaddr":6442500256,"@id":"NtUserSetSystemContentRects"}
 {"/rva":19136,"/size":32,"/vaddr":6442470080,"@id":"ZwGdiDdDDIChangeVideoMemoryReservation"}
 {"/rva":22496,"/size":32,"/vaddr":6442473440,"@id":"ZwGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/rva":12000,"/size":32,"/vaddr":6442462944,"@id":"ZwGdiSetMiterLimit"}

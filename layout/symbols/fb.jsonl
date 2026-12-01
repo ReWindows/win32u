@@ -4,9 +4,9 @@
 {"/rva":6240,"/size":0,"/vaddr":6442457184,"@id":"NtGdiIntersectClipRect"}
 {"/rva":30336,"/size":0,"/vaddr":6442481280,"@id":"NtGdiSetLinkedUFIs"}
 {"/rva":31520,"/size":0,"/vaddr":6442482464,"@id":"NtMITCoreMsgKOpenConnectionTo"}
-{"/rva":41376,"/size":0,"/vaddr":6442492320,"@id":"NtUserGetSharedWindowData"}
-{"/rva":44864,"/size":0,"/vaddr":6442495808,"@id":"NtUserPromotePointer"}
+{"/rva":41408,"/size":0,"/vaddr":6442492352,"@id":"NtUserGetSharedWindowData"}
+{"/rva":44896,"/size":0,"/vaddr":6442495840,"@id":"NtUserPromotePointer"}
 {"/rva":19968,"/size":32,"/vaddr":6442470912,"@id":"ZwGdiDdDDICreateSynchronizationObject"}
 {"/rva":24864,"/size":32,"/vaddr":6442475808,"@id":"ZwGdiDdDDIWaitForSynchronizationObject"}
 {"/rva":25120,"/size":32,"/vaddr":6442476064,"@id":"ZwGdiDeleteColorTransform"}
-{"/rva":45248,"/size":32,"/vaddr":6442496192,"@id":"ZwUserRedrawTitle"}
+{"/rva":45280,"/size":32,"/vaddr":6442496224,"@id":"ZwUserRedrawTitle"}

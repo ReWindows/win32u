@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25696,"/size":32,"@id":"NtGdiEngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":32,"@id":"NtGdiIcmBrushInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":32,"@id":"NtUserCreateMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39328,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":32,"@id":"NtUserGetDpiForCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":32,"@id":"NtUserQueryWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45088,"/size":32,"@id":"NtUserRealChildWindowFromPoint"}

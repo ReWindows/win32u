@@ -2,12 +2,12 @@
 {"/rva":22560,"/size":0,"/vaddr":6442473504,"@id":"NtGdiDdDDIOutputDuplGetFrameInfo"}
 {"/rva":25600,"/size":0,"/vaddr":6442476544,"@id":"NtGdiEngCheckAbort"}
 {"/rva":30656,"/size":0,"/vaddr":6442481600,"@id":"NtGdiStartDoc"}
-{"/rva":38944,"/size":0,"/vaddr":6442489888,"@id":"NtUserGetCurrentInputMessageSource"}
-{"/rva":44032,"/size":0,"/vaddr":6442494976,"@id":"NtUserMapDesktopObject"}
-{"/rva":47648,"/size":0,"/vaddr":6442498592,"@id":"NtUserSetDesktopColorTransform"}
-{"/rva":48960,"/size":0,"/vaddr":6442499904,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
+{"/rva":38976,"/size":0,"/vaddr":6442489920,"@id":"NtUserGetCurrentInputMessageSource"}
+{"/rva":44064,"/size":0,"/vaddr":6442495008,"@id":"NtUserMapDesktopObject"}
+{"/rva":47680,"/size":0,"/vaddr":6442498624,"@id":"NtUserSetDesktopColorTransform"}
+{"/rva":48992,"/size":0,"/vaddr":6442499936,"@id":"NtUserSetProcessLaunchForegroundPolicy"}
 {"/rva":13024,"/size":0,"/vaddr":6442463968,"@id":"NtUserUnhookWinEvent"}
 {"/rva":21536,"/size":32,"/vaddr":6442472480,"@id":"ZwGdiDdDDIGetSharedResourceAdapterLuidFlipManager"}
 {"/rva":25696,"/size":32,"/vaddr":6442476640,"@id":"ZwGdiEngCreateBitmap"}
 {"/rva":30016,"/size":32,"/vaddr":6442480960,"@id":"ZwGdiScaleWindowExtEx"}
-{"/rva":48768,"/size":32,"/vaddr":6442499712,"@id":"ZwUserSetMsgBox"}
+{"/rva":48800,"/size":32,"/vaddr":6442499744,"@id":"ZwUserSetMsgBox"}

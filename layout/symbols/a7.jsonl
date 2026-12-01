@@ -3,10 +3,10 @@
 {"/rva":29248,"/size":0,"/vaddr":6442480192,"@id":"NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":32960,"/size":0,"/vaddr":6442483904,"@id":"NtModerncoreRegisterNavigationWindowHandle"}
 {"/rva":35904,"/size":0,"/vaddr":6442486848,"@id":"NtUserClipCursor"}
-{"/rva":48288,"/size":0,"/vaddr":6442499232,"@id":"NtUserSetInputServiceState"}
+{"/rva":48320,"/size":0,"/vaddr":6442499264,"@id":"NtUserSetInputServiceState"}
 {"/rva":15488,"/size":32,"/vaddr":6442466432,"@id":"ZwDCompositionSubmitDWMBatch"}
 {"/rva":24192,"/size":32,"/vaddr":6442475136,"@id":"ZwGdiDdDDISetVidPnSourceOwner"}
 {"/rva":12192,"/size":32,"/vaddr":6442463136,"@id":"ZwUserCreateLocalMemHandle"}
-{"/rva":39200,"/size":32,"/vaddr":6442490144,"@id":"ZwUserGetDeviceChangeInfo"}
+{"/rva":39232,"/size":32,"/vaddr":6442490176,"@id":"ZwUserGetDeviceChangeInfo"}
 {"/rva":5696,"/size":32,"/vaddr":6442456640,"@id":"ZwUserPostMessage"}
-{"/rva":47264,"/size":32,"/vaddr":6442498208,"@id":"ZwUserSetBridgeWindowChild"}
+{"/rva":47296,"/size":32,"/vaddr":6442498240,"@id":"ZwUserSetBridgeWindowChild"}

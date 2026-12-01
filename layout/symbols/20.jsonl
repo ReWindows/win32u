@@ -5,5 +5,5 @@
 {"/rva":36832,"/size":0,"/vaddr":6442487776,"@id":"NtUserDestroyInputContext"}
 {"/rva":13856,"/size":32,"/vaddr":6442464800,"@id":"ZwCloseCompositionInputSink"}
 {"/rva":12352,"/size":32,"/vaddr":6442463296,"@id":"ZwGdiCombineTransform"}
-{"/rva":41888,"/size":32,"/vaddr":6442492832,"@id":"ZwUserGetWindowDisplayAffinity"}
-{"/rva":46176,"/size":32,"/vaddr":6442497120,"@id":"ZwUserRemoteConnect"}
+{"/rva":41920,"/size":32,"/vaddr":6442492864,"@id":"ZwUserGetWindowDisplayAffinity"}
+{"/rva":46208,"/size":32,"/vaddr":6442497152,"@id":"ZwUserRemoteConnect"}

@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":32,"@id":"NtGdiSetIcmMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9600,"/size":32,"@id":"NtUserGetTitleBarInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12672,"/size":32,"@id":"NtUserRemoveMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46880,"/size":32,"@id":"NtUserResetDblClk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46912,"/size":32,"@id":"NtUserResetDblClk"}

@@ -1,11 +1,11 @@
 {"/rva":15648,"/size":0,"/vaddr":6442466592,"@id":"NtDCompositionWaitForChannel"}
 {"/rva":13312,"/size":0,"/vaddr":6442464256,"@id":"NtUserCountClipboardFormats"}
-{"/rva":42624,"/size":0,"/vaddr":6442493568,"@id":"NtUserInitializeClientPfnArrays"}
-{"/rva":44960,"/size":0,"/vaddr":6442495904,"@id":"NtUserQueryInformationThread"}
+{"/rva":42656,"/size":0,"/vaddr":6442493600,"@id":"NtUserInitializeClientPfnArrays"}
+{"/rva":44992,"/size":0,"/vaddr":6442495936,"@id":"NtUserQueryInformationThread"}
 {"/rva":10464,"/size":0,"/vaddr":6442461408,"@id":"NtUserRegisterClassExWOW"}
-{"/rva":47328,"/size":0,"/vaddr":6442498272,"@id":"NtUserSetCalibrationData"}
+{"/rva":47360,"/size":0,"/vaddr":6442498304,"@id":"NtUserSetCalibrationData"}
 {"/rva":13376,"/size":32,"/vaddr":6442464320,"@id":"ZwGdiEqualRgn"}
 {"/rva":31200,"/size":32,"/vaddr":6442482144,"@id":"ZwGdiXLATEOBJ_iXlate"}
 {"/rva":34016,"/size":32,"/vaddr":6442484960,"@id":"ZwRIMReadInput"}
-{"/rva":46976,"/size":32,"/vaddr":6442497920,"@id":"ZwUserScaleSystemMetricForDPIWithoutCache"}
+{"/rva":47008,"/size":32,"/vaddr":6442497952,"@id":"ZwUserScaleSystemMetricForDPIWithoutCache"}
 {"/rva":11616,"/size":32,"/vaddr":6442462560,"@id":"ZwUserSetThreadState"}

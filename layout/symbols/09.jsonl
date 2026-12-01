@@ -6,7 +6,7 @@
 {"/rva":5600,"/size":0,"/vaddr":6442456544,"@id":"NtUserWaitMessage"}
 {"/rva":24992,"/size":32,"/vaddr":6442475936,"@id":"ZwGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":13600,"/size":32,"/vaddr":6442464544,"@id":"ZwGdiSetFontEnumeration"}
-{"/rva":42432,"/size":32,"/vaddr":6442493376,"@id":"ZwUserImpersonateDdeClientWindow"}
-{"/rva":45952,"/size":32,"/vaddr":6442496896,"@id":"ZwUserRegisterTouchHitTestingWindow"}
-{"/rva":50912,"/size":32,"/vaddr":6442501856,"@id":"ZwUserUnloadKeyboardLayout"}
-{"/rva":51680,"/size":32,"/vaddr":6442502624,"@id":"ZwUserWindowFromDC"}
+{"/rva":42464,"/size":32,"/vaddr":6442493408,"@id":"ZwUserImpersonateDdeClientWindow"}
+{"/rva":45984,"/size":32,"/vaddr":6442496928,"@id":"ZwUserRegisterTouchHitTestingWindow"}
+{"/rva":50944,"/size":32,"/vaddr":6442501888,"@id":"ZwUserUnloadKeyboardLayout"}
+{"/rva":51712,"/size":32,"/vaddr":6442502656,"@id":"ZwUserWindowFromDC"}

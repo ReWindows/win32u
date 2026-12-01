@@ -1,9 +1,9 @@
 {"/rva":20128,"/size":0,"/vaddr":6442471072,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":20736,"/size":0,"/vaddr":6442471680,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/rva":38816,"/size":0,"/vaddr":6442489760,"@id":"NtUserGetClipboardMetadata"}
-{"/rva":46208,"/size":0,"/vaddr":6442497152,"@id":"NtUserRemoteConnectState"}
-{"/rva":48768,"/size":0,"/vaddr":6442499712,"@id":"NtUserSetMsgBox"}
-{"/rva":50176,"/size":0,"/vaddr":6442501120,"@id":"NtUserShowCursor"}
+{"/rva":38848,"/size":0,"/vaddr":6442489792,"@id":"NtUserGetClipboardMetadata"}
+{"/rva":46240,"/size":0,"/vaddr":6442497184,"@id":"NtUserRemoteConnectState"}
+{"/rva":48800,"/size":0,"/vaddr":6442499744,"@id":"NtUserSetMsgBox"}
+{"/rva":50208,"/size":0,"/vaddr":6442501152,"@id":"NtUserShowCursor"}
 {"/rva":7744,"/size":32,"/vaddr":6442458688,"@id":"ZwGdiExtGetObjectW"}
 {"/rva":12704,"/size":32,"/vaddr":6442463648,"@id":"ZwGdiSetBoundsRect"}
 {"/rva":33024,"/size":32,"/vaddr":6442483968,"@id":"ZwModerncoreUnregisterNavigationWindowHandle"}

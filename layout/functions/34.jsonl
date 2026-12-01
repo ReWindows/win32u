@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":32,"@id":"NtGdiGetTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10592,"/size":32,"@id":"NtGdiSetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8896,"/size":32,"@id":"NtUserGetKeyboardState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47168,"/size":32,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":32,"@id":"NtUserUpdateLayeredWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47200,"/size":32,"@id":"NtUserSetAdditionalForegroundBoostProcesses"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51232,"/size":32,"@id":"NtUserUpdateLayeredWindow"}

@@ -5,6 +5,6 @@
 {"/rva":23264,"/size":32,"/vaddr":6442474208,"@id":"ZwGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/rva":34112,"/size":32,"/vaddr":6442485056,"@id":"ZwRIMSetDeadzoneRotation"}
 {"/rva":11584,"/size":32,"/vaddr":6442462528,"@id":"ZwUserGetOpenClipboardWindow"}
-{"/rva":40768,"/size":32,"/vaddr":6442491712,"@id":"ZwUserGetPointerProprietaryId"}
-{"/rva":43424,"/size":32,"/vaddr":6442494368,"@id":"ZwUserKillSystemTimer"}
-{"/rva":51200,"/size":32,"/vaddr":6442502144,"@id":"ZwUserUpdateLayeredWindow"}
+{"/rva":40800,"/size":32,"/vaddr":6442491744,"@id":"ZwUserGetPointerProprietaryId"}
+{"/rva":43456,"/size":32,"/vaddr":6442494400,"@id":"ZwUserKillSystemTimer"}
+{"/rva":51232,"/size":32,"/vaddr":6442502176,"@id":"ZwUserUpdateLayeredWindow"}

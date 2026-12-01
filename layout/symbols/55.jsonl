@@ -1,8 +1,8 @@
 {"/rva":9024,"/size":0,"/vaddr":6442459968,"@id":"NtGdiAlphaBlend"}
 {"/rva":24256,"/size":0,"/vaddr":6442475200,"@id":"NtGdiDdDDIShareObjects"}
 {"/rva":25376,"/size":0,"/vaddr":6442476320,"@id":"NtGdiEnableEudc"}
-{"/rva":41248,"/size":0,"/vaddr":6442492192,"@id":"NtUserGetRegisteredRawInputDevices"}
-{"/rva":42464,"/size":0,"/vaddr":6442493408,"@id":"NtUserInheritWindowMonitor"}
+{"/rva":41280,"/size":0,"/vaddr":6442492224,"@id":"NtUserGetRegisteredRawInputDevices"}
+{"/rva":42496,"/size":0,"/vaddr":6442493440,"@id":"NtUserInheritWindowMonitor"}
 {"/rva":20704,"/size":32,"/vaddr":6442471648,"@id":"ZwGdiDdDDIFlipOverlay"}
 {"/rva":11040,"/size":32,"/vaddr":6442461984,"@id":"ZwGdiGetNearestPaletteIndex"}
 {"/rva":30752,"/size":32,"/vaddr":6442481696,"@id":"ZwGdiStrokePath"}
@@ -10,5 +10,5 @@
 {"/rva":35008,"/size":32,"/vaddr":6442485952,"@id":"ZwUserArrangeIconicWindows"}
 {"/rva":35232,"/size":32,"/vaddr":6442486176,"@id":"ZwUserBroadcastImeShowStatusChange"}
 {"/rva":38368,"/size":32,"/vaddr":6442489312,"@id":"ZwUserFlashWindowEx"}
-{"/rva":39520,"/size":32,"/vaddr":6442490464,"@id":"ZwUserGetGuiResources"}
-{"/rva":42048,"/size":32,"/vaddr":6442492992,"@id":"ZwUserGetWindowThreadProcessId"}
+{"/rva":39552,"/size":32,"/vaddr":6442490496,"@id":"ZwUserGetGuiResources"}
+{"/rva":42080,"/size":32,"/vaddr":6442493024,"@id":"ZwUserGetWindowThreadProcessId"}

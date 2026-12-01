@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11232,"/size":32,"@id":"NtGdiGetCharWidthInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":32,"@id":"NtMITSynthesizeKeyboardInput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12448,"/size":32,"@id":"NtUserGetAltTabInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44288,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46272,"/size":32,"@id":"NtUserRemoteDisconnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44320,"/size":32,"@id":"NtUserMsgWaitForMultipleObjectsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46304,"/size":32,"@id":"NtUserRemoteDisconnect"}
