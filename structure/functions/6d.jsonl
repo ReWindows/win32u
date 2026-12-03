@@ -1,6 +1,6 @@
 {"@id":"NtGdiDdDDILock2","symbol_ids":["NtGdiDdDDILock2","ZwGdiDdDDILock2"]}
-{"@id":"NtUserSetJobUILimits","symbol_ids":["NtUserSetJobUILimits","ZwUserSetJobUILimits"]}
 {"@id":"NtUserSetThreadLayoutHandles","symbol_ids":["NtUserSetThreadLayoutHandles","ZwUserSetThreadLayoutHandles"]}
 {"@id":"NtUserSetWinEventHook","symbol_ids":["NtUserSetWinEventHook","ZwUserSetWinEventHook"]}
 {"@id":"NtUserSetWindowCompositionTransition","symbol_ids":["NtUserSetWindowCompositionTransition","ZwUserSetWindowCompositionTransition"]}
 {"@id":"NtUserSetWindowState","symbol_ids":["NtUserSetWindowState","ZwUserSetWindowState"]}
+{"@id":"NtUserUpdateWindowInputSinkHints","symbol_ids":["NtUserUpdateWindowInputSinkHints","ZwUserUpdateWindowInputSinkHints"]}

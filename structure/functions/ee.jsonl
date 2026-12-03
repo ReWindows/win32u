@@ -1,5 +1,4 @@
 {"@id":"NtConfigureInputSpace","symbol_ids":["NtConfigureInputSpace","ZwConfigureInputSpace"]}
-{"@id":"NtDxgkEnableProcessDebugBlobCollection","symbol_ids":["NtDxgkEnableProcessDebugBlobCollection","ZwDxgkEnableProcessDebugBlobCollection"]}
 {"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform","ZwGdiCombineTransform"]}
 {"@id":"NtGdiDdDDIDestroyPagingQueue","symbol_ids":["NtGdiDdDDIDestroyPagingQueue","ZwGdiDdDDIDestroyPagingQueue"]}
 {"@id":"NtGdiDdDDISetStablePowerState","symbol_ids":["NtGdiDdDDISetStablePowerState","ZwGdiDdDDISetStablePowerState"]}
@@ -10,4 +9,5 @@
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW","ZwGdiGetGlyphIndicesW"]}
 {"@id":"NtModerncoreGetNavigationWindowVisual","symbol_ids":["NtModerncoreGetNavigationWindowVisual","ZwModerncoreGetNavigationWindowVisual"]}
 {"@id":"NtUserGetKeyboardType","symbol_ids":["NtUserGetKeyboardType","ZwUserGetKeyboardType"]}
+{"@id":"NtUserRegisterUserHungAppHandlers","symbol_ids":["NtUserRegisterUserHungAppHandlers"]}
 {"@id":"NtUserValidateRect","symbol_ids":["NtUserValidateRect","ZwUserValidateRect"]}

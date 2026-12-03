@@ -3,7 +3,6 @@
 {"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip","ZwGdiEngDeleteClip"]}
 {"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface","ZwGdiEngDeleteSurface"]}
 {"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn","ZwGdiSetRectRgn"]}
-{"@id":"NtUserApplyWindowAction","symbol_ids":["NtUserApplyWindowAction","ZwUserApplyWindowAction"]}
 {"@id":"NtUserChangeWindowMessageFilter","symbol_ids":["NtUserChangeWindowMessageFilter","ZwUserChangeWindowMessageFilter"]}
 {"@id":"NtUserDdeInitialize","symbol_ids":["NtUserDdeInitialize","ZwUserDdeInitialize"]}
 {"@id":"NtUserDisableProcessWindowFiltering","symbol_ids":["NtUserDisableProcessWindowFiltering","ZwUserDisableProcessWindowFiltering"]}

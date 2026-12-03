@@ -3,4 +3,3 @@
 {"@id":"NtModerncoreUnregisterNavigationWindowHandle","symbol_ids":["NtModerncoreUnregisterNavigationWindowHandle","ZwModerncoreUnregisterNavigationWindowHandle"]}
 {"@id":"NtQueryCompositionInputSinkViewId","symbol_ids":["NtQueryCompositionInputSinkViewId","ZwQueryCompositionInputSinkViewId"]}
 {"@id":"NtUserGetPointerInfoList","symbol_ids":["NtUserGetPointerInfoList","ZwUserGetPointerInfoList"]}
-{"@id":"NtUserInitThreadCoreMessagingIocp2","symbol_ids":["NtUserInitThreadCoreMessagingIocp2","ZwUserInitThreadCoreMessagingIocp2"]}

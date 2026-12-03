@@ -1,4 +1,3 @@
-{"@id":"NtDxgkDDisplayEnum2","symbol_ids":["NtDxgkDDisplayEnum2","ZwDxgkDDisplayEnum2"]}
 {"@id":"NtDxgkDestroyTrackedWorkload","symbol_ids":["NtDxgkDestroyTrackedWorkload","ZwDxgkDestroyTrackedWorkload"]}
 {"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering","ZwGdiEndGdiRendering"]}
 {"@id":"NtUserEnableMouseInPointer","symbol_ids":["NtUserEnableMouseInPointer","ZwUserEnableMouseInPointer"]}

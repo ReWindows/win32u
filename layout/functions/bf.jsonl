@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32688,"/size":32,"@id":"NtMinQUpdateWakeMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":32,"@id":"NtUserForceEnableNumpadTranslation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40944,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":32,"@id":"NtUserLoadUserApiHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32512,"/size":32,"@id":"NtMinQUpdateWakeMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38368,"/size":32,"@id":"NtUserForceEnableNumpadTranslation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40448,"/size":32,"@id":"NtUserGetPointerDeviceCursors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43584,"/size":32,"@id":"NtUserLoadUserApiHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47776,"/size":32,"@id":"NtUserSetDisplayAutoRotationPreferences"}

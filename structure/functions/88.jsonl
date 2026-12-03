@@ -4,4 +4,3 @@
 {"@id":"NtUserGetQueueIocp","symbol_ids":["NtUserGetQueueIocp","ZwUserGetQueueIocp"]}
 {"@id":"NtUserGetSystemDpiForProcess","symbol_ids":["NtUserGetSystemDpiForProcess","ZwUserGetSystemDpiForProcess"]}
 {"@id":"NtUserOpenThreadDesktop","symbol_ids":["NtUserOpenThreadDesktop","ZwUserOpenThreadDesktop"]}
-{"@id":"NtUserSetAdditionalPowerThrottlingProcess","symbol_ids":["NtUserSetAdditionalPowerThrottlingProcess","ZwUserSetAdditionalPowerThrottlingProcess"]}

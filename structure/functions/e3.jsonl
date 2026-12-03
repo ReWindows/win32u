@@ -1,3 +1,4 @@
+{"@id":"NtDCompositionSetMaterialProperty","symbol_ids":["NtDCompositionSetMaterialProperty","ZwDCompositionSetMaterialProperty"]}
 {"@id":"NtGdiAddRemoteMMInstanceToDC","symbol_ids":["NtGdiAddRemoteMMInstanceToDC","ZwGdiAddRemoteMMInstanceToDC"]}
 {"@id":"NtIsOneCoreTransformMode","symbol_ids":["NtIsOneCoreTransformMode","ZwIsOneCoreTransformMode"]}
 {"@id":"NtModerncoreProcessConnect","symbol_ids":["NtModerncoreProcessConnect","ZwModerncoreProcessConnect"]}

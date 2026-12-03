@@ -5,4 +5,5 @@
 {"@id":"NtUserGetRequiredCursorSizes","symbol_ids":["NtUserGetRequiredCursorSizes","ZwUserGetRequiredCursorSizes"]}
 {"@id":"NtUserInjectGenericHidInput","symbol_ids":["NtUserInjectGenericHidInput","ZwUserInjectGenericHidInput"]}
 {"@id":"NtUserInvalidateRgn","symbol_ids":["NtUserInvalidateRgn","ZwUserInvalidateRgn"]}
+{"@id":"NtUserSetDesktopVisualInputSink","symbol_ids":["NtUserSetDesktopVisualInputSink","ZwUserSetDesktopVisualInputSink"]}
 {"@id":"NtUserZapActiveAndFocus","symbol_ids":["NtUserZapActiveAndFocus","ZwUserZapActiveAndFocus"]}

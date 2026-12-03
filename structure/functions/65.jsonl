@@ -1,6 +1,4 @@
 {"@id":"NtDxgkUnpinResources","symbol_ids":["NtDxgkUnpinResources","ZwDxgkUnpinResources"]}
 {"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus","ZwGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"]}
-{"@id":"NtUserEnableWindowShellWindowManagementBehavior","symbol_ids":["NtUserEnableWindowShellWindowManagementBehavior","ZwUserEnableWindowShellWindowManagementBehavior"]}
 {"@id":"NtUserPlayEventSound","symbol_ids":["NtUserPlayEventSound","ZwUserPlayEventSound"]}
 {"@id":"NtUserSelectPalette","symbol_ids":["NtUserSelectPalette","ZwUserSelectPalette"]}
-{"@id":"NtUserSetGUISystemInformation","symbol_ids":["NtUserSetGUISystemInformation","ZwUserSetGUISystemInformation"]}

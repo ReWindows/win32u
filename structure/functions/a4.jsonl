@@ -1,4 +1,3 @@
-{"@id":"NtDCompositionCreateRemoteTexture","symbol_ids":["NtDCompositionCreateRemoteTexture","ZwDCompositionCreateRemoteTexture"]}
 {"@id":"NtGdiCreateSessionMappedDIBSection","symbol_ids":["NtGdiCreateSessionMappedDIBSection","ZwGdiCreateSessionMappedDIBSection"]}
 {"@id":"NtGdiGetCharacterPlacementW","symbol_ids":["NtGdiGetCharacterPlacementW","ZwGdiGetCharacterPlacementW"]}
 {"@id":"NtGdiOpenDCW","symbol_ids":["NtGdiOpenDCW","ZwGdiOpenDCW"]}

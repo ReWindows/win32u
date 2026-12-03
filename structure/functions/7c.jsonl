@@ -3,6 +3,6 @@
 {"@id":"NtGdiGetPhysicalMonitors","symbol_ids":["NtGdiGetPhysicalMonitors","ZwGdiGetPhysicalMonitors"]}
 {"@id":"NtRIMOnAsyncPnpWorkNotification","symbol_ids":["NtRIMOnAsyncPnpWorkNotification","ZwRIMOnAsyncPnpWorkNotification"]}
 {"@id":"NtSetCompositionSurfaceIndependentFlipInfo","symbol_ids":["NtSetCompositionSurfaceIndependentFlipInfo","ZwSetCompositionSurfaceIndependentFlipInfo"]}
-{"@id":"NtUserConvertToInterceptWindow","symbol_ids":["NtUserConvertToInterceptWindow","ZwUserConvertToInterceptWindow"]}
 {"@id":"NtUserRegisterTouchHitTestingWindow","symbol_ids":["NtUserRegisterTouchHitTestingWindow","ZwUserRegisterTouchHitTestingWindow"]}
+{"@id":"NtUserSetMouseInputRateLimitingTimer","symbol_ids":["NtUserSetMouseInputRateLimitingTimer","ZwUserSetMouseInputRateLimitingTimer"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":32,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22576,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":32,"@id":"NtUserGetClipboardViewer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41680,"/size":32,"@id":"NtUserGetRawInputDeviceList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42512,"/size":32,"@id":"NtUserGetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46800,"/size":32,"@id":"NtUserRemoteConnect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":32,"@id":"NtUserSetCancelRotationDelayHintWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14112,"/size":32,"@id":"NtDCompositionAddCrossDeviceVisualChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22528,"/size":32,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22592,"/size":32,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":32,"@id":"NtUserGetClipboardViewer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41152,"/size":32,"@id":"NtUserGetRawInputDeviceList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42016,"/size":32,"@id":"NtUserGetWindowThreadProcessId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46144,"/size":32,"@id":"NtUserRemoteConnect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47328,"/size":32,"@id":"NtUserSetCancelRotationDelayHintWindow"}

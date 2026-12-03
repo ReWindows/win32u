@@ -2,4 +2,3 @@
 {"@id":"NtUserFindWindowEx","symbol_ids":["NtUserFindWindowEx","ZwUserFindWindowEx"]}
 {"@id":"NtUserRegisterSystemThread","symbol_ids":["NtUserRegisterSystemThread","ZwUserRegisterSystemThread"]}
 {"@id":"NtUserSetInformationThread","symbol_ids":["NtUserSetInformationThread","ZwUserSetInformationThread"]}
-{"@id":"NtUserSetProp2","symbol_ids":["NtUserSetProp2","ZwUserSetProp2"]}

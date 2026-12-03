@@ -2,5 +2,4 @@
 {"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors","ZwGdiUpdateColors"]}
 {"@id":"NtUserGetWindowBand","symbol_ids":["NtUserGetWindowBand","ZwUserGetWindowBand"]}
 {"@id":"NtUserSetManipulationInputTarget","symbol_ids":["NtUserSetManipulationInputTarget","ZwUserSetManipulationInputTarget"]}
-{"@id":"NtUserSetUserObjectCapability","symbol_ids":["NtUserSetUserObjectCapability","ZwUserSetUserObjectCapability"]}
 {"@id":"NtUserUserHandleGrantAccess","symbol_ids":["NtUserUserHandleGrantAccess","ZwUserUserHandleGrantAccess"]}

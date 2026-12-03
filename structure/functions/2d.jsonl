@@ -1,5 +1,8 @@
+{"@id":"NtDCompositionGetMaterialProperty","symbol_ids":["NtDCompositionGetMaterialProperty","ZwDCompositionGetMaterialProperty"]}
 {"@id":"NtDxgkSetProperties","symbol_ids":["NtDxgkSetProperties","ZwDxgkSetProperties"]}
 {"@id":"NtGdiDdDDICheckExclusiveOwnership","symbol_ids":["NtGdiDdDDICheckExclusiveOwnership","ZwGdiDdDDICheckExclusiveOwnership"]}
 {"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityClass","ZwGdiDdDDIGetProcessSchedulingPriorityClass"]}
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo","ZwGdiGetCurrentDpiInfo"]}
 {"@id":"NtUserBuildHimcList","symbol_ids":["NtUserBuildHimcList","ZwUserBuildHimcList"]}
+{"@id":"NtUserInitRunThread","symbol_ids":["NtUserInitRunThread","ZwUserInitRunThread"]}
+{"@id":"NtUserInitializePointerDeviceInjection","symbol_ids":["NtUserInitializePointerDeviceInjection","ZwUserInitializePointerDeviceInjection"]}

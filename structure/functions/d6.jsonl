@@ -1,4 +1,3 @@
-{"@id":"NtDCompositionReleaseRemoteTexture","symbol_ids":["NtDCompositionReleaseRemoteTexture","ZwDCompositionReleaseRemoteTexture"]}
 {"@id":"NtGdiDDCCIGetVCPFeature","symbol_ids":["NtGdiDDCCIGetVCPFeature","ZwGdiDDCCIGetVCPFeature"]}
 {"@id":"NtGdiEngDeletePalette","symbol_ids":["NtGdiEngDeletePalette","ZwGdiEngDeletePalette"]}
 {"@id":"NtGdiGetCertificateSizeByHandle","symbol_ids":["NtGdiGetCertificateSizeByHandle","ZwGdiGetCertificateSizeByHandle"]}
@@ -9,4 +8,3 @@
 {"@id":"NtUserGetActiveProcessesDpis","symbol_ids":["NtUserGetActiveProcessesDpis","ZwUserGetActiveProcessesDpis"]}
 {"@id":"NtUserGetAppImeLevel","symbol_ids":["NtUserGetAppImeLevel","ZwUserGetAppImeLevel"]}
 {"@id":"NtUserGetWindowPlacement","symbol_ids":["NtUserGetWindowPlacement","ZwUserGetWindowPlacement"]}
-{"@id":"NtUserSetShellSpecialWindow","symbol_ids":["NtUserSetShellSpecialWindow","ZwUserSetShellSpecialWindow"]}

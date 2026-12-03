@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10032,"/size":32,"@id":"NtGdiCreatePatternBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22992,"/size":32,"@id":"NtGdiDdDDIQueryAllocationResidency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26704,"/size":32,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29968,"/size":32,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44400,"/size":32,"@id":"NtUserLogicalToPhysicalPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49360,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7088,"/size":32,"@id":"NtUserSetProp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10496,"/size":32,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22944,"/size":32,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":32,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29792,"/size":32,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43808,"/size":32,"@id":"NtUserLogicalToPhysicalPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48576,"/size":32,"@id":"NtUserSetMessageExtraInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7552,"/size":32,"@id":"NtUserSetProp"}

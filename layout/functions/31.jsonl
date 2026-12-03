@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18160,"/size":32,"@id":"NtGdiChangeGhostFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24496,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10480,"/size":32,"@id":"NtGdiGetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37104,"/size":32,"@id":"NtUserDisableThreadIme"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46768,"/size":32,"@id":"NtUserReleaseDwmHitTestWaiters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":32,"@id":"NtGdiChangeGhostFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24448,"/size":32,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":32,"@id":"NtGdiGetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":32,"@id":"NtUserDisableThreadIme"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":32,"@id":"NtUserReleaseDwmHitTestWaiters"}

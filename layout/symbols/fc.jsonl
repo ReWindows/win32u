@@ -1,7 +1,7 @@
-{"/rva":20752,"/size":0,"/vaddr":6442471696,"@id":"NtGdiDdDDIFlipOverlay"}
-{"/rva":41584,"/size":0,"/vaddr":6442492528,"@id":"NtUserGetRawInputBuffer"}
-{"/rva":44528,"/size":0,"/vaddr":6442495472,"@id":"NtUserMagGetContextInformation"}
-{"/rva":22608,"/size":32,"/vaddr":6442473552,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}
-{"/rva":39536,"/size":32,"/vaddr":6442490480,"@id":"ZwUserGetDesktopID"}
-{"/rva":43824,"/size":32,"/vaddr":6442494768,"@id":"ZwUserIsTouchWindow"}
-{"/rva":49648,"/size":32,"/vaddr":6442500592,"@id":"ZwUserSetProcessLaunchForegroundPolicy"}
+{"/rva":20704,"/size":0,"/vaddr":6442471648,"@id":"NtGdiDdDDIFlipOverlay"}
+{"/rva":41056,"/size":0,"/vaddr":6442492000,"@id":"NtUserGetRawInputBuffer"}
+{"/rva":43936,"/size":0,"/vaddr":6442494880,"@id":"NtUserMagGetContextInformation"}
+{"/rva":22560,"/size":32,"/vaddr":6442473504,"@id":"ZwGdiDdDDIOutputDuplGetFrameInfo"}
+{"/rva":39104,"/size":32,"/vaddr":6442490048,"@id":"ZwUserGetDesktopID"}
+{"/rva":43296,"/size":32,"/vaddr":6442494240,"@id":"ZwUserIsTouchWindow"}
+{"/rva":48928,"/size":32,"/vaddr":6442499872,"@id":"ZwUserSetProcessLaunchForegroundPolicy"}

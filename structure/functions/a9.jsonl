@@ -1,5 +1,3 @@
-{"@id":"ABI_Get_apfnClientWorkerNtDll","symbol_ids":["ABI_Get_apfnClientWorkerNtDll"]}
-{"@id":"NtDxgkDisplayMuxSwitchFinish","symbol_ids":["NtDxgkDisplayMuxSwitchFinish","ZwDxgkDisplayMuxSwitchFinish"]}
 {"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit","ZwGdiSetMiterLimit"]}
 {"@id":"NtRIMAreSiblingDevices","symbol_ids":["NtRIMAreSiblingDevices","ZwRIMAreSiblingDevices"]}
 {"@id":"NtRIMQueryDevicePath","symbol_ids":["NtRIMQueryDevicePath","ZwRIMQueryDevicePath"]}

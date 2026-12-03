@@ -1,4 +1,5 @@
 {"@id":"NtGdiMakeObjectXferable","symbol_ids":["NtGdiMakeObjectXferable","ZwGdiMakeObjectXferable"]}
 {"@id":"NtOpenCompositionSurfaceDirtyRegion","symbol_ids":["NtOpenCompositionSurfaceDirtyRegion","ZwOpenCompositionSurfaceDirtyRegion"]}
 {"@id":"NtQueryCompositionSurfaceHDRMetaData","symbol_ids":["NtQueryCompositionSurfaceHDRMetaData","ZwQueryCompositionSurfaceHDRMetaData"]}
+{"@id":"NtUserCallHwnd","symbol_ids":["NtUserCallHwnd","NtUserCallHwndLock","NtUserCallHwndLockSafe","NtUserCallHwndOpt","NtUserCallHwndSafe"]}
 {"@id":"NtUserGetComboBoxInfo","symbol_ids":["NtUserGetComboBoxInfo","ZwUserGetComboBoxInfo"]}
